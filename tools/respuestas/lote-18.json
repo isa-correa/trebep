@@ -12,21 +12,22 @@
  },
  "su-05-002": {
   "bloque": "jornada",
-  "precepto": "Art. 48.a del TREBEP",
+  "precepto": "Art. 48.a bis del TREBEP",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. El suegro es familiar de primer grado por afinidad: fallecimiento en la misma localidad, tres días hábiles (**art. 48.a, párrafo tercero**).",
-   "No. Cuatro días serían de segundo grado y distinta localidad.",
+   "Es esta. El suegro es familiar de primer grado por afinidad: fallecimiento en la misma localidad, tres días hábiles (**art. 48.a bis**).",
+   "No. Cuatro días no es plazo del permiso por fallecimiento.",
    "No. Cinco días serían con el suceso en distinta localidad.",
    "No. Sí hay permiso."
-  ]
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. La respuesta no cambia. Ojo: si fuera su padre (consanguinidad) serían diez días."
  },
  "su-05-003": {
   "bloque": "jornada",
   "precepto": "Art. 48.a del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. Tres días son para fallecimiento de primer grado en la misma localidad.",
+   "No. Tres días son del permiso por fallecimiento, no de este.",
    "No. Cuatro días son para familiares de segundo grado.",
    "Es esta. La pareja de hecho está en el primer párrafo: intervención quirúrgica sin hospitalización con reposo domiciliario, cinco días hábiles (**art. 48.a**).",
    "No. Sí hay permiso."
@@ -48,33 +49,35 @@
   "precepto": "Art. 48.a del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. Dos días son para fallecimiento de segundo grado en la misma localidad.",
-   "No. Tres días son para fallecimiento de primer grado en la misma localidad.",
+   "No. Dos días hábiles no es plazo de este permiso.",
+   "No. Tres días son del permiso por fallecimiento, no de este.",
    "Es esta. La hermana es familiar de segundo grado, así que son cuatro días hábiles por accidente grave (**art. 48.a, párrafo segundo**); la convivencia solo importa para quien no es familiar hasta el primer grado.",
    "No. Cinco días son para cónyuge, pareja y primer grado, y para convivientes que no sean familiares dentro del permiso."
   ]
  },
  "su-05-006": {
   "bloque": "jornada",
-  "precepto": "Art. 48.a del TREBEP",
-  "correcta": 0,
+  "precepto": "Art. 48.a bis del TREBEP",
+  "correcta": 1,
   "justificaciones": [
-   "Es esta. La abuela es de segundo grado y fallece en la misma localidad: dos días hábiles. La convivencia no cambia el plazo por fallecimiento (**art. 48.a, párrafo tercero**).",
-   "No. Tres días son para primer grado en la misma localidad.",
-   "No. Cuatro días serían con el suceso en distinta localidad.",
-   "No. Cinco días son para primer grado en distinta localidad."
-  ]
+   "No. Dos días era la cifra anterior a la reforma.",
+   "Es esta. La abuela es de segundo grado y fallece en la misma localidad: tres días hábiles. La convivencia no cambia el plazo por fallecimiento (**art. 48.a bis**).",
+   "No. Cuatro días no es plazo del permiso por fallecimiento.",
+   "No. Cinco días serían con el suceso en distinta localidad."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran dos días."
  },
  "su-05-007": {
   "bloque": "jornada",
-  "precepto": "Art. 48.a del TREBEP",
-  "correcta": 2,
+  "precepto": "Art. 48.a bis del TREBEP",
+  "correcta": 3,
   "justificaciones": [
-   "No. Dos días serían en la misma localidad.",
-   "No. Tres días son para primer grado en la misma localidad.",
-   "Es esta. El hermano del cónyuge es de segundo grado por afinidad y fallece en distinta localidad: cuatro días hábiles (**art. 48.a, párrafo tercero**).",
-   "No. Cinco días son para primer grado en distinta localidad."
-  ]
+   "No. Dos días era una cifra anterior a la reforma.",
+   "No. Tres días serían con el suceso en la misma localidad.",
+   "No. Cuatro días era la cifra anterior a la reforma.",
+   "Es esta. El hermano del cónyuge es de segundo grado por afinidad y fallece en distinta localidad: cinco días hábiles (**art. 48.a bis**)."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran cuatro días."
  },
  "su-05-008": {
   "bloque": "jornada",
@@ -100,14 +103,21 @@
  },
  "su-05-010": {
   "bloque": "jornada",
-  "precepto": "Art. 48.a del TREBEP",
-  "correcta": 2,
+  "precepto": "Art. 48.a bis del TREBEP",
+  "correcta": 1,
   "justificaciones": [
-   "No. Dos días no corresponden a una pareja de hecho.",
-   "No. Cuatro días son para segundo grado.",
-   "Es esta. La pareja de hecho equivale al primer grado: fallecimiento en distinta localidad, cinco días hábiles (**art. 48.a, párrafo tercero**).",
+   "No. Dos días no es plazo del permiso por fallecimiento.",
+   "Es esta. Por la pareja de hecho son diez días hábiles, dé igual la localidad (**art. 48.a bis**).",
+   "No. Cinco días son para afinidad de primer grado o segundo grado en distinta localidad.",
    "No. Sí hay permiso."
-  ]
+  ],
+  "opciones": [
+   "Dos días hábiles.",
+   "Diez días hábiles.",
+   "Cinco días hábiles.",
+   "No le corresponde permiso por este motivo."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran cinco días por ser en distinta localidad."
  },
  "su-06-001": {
   "bloque": "jornada",
@@ -215,16 +225,23 @@
   "justificaciones": [
    "No. El derecho no está reservado a la madre: es individual de los funcionarios.",
    "No. Se puede sustituir el tiempo de lactancia por un permiso retribuido en jornadas completas.",
-   "No. No habla del período de descanso obligatorio: la acumulación se disfruta tras finalizar el permiso.",
-   "Es esta. La modalidad acumulada se disfruta únicamente a partir de la finalización del permiso del progenitor diferente de la madre biológica (**art. 48.f**)."
-  ]
+   "No. No basta con el descanso obligatorio: también tiene que haber terminado el descanso acumulado o interrumpido.",
+   "Es esta. Hay que haber finalizado los periodos 1.º y 2.º del art. 49.1, letras a y b, con sus ampliaciones. Las semanas de cuidado del menor pueden quedar pendientes (**art. 48.f**)."
+  ],
+  "opciones": [
+   "No, porque el permiso de lactancia está reservado a la madre biológica.",
+   "No, porque solo puede disfrutarlo mediante una reducción de jornada al inicio o al final de esta.",
+   "Sí, a partir de la finalización del período de descanso obligatorio del permiso del progenitor diferente de la madre biológica.",
+   "Sí, pero únicamente una vez finalizados el descanso obligatorio y el descanso acumulado o interrumpido de su permiso por nacimiento."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes se exigía haber terminado todo el permiso por nacimiento."
  },
  "su-06-011": {
   "bloque": "jornada",
   "precepto": "Art. 48.a del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. Dos días son para fallecimiento de segundo grado.",
+   "No. Dos días hábiles no es plazo de este permiso.",
    "No. Cuatro días son para segundo grado.",
    "Es esta. El suegro es de primer grado por afinidad: hospitalización, cinco días hábiles (**art. 48.a**).",
    "No. Sí hay permiso."
@@ -232,13 +249,14 @@
  },
  "su-06-012": {
   "bloque": "jornada",
-  "precepto": "Art. 48.a del TREBEP",
-  "correcta": 2,
+  "precepto": "Art. 48.a bis del TREBEP",
+  "correcta": 3,
   "justificaciones": [
-   "No. Dos días serían en la misma localidad.",
-   "No. Tres días son para primer grado.",
-   "Es esta. El hermano es de segundo grado y el fallecimiento ocurre en distinta localidad: cuatro días hábiles (**art. 48.a, párrafo tercero**).",
-   "No. Cinco días son para primer grado en distinta localidad."
-  ]
+   "No. Dos días era una cifra anterior a la reforma.",
+   "No. Tres días serían con el suceso en la misma localidad.",
+   "No. Cuatro días era la cifra anterior a la reforma.",
+   "Es esta. El hermano es de segundo grado y el fallecimiento ocurre en distinta localidad: cinco días hábiles (**art. 48.a bis**)."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran cuatro días."
  }
 }

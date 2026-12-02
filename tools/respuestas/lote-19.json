@@ -1,14 +1,21 @@
 {
  "su-01-001": {
   "bloque": "jornada",
-  "precepto": "Art. 49.a del TREBEP",
+  "precepto": "Art. 49.a y 49.2 del TREBEP",
   "correcta": 3,
   "justificaciones": [
    "No. Dieciséis semanas era la duración anterior a la reforma.",
-   "No. Diecinueve es la duración base, sin sumar el parto múltiple.",
-   "No. Veinte sería sumar solo una semana, y son dos hijos a partir del segundo.",
-   "Es esta. Son 19 semanas más una por cada hijo a partir del segundo: con trillizos, 2 más, 21 (**art. 49.a**)."
-  ]
+   "No. Diecinueve era la duración base anterior a la reforma.",
+   "No. Veinte es la duración base, sin sumar el parto múltiple.",
+   "Es esta. Son 20 semanas más una por cada hijo a partir del segundo: con trillizos, 2 más, 22 (**art. 49.a y 49.2, regla 1.ª**)."
+  ],
+  "opciones": [
+   "A dieciséis semanas.",
+   "A diecinueve semanas.",
+   "A veinte semanas.",
+   "A veintidós semanas."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 21 semanas (19 más 2)."
  },
  "su-01-002": {
   "bloque": "jornada",
@@ -37,11 +44,18 @@
   "precepto": "Art. 49.a del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. Veintiuna semanas es el permiso sin ampliación por hospitalización.",
-   "No. Treinta y dos son las de monoparentalidad.",
-   "Es esta. Las 21 semanas se amplían tantos días como dure la hospitalización, con un máximo de trece semanas adicionales: 21 más 13, 34 (**art. 49.a**).",
-   "No. Treinta y seis supondría sumar las diecisiete semanas, y el tope es de trece."
-  ]
+   "No. Veintidós semanas es el permiso sin ampliación por hospitalización.",
+   "No. Se queda corta: son 22 más un máximo de 13.",
+   "Es esta. Las 22 semanas se amplían tantos días como dure la hospitalización, con un máximo de trece semanas adicionales: 22 más 13, 35 (**art. 49.a**).",
+   "No. Supera el máximo de trece semanas adicionales."
+  ],
+  "opciones": [
+   "A veintidós semanas.",
+   "A treinta y dos semanas.",
+   "A treinta y cinco semanas.",
+   "A treinta y seis semanas."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 34 semanas (21 más 13)."
  },
  "su-01-005": {
   "bloque": "jornada",
@@ -62,60 +76,88 @@
    "No. Las semanas posteriores al descanso obligatorio pueden disfrutarse a tiempo parcial.",
    "No. No basta con preavisar: depende de las necesidades del servicio.",
    "Es esta. El permiso de los apartados 2.º y 3.º puede disfrutarse a jornada completa o a tiempo parcial cuando lo permitan las necesidades del servicio, en los términos reglamentarios (**art. 49.a**).",
-   "No. No se limita a las dos semanas hasta los ocho años."
+   "No. No se limita a las tres semanas hasta los ocho años."
+  ],
+  "opciones": [
+   "No, porque el permiso por nacimiento debe disfrutarse íntegramente a jornada completa.",
+   "Sí, con el único requisito de preavisar con al menos quince días de antelación.",
+   "Sí, cuando las necesidades del servicio lo permitan y en los términos reglamentariamente establecidos.",
+   "Sí, pero únicamente las tres semanas que puede disfrutar hasta que sus hijos cumplan ocho años."
   ]
  },
  "su-01-007": {
   "bloque": "jornada",
-  "precepto": "Art. 49.c del TREBEP",
-  "correcta": 3,
+  "precepto": "Art. 49.a del TREBEP",
+  "correcta": 1,
   "justificaciones": [
-   "No. El TREBEP ya no habla de paternidad.",
-   "No. No se denomina así.",
-   "No. El permiso parental es otro, el del **art. 49.g**.",
-   "Es esta. Se llama permiso del progenitor diferente de la madre biológica por nacimiento (**art. 49.c**)."
-  ]
+   "No. El TREBEP no lo llama permiso por paternidad.",
+   "Es esta. Es el mismo permiso para la madre biológica y para el otro progenitor (**art. 49.a**).",
+   "No. El permiso parental es otro, el del **art. 49.c**.",
+   "No. Era el nombre anterior a la reforma, cuando tenía letra propia."
+  ],
+  "opciones": [
+   "Permiso por paternidad.",
+   "Permiso por nacimiento, que comprende el parto y el cuidado de menor.",
+   "Permiso parental.",
+   "Permiso del progenitor diferente de la madre biológica."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes se llamaba permiso del progenitor diferente de la madre biológica."
  },
  "su-01-008": {
   "bloque": "jornada",
-  "precepto": "Art. 49.c del TREBEP",
+  "precepto": "Art. 49.a del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. Diecinueve semanas es el permiso ordinario.",
-   "No. Veintiséis no figura en el artículo.",
-   "Es esta. En monoparentalidad el permiso es de treinta y dos semanas (**art. 49.c**).",
-   "No. Treinta y ocho no figura en el artículo."
-  ]
+   "No. Veinte semanas es el permiso de cada progenitor cuando son dos.",
+   "No. No es la cifra de monoparentalidad.",
+   "Es esta. En monoparentalidad el permiso es de treinta y cuatro semanas (**art. 49.a**).",
+   "No. No es la cifra de monoparentalidad."
+  ],
+  "opciones": [
+   "Veinte semanas.",
+   "Veintiséis semanas.",
+   "Treinta y cuatro semanas.",
+   "Treinta y ocho semanas."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 32 semanas."
  },
  "su-01-009": {
   "bloque": "jornada",
-  "precepto": "Art. 49.c.3.º del TREBEP",
+  "precepto": "Art. 49.a.3.º del TREBEP",
   "correcta": 1,
   "justificaciones": [
-   "No. Dos semanas son las del supuesto ordinario.",
-   "Es esta. Las semanas para el cuidado del menor hasta los ocho años son dos, y cuatro en monoparentalidad (**art. 49.c, 3.º**).",
-   "No. Once semanas se ejercen en los doce primeros meses, y veintidós en monoparentalidad.",
-   "No. No son trece semanas."
-  ]
+   "No. Tres semanas son las del supuesto con dos progenitores.",
+   "Es esta. Las semanas para el cuidado del menor hasta los ocho años son tres, y seis en monoparentalidad (**art. 49.a, 3.º**).",
+   "No. Once son semanas del descanso acumulado o interrumpido en el supuesto ordinario.",
+   "No. Trece es el máximo de ampliación por hospitalización."
+  ],
+  "opciones": [
+   "Tres semanas.",
+   "Seis semanas.",
+   "Once semanas.",
+   "Trece semanas."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran cuatro semanas en monoparentalidad (dos en el ordinario)."
  },
  "su-01-010": {
   "bloque": "jornada",
-  "precepto": "Art. 49.g del TREBEP",
+  "precepto": "Art. 49.c del TREBEP",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. El permiso parental es de hasta ocho semanas, continuas o discontinuas, no retribuido, hasta que el menor cumpla ocho años (**art. 49.g**).",
+   "Es esta. El permiso parental es de hasta ocho semanas, continuas o discontinuas, no retribuido, hasta que el menor cumpla ocho años (**art. 49.c**).",
    "No. No es retribuido.",
    "No. Son ocho semanas, no seis.",
    "No. Puede disfrutarse hasta los ocho años y la hija tiene seis."
-  ]
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. La respuesta no cambia: el permiso parental pasa de la letra g a la c."
  },
  "su-01-011": {
   "bloque": "jornada",
-  "precepto": "Art. 49.c del TREBEP",
+  "precepto": "Art. 49.a del TREBEP",
   "correcta": 1,
   "justificaciones": [
    "No. El permiso no se reduce por el fallecimiento.",
-   "Es esta. La duración no se reduce, salvo que, terminadas las seis semanas obligatorias, se solicite la reincorporación (**art. 49.c**).",
+   "Es esta. La duración no se reduce, salvo que, terminadas las seis semanas obligatorias, se solicite la reincorporación (**art. 49.a**).",
    "No. No se puede reincorporar antes de las seis semanas.",
    "No. No se extingue."
   ]
@@ -151,6 +193,12 @@
    "No. No se pueden ceder semanas, aunque no se supere ninguna cifra.",
    "Es esta. Es un derecho individual de cada adoptante, sin que pueda transferirse su ejercicio (**art. 49.b**).",
    "No. Ambos adoptantes tienen su propio permiso."
+  ],
+  "opciones": [
+   "Sí, siempre que no correspondan al período de descanso obligatorio.",
+   "Sí, siempre que el permiso disfrutado entre los dos no supere cuarenta semanas.",
+   "No, porque cada adoptante tiene un derecho individual cuyo ejercicio no puede transferirse.",
+   "No, porque por un mismo menor solo uno de los adoptantes puede disfrutar del permiso."
   ]
  },
  "su-01-015": {
@@ -160,9 +208,10 @@
   "justificaciones": [
    "No. El plazo se cuenta desde la adopción, no hasta que el menor cumpla un año.",
    "Es esta. Las once semanas se ejercen dentro de los doce meses a contar desde la resolución judicial por la que se constituye la adopción (**art. 49.b, 2.º**).",
-   "No. Los ocho años son para las dos semanas del apartado 3.º.",
+   "No. Los ocho años son para las tres semanas del apartado 3.º.",
    "No. El cómputo no empieza al terminar el descanso obligatorio."
-  ]
+  ],
+  "enunciado": "Marta y Álvaro han disfrutado las seis semanas de descanso obligatorio y reservan tres para cuando su hijo cumpla cinco años. Según el artículo 49 del TREBEP, ¿hasta cuándo podrán disfrutar cada uno las once semanas restantes?"
  },
  "su-01-016": {
   "bloque": "jornada",
@@ -173,7 +222,8 @@
    "No. No basta con comunicarlo por escrito: antes debe ofrecer una alternativa más flexible.",
    "No. No se exige la conformidad de los adoptantes.",
    "Es esta. Puede aplazarse por un período razonable, justificándolo por escrito y tras ofrecer una alternativa más flexible (**art. 49.b**)."
-  ]
+  ],
+  "enunciado": "Marta y Álvaro solicitan disfrutar en las mismas fechas las tres semanas de permiso utilizables hasta que su hijo cumpla ocho años. Si ello altera seriamente el funcionamiento de la unidad, ¿podrá aplazarse su disfrute según el artículo 49 del TREBEP?"
  },
  "su-01-017": {
   "bloque": "jornada",

@@ -40,7 +40,7 @@
   }
   var LONGITUDES = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
   var RITMO = 67; /* 1 min 7 s por pregunta */
-  var LETRAS = "abcdef";
+  var LETRAS = "abcdefghij";
   var K_SESION = "trebep-sesion", K_VISTAS = "trebep-vistas", K_AJUSTES = "trebep-ajustes", K_HIST = "trebep-hist", K_SUP = "trebep-supuestos";
 
   var ICONOS = {

@@ -85,11 +85,24 @@
  "No. Para exámenes finales el permiso dura los días de su celebración (**art. 48.d**).",
  "Es esta. Enfermedad grave de un familiar de primer grado por afinidad, cinco días hábiles (**art. 48.a**).",
  "No. Los asuntos particulares son seis días al año (**art. 48.k**); el deber inexcusable es el tiempo indispensable (**art. 48.j**)."]},
-"of-07-003": {"bloque": "jornada", "precepto": "Art. 49.c del TREBEP", "correcta": 0, "justificaciones": [
- "Es esta. El progenitor diferente de la madre biológica tiene 19 semanas, de las que las seis primeras son obligatorias (**art. 49.c**).",
- "No. La lactancia es para hijos menores de doce meses (**art. 48.f**).",
- "No. No tiene que ser simultáneo al de la madre.",
- "No. Son 19 semanas, con seis obligatorias, no 18 con diez."]},
+"of-07-003": {
+"bloque": "jornada",
+"precepto": "Art. 49.a del TREBEP",
+"correcta": 0,
+"justificaciones": [
+"Es esta. Cada progenitor tiene veinte semanas, con seis obligatorias (**art. 49.a**).",
+"No. La lactancia es para hijos menores de doce meses (**art. 48.f**).",
+"No. No tiene que ser en todo caso simultáneo al de la madre biológica.",
+"No. Son 20 semanas, con seis obligatorias, no 18 con diez."
+],
+"opciones": [
+"Un permiso de 20 semanas, de las que las seis primeras serán de descanso obligatorio.",
+"Un permiso de lactancia por hijo menor de 18 meses.",
+"Un permiso de 20 semanas, que habrá de ser en todo caso simultáneo al de la madre biológica.",
+"Un permiso de 18 semanas, de las que las 10 primeras serán de descanso obligatorio."
+],
+"ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 19 semanas, en la letra c del art. 49."
+},
 "of-07-004": {"bloque": "jornada", "precepto": "Art. 48.a del TREBEP", "correcta": 3, "justificaciones": [
  "No. El hermano del padre es tío: pariente de tercer grado de consanguinidad, no de segundo.",
  "No. No es un familiar de segundo grado.",
@@ -105,11 +118,18 @@
  "No. Son cinco días hábiles, no tres naturales.",
  "Es esta. Cinco días hábiles para un familiar de primer grado (**art. 48.a**).",
  "No. Son días hábiles, no naturales."]},
-"of-07-007": {"bloque": "jornada", "precepto": "Art. 48.a del TREBEP", "correcta": 2, "justificaciones": [
- "No. En primer grado, en distinta localidad, son cinco días hábiles.",
- "No. En segundo grado, en distinta localidad, son cuatro, no tres.",
- "Es esta. Cuatro días hábiles por fallecimiento de un familiar de segundo grado en distinta localidad (**art. 48.a**).",
- "No. En segundo grado son cuatro días, no cinco."]},
+"of-07-007": {
+"bloque": "jornada",
+"precepto": "Art. 48.a bis del TREBEP",
+"correcta": 3,
+"justificaciones": [
+"No. Fallecimiento: diez días hábiles para cónyuge, pareja de hecho y primer grado de consanguinidad; tres (misma localidad) o cinco (distinta) para primer grado de afinidad y segundo grado.",
+"No. En distinta localidad el segundo grado da cinco días hábiles, no tres.",
+"No. Cuatro días era la cifra anterior a la reforma.",
+"Es esta. Cinco días hábiles por fallecimiento de un familiar de segundo grado en distinta localidad (**art. 48.a bis**)."
+],
+"ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes la respuesta era cuatro días."
+},
 "of-07-008": {"bloque": "jornada", "precepto": "Art. 48.a del TREBEP", "correcta": 3, "justificaciones": [
  "No. Aunque sea de tercer grado, convive con ella y requiere su cuidado, que también da derecho.",
  "No. Son cinco días hábiles, no cuatro.",
@@ -140,11 +160,18 @@
  "No. Las necesidades de servicio no permiten sustituirlas por dinero.",
  "Es esta. En la conclusión de la relación de servicios por causas ajenas a su voluntad se puede solicitar compensación económica (**art. 50.3**).",
  "No. La incapacidad temporal permite disfrutarlas después, no cobrarlas (**art. 50.2**)."]},
-"of-07-014": {"bloque": "jornada", "precepto": "Art. 48.a del TREBEP", "correcta": 2, "justificaciones": [
- "No. En primer grado son tres días en la misma localidad y cinco en otra.",
- "No. En segundo grado son dos días en la misma localidad y cuatro en otra.",
- "Es esta. Primer grado de consanguinidad o afinidad: tres días hábiles en la misma localidad y cinco en distinta (**art. 48.a**).",
- "No. El primer grado incluye la afinidad."]},
+"of-07-014": {
+"bloque": "jornada",
+"precepto": "Art. 48.a bis del TREBEP",
+"correcta": 1,
+"justificaciones": [
+"No. El primer grado nunca da dos y cuatro días: por consanguinidad son diez y por afinidad tres o cinco.",
+"Es esta. Segundo grado de consanguinidad o afinidad: tres días hábiles en la misma localidad y cinco en distinta (**art. 48.a bis**).",
+"No. El primer grado de consanguinidad da ahora diez días hábiles; tres o cinco solo el de afinidad.",
+"No. El primer grado de consanguinidad da diez días hábiles, esté donde esté."
+],
+"ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes la correcta era el primer grado de consanguinidad o afinidad, con tres y cinco días."
+},
 "of-07-015": {"bloque": "jornada", "precepto": "Art. 49.d del TREBEP", "correcta": 3, "justificaciones": [
  "No. Mantiene las retribuciones íntegras si reduce un tercio o menos.",
  "No. El umbral es un tercio, no dos tercios.",
@@ -155,11 +182,17 @@
  "Es esta. Se podrán disfrutar aunque haya terminado el año natural, sin superar los dieciocho meses desde el final del año en que se originó (**art. 50.2**).",
  "No. No queda limitado al año natural.",
  "No. No es en cualquier momento: hay un límite de dieciocho meses."]},
-"of-07-017": {"bloque": "jornada", "precepto": "Art. 49.d del TREBEP", "correcta": 2, "justificaciones": [
- "Es verdadera, así que no se marca (**art. 49.b**).",
- "Es verdadera, así que no se marca (**art. 49.c**).",
- "Esta es la falsa, y por eso es la que hay que marcar. El permiso es de las funcionarias víctimas de violencia de género o sexual, no de los empleados públicos en general (**art. 49.d**).",
- "Es verdadera, así que no se marca (**art. 49.a**)."]},
+"of-07-017": {
+"bloque": "jornada",
+"precepto": "Art. 49.d del TREBEP",
+"correcta": 2,
+"justificaciones": [
+"Es verdadera, así que no se marca (**art. 49.b**).",
+"Es verdadera, así que no se marca (**art. 49.a**).",
+"Esta es la falsa, y por eso es la que hay que marcar. El permiso es de las funcionarias víctimas de violencia de género o sexual, no de los empleados públicos en general (**art. 49.d**).",
+"Es verdadera, así que no se marca (**art. 49.a**)."
+]
+},
 "of-07-018": {"bloque": "jornada", "precepto": "Art. 50.2 del TREBEP", "correcta": 1, "justificaciones": [
  "No. El plazo es de dieciocho meses, no doce.",
  "Es esta. No más de dieciocho meses desde el final del año en que se originó (**art. 50.2**).",

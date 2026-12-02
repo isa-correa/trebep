@@ -30,6 +30,36 @@
    "id": "caso-06",
    "titulo": "Mini supuesto 5",
    "texto": "Clara Montes, funcionaria de carrera destinada en la Subdirección General de Recursos Humanos del Ministerio de Agricultura, Pesca y Alimentación, en Madrid, tiene encomendada la tramitación de las solicitudes de permisos y licencias del personal del departamento.\nEn los últimos días se han acumulado en su mesa numerosas solicitudes motivadas por distintas circunstancias personales y familiares. Para darles respuesta con la mayor rapidez posible, Clara debe examinar cada caso, determinando si procede conceder el permiso solicitado y, en su caso, su duración y condiciones de disfrute, conforme al artículo 48 del TREBEP.\nA partir de las solicitudes recibidas en la unidad, se plantean las siguientes cuestiones:"
+  },
+  "caso-07": {
+   "id": "caso-07",
+   "titulo": "Mini supuesto 6",
+   "texto": "La Unidad Administrativa de Información y Registro de una Dirección General del Ministerio de Política Territorial y Memoria Democrática atraviesa una delicada situación debido a la reciente pérdida de la condición de funcionario de carrera de cinco miembros de su plantilla:\n- María Ruiz, que ha presentado una renuncia voluntaria para incorporarse al sector privado.\n- Juan Pérez, que ha sido separado del servicio mediante resolución firme como consecuencia de un expediente disciplinario.\n- Isabel García, que ha alcanzado recientemente la edad de jubilación forzosa.\n- Juan Gil, que ha sido condenado por sentencia firme a pena de inhabilitación absoluta para empleo o cargo público durante cinco años.\n- Luis Fernández, que ha renunciado voluntariamente a la nacionalidad española para adquirir la nacionalidad tailandesa.\nAnte esta situación, desde la Subdirección General de Recursos Humanos del Ministerio surge la necesidad urgente de aclarar diversas dudas sobre las causas concretas de la pérdida de la condición de funcionario y, especialmente, sobre la posibilidad de rehabilitación.\nResponda razonadamente a las preguntas formuladas sobre cada una de estas situaciones:"
+  },
+  "caso-08": {
+   "id": "caso-08",
+   "titulo": "Supuesto práctico nº 2",
+   "texto": "Don Antonio Heras, funcionario de carrera del Cuerpo General Administrativo, se encuentra destinado en la Sección de Personal de una Dirección General. Por razón del puesto que desempeña, le corresponde resolver toda cuestión relacionada con la gestión de los recursos humanos de su Dirección General.\nRecientemente se ha iniciado la tramitación de procesos para la cobertura de puestos que, por diferentes motivos, han quedado vacantes. La cobertura de estos puestos es urgente.\nEn relación con el supuesto se formulan las siguientes preguntas:"
+  },
+  "caso-09": {
+   "id": "caso-09",
+   "titulo": "Mini supuesto 7",
+   "texto": "Doña Carmen H., funcionaria de carrera destinada en la Secretaría General Técnica del Ministerio para la Transformación Digital y de la Función Pública debe dar respuesta a distintas consultas relacionadas con las situaciones administrativas en la que se encuentran algunos funcionarios adscritos a su Departamento.\nEn concreto, se le plantean las siguientes cuestiones:"
+  },
+  "caso-10": {
+   "id": "caso-10",
+   "titulo": "Mini supuesto 8",
+   "texto": "Usted trabaja en el Departamento de Gestión de Recursos Humanos del Ministerio de Igualdad, teniendo entre sus funciones la gestión administrativa del personal funcionario, incluyendo el control y seguimiento de las diversas situaciones administrativas en las que este personal pueda encontrarse.\nAunque se desconoce con precisión la situación administrativa concreta en la que se hallan actualmente algunos compañeros del Departamento, se dispone de una serie de datos que permiten identificar cuál podría ser dicha situación.\nA partir de los datos disponibles, responda a las siguientes preguntas indicando en cuál de las situaciones administrativas propuestas podrían encontrarse dichos funcionarios."
+  },
+  "caso-11": {
+   "id": "caso-11",
+   "titulo": "Mini supuesto 9",
+   "texto": "A continuación, se presentan diversos supuestos en los que funcionarios de carrera que se encontraban en situación de servicios especiales, solicitan su reingreso al servicio activo."
+  },
+  "caso-12": {
+   "id": "caso-12",
+   "titulo": "Mini supuesto 10",
+   "texto": "Alonso Vega presta servicios en la Subdirección General de Recursos Humanos del Ministerio para la Transformación Digital y de la Función Pública. En las últimas semanas se han planteado consultas relativas a las situaciones administrativas de personal funcionario de carrera de la Administración General del Estado, a las que debe dar respuesta conforme al TREBEP y su normativa de desarrollo.\nTeniendo en cuenta la información planteada, responda las siguientes preguntas:"
   }
  },
  "preguntas": [
@@ -10335,6 +10365,1046 @@
    ]
   },
   {
+   "id": "ex-11-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 1,
+   "enunciado": "De acuerdo con el artículo 55 del TREBEP, ¿cuál de los siguientes NO es un principio que deba regir la selección del personal funcionario y laboral de las Administraciones Públicas?",
+   "opciones": [
+    "Publicidad de las convocatorias y de sus bases.",
+    "Imparcialidad y profesionalidad de los miembros de los órganos de selección.",
+    "Descentralización territorial en la gestión de los procesos selectivos.",
+    "Adecuación entre el contenido de los procesos selectivos y las funciones o tareas a desarrollar."
+   ]
+  },
+  {
+   "id": "ex-11-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 2,
+   "enunciado": "Según el artículo 56.1 del TREBEP, no es un requisito necesario para participar en los procesos selectivos:",
+   "opciones": [
+    "Poseer la capacidad funcional para el desempeño de las tareas.",
+    "No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas.",
+    "Poseer la titulación exigida.",
+    "Ser residente en el Estado Español."
+   ]
+  },
+  {
+   "id": "ex-11-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 3,
+   "enunciado": "De acuerdo con el TREBEP, la posibilidad de establecimiento para el acceso al empleo público de otra edad máxima, distinta de la edad de jubilación forzosa, solo podrá realizarse:",
+   "opciones": [
+    "Por ley.",
+    "Por Real Decreto del Consejo de Ministros.",
+    "Por orden ministerial del departamento competente en materia de Función Pública.",
+    "Por orden ministerial del departamento al que esté adscrito el cuerpo o escala que se convoque."
+   ]
+  },
+  {
+   "id": "ex-11-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 4,
+   "enunciado": "De acuerdo con el artículo 59 del TREBEP, en las ofertas de empleo público se reservará, para ser cubiertas entre personas con discapacidad un cupo no inferior al:",
+   "opciones": [
+    "7% de las vacantes de manera que, al menos, el 5% sean cubiertas por personas que acrediten discapacidad intelectual.",
+    "10% de las vacantes de manera que, al menos, el 2% sean cubiertas por personas que acrediten discapacidad intelectual.",
+    "7% de las vacantes de manera que, al menos, el 2% sean cubiertas por personas que acrediten discapacidad intelectual.",
+    "10% de las vacantes de manera que, al menos, el 3% sean cubiertas por personas que acrediten discapacidad intelectual."
+   ]
+  },
+  {
+   "id": "ex-11-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 5,
+   "enunciado": "De acuerdo con el artículo 60.2 del TREBEP, no podrá formar parte de los órganos de selección:",
+   "opciones": [
+    "El personal laboral temporal.",
+    "El personal funcionario de carrera.",
+    "El personal funcionario interino.",
+    "El personal laboral fijo."
+   ]
+  },
+  {
+   "id": "ex-11-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 6,
+   "enunciado": "Conforme a lo dispuesto en el artículo 61 del TREBEP, los sistemas selectivos de personal laboral fijo serán:",
+   "opciones": [
+    "El de oposición. Sólo en virtud de ley podrán aplicarse, excepcionalmente, los sistemas de concurso-oposición o concurso.",
+    "Los de oposición y concurso-oposición. Sólo en virtud de ley podrá aplicarse, con carácter excepcional, el sistema de concurso.",
+    "Los de oposición, concurso-oposición o concurso de valoración de méritos.",
+    "El TREBEP solo determina los sistemas selectivos de funcionarios de carrera."
+   ]
+  },
+  {
+   "id": "ex-11-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 7,
+   "enunciado": "Señale la respuesta incorrecta. De acuerdo con el TREBEP, la condición de funcionario de carrera se adquiere por el cumplimiento sucesivo de los siguientes requisitos:",
+   "opciones": [
+    "Superación del proceso selectivo.",
+    "Nombramiento por el órgano o autoridad competente, que será publicado en el Diario Oficial correspondiente.",
+    "Acatamiento de la Constitución y, en su caso, del Estatuto de Autonomía correspondiente y del resto del Ordenamiento Jurídico.",
+    "Toma de posesión dentro del plazo de veinte días naturales a partir de la publicación del nombramiento."
+   ]
+  },
+  {
+   "id": "ex-11-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 8,
+   "enunciado": "Según lo dispuesto en el TREBEP, la renuncia voluntaria a la condición de funcionario:",
+   "opciones": [
+    "Inhabilita para ingresar de nuevo en la Administración Pública.",
+    "Habrá de ser manifestada por escrito y será aceptada expresa o tácitamente por la Administración.",
+    "Podrá ser manifestada por cualquier medio del que quede constancia fehaciente.",
+    "No podrá ser aceptada cuando el funcionario esté sujeto a expediente disciplinario."
+   ]
+  },
+  {
+   "id": "ex-11-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 9,
+   "enunciado": "Señale la respuesta incorrecta. De acuerdo con el artículo 67 del TREBEP, la jubilación de los funcionarios podrá ser:",
+   "opciones": [
+    "Voluntaria, a solicitud del funcionario.",
+    "Forzosa, al cumplir la edad legalmente establecida.",
+    "Por declaración de incapacidad permanente para el ejercicio de las funciones propias del cuerpo o escala.",
+    "Por el reconocimiento de la incapacidad permanente total o parcial para la profesión habitual."
+   ]
+  },
+  {
+   "id": "ex-11-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 11) - Adquisición y pérdida de la condición de funcionario (arts. 55 a 68)",
+   "n": 10,
+   "enunciado": "La edad de la jubilación forzosa del personal funcionario incluido en el Régimen General de la Seguridad Social será, en todo caso, la que prevean las normas reguladoras de dicho régimen para el acceso a la pensión de jubilación:",
+   "opciones": [
+    "En su modalidad contributiva con coeficiente reductor por razón de la edad.",
+    "En su modalidad contributiva sin coeficiente reductor por razón de la edad.",
+    "En su modalidad no contributiva con coeficiente reductor por razón de la edad.",
+    "En su modalidad no contributiva sin coeficiente reductor por razón de la edad."
+   ]
+  },
+  {
+   "id": "ex-12-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 1,
+   "enunciado": "Señale la respuesta incorrecta. Conforme al artículo 69 del TREBEP, las Administraciones Públicas podrán aprobar Planes para la ordenación de sus recursos humanos que incluyan:",
+   "opciones": [
+    "Modificaciones de estructuras de puestos de trabajo.",
+    "Medidas de movilidad, incluida la suspensión de incorporaciones de personal externo a un determinado ámbito.",
+    "Medidas de promoción interna, de formación del personal y de movilidad, que en ningún caso podrá ser forzosa.",
+    "La previsión de la incorporación de recursos humanos a través de la Oferta de empleo público."
+   ]
+  },
+  {
+   "id": "ex-12-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 2,
+   "enunciado": "La ejecución de la oferta de empleo público o instrumento similar deberá desarrollarse:",
+   "opciones": [
+    "En el plazo improrrogable de un año.",
+    "En el plazo improrrogable de dos años.",
+    "En el plazo improrrogable de tres años.",
+    "En un plazo de tres años, prorrogable por un año más."
+   ]
+  },
+  {
+   "id": "ex-12-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 3,
+   "enunciado": "La publicación de la Oferta de empleo público comportará la obligación de convocar los correspondientes procesos selectivos para las plazas comprometidas y:",
+   "opciones": [
+    "Hasta un diez por cien adicional.",
+    "Hasta un quince por cien adicional.",
+    "Hasta un veinte por cien adicional.",
+    "Hasta un treinta por cien adicional."
+   ]
+  },
+  {
+   "id": "ex-12-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 4,
+   "enunciado": "De acuerdo con lo previsto en el TREBEP, señale la respuesta incorrecta en relación con las ofertas de empleo público de las distintas Administraciones Públicas:",
+   "opciones": [
+    "Podrán contener medidas derivadas de la planificación de recursos humanos.",
+    "Se aprobarán anualmente por los órganos de Gobierno de las Administraciones Públicas.",
+    "En ellas se fijará el plazo máximo para la convocatoria de los procesos selectivos.",
+    "Deberán ser publicadas en el Boletín Oficial del Estado."
+   ]
+  },
+  {
+   "id": "ex-12-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 5,
+   "enunciado": "Señale la respuesta incorrecta respecto a los Registros de personal, de acuerdo con lo previsto en el artículo 71 del TREBEP:",
+   "opciones": [
+    "Cada Administración Pública constituirá un Registro de personal.",
+    "Mediante convenio de Conferencia Sectorial se establecerán los contenidos mínimos comunes de los Registros de personal.",
+    "Los criterios que permitan el intercambio homogéneo de la información entre Administraciones se establecerán mediante convenio de Conferencia Sectorial.",
+    "Excepcionalmente, cuando no cuenten con la suficiente capacidad financiera o técnica, las Entidades Locales quedarán eximidas de la obligación de constituir un Registro de personal."
+   ]
+  },
+  {
+   "id": "ex-12-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 6,
+   "enunciado": "Conforme al artículo 73 del TREBEP, ¿pueden las Administraciones Públicas asignar a su personal funciones, tareas o responsabilidades que, aunque adecuadas a su clasificación, grado o categoría, sean distintas a las correspondientes al puesto de trabajo que desempeñan?",
+   "opciones": [
+    "No, en ningún caso.",
+    "Sí, cuando las necesidades del servicio lo justifiquen, con la correspondiente adaptación de sus retribuciones.",
+    "Sí, cuando las necesidades del servicio lo justifiquen, sin merma en las retribuciones.",
+    "Solo en el caso del personal laboral, cuando las necesidades del servicio lo justifiquen y sin merma en sus retribuciones."
+   ]
+  },
+  {
+   "id": "ex-12-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 7,
+   "enunciado": "Según el artículo 74 del TREBEP, ¿cuál de los siguientes aspectos NO forma parte del contenido mínimo de las relaciones de puestos de trabajo o instrumentos organizativos similares, a través de los que las Administraciones Públicas estructuran su organización?",
+   "opciones": [
+    "Los sistemas de provisión de los puestos de trabajo.",
+    "Los cuerpos o escalas, en su caso, a que estén adscritos los puestos de trabajo.",
+    "Las retribuciones complementarias de cada puesto de trabajo.",
+    "Indicación expresa del régimen de ocupación de cada puesto de trabajo."
+   ]
+  },
+  {
+   "id": "ex-12-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 8,
+   "enunciado": "Ante la progresiva digitalización y automatización del servicio postal, la Administración General del Estado ha decidido suprimir el Cuerpo de Oficiales de Telégrafos, adscrito al Ministerio de Transportes y Movilidad Sostenible. De acuerdo con lo previsto en el artículo 75 del TREBEP, ¿cómo deberá realizarse dicha supresión?",
+   "opciones": [
+    "Mediante Ley de la Cortes Generales.",
+    "Mediante Real Decreto del Consejo de Ministros.",
+    "Mediante Orden de Ministro de Transportes y Movilidad Sostenible.",
+    "Mediante Orden del Ministro para la Transformación Digital y de la Función Pública."
+   ]
+  },
+  {
+   "id": "ex-12-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 9,
+   "enunciado": "Maribel López, tras la superación del proceso selectivo correspondiente ha adquirido la condición de funcionaria de un Cuerpo para cuyo acceso se exige estar en posesión del título universitario de Grado. De acuerdo con el artículo 76 del TREBEP, dicho Cuerpo debe estar adscrito:",
+   "opciones": [
+    "Al Subgrupo A1.",
+    "Al Subgrupo A2.",
+    "Al Subgrupo A3.",
+    "Al Grupo A."
+   ]
+  },
+  {
+   "id": "ex-12-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 12) - Estructuración del empleo público (arts. 69 a 77)",
+   "n": 10,
+   "enunciado": "Conforme al artículo 76 del TREBEP, para el acceso a los cuerpos o escalas del Grupo B se exigirá estar en posesión del título de:",
+   "opciones": [
+    "Diplomado universitario.",
+    "Técnico Superior.",
+    "Técnico medio.",
+    "Bachiller o Técnico."
+   ]
+  },
+  {
+   "id": "ex-13-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 1,
+   "enunciado": "Conforme al artículo 78 del TREBEP, la provisión de puestos de trabajo en cada Administración Pública se llevará a cabo por los procedimientos de:",
+   "opciones": [
+    "Oposición, concurso-posición y concurso.",
+    "Oposición y concurso-oposición. Sólo en virtud de ley podrá aplicarse, con carácter excepcional, el sistema de concurso.",
+    "Oposición y concurso.",
+    "Concurso y libre designación con convocatoria pública."
+   ]
+  },
+  {
+   "id": "ex-13-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 2,
+   "enunciado": "Conforme al TREBEP, ¿cuál es el procedimiento normal de provisión de puestos de trabajo del personal funcionario de carrera?",
+   "opciones": [
+    "El concurso y la libre designación.",
+    "La libre designación.",
+    "La oposición.",
+    "El concurso."
+   ]
+  },
+  {
+   "id": "ex-13-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 3,
+   "enunciado": "Señale la respuesta correcta en relación con la regulación de los concursos de provisión de puestos de trabajo del personal funcionario de carrera prevista en el TREBEP:",
+   "opciones": [
+    "Se llevarán a cabo respetando los principios de igualdad, mérito, capacidad y publicidad.",
+    "Las leyes de Función Pública establecerán el plazo máximo de ocupación de los puestos obtenidos por concurso.",
+    "En las convocatorias deberá establecerse una puntuación adicional para quienes tengan la condición de víctima del terrorismo.",
+    "En ningún caso podrá ser objeto de supresión un puesto de trabajo obtenido por concurso."
+   ]
+  },
+  {
+   "id": "ex-13-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 4,
+   "enunciado": "Señale la respuesta incorrecta en relación con la libre designación con convocatoria pública, a tenor de lo dispuesto en el artículo 80 del TREBEP:",
+   "opciones": [
+    "Consiste en la apreciación discrecional por el órgano competente de la idoneidad de los candidatos en relación con los requisitos exigidos para el desempeño del puesto.",
+    "Las leyes de Función Pública establecerán el plazo mínimo de ocupación de los puestos obtenidos por libre designación.",
+    "Los titulares de los puestos de trabajo provistos por el procedimiento de libre designación con convocatoria pública podrán ser cesados discrecionalmente.",
+    "Las leyes de Función Pública establecerán los criterios para determinar los puestos que por su especial responsabilidad y confianza puedan cubrirse por el procedimiento de libre designación con convocatoria pública."
+   ]
+  },
+  {
+   "id": "ex-13-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 5,
+   "enunciado": "La movilidad del funcionario de carrera dentro de los Planes de Ordenación de Recursos, según el artículo 81 del TREBEP:",
+   "opciones": [
+    "Podrá ser forzosa, siempre que no suponga cambio de lugar de residencia.",
+    "Podrá ser forzosa, siempre que respete las retribuciones, las condiciones esenciales de trabajo y el lugar de residencia.",
+    "Por motivos excepcionales, podrá implicar cambio de lugar de residencia.",
+    "En ningún caso podrá ser forzosa."
+   ]
+  },
+  {
+   "id": "ex-13-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 6,
+   "enunciado": "Conforme al artículo 82 del TREBEP, las mujeres víctimas de violencia de género o de violencia sexual que se vean obligadas a abandonar el puesto de trabajo en la localidad donde venían prestando sus servicios, para hacer efectiva su protección o el derecho a la asistencia social integral, tendrán derecho al traslado a otro puesto de trabajo propio de su cuerpo, escala o categoría profesional, de análogas características:",
+   "opciones": [
+    "Siempre que la vacante sea de necesaria cobertura.",
+    "Siempre que la vacante sea de necesaria cobertura o, en caso contrario, dentro de la comunidad autónoma.",
+    "Siempre que la vacante sea de necesaria cobertura o, en caso contrario, fuera de la comunidad autónoma.",
+    "Sin necesidad de que sea vacante de necesaria cobertura."
+   ]
+  },
+  {
+   "id": "ex-13-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 7,
+   "enunciado": "Conforme al artículo 82 del TREBEP, para hacer efectivo su derecho a la protección y a la asistencia social integral, los funcionarios que hayan sufrido daños físicos o psíquicos como consecuencia de la actividad terrorista tendrán derecho al traslado a otro puesto de trabajo propio de su cuerpo, escala o categoría profesional, de análogas características:",
+   "opciones": [
+    "Siempre que la vacante sea de necesaria cobertura.",
+    "Siempre que la vacante sea de necesaria cobertura o, en caso contrario, dentro de la comunidad autónoma.",
+    "Siempre que la vacante sea de necesaria cobertura o, en caso contrario, fuera de la comunidad autónoma.",
+    "Sin necesidad de que sea vacante de necesaria cobertura."
+   ]
+  },
+  {
+   "id": "ex-13-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 8,
+   "enunciado": "Conforme al artículo 84 del TREBEP, los funcionarios de carrera que obtengan destino en otra Administración Pública a través de los procedimientos de movilidad quedarán respecto de su Administración de origen en la situación administrativa de:",
+   "opciones": [
+    "Servicios especiales.",
+    "Excedencia voluntaria por prestación de servicios en el sector público.",
+    "Servicio en otras Administraciones Públicas.",
+    "Servicio activo."
+   ]
+  },
+  {
+   "id": "ex-13-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 9,
+   "enunciado": "Señale la respuesta correcta de acuerdo con el artículo 84 del TREBEP. Un funcionario de carrera de la Administración General del Estado que resulte adjudicatario de un puesto de trabajo en el Ayuntamiento de Sevilla por el procedimiento de concurso:",
+   "opciones": [
+    "Quedará respecto de su Administración de origen en la situación administrativa de servicios especiales.",
+    "En caso de remoción del puesto de trabajo, deberá solicitar el reingreso al servicio activo en su Administración de origen.",
+    "Se integrará plenamente en la organización del Ayuntamiento de Sevilla, perdiendo su condición de funcionario en la AGE.",
+    "En caso de supresión del puesto de trabajo, permanecerá en el Ayuntamiento de Sevilla, que deberá asignarle un nuevo puesto."
+   ]
+  },
+  {
+   "id": "ex-13-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 13) - Provisión de puestos y movilidad (arts. 78 a 84)",
+   "n": 10,
+   "enunciado": "Un funcionario de carrera de la Administración General del Estado ha sido cesado de un puesto obtenido por el procedimiento de libre designación en la Comunidad Autónoma de Madrid. Transcurrido un mes desde el día siguiente al del cese, la citada Administración no ha acordado aún su adscripción a otro puesto. Señale la respuesta correcta de acuerdo con el artículo 84 del TREBEP:",
+   "opciones": [
+    "Durante el mes siguiente a su cese dicho funcionario se encontraba, a todos los efectos, en servicio activo en la Comunidad Autónoma de Madrid.",
+    "Deberá solicitar el reingreso al servicio activo en la Administración General del Estado en el plazo máximo de quince días.",
+    "Será declarado de oficio en situación de excedencia forzosa.",
+    "Será declarado de oficio en situación de excedencia voluntaria por interés particular."
+   ]
+  },
+  {
+   "id": "ex-14-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 1,
+   "enunciado": "Señale la respuesta incorrecta. Conforme al artículo 85 del Estatuto Básico del Empleado Público, los funcionarios de carrera se hallarán en alguna de las siguientes situaciones administrativas:",
+   "opciones": [
+    "Servicios especiales.",
+    "Suspensión de funciones.",
+    "Expectativa de destino.",
+    "Excedencia."
+   ]
+  },
+  {
+   "id": "ex-14-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 2,
+   "enunciado": "Conforme al artículo 87 del TREBEP, un funcionario de carrera será declarado en situación de servicios especiales:",
+   "opciones": [
+    "Cuando sean autorizado para realizar una misión por periodo determinado superior a tres meses en organismo internacional.",
+    "Cuando sea designado asesor de los grupos parlamentarios de las Corporaciones Locales.",
+    "Cuando adquiera la condición de funcionario al servicio de organismos autónomos.",
+    "Cuando sea designado para formar parte de los consejos de justicia de las comunidades autónomas."
+   ]
+  },
+  {
+   "id": "ex-14-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 3,
+   "enunciado": "No procederá la declaración de un funcionario de carrera en la situación administrativa de servicios especiales:",
+   "opciones": [
+    "Cuando sea designado miembro del Gobierno o de los órganos de gobierno de las comunidades autónomas.",
+    "Cuando sea designado por el procedimiento de libre designación para ocupar puestos de especial responsabilidad y confianza.",
+    "Cuando sea activados como reservista voluntario para prestar servicios en las Fuerzas Armadas.",
+    "Cuando desempeñe cargos electivos retribuidos y de dedicación exclusiva en la Asamblea de la ciudad de Ceuta."
+   ]
+  },
+  {
+   "id": "ex-14-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 4,
+   "enunciado": "Señale la respuesta correcta en relación con los funcionarios que se encuentren en la situación de servicios especiales:",
+   "opciones": [
+    "Percibirán las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo que desempeñen.",
+    "El tiempo que permanezcan en tal situación se les computará a efectos de reconocimiento de trienios.",
+    "Percibirán los trienios que tuvieran reconocidos al pasar a dicha situación, pero no los devengados durante la misma.",
+    "Tendrán derecho a reingresar al servicio activo en su puesto de trabajo, el cual les habrá sido reservado."
+   ]
+  },
+  {
+   "id": "ex-14-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 5,
+   "enunciado": "Según el artículo 88 del TREBEP, serán declarados en situación de servicio en otras Administraciones Públicas los funcionarios de carrera que:",
+   "opciones": [
+    "Obtengan destino en una Administración Pública distinta en virtud de los procesos de transferencias.",
+    "Obtengan destino en una Administración Pública distinta por la superación de los correspondientes procesos selectivos.",
+    "Sean nombrados para desempeñar puestos o cargos asimilados en su rango administrativo a altos cargos.",
+    "Sean adscritos a los servicios del Tribunal Constitucional o del Defensor del Pueblo."
+   ]
+  },
+  {
+   "id": "ex-14-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 6,
+   "enunciado": "Según el TREBEP, los funcionarios de carrera que se hallen en situación administrativa de servicio en otras Administraciones Públicas por haber obtenido un puesto de trabajo mediante los sistemas de provisión previstos en este Estatuto:",
+   "opciones": [
+    "Continuarán rigiéndose por la legislación de la Administración de origen y no por la de aquella en la que estén destinados.",
+    "Se integrarán plenamente en la organización de la Función Pública de la Administración de destino.",
+    "Conservan su condición de funcionario de la Administración de origen.",
+    "No podrán participar en las convocatorias para la provisión de puestos de trabajo que efectúe su Administración de origen."
+   ]
+  },
+  {
+   "id": "ex-14-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 7,
+   "enunciado": "Señale la respuesta incorrecta en relación con la situación de excedencia voluntaria por interés particular, conforme a lo previsto en el artículo 89 del TREBEP:",
+   "opciones": [
+    "Su concesión quedará subordinada a las necesidades del servicio debidamente motivadas.",
+    "No podrá declararse cuando al funcionario público se le instruya expediente disciplinario.",
+    "Quienes se encuentren en dicha situación no devengarán retribuciones.",
+    "Las leyes de Función Pública que desarrollen este Estatuto determinarán los periodos máximos de permanencia en la misma."
+   ]
+  },
+  {
+   "id": "ex-14-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 8,
+   "enunciado": "Señale la respuesta correcta en relación con la excedencia por cuidado de familiar prevista en el artículo 89 del TREBEP:",
+   "opciones": [
+    "A quienes se encuentren en dicha situación no les será computable el tiempo que permanezcan en ella a efectos de ascensos.",
+    "Los funcionarios en esta situación no podrán participar en los cursos de formación que convoque la Administración.",
+    "El puesto de trabajo desempeñado se reservará, al menos, durante tres años.",
+    "El período de excedencia será único por cada sujeto causante."
+   ]
+  },
+  {
+   "id": "ex-14-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 9,
+   "enunciado": "Señale la respuesta correcta en relación con la excedencia por razón de violencia de género, conforme a lo previsto en el artículo 89 del TREBEP:",
+   "opciones": [
+    "Durante los dieciocho primeros meses la funcionaria tendrá derecho a la reserva del puesto de trabajo que se desempeñara.",
+    "Durante los seis primeros meses la funcionaria tendrá derecho a percibir las retribuciones íntegras.",
+    "No se exigirá haber prestado un tiempo mínimo de servicios previos, ni será exigible plazo de permanencia en la misma.",
+    "Tendrá una duración máxima de veinticuatro meses."
+   ]
+  },
+  {
+   "id": "ex-14-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 14) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 10,
+   "enunciado": "Señale la respuesta correcta en relación con la suspensión de funciones conforme al artículo 90 del TREBEP:",
+   "opciones": [
+    "La suspensión firme se impondrá en virtud de sentencia dictada en causa criminal o en virtud de sanción disciplinaria.",
+    "La suspensión firme en virtud de sentencia dictada en causa criminal no podrá exceder de seis años.",
+    "El funcionario declarado en la situación de suspensión de funciones podrá prestar servicios en otra Administración Pública.",
+    "Durante la tramitación de un expediente disciplinario deberá acordarse la suspensión de funciones con carácter provisional."
+   ]
+  },
+  {
+   "id": "ex-15-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 1,
+   "enunciado": "¿Cuál de las siguientes situaciones administrativas NO reviste carácter básico y obligatorio para todas las Administraciones Públicas de acuerdo con lo dispuesto en el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el Texto Refundido del Estatuto Básico del Empleado Público?",
+   "opciones": [
+    "Suspensión de funciones.",
+    "Servicios especiales.",
+    "Excedencia voluntaria por prestación de servicios en el sector público.",
+    "Excedencia por razón de violencia de género."
+   ]
+  },
+  {
+   "id": "ex-15-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 2,
+   "enunciado": "Según el artículo 84 del TREBEP, los funcionarios de carrera que obtengan destino en otra Administración Pública a través de los procedimientos de movilidad quedarán respecto de su Administración de origen en la situación administrativa de:",
+   "opciones": [
+    "Excedencia voluntaria por prestación de servicios en el sector público.",
+    "Servicio en Comunidades Autónomas.",
+    "Servicio en otras Administraciones Públicas.",
+    "Servicio activo con destino en Administración Pública diferente."
+   ]
+  },
+  {
+   "id": "ex-15-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 3,
+   "enunciado": "Quienes, conforme a la normativa de la Función Pública dictada en desarrollo del TREBEP, presten servicios en su condición de funcionarios públicos y no les corresponda quedar en otra situación, se hallarán en situación de:",
+   "opciones": [
+    "Servicios especiales.",
+    "Servicio activo.",
+    "Servicios en otras Administraciones Públicas.",
+    "Excedencia."
+   ]
+  },
+  {
+   "id": "ex-15-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 4,
+   "enunciado": "Según el TREBEP, los funcionarios de carrera serán declarados en situación de servicios especiales:",
+   "opciones": [
+    "Cuando sean activados como reservistas forzosos para prestar servicios en las Fuerzas Armadas.",
+    "Cuando sean designados para formar parte de los consejos de justicia de las comunidades autónomas.",
+    "Cuando desempeñen cargos electivos no retribuidos en las Asambleas de las Ciudades de Ceuta y Melilla.",
+    "Cuando adquieran la condición de funcionarios al servicio de organismos públicos de la Administración General del Estado."
+   ]
+  },
+  {
+   "id": "ex-15-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 5,
+   "enunciado": "Un funcionario que ha sido autorizado para realizar una misión por período de seis meses en un Organismo Internacional, se encontrará en la situación de:",
+   "opciones": [
+    "Servicios especiales.",
+    "Excedencia por interés particular.",
+    "Excedencia especial.",
+    "Servicio activo."
+   ]
+  },
+  {
+   "id": "ex-15-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 6,
+   "enunciado": "Aquellos funcionarios que perdiesen la condición en virtud de la cual hubiesen sido declarados en la situación de servicios especiales y no solicitasen el reingreso al servicio activo en el plazo establecido, serán declarados, de oficio, en la situación de:",
+   "opciones": [
+    "Excedencia voluntaria incentivada.",
+    "Expectativa de destino.",
+    "Excedencia voluntaria por interés particular.",
+    "Excedencia forzosa."
+   ]
+  },
+  {
+   "id": "ex-15-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 7,
+   "enunciado": "Uno de las siguientes no es un derecho de los funcionarios que se encuentren en situación de servicios especiales. Indique cuál:",
+   "opciones": [
+    "Se les computará el tiempo que permanezcan en tal situación a efectos de ascensos.",
+    "Tendrán derecho a la reserva del puesto de trabajo que vinieran desempeñando.",
+    "Se les computará el tiempo que permanezcan en tal situación a efectos de reconocimiento de trienios.",
+    "Tendrán derecho a percibir los trienios que tengan reconocidos en cada momento."
+   ]
+  },
+  {
+   "id": "ex-15-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 8,
+   "enunciado": "Según el TREBEP, los funcionarios de carrera serán declarados en servicios especiales:",
+   "opciones": [
+    "Cuando sean designados asesores de los grupos parlamentarios de los órganos de gobierno de las Corporaciones Locales.",
+    "Cuando ostenten cargos electivos a nivel estatal en las Organizaciones Sindicales más representativas.",
+    "Cuando sean designados como personal eventual y opten por permanecer en la situación de servicio activo.",
+    "Cuando sean adscritos a los servicios del Tribunal Constitucional."
+   ]
+  },
+  {
+   "id": "ex-15-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 9,
+   "enunciado": "De acuerdo con el TREBEP, ¿cuál de las siguientes afirmaciones es cierta?",
+   "opciones": [
+    "El funcionario al que se le estuviera instruyendo un expediente disciplinario no puede ser declarado en situación de excedencia voluntaria por interés particular.",
+    "Los funcionarios de carrera que obtengan destino en otra administración pública por los procedimientos de provisión de puestos de trabajo serán declarados en situación de servicios especiales.",
+    "Se puede obtener la excedencia voluntaria por interés particular cuando se hayan prestado servicios efectivos en cualquiera de las administraciones públicas durante un periodo mínimo de tres años inmediatamente anteriores.",
+    "Los funcionarios que soliciten pasar a la situación de excedencia por cuidado de familiares tienen derecho a la reserva del puesto que estuvieran desempeñando durante, al menos, tres años."
+   ]
+  },
+  {
+   "id": "ex-15-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 10,
+   "enunciado": "De acuerdo con el TREBEP, los funcionarios de carrera que, en virtud de los procesos de transferencias, obtengan destino en una Comunidad Autónoma, serán declarados en la situación administrativa de:",
+   "opciones": [
+    "Servicios especiales.",
+    "Servicio en otras Administraciones Públicas.",
+    "Excedencia voluntaria por prestación de servicios en el sector público.",
+    "Servicio en Comunidades Autónomas."
+   ]
+  },
+  {
+   "id": "ex-15-011",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 11,
+   "enunciado": "Según el TREBEP, para obtener la excedencia voluntaria por agrupación familiar será preciso haber prestado servicios efectivos durante los cinco años inmediatamente anteriores a la solicitud:",
+   "opciones": [
+    "En cualquiera de las Administraciones Públicas.",
+    "En el correspondiente Cuerpo o Escala.",
+    "En la Administración Pública en que se encuentren a fecha de petición de la excedencia.",
+    "La obtención de esta situación administrativa no exige haber prestado un periodo previo de servicios efectivos."
+   ]
+  },
+  {
+   "id": "ex-15-012",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 12,
+   "enunciado": "Según el artículo 89 del TREBEP, señale la respuesta correcta respecto a la situación de excedencia:",
+   "opciones": [
+    "Los funcionarios interinos podrán obtener la excedencia voluntaria por interés particular.",
+    "Los funcionarios víctimas de violencia de género o de violencia sexual tendrán derecho a solicitar la situación de excedencia.",
+    "Las funcionarias excedentes por violencia de género tendrán derecho a percibir las retribuciones íntegras durante seis meses.",
+    "A los funcionarios en excedencia por violencia terrorista se les reservará el puesto de trabajo durante los seis primeros meses."
+   ]
+  },
+  {
+   "id": "ex-15-013",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 13,
+   "enunciado": "Indique por cuál de los siguientes familiares podría solicitar un funcionario de carrera un período de excedencia, de duración no superior a tres años, para atender a su cuidado:",
+   "opciones": [
+    "Un sobrino.",
+    "Un primo hermano.",
+    "Un cuñado.",
+    "Un tío."
+   ]
+  },
+  {
+   "id": "ex-15-014",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 14,
+   "enunciado": "Los funcionarios que hayan sufrido daños físicos o psíquicos como consecuencia de la actividad terrorista tendrán derecho a disfrutar de un periodo de excedencia durante el cual:",
+   "opciones": [
+    "No tendrán derecho a percibir retribución alguna.",
+    "Percibirán las retribuciones íntegras del último puesto desempeñado durante el tiempo que permanezcan en la citada situación.",
+    "Percibirán durante los dos primeros meses las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo.",
+    "Percibirán durante los seis primeros meses las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo."
+   ]
+  },
+  {
+   "id": "ex-15-015",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 15,
+   "enunciado": "Según lo dispuesto en los artículos 89 y 90 del TREBEP, indique en cuál de las siguientes situaciones administrativas un funcionario NO tendrá derecho a la reserva de su puesto de trabajo:",
+   "opciones": [
+    "Durante los dos primeros años de la excedencia por cuidado de un hijo.",
+    "Durante los seis primeros meses de la excedencia por razón de violencia de género.",
+    "Durante los dos primeros años de la excedencia voluntaria por agrupación familiar.",
+    "Durante los seis primeros meses de la excedencia por razón de violencia terrorista."
+   ]
+  },
+  {
+   "id": "ex-15-016",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 16,
+   "enunciado": "Según el TREBEP, ¿cuál de las siguientes no es una característica de la suspensión de funciones?",
+   "opciones": [
+    "Constituye una de las situaciones administrativas de los funcionarios de carrera.",
+    "La suspensión firme en ningún caso podrá exceder de seis años.",
+    "El funcionario declarado en suspensión de funciones no podrá prestar servicios en ninguna Administración Pública.",
+    "La suspensión firme se impondrá en virtud de sentencia dictada en causa criminal o en virtud de sanción disciplinaria."
+   ]
+  },
+  {
+   "id": "ex-15-017",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 17,
+   "enunciado": "Según el TREBEP, el tiempo de permanencia en la situación de excedencia voluntaria por agrupación familiar:",
+   "opciones": [
+    "Será computable a efectos de trienios.",
+    "Será computable a efectos de derechos en el régimen de Seguridad Social que les sea de aplicación.",
+    "Será computable a efectos de ascensos.",
+    "No será computable a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social que les sea de aplicación."
+   ]
+  },
+  {
+   "id": "ex-15-018",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 18,
+   "enunciado": "¿Cuál de los siguientes es un requisito para la declaración de excedencia voluntaria por agrupación familiar?",
+   "opciones": [
+    "Haber prestado servicios efectivos en cualquier Administración Pública durante los cinco años inmediatamente anteriores.",
+    "Que el cónyuge ostente la condición de funcionario de carrera o laboral fijo en cualquiera de las Administraciones Públicas.",
+    "Que lo permitan las necesidades del servicio.",
+    "Que el cónyuge resida en otra localidad por estar desempeñando un puesto de trabajo de carácter definitivo o provisional."
+   ]
+  },
+  {
+   "id": "ex-15-019",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 19,
+   "enunciado": "Según el TREBEP, la suspensión de funciones determinará la pérdida del puesto de trabajo:",
+   "opciones": [
+    "Cuando exceda de seis meses.",
+    "Cuando exceda de doce meses.",
+    "Cuando exceda de seis años.",
+    "En todo caso."
+   ]
+  },
+  {
+   "id": "ex-15-020",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 15) - Situaciones administrativas (arts. 85 a 92)",
+   "n": 20,
+   "enunciado": "Según el artículo 89.5 del TREBEP, las funcionarias en situación de excedencia por razón de violencia de género:",
+   "opciones": [
+    "Tendrán derecho a la reserva del puesto de trabajo que vinieran desempeñando durante, al menos, dos años.",
+    "Podrán permanecer en dicha situación administrativa por un máximo de dieciocho meses.",
+    "Podrán permanecer en dicha situación administrativa por un máximo de veinticuatro meses.",
+    "No les será exigible un plazo de permanencia en la misma."
+   ]
+  },
+  {
+   "id": "ex-16-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 1,
+   "enunciado": "Señale la opción incorrecta. Según el artículo 3 del Real Decreto 365/1995, los funcionarios se hallan en situación de servicio activo:",
+   "opciones": [
+    "Cuando se encuentren en comisión de servicios.",
+    "Cuando desempeñen cargos electivos retribuidos y de dedicación exclusiva en las Corporaciones Locales.",
+    "Cuando se encuentren en las dos primeras fases de reasignación de efectivos.",
+    "En el supuesto de cesación progresiva de actividades."
+   ]
+  },
+  {
+   "id": "ex-16-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 2,
+   "enunciado": "Conforme al artículo 6 del Real Decreto 365/1995, ¿cómo se declarará el pase a la situación administrativa de servicios especiales?",
+   "opciones": [
+    "En todo caso, de oficio.",
+    "En todo caso, a instancia del interesado.",
+    "De oficio o a instancia del interesado.",
+    "De oficio o a instancia del organismo o entidad en el que desempeñe las funciones que originen el pase a dicha situación."
+   ]
+  },
+  {
+   "id": "ex-16-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 3,
+   "enunciado": "Según el Real Decreto 365/1995, un funcionario en servicios especiales debe solicitar el reingreso en la administración:",
+   "opciones": [
+    "En el plazo de un mes desde que finalizó la situación que originó el pase a servicios especiales.",
+    "Antes de la finalización de la situación que originó el pase a servicios especiales.",
+    "Con un mes de antelación a la finalización de la situación que originó el pase a servicios especiales.",
+    "En el plazo de diez días desde que finalizó la situación que originó el pase a servicios especiales."
+   ]
+  },
+  {
+   "id": "ex-16-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 4,
+   "enunciado": "Los Subdelegados del Gobierno pasarán a la situación de servicios especiales:",
+   "opciones": [
+    "En ningún caso.",
+    "Cuando sean nombrados, en todo caso.",
+    "Cuando sean funcionarios de carrera, en todo caso.",
+    "Cuando sean nombrados y no opten por permanecer en la situación de servicio activo en su Administración de origen."
+   ]
+  },
+  {
+   "id": "ex-16-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 5,
+   "enunciado": "El funcionario que haya perdido su puesto de trabajo como consecuencia de sanción debe solicitar el reingreso al servicio activo:",
+   "opciones": [
+    "En el plazo de un mes desde la finalización del periodo de duración de la suspensión.",
+    "Con quince días de antelación a la finalización del periodo de duración de la suspensión.",
+    "En cualquier momento, con anterioridad a la finalización del periodo de duración de la suspensión.",
+    "Con un mes de antelación a la finalización del periodo de duración de la suspensión."
+   ]
+  },
+  {
+   "id": "ex-16-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 6,
+   "enunciado": "Indique cuál de las siguientes es una característica de la suspensión firme, de acuerdo con el Real Decreto 365/1995:",
+   "opciones": [
+    "Solo procederá el cambio de situación administrativa una vez haya transcurrido el primer año de suspensión de funciones.",
+    "Determinará la pérdida del puesto de trabajo, excepto cuando la suspensión firme no exceda de nueve meses.",
+    "Debe solicitarse el reingreso al servicio activo con dos meses de antelación a la finalización del período de suspensión.",
+    "Solicitado el reingreso, si este no se concede en el plazo de seis meses, el funcionario será declarado en excedencia forzosa."
+   ]
+  },
+  {
+   "id": "ex-16-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 7,
+   "enunciado": "Según el artículo 22 del Real Decreto 365/1995, la suspensión firme acordada a un funcionario en virtud de condena criminal o sanción disciplinaria supondrá:",
+   "opciones": [
+    "La pérdida de la condición de funcionario, en todo caso.",
+    "La pérdida del puesto de trabajo, excepto cuando la suspensión no exceda de doce meses.",
+    "La pérdida de la condición de funcionario, excepto cuando la suspensión no exceda de seis meses.",
+    "La pérdida del puesto de trabajo, excepto cuando la suspensión no exceda de seis meses."
+   ]
+  },
+  {
+   "id": "ex-16-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 8,
+   "enunciado": "Señale la respuesta correcta en relación con la duración de la excedencia voluntaria por interés particular:",
+   "opciones": [
+    "Cada período de excedencia tendrá una duración mínima de dos años y máxima de diez años.",
+    "Cada período de excedencia tendrá una duración mínima de dos años y máxima de quince años.",
+    "Cada período de excedencia tendrá una duración mínima de cinco años y máxima de quince años.",
+    "Cada periodo de excedencia tendrá una duración no inferior a dos años continuados. La duración máxima es indefinida."
+   ]
+  },
+  {
+   "id": "ex-16-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 9,
+   "enunciado": "Señale la respuesta correcta en relación con la duración de la excedencia voluntaria por agrupación familiar:",
+   "opciones": [
+    "Cada período de excedencia tendrá una duración mínima de dos años y máxima de diez años.",
+    "Cada período de excedencia tendrá una duración mínima de dos años y máxima de quince años.",
+    "Cada período de excedencia tendrá una duración mínima de cinco años y máxima de quince años.",
+    "Cada periodo de excedencia tendrá una duración no inferior a dos años continuados. La duración máxima es indefinida."
+   ]
+  },
+  {
+   "id": "ex-16-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 16) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 10,
+   "enunciado": "Señale la respuesta incorrecta. A los funcionarios que se hallen en situación de servicios especiales, procedentes de la situación de servicio activo, cuando el puesto de trabajo desempeñado con anterioridad hubiere sido obtenido mediante el sistema de libre designación, se les asignará, con ocasión del reingreso, un puesto de trabajo:",
+   "opciones": [
+    "Con carácter definitivo.",
+    "Del mismo nivel que el del último puesto desempeñado en servicio activo.",
+    "De similares retribuciones a las del último puesto desempeñado en servicio activo.",
+    "En el mismo municipio en que desempeñó el último puesto de trabajo en servicio activo."
+   ]
+  },
+  {
+   "id": "ex-17-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 1,
+   "enunciado": "Conforme al artículo 12 del Real Decreto 365/1995, ¿qué funcionarios pasarán a la situación de expectativa de destino?",
+   "opciones": [
+    "Los que cumplan el servicio militar o prestación social sustitutoria equivalente.",
+    "Los que cesen en un puesto por haber obtenido otro mediante procedimientos de provisión, durante el plazo posesorio.",
+    "Los afectados por un procedimiento de reasignación de efectivos, mientras se encuentren en las dos primeras fases.",
+    "Los afectados por un procedimiento de reasignación de efectivos que no hayan obtenido puesto en las dos primeras fases."
+   ]
+  },
+  {
+   "id": "ex-17-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 2,
+   "enunciado": "Según el artículo 12 del Real Decreto 365/1995, ¿cuál es el periodo máximo que un funcionario puede permanecer en expectativa de destino y a qué situación pasará si se excede este plazo?",
+   "opciones": [
+    "Un año, tras el cual pasará a excedencia voluntaria incentivada.",
+    "Doce meses, tras los cuales pasará a suspensión provisional.",
+    "Dos años, tras los cuales pasará a excedencia forzosa.",
+    "Un año, tras el cual pasará a excedencia forzosa."
+   ]
+  },
+  {
+   "id": "ex-17-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 3,
+   "enunciado": "¿Qué complemento específico perciben los funcionarios que se encuentran en situación de expectativa de destino?",
+   "opciones": [
+    "No tienen derecho a complemento específico.",
+    "El 100% del que percibieran al pasar a esa situación.",
+    "El 50% del que percibieran al pasar a esa situación.",
+    "El 75% del que percibieran al pasar a esa situación."
+   ]
+  },
+  {
+   "id": "ex-17-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 4,
+   "enunciado": "¿A quién corresponde efectuar la declaración y cese en la situación administrativa de expectativa de destino?",
+   "opciones": [
+    "Al Subsecretario del Departamento donde preste servicios el funcionario.",
+    "Al Secretario de Estado de Función Pública.",
+    "Al Director General de Función Pública.",
+    "Al titular del Departamento donde preste servicios el funcionario."
+   ]
+  },
+  {
+   "id": "ex-17-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 5,
+   "enunciado": "Un funcionario del Cuerpo General Administrativo aprueba el proceso selectivo del Cuerpo Administrativo de la Seguridad Social. Cuando tome posesión en el nuevo Cuerpo, ¿en qué situación administrativa quedará en el Cuerpo General Administrativo?",
+   "opciones": [
+    "En situación de servicio en otras Administraciones Públicas.",
+    "En excedencia voluntaria por prestación de servicios en el sector público.",
+    "En excedencia voluntaria por interés particular.",
+    "Permanece en situación de servicio activo."
+   ]
+  },
+  {
+   "id": "ex-17-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 6,
+   "enunciado": "¿Qué retribuciones complementarias perciben los funcionarios que se encuentran en la situación de excedencia forzosa?",
+   "opciones": [
+    "El 100% del complemento de destino.",
+    "El 50% del complemento de destino y el 100% del complemento específico.",
+    "El 100% del complemento de destino y el 50% del complemento específico.",
+    "No tendrán derecho a percibir retribuciones complementarias (solo las básicas y las prestaciones familiares por hijo a cargo)."
+   ]
+  },
+  {
+   "id": "ex-17-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 7,
+   "enunciado": "Señale la respuesta correcta en relación con la situación administrativa de excedencia forzosa:",
+   "opciones": [
+    "Los funcionarios permanecerán en esta situación un período máximo de un año.",
+    "Los excedentes forzosos podrán desempeñar puestos de trabajo en el sector público como personal laboral.",
+    "Los excedentes forzosos tendrán derecho al cómputo del tiempo en esta situación a efectos de derechos pasivos y de trienios.",
+    "Los funcionarios en esta situación percibirán el complemento de destino del grado personal que les corresponda."
+   ]
+  },
+  {
+   "id": "ex-17-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 8,
+   "enunciado": "El funcionario en situación de suspensión firme será declarado, de oficio, en la situación de excedencia forzosa, con efectos de la fecha de extinción de la responsabilidad penal o disciplinaria, si una vez solicitado el reingreso al servicio activo no se concede en el plazo de:",
+   "opciones": [
+    "Tres meses.",
+    "Seis meses.",
+    "Nueve meses.",
+    "Doce meses."
+   ]
+  },
+  {
+   "id": "ex-17-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 9,
+   "enunciado": "Según el artículo 18 del Real Decreto 365/1995, la situación de excedencia voluntaria incentivada tendrá una duración de:",
+   "opciones": [
+    "Cinco años.",
+    "Quince años.",
+    "Dos años.",
+    "No se establece duración máxima."
+   ]
+  },
+  {
+   "id": "ex-17-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 17) - Situaciones administrativas, TREBEP y RD 365/1995",
+   "n": 10,
+   "enunciado": "Quienes pasen a la situación de excedencia voluntaria incentivada tendrán derecho a una mensualidad de las retribuciones de carácter periódico, excluidas las pagas extraordinarias y el complemento de productividad, devengadas en el último puesto de trabajo desempeñado, por cada año completo de servicios efectivos y con un máximo de:",
+   "opciones": [
+    "Doce mensualidades.",
+    "Dieciocho mensualidades.",
+    "Veinte mensualidades.",
+    "Veinticuatro mensualidades."
+   ]
+  },
+  {
    "id": "ej-01-001",
    "origen": "ejercicios",
    "test": "TREBEP (Ejercicio 1 - Materias objeto de negociación (art. 37))",
@@ -11635,6 +12705,939 @@
     "Cinco días hábiles."
    ],
    "caso": "caso-06"
+  },
+  {
+   "id": "su-07-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 6)",
+   "n": 1,
+   "enunciado": "Indique en cuál de los siguientes supuestos podría la Administración haber rechazado la renuncia presentada por María Ruiz:",
+   "opciones": [
+    "Por necesidades del servicio, debidamente motivadas, de las que quedara constancia en el expediente.",
+    "En caso de que se encontrase sujeta a expediente disciplinario.",
+    "En caso de que no hubiesen transcurrido cinco años desde la adquisición de su condición de funcionaria de carrera.",
+    "La Administración deberá aceptar en todo caso las renuncias presentadas por sus empleados públicos."
+   ],
+   "caso": "caso-07"
+  },
+  {
+   "id": "su-07-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 6)",
+   "n": 2,
+   "enunciado": "Tras su renuncia a la condición de funcionaria, ¿podría María Ruiz ingresar nuevamente en la Administración Pública?",
+   "opciones": [
+    "No, tras su renuncia queda inhabilitada para ingresar nuevamente en cualquier Administración Pública española.",
+    "Sí, pero solo podría ingresar en una Administración Pública diferente a aquella a la que presentó su renuncia.",
+    "Sí, podría solicitar la rehabilitación de su condición de funcionaria, que le será concedida.",
+    "Sí, pero para ello debería superar un nuevo proceso selectivo."
+   ],
+   "caso": "caso-07"
+  },
+  {
+   "id": "su-07-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 6)",
+   "n": 3,
+   "enunciado": "¿Podría Juan Pérez acceder nuevamente al empleo público?",
+   "opciones": [
+    "Sí, podría ser rehabilitado, con carácter excepcional, atendiendo a la entidad de la falta disciplinaria que hubiese cometido.",
+    "Sí, transcurridos seis años desde la firmeza de la resolución sancionadora, podrá solicitar la rehabilitación, que le será concedida.",
+    "Sí, pero para ello deberá superar un nuevo proceso selectivo.",
+    "No, Juan Pérez no podrá ser rehabilitado en su condición de funcionario ni podrá participar en nuevos procesos selectivos."
+   ],
+   "caso": "caso-07"
+  },
+  {
+   "id": "su-07-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 6)",
+   "n": 4,
+   "enunciado": "De acuerdo con lo dispuesto el artículo 67.3 del TREBEP, ¿qué edad ha debido alcanzar recientemente Isabel García?",
+   "opciones": [
+    "Sesenta años.",
+    "Sesenta y cinco años.",
+    "Setenta años.",
+    "Setenta y cinco años."
+   ],
+   "caso": "caso-07"
+  },
+  {
+   "id": "su-07-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 6)",
+   "n": 5,
+   "enunciado": "Transcurridos los cinco años de inhabilitación absoluta impuestos a Juan Gil, este solicita su rehabilitación en su condición de funcionario, ¿podría serle concedida?",
+   "opciones": [
+    "Sí, con carácter general, dado que la pena de inhabilitación era inferior a seis años.",
+    "Sí, excepcionalmente, atendiendo a las circunstancias y entidad del delito cometido.",
+    "No, salvo autorización expresa de las Cortes Generales mediante Ley.",
+    "No, en ningún caso."
+   ],
+   "caso": "caso-07"
+  },
+  {
+   "id": "su-07-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 6)",
+   "n": 6,
+   "enunciado": "Continuando con la pregunta anterior, en caso de que le fuese denegada la petición de rehabilitación, ¿podría Juan Gil participar en nuevos procesos selectivos?",
+   "opciones": [
+    "No, la pena de inhabilitación para empleo o cargo público impide participar en nuevos procesos selectivos de forma definitiva.",
+    "Sí, pero solo en procesos selectivos de personal laboral fijo.",
+    "Sí, con la única excepción de aquellos Cuerpos que impliquen una participación directa en el ejercicio del poder público.",
+    "Sí, siempre que reúna los requisitos exigidos en la convocatoria respectiva."
+   ],
+   "caso": "caso-07",
+   "sigueA": "su-07-005"
+  },
+  {
+   "id": "su-07-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 6)",
+   "n": 7,
+   "enunciado": "¿Implica la pérdida de la nacionalidad española necesariamente la pérdida de la condición de funcionario de carrera?",
+   "opciones": [
+    "Sí, en todo caso.",
+    "Sí, salvo que simultáneamente adquiera la de otro Estado de la UE o con tratado sobre libre circulación de trabajadores.",
+    "No, salvo en caso de funcionarios pertenecientes a Cuerpos que impliquen ejercicio directo de potestades públicas.",
+    "No, en ningún caso."
+   ],
+   "caso": "caso-07"
+  },
+  {
+   "id": "su-07-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 6)",
+   "n": 8,
+   "enunciado": "Si, transcurrido un tiempo, Luis Fernández recuperase la nacionalidad española, ¿podría solicitar la rehabilitación de su condición de funcionario?",
+   "opciones": [
+    "Sí, podría solicitar la rehabilitación, que le sería concedida.",
+    "Sí, la cual podría serle concedida discrecionalmente.",
+    "Sí, siempre que superase nuevamente el proceso selectivo correspondiente.",
+    "No, la pérdida de la nacionalidad conlleva la pérdida definitiva de la condición de funcionario de carrera."
+   ],
+   "caso": "caso-07"
+  },
+  {
+   "id": "su-08-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 1,
+   "enunciado": "Un funcionario destinado en la Dirección General, próximo a cumplir la edad de 65 años, solicita prolongar su permanencia en el servicio activo. La Dirección General resuelve denegando dicha prolongación. ¿Es correcta dicha denegación?",
+   "opciones": [
+    "No, la Administración tiene que aceptar la prolongación siempre que se haya motivado la solicitud de prolongación.",
+    "No, la Administración tiene que aceptar la prolongación en todos los casos.",
+    "Sí, sin necesidad de que la denegación sea motivada.",
+    "Sí, siempre que la denegación de la prolongación se realice de forma motivada."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 2,
+   "enunciado": "La madre de uno de los funcionarios de la Dirección General precisa cuidados permanentes a causa de una enfermedad muy grave. Este funcionario se interesa por la posibilidad de reducir su jornada de trabajo, ¿tiene derecho a esta reducción?",
+   "opciones": [
+    "Sí, hasta el cincuenta por ciento de la jornada laboral, con disminución de retribuciones, y por plazo máximo de un mes.",
+    "Sí, de al menos el cincuenta por ciento de la jornada laboral, con carácter retribuido, y por plazo máximo de un mes.",
+    "Sí, hasta el cincuenta por ciento de la jornada laboral, con carácter retribuido, y por plazo máximo de un mes.",
+    "Sí, hasta el cincuenta por ciento de la jornada laboral, con carácter retribuido, y por plazo máximo de dos meses."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 3,
+   "enunciado": "Cinco funcionarios de carrera han sido dados de baja médica por incapacidad temporal como consecuencia de enfermedad vírica. Dada la necesidad de continuar realizando las tareas que estos funcionarios desempeñan, Don Antonio Heras propondrá:",
+   "opciones": [
+    "La contratación de personal directivo.",
+    "La inclusión de las plazas desempeñadas por estos funcionarios de carrera en la inmediata oferta de empleo público.",
+    "El nombramiento de funcionarios interinos por plazo máximo de nueve meses, dentro de un periodo de dieciocho meses.",
+    "La sustitución transitoria de los funcionarios de carrera, mediante el nombramiento de funcionarios interinos."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 4,
+   "enunciado": "El hijo de una funcionaria de la Dirección General, tras sufrir un accidente de circulación, ha sido intervenido quirúrgicamente, precisando reposo domiciliario. Teniendo en cuenta que no ha sido necesaria su hospitalización, ¿cuántos días de permiso le corresponden a esta funcionaria, según el TREBEP?",
+   "opciones": [
+    "Cinco días hábiles.",
+    "Cuatro días hábiles.",
+    "Tres días hábiles.",
+    "Ninguno, ya que no ha sido necesaria hospitalización."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 5,
+   "enunciado": "Según dispone el TREBEP en su artículo 49.a), en relación con el permiso por nacimiento para la madre biológica, NO es cierto que:",
+   "opciones": [
+    "Tendrá una duración de diecinueve semanas.",
+    "En el supuesto de discapacidad del hijo o hija, el permiso se ampliará en dos semanas más para cada uno de los progenitores.",
+    "En caso de parto prematuro, se ampliará tantos días como el neonato esté hospitalizado, hasta un máximo de 13 semanas.",
+    "Este permiso podrá disfrutarse a jornada completa o a tiempo parcial, cuando las necesidades del servicio lo permitan."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 6,
+   "enunciado": "Se prevé la incorporación de una funcionaria víctima de violencia de género que se ve obligada a abandonar el puesto de trabajo en la localidad donde venía prestando servicios. Este traslado, según dispone el TREBEP, tiene la consideración de:",
+   "opciones": [
+    "Comisión de servicios.",
+    "Adscripción provisional.",
+    "Traslado voluntario.",
+    "Traslado forzoso."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 7,
+   "enunciado": "¿Cuál de los siguientes es un permiso del que puede disfrutar un funcionario interino según el artículo 48 del TREBEP?",
+   "opciones": [
+    "Por matrimonio, quince días hábiles.",
+    "Por traslado de domicilio con cambio de residencia, un día.",
+    "Por asuntos particulares, seis días al año.",
+    "A los funcionarios interinos se les aplicará el régimen de permisos establecidos en la legislación laboral correspondiente."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 8,
+   "enunciado": "Uno de los compañeros de D. Antonio en la Dirección General ha renunciado a su condición de funcionario de carrera. Señale la respuesta correcta de acuerdo con el TREBEP:",
+   "opciones": [
+    "La renuncia habrá de ser manifestada por escrito y será aceptada expresamente por la Administración, en todo caso.",
+    "La renuncia no inhabilita para ingresar de nuevo en la Administración a través del procedimiento de selección establecido.",
+    "La renuncia podrá ser aceptada cuando el funcionario esté sujeto a expediente disciplinario.",
+    "Una vez desaparecida la causa objetiva que motivó la renuncia, podrá solicitar la rehabilitación, que le será concedida."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 9,
+   "enunciado": "En una de las Subdirecciones Generales trabaja un funcionario interino para la ejecución de un programa de carácter temporal. De acuerdo con el TREBEP, este programa no puede tener una duración superior a:",
+   "opciones": [
+    "Tres años, ampliables hasta seis meses más por las leyes de Función Pública que se dicten en desarrollo de este Estatuto.",
+    "Seis meses, dentro de un periodo de doce meses.",
+    "Tres años, ampliables hasta doce meses más por las leyes de Función Pública que se dicten en desarrollo de este Estatuto.",
+    "Doce meses, dentro de un periodo de veinticuatro meses."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 10,
+   "enunciado": "Virginia, una de las funcionarias del Departamento ha dado a luz y su hijo recién nacido ha debido permanecer hospitalizado una semana tras el parto. En este caso, ¿qué duración total tendrá el permiso por nacimiento para la madre biológica?",
+   "opciones": [
+    "Diecisiete semanas.",
+    "Veinte semanas.",
+    "Veintinueve semanas.",
+    "Treinta y dos semanas."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-011",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 11,
+   "enunciado": "Se acaban de celebrar elecciones a la Junta de Personal y D. José Jiménez ha resultado elegido miembro del mismo. ¿De cuántas horas mensuales retribuidas dispone para poder ejercer su función de representación si el número de funcionarios de la unidad electoral no supera los 200?",
+   "opciones": [
+    "15 horas.",
+    "20 horas.",
+    "25 horas.",
+    "30 horas."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-012",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 12,
+   "enunciado": "Ana, funcionaria de nuevo ingreso, consulta a Antonio Heras mediante qué modalidades podría desarrollar su carrera profesional. Señale la opción que se ajusta a lo establecido en el TREBEP:",
+   "opciones": [
+    "Promoción interna horizontal, que le permitiría ascender a un cuerpo o escala de un Subgrupo superior.",
+    "Carrera vertical, ascendiendo en la estructura de puestos de trabajo mediante cambios de situación administrativa.",
+    "Carrera horizontal, progresando de grado, categoría, escalón o concepto análogo, sin cambiar de puesto de trabajo.",
+    "Promoción interna vertical, que le permitiría acceder a otros cuerpos o escalas del mismo Subgrupo profesional."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-013",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 13,
+   "enunciado": "Un funcionario de carrera ha sido dado de alta de la situación de incapacidad temporal en que se encontraba, razón por la que no ha podido disfrutar las vacaciones de 2024, y pregunta a Antonio H. si las puede disfrutar aún. Señale la respuesta correcta:",
+   "opciones": [
+    "Las vacaciones no se pueden disfrutar una vez finalizado el año natural al que correspondan.",
+    "Las vacaciones solo se pueden disfrutar hasta el 31 de enero del año siguiente al que correspondan.",
+    "No, debió disfrutarlas antes del 30 de junio de 2025.",
+    "Sí, podrá disfrutarlas hasta el 30 de junio de 2026."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-014",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 14,
+   "enunciado": "En un proceso selectivo de personal funcionario cuyas funciones no implican participar en el ejercicio del poder público ni tienen por objeto la salvaguardia de los intereses del Estado o de las Administraciones Públicas, presentó su solicitud el cónyuge de una ciudadana belga. En caso de cumplir el resto de requisitos que se exijan en la convocatoria, ¿se deberá admitir su solicitud?",
+   "opciones": [
+    "No, en ningún caso.",
+    "Solo en el caso de que sea ciudadano de la Unión Europea.",
+    "Sí, siempre que sea menor de veintiún años o mayor de dicha edad dependiente.",
+    "Sí, cualquiera que sea su nacionalidad, siempre que no estén separados de derecho."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-015",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 15,
+   "enunciado": "Una funcionaria de la Dirección General tiene dudas sobre las condiciones en que se desarrolla el teletrabajo. Señale la respuesta correcta, en relación con esta modalidad de prestación del servicio:",
+   "opciones": [
+    "Es incompatible con la modalidad presencial.",
+    "Tendrá carácter voluntario e irreversible, salvo en supuestos excepcionales debidamente justificados.",
+    "La Administración proporcionará y mantendrá los medios tecnológicos necesarios para el desarrollo de la actividad.",
+    "No resultará de aplicación la normativa de prevención de riesgos laborales."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-016",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 16,
+   "enunciado": "Un funcionario de la Dirección General pregunta a Antonio Heras si puede sustituir sus vacaciones anuales por cuantía económica. Este le responderá que podrá abonarse una compensación económica por las vacaciones devengadas y no disfrutadas:",
+   "opciones": [
+    "En caso de conclusión de la relación de servicios de los funcionarios públicos por causas ajenas a la voluntad de estos.",
+    "En caso de incapacidad temporal.",
+    "En caso de renuncia voluntaria a la condición de funcionario de carrera.",
+    "En caso de jubilación voluntaria, a solicitud del funcionario."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-017",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 17,
+   "enunciado": "Un funcionario interino, compañero de Antonio Heras en la Dirección General, que acaba de cumplir su séptimo trienio, pregunta cuántos días de vacaciones retribuidas tendrá derecho a disfrutar este año. Antonio H deberá indicarle que le corresponden:",
+   "opciones": [
+    "Veinticinco días hábiles.",
+    "Veinticuatro días hábiles.",
+    "Veintitrés días hábiles.",
+    "Veintidós días hábiles."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-018",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 18,
+   "enunciado": "Ya que Antonio Heras considera que en la Unidad hay una excesiva carga de trabajo que no puede ser asumida por el personal, propone a su Director General que gestione la posibilidad de nombrar a funcionarios interinos por exceso o acumulación de tareas. De acuerdo con el TREBEP, ¿qué duración máxima pueden tener tales nombramientos?",
+   "opciones": [
+    "Tres años.",
+    "Nueve meses, dentro de un período de dieciocho meses.",
+    "Tres años, ampliables hasta doce meses más.",
+    "El tiempo necesario para la cobertura de los puestos mediante la ejecución de la correspondiente Oferta de Empleo Público."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-019",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 19,
+   "enunciado": "Cuatro trabajadores de la Dirección General han perdido su condición de funcionario de carrera. De acuerdo con el TREBEP, ¿cuál de ellos no podrá ser rehabilitado en la condición de funcionario?",
+   "opciones": [
+    "Aquel a quien le fue impuesta la pena de inhabilitación absoluta para empleo o cargo público por sentencia judicial firme.",
+    "El que perdió la nacionalidad que fue tenida en cuenta para su nombramiento como funcionario de carrera.",
+    "El que fue declarado en situación de incapacidad permanente para el ejercicio de las funciones propias de su cuerpo o escala.",
+    "Aquel a quien le fue impuesta la sanción disciplinaria de separación del servicio."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-08-020",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 2)",
+   "n": 20,
+   "enunciado": "Respecto a los procesos selectivos que gestiona directamente el Departamento, está pendiente la designación de los miembros de los órganos de selección. En este aspecto, Antonio Heras hace saber a sus superiores que, de acuerdo con el TREBEP:",
+   "opciones": [
+    "El órgano de selección debe estar compuesto por igual número de miembros de cada sexo.",
+    "Los funcionarios interinos y el personal laboral no podrán formar parte de los órganos de selección.",
+    "La pertenencia a los órganos de selección no puede ostentarse en representación de nadie.",
+    "Los órganos de selección podrán ser unipersonales o colegiados."
+   ],
+   "caso": "caso-08"
+  },
+  {
+   "id": "su-09-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 1,
+   "enunciado": "José Luis A., funcionario de carrera que venía desempeñando sus servicios en la sección de contratación del Ministerio, ha sido designado asesor del Grupo Parlamentario Mixto del Congreso de los Diputados. De acuerdo con el TREBEP, este funcionario pasará a la situación administrativa de:",
+   "opciones": [
+    "Servicios especiales.",
+    "Servicio en otras Administraciones Públicas.",
+    "Excedencia voluntaria por prestación de servicios en el sector público.",
+    "Excedencia voluntaria por interés particular."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-09-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 2,
+   "enunciado": "Mientras José Luis A. permanezca como asesor del Grupo Parlamentario Mixto en el Congreso, ¿qué retribuciones percibirá?",
+   "opciones": [
+    "Únicamente las correspondientes a su puesto como funcionario de carrera.",
+    "Las correspondientes al cargo de asesor, sin derecho a ningún concepto retributivo como funcionario.",
+    "Las correspondientes al cargo de asesor, así como los trienios que tuviera reconocidos en el momento en que accedió al cargo.",
+    "Las correspondientes al cargo de asesor, así como los trienios que tenga reconocidos en cada momento."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-09-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 3,
+   "enunciado": "Como consecuencia de la transferencia a la Comunidad Autónoma de Galicia de competencias relativas al Nodo de Interoperabilidad de las Administraciones Públicas, el funcionario Alberto N. ha sido también transferido a dicha Comunidad Autónoma. De acuerdo con el TREBEP, ¿en qué situación administrativa quedará este funcionario respecto a la Administración General del Estado?",
+   "opciones": [
+    "Servicio activo.",
+    "Servicios especiales.",
+    "Servicio en otras Administraciones Públicas.",
+    "Excedencia voluntaria por prestación de servicios en el sector público."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-09-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 4,
+   "enunciado": "Señale la respuesta incorrecta. Una vez transferido a la Comunidad Autónoma de Galicia, Alberto N:",
+   "opciones": [
+    "Se hallará en la situación de servicio activo en la Función Pública de la Comunidad Autónoma de Galicia.",
+    "Se integrará plenamente en la organización de la Función Pública de la Comunidad Autónoma de Galicia.",
+    "Tendrá derecho a la reserva del puesto de trabajo desempeñado antes del proceso de transferencia.",
+    "Mantendrá los derechos económicos inherentes a la posición en la carrera que tuviese reconocidos."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-09-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 5,
+   "enunciado": "Otro de los funcionarios de la Secretaría General Técnica, el señor Espinosa, ha solicitado el pase a la excedencia voluntaria por agrupación familiar dado que su cónyuge, la señora López, ha obtenido y está desempeñando un puesto de trabajo de carácter definitivo como personal laboral fijo en el Ayuntamiento de Alcorcón. ¿Podrá serle concedida?",
+   "opciones": [
+    "Sí, siempre que el señor Espinosa hubiera prestado servicios efectivos en cualquier Administración Pública durante cinco años.",
+    "Sí, siempre que el señor Espinosa y la señora López residan en localidades distintas.",
+    "No, dado que esta situación administrativa exige que ambos cónyuges pertenezcan a la misma Administración Pública.",
+    "No, dado que esta situación administrativa exige que ambos cónyuges ostenten la condición de funcionario de carrera."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-09-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 6,
+   "enunciado": "Otro de los funcionarios del Departamento, el señor García, ha solicitado el pase a la situación de excedencia voluntaria por interés particular. Teniendo en cuenta que el señor García ha prestado servicios efectivos en las Administraciones Públicas durante los diez años inmediatamente anteriores, (nueve en el Ayuntamiento de Málaga y uno en la Administración General del Estado), ¿podría serle concedida la excedencia solicitada?",
+   "opciones": [
+    "No, dado que no ha prestado dos años de servicios efectivos en la Administración General del Estado.",
+    "No, dado que no ha prestado cinco años de servicios efectivos en la Administración General del Estado.",
+    "Sí, sin que sea exigible plazo de permanencia en la misma.",
+    "Sí, siempre que las necesidades del servicio lo permitan."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-09-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 7,
+   "enunciado": "Otro de los funcionarios, el señor Marín, ha solicitado una excedencia para atender al cuidado de su hijo cuya adopción acaba de formalizarse. De acuerdo con el TREBEP, ¿cuál será la duración máxima que podrá tener esta excedencia?",
+   "opciones": [
+    "Tres años, a contar desde la resolución judicial o administrativa de adopción.",
+    "Tres años, a contar desde la fecha de nacimiento del menor.",
+    "Dos años, a contar desde la resolución judicial o administrativa de adopción.",
+    "Dos años, a contar desde la fecha de nacimiento del menor."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-09-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 8,
+   "enunciado": "Una vez agotado el plazo máximo previsto para la excedencia solicitada por el señor Marín, este tendrá derecho a reingresar al servicio activo:",
+   "opciones": [
+    "En el puesto de trabajo que desempeñaba antes de solicitar la excedencia.",
+    "En un puesto de trabajo en la misma localidad y de igual retribución que el desempeñado antes de solicitar la excedencia.",
+    "En un puesto de trabajo en la misma localidad y de igual nivel que el desempeñado antes de solicitar la excedencia.",
+    "En un puesto de trabajo en la misma provincia y de igual nivel que el desempeñado antes de solicitar la excedencia."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-09-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 9,
+   "enunciado": "Una funcionaria del Departamento, víctima de violencia de género, ha solicitado una excedencia por este motivo. Señale la respuesta incorrecta en relación con dicha excedencia de acuerdo con el TREBEP:",
+   "opciones": [
+    "Durante los seis primeros meses la funcionaria tendrá derecho a la reserva del puesto de trabajo que desempeñaba.",
+    "Durante los tres primeros meses la funcionaria tendrá derecho a percibir sus retribuciones íntegras.",
+    "Esta excedencia podrá concederse sin tener que haber prestado un tiempo mínimo de servicios previos.",
+    "En esta situación administrativa no se exige plazo máximo de permanencia."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-09-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 7)",
+   "n": 10,
+   "enunciado": "Finalmente, otro de los funcionarios del Departamento ha sido declarado en situación de suspensión firme en virtud de sentencia dictada en causa criminal. Conforme al TREBEP, dicha suspensión no podrá exceder de:",
+   "opciones": [
+    "Seis meses.",
+    "Tres años.",
+    "Seis años.",
+    "El TREBEP no establece el plazo máximo de duración de la suspensión firme impuesta en virtud de causa criminal."
+   ],
+   "caso": "caso-09"
+  },
+  {
+   "id": "su-10-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 1,
+   "enunciado": "De Anacleto L. conocemos que tendrá derecho a reingresar al servicio activo, al menos, en la misma localidad, en las condiciones y con las retribuciones correspondientes a la categoría, nivel o escalón de la carrera consolidados, con independencia del tiempo que permanezca en dicha situación. Por tanto, Anacleto deberá encontrarse en:",
+   "opciones": [
+    "Excedencia por agrupación familiar.",
+    "Servicios en otras Administraciones Públicas.",
+    "Servicios especiales.",
+    "Excedencia por razón de violencia terrorista."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-10-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 2,
+   "enunciado": "De Carlota R. lo único que sabemos es que está obligada a permanecer seis años en la situación administrativa en que se encuentra. ¿Cuál de las siguientes podría ser?",
+   "opciones": [
+    "Excedencia voluntaria por interés particular.",
+    "Servicios en otras Administraciones Públicas.",
+    "Servicios especiales.",
+    "Suspensión de funciones."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-10-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 3,
+   "enunciado": "De María S. solo conocemos que se encuentra en una situación administrativa en la que percibió las retribuciones íntegras durante los dos primeros meses. ¿En qué situación podría encontrarse?",
+   "opciones": [
+    "Servicio activo.",
+    "Excedencia voluntaria por agrupación familiar.",
+    "Excedencia por razón de violencia de género.",
+    "Excedencia por cuidado de familiares."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-10-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 4,
+   "enunciado": "De Victoria P. sabemos que se encuentra en una situación administrativa en la que todo el tiempo transcurrido en la misma se le computará a efectos de consolidación de trienios. Victoria P. podría encontrarse en la situación administrativa de:",
+   "opciones": [
+    "Excedencia voluntaria por agrupación familiar.",
+    "Excedencia voluntaria por interés particular.",
+    "Servicios en otras Administraciones Públicas.",
+    "Excedencia por razón de violencia de género o de violencia sexual."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-10-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 5,
+   "enunciado": "De Laura J. se sabe únicamente que el pase a su situación administrativa actual le exigía haber prestado un tiempo mínimo de servicios efectivos en cualquiera de las Administraciones Públicas. ¿En cuál de las siguientes situaciones podría encontrarse?",
+   "opciones": [
+    "Excedencia por cuidado de familiares.",
+    "Excedencia voluntaria por agrupación familiar.",
+    "Excedencia por razón de violencia sexual.",
+    "Excedencia voluntaria por interés particular."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-10-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 6,
+   "enunciado": "De Roberto R. conocemos que en su situación administrativa se le reservará durante dos años el puesto de trabajo que desempeñaba. Este funcionario deberá encontrarse en la situación administrativa de:",
+   "opciones": [
+    "Excedencia por razón de violencia terrorista.",
+    "Excedencia por cuidado de familiares.",
+    "Servicios especiales.",
+    "Excedencia voluntaria por agrupación familiar."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-10-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 7,
+   "enunciado": "De Martina R. sabemos que su situación administrativa no exige haber prestado un tiempo mínimo de servicios previos y que su permanencia en la misma no le será computable, en ningún caso, a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social que le sea de aplicación. ¿En cuál de las siguientes situaciones administrativas debe encontrarse?",
+   "opciones": [
+    "Excedencia voluntaria por agrupación familiar.",
+    "Excedencia voluntaria por interés particular.",
+    "Excedencia por razón de violencia sexual.",
+    "Servicios especiales."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-10-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 8,
+   "enunciado": "D. Juan Carlos R. se encuentra en una situación administrativa que le garantiza la reserva de su puesto de trabajo durante seis meses, prorrogables mediante decisión judicial hasta un máximo de 18 meses. ¿En cuál de las siguientes situaciones administrativas podría encontrarse?",
+   "opciones": [
+    "Excedencia por cuidado de familiares.",
+    "Excedencia por razón de violencia de género.",
+    "Suspensión de funciones.",
+    "Excedencia por razón de violencia terrorista."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-10-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 9,
+   "enunciado": "De Anselmo R. sabemos que su cambio de situación administrativa en la Administración General del Estado deriva de haber obtenido un puesto de trabajo mediante concurso de provisión. ¿En cuál de las siguientes situaciones podría encontrarse?",
+   "opciones": [
+    "Servicios especiales.",
+    "Suspensión de funciones.",
+    "Servicio en otras Administraciones Públicas.",
+    "Excedencia voluntaria por prestación de servicios en el sector público."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-10-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 8)",
+   "n": 10,
+   "enunciado": "De Jaime C. conocemos que no pudo ser declarado en su situación administrativa actual hasta que no finalizó la instrucción de un procedimiento disciplinario que se seguía contra él. ¿En cuál de las siguientes situaciones administrativas podría encontrarse?",
+   "opciones": [
+    "Excedencia voluntaria por interés particular.",
+    "Excedencia voluntaria por agrupación familiar.",
+    "Servicios especiales.",
+    "Suspensión provisional de funciones."
+   ],
+   "caso": "caso-10"
+  },
+  {
+   "id": "su-11-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 9)",
+   "n": 1,
+   "enunciado": "Funcionaria: Marta López.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Departamento.\n- Nivel del puesto: 24.\n- Complemento específico: 10.000 euros.\n- Municipio: Murcia.\n- Ministerio: Turismo.\n- Forma de provisión: Libre designación.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta López en el momento de su reingreso:",
+   "opciones": [
+    "Nivel del puesto: 22.",
+    "Nivel del puesto 24.",
+    "Carácter definitivo.",
+    "Carácter provisional.",
+    "Ministerio de Turismo.",
+    "No necesariamente en el Ministerio de Turismo.",
+    "Similares retribuciones.",
+    "No necesariamente similares retribuciones.",
+    "Mismo municipio.",
+    "No necesariamente mismo municipio."
+   ],
+   "caso": "caso-11"
+  },
+  {
+   "id": "su-11-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 9)",
+   "n": 2,
+   "enunciado": "Funcionaria: Marta López.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Departamento.\n- Nivel del puesto: 24.\n- Complemento específico: 10.000 euros.\n- Municipio: Murcia.\n- Ministerio: Turismo.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta López en el momento de su reingreso:",
+   "opciones": [
+    "Nivel del puesto: 22.",
+    "Nivel del puesto: 24",
+    "Carácter definitivo.",
+    "Carácter provisional.",
+    "Ministerio de Turismo.",
+    "No necesariamente en el Ministerio de Turismo.",
+    "Similares retribuciones.",
+    "No necesariamente retribuciones similares.",
+    "Mismo municipio.",
+    "No necesariamente mismo municipio."
+   ],
+   "caso": "caso-11"
+  },
+  {
+   "id": "su-11-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 9)",
+   "n": 3,
+   "enunciado": "Funcionaria: Abel Rosado.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Técnico de control.\n- Nivel del puesto: 22.\n- Complemento específico: 6.500 euros.\n- Municipio: Murcia.\n- Ministerio: Consumo.\n- Forma de provisión: Libre designación.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
+   "opciones": [
+    "Nivel del puesto: 20.",
+    "Nivel del puesto: 22.",
+    "Carácter definitivo.",
+    "Carácter provisional.",
+    "Ministerio de Consumo.",
+    "No necesariamente en el Ministerio de Consumo.",
+    "Similares retribuciones.",
+    "No necesariamente retribuciones similares.",
+    "Mismo municipio.",
+    "No necesariamente mismo municipio."
+   ],
+   "caso": "caso-11"
+  },
+  {
+   "id": "su-11-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 9)",
+   "n": 4,
+   "enunciado": "Funcionaria: Abel Rosado.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Técnico de control.\n- Nivel del puesto: 22.\n- Complemento específico: 6.500 euros.\n- Municipio: Murcia.\n- Ministerio: Consumo.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
+   "opciones": [
+    "Nivel del puesto: 22.",
+    "Nivel del puesto 20.",
+    "Carácter definitivo.",
+    "Carácter provisional.",
+    "Ministerio de Consumo.",
+    "No necesariamente en el Ministerio de Consumo.",
+    "Similares retribuciones.",
+    "No necesariamente retribuciones similares.",
+    "Mismo municipio.",
+    "No necesariamente mismo municipio."
+   ],
+   "caso": "caso-11"
+  },
+  {
+   "id": "su-11-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 9)",
+   "n": 5,
+   "enunciado": "Funcionaria: Marta Marín.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Negociado.\n- Nivel del puesto: 20.\n- Complemento específico: 7.000 euros.\n- Municipio: Murcia.\n- Ministerio: Interior.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta Marín en el momento de su reingreso:",
+   "opciones": [
+    "Nivel del puesto: 20.",
+    "Nivel del puesto 18.",
+    "Carácter definitivo.",
+    "Carácter provisional.",
+    "Ministerio de Interior.",
+    "No necesariamente en el Ministerio de Interior.",
+    "Similares retribuciones.",
+    "No necesariamente retribuciones similares.",
+    "Mismo municipio.",
+    "No necesariamente mismo municipio."
+   ],
+   "caso": "caso-11"
+  },
+  {
+   "id": "su-11-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 9)",
+   "n": 6,
+   "enunciado": "Funcionaria: María Martín.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Negociado.\n- Nivel del puesto: 20.\n- Complemento específico: 7.000 euros.\n- Municipio: Murcia.\n- Ministerio: Interior.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
+   "opciones": [
+    "Nivel del puesto: 22.",
+    "Nivel del puesto: 20.",
+    "Carácter definitivo.",
+    "Carácter provisional.",
+    "Ministerio de Interior.",
+    "No necesariamente en el Ministerio de Interior.",
+    "Similares retribuciones.",
+    "No necesariamente similares retribuciones.",
+    "Mismo municipio.",
+    "No necesariamente mismo municipio."
+   ],
+   "caso": "caso-11"
+  },
+  {
+   "id": "su-12-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 1,
+   "enunciado": "Nerea Martín desea regresar a su tierra natal y, tras consultar el Boletín Oficial de la Junta de Andalucía, presenta solicitud de participación en un concurso para optar a una plaza de Técnica de Gestión en la Consejería de Salud y Consumo de la Junta de Andalucía. Tras tomar posesión en dicha plaza, ¿en qué situación administrativa le corresponde quedar en la Administración General del Estado?",
+   "opciones": [
+    "Servicios especiales.",
+    "Excedencia voluntaria por prestación de servicios en el sector público.",
+    "Servicios en otras Administraciones Públicas.",
+    "Excedencia voluntaria por interés particular."
+   ],
+   "caso": "caso-12"
+  },
+  {
+   "id": "su-12-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 2,
+   "enunciado": "María Egea está en una situación administrativa que conlleva el derecho a la reserva de puesto de trabajo. Indique cuál de las siguientes es:",
+   "opciones": [
+    "Expectativa de destino.",
+    "Excedencia voluntaria por agrupación familiar.",
+    "Servicios en otras Administraciones Públicas.",
+    "Excedencia por cuidado de familiares."
+   ],
+   "caso": "caso-12"
+  },
+  {
+   "id": "su-12-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 3,
+   "enunciado": "Diego Santamaría ha sido declarado en la situación de servicios especiales. Dicha declaración puede obedecer a su nombramiento como:",
+   "opciones": [
+    "Subdirector General Adjunto de la Secretaría General del instituto Social de las Fuerzas Armadas.",
+    "Subdirector General de Tributos.",
+    "Secretario de la Secretaria de Estado de Digitalización e Inteligencia Artificial.",
+    "Consejero de Salud y Servicios Sociales del Gobierno de Aragón."
+   ],
+   "caso": "caso-12"
+  },
+  {
+   "id": "su-12-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 4,
+   "enunciado": "Cuatro funcionarios de la Administración General del Estado comunican a Recursos Humanos un cambio reciente en su situación profesional y solicitan que se determine si procede su declaración en la situación administrativa de servicios especiales. Según el artículo 87 del TREBEP, ¿cuál de estos funcionarios debe ser declarado en situación de servicios especiales?",
+   "opciones": [
+    "Sergio, que ha obtenido por concurso un puesto en el Tribunal de Cuentas.",
+    "Almudena, que ha sido designada para formar parte del Consejo de Justicia de Cataluña.",
+    "Elena, que ha sido autorizada para realizar una misión en un organismo internacional por un período de seis meses.",
+    "Irene, que ha obtenido por libre designación un puesto directivo en el Ministerio de Justicia."
+   ],
+   "caso": "caso-12"
+  },
+  {
+   "id": "su-12-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 5,
+   "enunciado": "Cuatro funcionarios en situación de servicio activo han obtenido destino en puestos de trabajo de la Junta de Extremadura. ¿Cuál de ellos NO quedará en la Administración General del Estado en la situación administrativa de servicios en otras Administraciones Públicas?",
+   "opciones": [
+    "Ana, que ha ingresado en la Junta de Extremadura tras superar un proceso selectivo de acceso a un Cuerpo propio de la misma.",
+    "Carmen, que ha obtenido destino en la Junta de Extremadura a través de un procedimiento de concurso.",
+    "Óscar, que ha obtenido destino en la Junta de Extremadura a través de un procedimiento de libre designación.",
+    "Marcos, que en virtud de un proceso de transferencias, ha obtenido destino en la Junta de Extremadura."
+   ],
+   "caso": "caso-12"
+  },
+  {
+   "id": "su-12-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 6,
+   "enunciado": "Lucas Haro se encuentra en excedencia por cuidado de hijos. Conforme al RD 365/1995, ¿cuándo debe solicitar el reingreso al servicio activo para evitar ser declarado de oficio en excedencia voluntaria por interés particular?",
+   "opciones": [
+    "Antes de la finalización del período de excedencia.",
+    "Con un mes de antelación a la finalización del período de excedencia.",
+    "En el plazo de quince días, desde el siguiente al de la finalización del período de excedencia.",
+    "Dentro del mes siguiente al de la finalización del período de excedencia."
+   ],
+   "caso": "caso-12"
+  },
+  {
+   "id": "su-12-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 7,
+   "enunciado": "Marta, que ocupaba un puesto obtenido por libre designación, ha sido nombrada personal eventual en el Gabinete del Ministro de Defensa. ¿En qué situación administrativa deberá ser declarada?",
+   "opciones": [
+    "Servicio activo, salvo que opte por pasar a la situación de servicios especiales.",
+    "Servicio activo, salvo que opte por permanecer en la situación de servicios especiales.",
+    "Servicios especiales, salvo que opte por permanecer en la situación de servicio activo.",
+    "Deberá continuar en servicios especiales."
+   ],
+   "caso": "caso-12"
+  },
+  {
+   "id": "su-12-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 8,
+   "enunciado": "Una funcionaria víctima de violencia sexual solicita una excedencia por esta causa. ¿Durante cuántos meses tiene derecho a reserva de puesto, incluidas, en su caso, las prórrogas por actuaciones judiciales?",
+   "opciones": [
+    "Seis meses.",
+    "Doce meses.",
+    "Dieciocho meses.",
+    "Veinticuatro meses."
+   ],
+   "caso": "caso-12"
+  },
+  {
+   "id": "su-12-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 9,
+   "enunciado": "Sofía Valdivia, funcionaria de carrera de la Administración General del Estado, dio a luz a su hijo el 18 de agosto de 2025. Tras disfrutar el permiso por nacimiento para la madre biológica y, a continuación, el permiso por lactancia en modalidad acumulada, el 3 de febrero de 2026 pasa a la situación de excedencia por cuidado de hijo. Conforme al TREBEP, ¿hasta qué fecha máxima podrá mantenerse en dicha situación?",
+   "opciones": [
+    "Hasta el 18 de agosto de 2028.",
+    "Hasta el 18 de agosto de 2027.",
+    "Hasta el 3 de febrero de 2028.",
+    "Hasta el 3 de febrero de 2029."
+   ],
+   "caso": "caso-12"
+  },
+  {
+   "id": "su-12-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 10)",
+   "n": 10,
+   "enunciado": "Indique cuál de los siguientes funcionarios NO se encuentra en la situación administrativa de servicio activo:",
+   "opciones": [
+    "Elena, adscrita provisionalmente a un puesto de trabajo tras ser cesada en un puesto de libre designación.",
+    "Carlos, que tras la primera fase del procedimiento de reasignación de efectivos no ha obtenido destino definitivo.",
+    "Marcos, activado como reservista voluntario para prestar servicios en las Fuerzas Armadas.",
+    "Miguel, concejal de una corporación local en régimen de dedicación no exclusiva."
+   ],
+   "caso": "caso-12"
   }
  ]
 }

@@ -6,7 +6,7 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
 
 ## Estado
 
-- Las **890 preguntas** del aula virtual están extraídas en `tools/preguntas.json` (con id estable): 16 tests de autoevaluación (275), 10 oficiales (195), 5 de votaciones (162), 10 exámenes (161), 2 ejercicios (27) y 6 supuestos (70).
+- Las **1034 preguntas** del aula virtual están extraídas en `tools/preguntas.json` (con id estable): 16 tests de autoevaluación (275), 10 oficiales (195), 5 de votaciones (162), 17 exámenes (241), 2 ejercicios (27) y 12 supuestos (134).
 - Las respuestas razonadas se van añadiendo en `tools/respuestas/*.json`. Solo entran en la web las preguntas con respuesta, y un supuesto solo sale cuando tiene todas las suyas.
 - Los apuntes del profesor (`TREBEP_apuntes_fuente.html`) llegan a la clase 1, arts. 1 a 30. Lo que marca como estrella o clave de examen está en `tools/marcas.py`, y sus explicaciones y ejemplos de clase van en el campo `ojo` de cada pregunta, empezando por «En clase:». Falta desde el art. 31.
 
@@ -18,14 +18,14 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
    {"au-01-001": {"bloque": "ambito", "precepto": "Art. 1.1 del TREBEP", "correcta": 1,
                   "justificaciones": ["No. ...", "Es esta. ...", "No. ...", "No. ..."]}}
    ```
-   `correcta` es el índice desde 0; `justificaciones` lleva una por opción. Opcionales: `ojo`, `revisar` y `correctas` (respuesta múltiple, solo en supuestos). Una pregunta repetida en otro test hereda la respuesta de la primera.
+   `correcta` es el índice desde 0; `justificaciones` lleva una por opción. Opcionales: `ojo`, `revisar` y `correctas` (respuesta múltiple, solo en supuestos). También `enunciado` y `opciones`, que sustituyen a los del aula cuando una reforma los deja desfasados (como el RDL 42/2026). Una pregunta repetida en otro test hereda la respuesta de la primera.
 3. `python3 tools/construir.py` valida y genera `data/trebep.js`. Si algo no cuadra, avisa y para. Sube el número `?v=` en `index.html` cuando cambien los datos.
 
 Bloques: `ambito`, `clases`, `derechos`, `retribuciones`, `negociacion`, `deberes`, `acceso`, `adquisicion`, `provision`, `situaciones`, `disciplina`, `otros` (nombres en `tools/construir.py`).
 
 ## Orígenes
 
-Autoevaluación, Oficiales, Votaciones, Exámenes y Ejercicios salen en Examen. Supuestos va ordenado como «Clases prácticas Bloque IV» del aula virtual: un desplegable por clase práctica con sus cuestionarios (los Exámenes 1 a 10), ejercicios, mini supuestos y supuestos, en el mismo orden. El orden y los títulos están en `CLASES`, en `tools/construir.py`: cuando haya una clase nueva, se añade ahí. Los cuestionarios y ejercicios siguen saliendo también en Examen.
+Autoevaluación, Oficiales, Votaciones, Exámenes y Ejercicios salen en Examen. Supuestos va ordenado como «Clases prácticas Bloque IV» del aula virtual: un desplegable por clase práctica con sus cuestionarios (los Exámenes 1 a 17), ejercicios, mini supuestos y supuestos, en el mismo orden. El orden y los títulos están en `CLASES`, en `tools/construir.py`: cuando haya una clase nueva, se añade ahí. Los cuestionarios y ejercicios siguen saliendo también en Examen.
 
 ## Apuntes (tools/volumen.py)
 
