@@ -18,7 +18,7 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
    {"au-01-001": {"bloque": "ambito", "precepto": "Art. 1.1 del TREBEP", "correcta": 1,
                   "justificaciones": ["No. ...", "Es esta. ...", "No. ...", "No. ..."]}}
    ```
-   `correcta` es el índice desde 0; `justificaciones` lleva una por opción. Opcionales: `ojo`, `revisar` y `correctas` (respuesta múltiple, solo en supuestos). Una pregunta repetida en otro test hereda la respuesta de la primera.
+   `correcta` es el índice desde 0; `justificaciones` lleva una por opción. Opcionales: `ojo`, `revisar` y `correctas` (respuesta múltiple, solo en supuestos). También `enunciado` y `opciones`, que sustituyen a los del aula cuando una reforma los deja desfasados (como el RDL 42/2026). Una pregunta repetida en otro test hereda la respuesta de la primera.
 3. `python3 tools/construir.py` valida y genera `data/trebep.js`. Si algo no cuadra, avisa y para. Sube el número `?v=` en `index.html` cuando cambien los datos.
 
 Bloques: `ambito`, `clases`, `derechos`, `retribuciones`, `negociacion`, `deberes`, `acceso`, `adquisicion`, `provision`, `situaciones`, `disciplina`, `otros` (nombres en `tools/construir.py`).

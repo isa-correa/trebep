@@ -19,31 +19,49 @@
  "No. El umbral es un tercio, no un cuarto.",
  "No. Si reduce más de un tercio, la retribución disminuye proporcionalmente.",
  "No. El umbral es un tercio, no el cincuenta por ciento."]},
-"au-09-005": {"bloque": "jornada", "precepto": "Art. 49.b del TREBEP", "correcta": 3, "justificaciones": [
- "No. Dura diecinueve semanas, no dieciocho, y no todas son ininterrumpidas: solo las seis primeras.",
- "No. Una vez finalizado el descanso obligatorio sí se puede participar en cursos de formación.",
- "No. Puede iniciarse hasta cuatro semanas antes de la decisión, no dos.",
- "Es esta. El acogimiento temporal debe tener una duración no inferior a un año (**art. 49.b**)."]},
+"au-09-005": {
+"bloque": "jornada",
+"precepto": "Art. 49.b del TREBEP",
+"correcta": 3,
+"justificaciones": [
+"No. Dura veinte semanas, no dieciocho, y no todas son ininterrumpidas: solo las seis primeras.",
+"No. Una vez finalizado el descanso obligatorio sí se puede participar en cursos de formación.",
+"No. Puede iniciarse hasta cuatro semanas antes de la decisión, no dos.",
+"Es esta. El acogimiento temporal debe tener una duración no inferior a un año (**art. 49.b**)."
+]
+},
 "au-09-006": {"bloque": "jornada", "precepto": "Art. 48.k del TREBEP", "correcta": 2, "justificaciones": [
  "No. La guarda legal da derecho a reducción de jornada, no a seis días (**art. 48.h**).",
  "No. Las funciones sindicales o de representación se conceden en los términos que se determinen (**art. 48.c**).",
  "Es esta. Por asuntos particulares son seis días al año (**art. 48.k**).",
  "No. Para exámenes finales el permiso dura los días de su celebración (**art. 48.d**)."]},
-"au-09-007": {"bloque": "jornada", "precepto": "Art. 49.c del TREBEP", "correcta": 3, "justificaciones": [
- "No. Son dos semanas en total, una para cada progenitor, no cuatro.",
- "No. Son dos semanas, no una.",
- "No. La ampliación es para ambos progenitores, una semana cada uno, y no se exige que sea ininterrumpida.",
- "Es esta. Se amplía para ambos progenitores en dos semanas más, una para cada uno (**art. 49.c**)."]},
+"au-09-007": {
+"bloque": "jornada",
+"precepto": "Art. 49.2 del TREBEP",
+"correcta": 3,
+"justificaciones": [
+"No. Son dos semanas en total, una para cada progenitor, no cuatro.",
+"No. Son dos semanas, no una.",
+"No. La ampliación es para ambos progenitores, una semana cada uno, y no se exige que sea ininterrumpida.",
+"Es esta. Se amplía en dos semanas más, una para cada progenitor (**art. 49.2, regla 1.ª**)."
+]
+},
 "au-09-008": {"bloque": "jornada", "precepto": "Art. 48.f del TREBEP", "correcta": 2, "justificaciones": [
  "Es verdadera, así que no se marca. Se puede sustituir por una reducción de media hora al inicio y al final.",
  "Es verdadera, así que no se marca. Es un derecho individual y no se puede transferir al otro progenitor.",
  "Esta es la falsa, y por eso es la que hay que marcar. El permiso es para hijos menores de doce meses, no de dieciocho (**art. 48.f**).",
  "Es verdadera, así que no se marca. También se puede sustituir por una reducción de una hora al inicio o al final."]},
-"au-09-009": {"bloque": "jornada", "precepto": "Art. 48.a del TREBEP", "correcta": 0, "justificaciones": [
- "Es esta. El suegro es familiar de primer grado por afinidad, y la intervención quirúrgica sin hospitalización con reposo domiciliario da cinco días hábiles (**art. 48.a**).",
- "No. Cuatro días hábiles es para familiares de segundo grado.",
- "No. Tres días hábiles es el fallecimiento de un familiar de primer grado en la misma localidad.",
- "No. Sí origina permiso: el padre del cónyuge es familiar de primer grado por afinidad."]},
+"au-09-009": {
+"bloque": "jornada",
+"precepto": "Art. 48.a del TREBEP",
+"correcta": 0,
+"justificaciones": [
+"Es esta. El suegro es familiar de primer grado por afinidad, y la intervención quirúrgica sin hospitalización con reposo domiciliario da cinco días hábiles (**art. 48.a**).",
+"No. Cuatro días hábiles es para familiares de segundo grado.",
+"No. Tres días hábiles es un plazo del permiso por fallecimiento, no de este.",
+"No. Sí origina permiso: el padre del cónyuge es familiar de primer grado por afinidad."
+]
+},
 "au-09-010": {"bloque": "jornada", "precepto": "Disposición adicional decimocuarta del TREBEP", "correcta": 3, "justificaciones": [
  "No. Las vacaciones no pueden sustituirse por una cuantía económica (**art. 50.3**).",
  "No. En la renuncia voluntaria debe garantizarse el disfrute de las vacaciones devengadas (**art. 50.3**).",
@@ -69,11 +87,24 @@
  "No. El plazo de un mes es el de la reducción por enfermedad muy grave de un familiar (**art. 48.i**).",
  "No. Es de al menos la mitad, no hasta la mitad, y el plazo de un mes es de otro permiso.",
  "No. Es de al menos la mitad, no hasta la mitad."]},
-"au-09-015": {"bloque": "jornada", "precepto": "Art. 49.c del TREBEP", "correcta": 1, "justificaciones": [
- "No. Dieciséis semanas era la duración anterior.",
- "Es esta. Tiene una duración de diecinueve semanas (**art. 49.c**).",
- "No. Diecisiete semanas no figura en el artículo.",
- "No. Ocho semanas es la duración máxima del permiso parental (**art. 49.g**)."]},
+"au-09-015": {
+"bloque": "jornada",
+"precepto": "Art. 49.a del TREBEP",
+"correcta": 1,
+"justificaciones": [
+"No. Son veinte semanas, no dieciséis.",
+"Es esta. Cada progenitor tiene veinte semanas (**art. 49.a**).",
+"No. Son veinte semanas, no diecisiete.",
+"No. Ocho semanas es la duración máxima del permiso parental (**art. 49.c**)."
+],
+"opciones": [
+"16 semanas.",
+"20 semanas.",
+"17 semanas.",
+"8 semanas."
+],
+"ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 19 semanas, en la letra c del art. 49."
+},
 
 "au-10-001": {"bloque": "deberes", "precepto": "Art. 53.8 del TREBEP", "correcta": 2, "justificaciones": [
  "No. Tratar con atención y respeto es un principio de conducta (**art. 54.1**).",

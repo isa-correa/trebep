@@ -251,7 +251,13 @@
    "No. Es cierta: se amplía por los días de hospitalización, con un máximo de trece semanas (**art. 49.a**).",
    "No. Es cierta para las semanas posteriores al descanso obligatorio (**art. 49.2, regla 2.ª**)."
   ],
-  "revisar": "Respondida con la clave del aula. Desde el 26 de noviembre de 2026 (Real Decreto-ley 42/2026) el permiso es de veinte semanas, así que la opción de diecinueve semanas tampoco sería cierta hoy."
+  "opciones": [
+   "Tendrá una duración de veinte semanas.",
+   "En el supuesto de discapacidad del hijo o hija, el permiso se ampliará en dos semanas más para cada uno de los progenitores.",
+   "En caso de parto prematuro, se ampliará tantos días como el neonato esté hospitalizado, hasta un máximo de 13 semanas.",
+   "Este permiso podrá disfrutarse a jornada completa o a tiempo parcial, cuando las necesidades del servicio lo permitan."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes la opción decía diecinueve semanas."
  },
  "su-08-006": {
   "bloque": "provision",
@@ -303,11 +309,17 @@
   "correcta": 1,
   "justificaciones": [
    "No. Diecisiete semanas es inferior al permiso base.",
-   "Es esta. La clave del aula suma la semana de hospitalización a un permiso de diecinueve.",
+   "Es esta. Veinte semanas más la semana de hospitalización (**art. 49.a**).",
    "No. Serían nueve semanas de ampliación, y solo hubo una de hospitalización.",
-   "No. Treinta y dos era la cifra de monoparentalidad anterior a la reforma."
+   "No. No es la cifra de este caso: hay dos progenitores y una sola semana de hospitalización."
   ],
-  "revisar": "Respondida con la clave del aula (19 semanas más 1 de hospitalización). Con el art. 49.a vigente desde el 26 de noviembre de 2026 serían 20 más 1, 21 semanas, y ninguna opción lo recoge."
+  "opciones": [
+   "Diecisiete semanas.",
+   "Veintiuna semanas.",
+   "Veintinueve semanas.",
+   "Treinta y dos semanas."
+  ],
+  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes la clave del aula daba veinte semanas (19 más 1)."
  },
  "su-08-011": {
   "bloque": "representacion",

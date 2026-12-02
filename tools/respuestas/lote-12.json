@@ -495,14 +495,22 @@
 },
 "vo-05-011": {
 "bloque": "jornada",
-"precepto": "Art. 48.a del TREBEP",
+"precepto": "Art. 48.a bis del TREBEP",
 "correcta": 2,
 "justificaciones": [
-"No. Son tres o cinco según la localidad, no cinco en todo caso.",
-"No. Los días son hábiles, no naturales.",
-"Es esta. Tres días hábiles en la misma localidad y cinco en distinta (**art. 48.a**).",
-"No. Los días son hábiles, no naturales."
-]
+"No. Son diez días hábiles, no cinco.",
+"No. Son diez días hábiles, no cinco naturales.",
+"Es esta. Diez días hábiles, sin distinguir localidad (**art. 48.a bis**).",
+"No. El permiso se cuenta en días hábiles y para este parentesco son diez."
+],
+"enunciado": "El personal funcionarial tendrá derecho a un permiso en caso de fallecimiento del cónyuge, pareja de hecho o familiar del primer grado de consanguinidad de: (Ayto Betxí C1, 2023)",
+"opciones": [
+"Cinco días hábiles.",
+"Cinco días naturales.",
+"Diez días hábiles.",
+"Tres días naturales cuando el suceso se produzca en la misma localidad, y cinco días naturales cuando sea en distinta localidad."
+],
+"ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran tres o cinco días y se incluía el primer grado de afinidad en el mismo grupo."
 },
 "vo-05-012": {
 "bloque": "jornada",
@@ -531,11 +539,18 @@
 "precepto": "Art. 49.a del TREBEP",
 "correcta": 3,
 "justificaciones": [
-"No. La monoparentalidad es de 32 semanas, no 38.",
-"No. El permiso es de 19 semanas, no 17.",
-"No. El permiso es de 19 semanas, no 16, y 32 en monoparentalidad.",
-"Es esta. Diecinueve semanas y, en monoparentalidad, treinta y dos (**art. 49.a**)."
-]
+"No. La monoparentalidad es de 34 semanas, no 38.",
+"No. Son las cifras anteriores a la reforma.",
+"No. El permiso es de 20 semanas, no 16, y 34 en monoparentalidad.",
+"Es esta. Veinte semanas y, en monoparentalidad, treinta y cuatro (**art. 49.a**)."
+],
+"opciones": [
+"El permiso por nacimiento para la madre biológica, tendrá una duración de 20 semanas y en el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso será de 38 semanas.",
+"El permiso por nacimiento para la madre biológica, tendrá una duración de 19 semanas y en el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso será de 32 semanas.",
+"El permiso por nacimiento para la madre biológica, tendrá una duración de 16 semanas y en el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso será de 38 semanas.",
+"El permiso por nacimiento para la madre biológica, tendrá una duración de 20 semanas y en el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso será de 34 semanas."
+],
+"ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 19 y 32 semanas."
 },
 "vo-05-015": {
 "bloque": "jornada",
@@ -572,13 +587,13 @@
 },
 "vo-05-018": {
 "bloque": "jornada",
-"precepto": "Art. 49.g del TREBEP",
+"precepto": "Art. 49.c del TREBEP",
 "correcta": 3,
 "justificaciones": [
 "No. La duración es no superior a ocho semanas, no inferior.",
 "No. Es hasta que el menor cumpla ocho años.",
 "No. No tiene carácter retribuido.",
-"Es esta. Es un derecho individual de progenitores, adoptantes o acogedores, hombres y mujeres, sin que pueda transferirse (**art. 49.g**)."
+"Es esta. Es un derecho individual de progenitores, adoptantes o acogedores, hombres y mujeres, sin que pueda transferirse (**art. 49.c**)."
 ]
 },
 "vo-05-019": {

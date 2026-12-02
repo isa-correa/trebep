@@ -156,11 +156,24 @@
  "Es esta. Las vacaciones se pueden disfrutar aunque haya terminado el año natural, siempre que no hayan pasado más de dieciocho meses desde el final del año en que se originó la situación (**art. 50.2**).",
  "No. El plazo no se cuenta desde la autorización de un permiso interrumpido, sino desde el final del año en que se originó la situación.",
  "No. Los veintidós días hábiles son la duración de las vacaciones (**art. 50.1**), no el plazo para disfrutarlas."]},
-"au-08-002": {"bloque": "jornada", "precepto": "Art. 48.a del TREBEP", "correcta": 0, "justificaciones": [
- "Es esta. El fallecimiento de un familiar de segundo grado de consanguinidad o afinidad da dos días hábiles si es en la misma localidad y cuatro si es en otra (**art. 48.a**).",
- "No. En el nacimiento de hijos prematuros hospitalizados el permiso es de hasta dos horas diarias, no dos días (**art. 48.g**).",
- "No. Para un familiar de primer grado con enfermedad grave son cinco días hábiles (**art. 48.a**), no dos.",
- "No. El traslado de domicilio da un día, pero sin cambio de residencia (**art. 48.b**)."]},
+"au-08-002": {
+"bloque": "jornada",
+"precepto": "Art. 48.a bis del TREBEP",
+"correcta": 0,
+"justificaciones": [
+"Es esta. El fallecimiento de un familiar de segundo grado de consanguinidad o afinidad da tres días hábiles en la misma localidad y cinco en distinta (**art. 48.a bis**).",
+"No. En el nacimiento de hijos prematuros hospitalizados el permiso es de hasta dos horas diarias, no dos días (**art. 48.g**).",
+"No. Para un familiar de primer grado con enfermedad grave son cinco días hábiles (**art. 48.a**), no dos.",
+"No. El traslado de domicilio da un día, pero sin cambio de residencia (**art. 48.b**)."
+],
+"opciones": [
+"Por fallecimiento de familiar de segundo grado de afinidad en la misma localidad, tres días.",
+"Por el nacimiento de hijos prematuros que deban permanecer hospitalizados, dos días.",
+"Por enfermedad grave de familiar de primer grado de consanguinidad en la misma localidad, dos días.",
+"Por traslado de domicilio con cambio de residencia, un día."
+],
+"ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran dos días."
+},
 "au-08-003": {"bloque": "jornada", "precepto": "Art. 48.k del TREBEP", "correcta": 3, "justificaciones": [
  "No. Son seis días, no ocho.",
  "No. Son seis días, no cuatro.",
@@ -217,11 +230,17 @@
  "Es esta. Es un derecho individual de los funcionarios, sin que pueda transferirse su ejercicio al otro progenitor (**art. 48.f**).",
  "No. No se puede transferir ni siquiera durante el primer mes.",
  "No. No se puede transferir ni la mitad."]},
-"au-08-014": {"bloque": "jornada", "precepto": "Art. 49.a del TREBEP", "correcta": 0, "justificaciones": [
- "Es esta. Las seis semanas ininterrumpidas inmediatamente posteriores al parto son obligatorias y se disfrutan a jornada completa (**art. 49.a**).",
- "No. El descanso obligatorio es de seis semanas, no cuatro.",
- "No. Dieciséis semanas no es el descanso obligatorio: son seis, de las diecinueve del permiso.",
- "No. Sí lo establece: seis semanas (**art. 49.a**)."]},
+"au-08-014": {
+"bloque": "jornada",
+"precepto": "Art. 49.a del TREBEP",
+"correcta": 0,
+"justificaciones": [
+"Es esta. Las seis semanas ininterrumpidas inmediatamente posteriores al parto son obligatorias y se disfrutan a jornada completa (**art. 49.a**).",
+"No. El descanso obligatorio es de seis semanas, no cuatro.",
+"No. Dieciséis semanas no es el descanso obligatorio: son seis, de las veinte del permiso.",
+"No. Sí lo establece: seis semanas (**art. 49.a**)."
+]
+},
 "au-08-015": {"bloque": "jornada", "precepto": "Art. 49.a del TREBEP", "correcta": 0, "justificaciones": [
  "Es esta. Durante el permiso se puede participar en los cursos de formación una vez finalizado el período de descanso obligatorio (**art. 49.a**).",
  "No. No es en cualquier momento: hay que haber terminado el descanso obligatorio de seis semanas.",
