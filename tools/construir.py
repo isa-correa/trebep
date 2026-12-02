@@ -124,6 +124,23 @@ CLASES = [
         ("caso-06", "Mini supuesto 5 · Permisos del artículo 48"),
         ("caso-01", "Supuesto práctico 1 · Permisos y vacaciones (arts. 49 y 50)"),
     ]),
+    ("Clase práctica nº 3 · Arts. 55 a 84", [
+        ("ex-11", "Cuestionario teórico 1 · Acceso y relación de servicio (arts. 55 a 68)"),
+        ("caso-07", "Mini supuesto 1 · Acceso y relación de servicio (arts. 55 a 68)"),
+        ("caso-08", "Supuesto práctico 1 · Repaso (arts. 1 a 68)"),
+        ("ex-12", "Cuestionario 2 · Estructuración del empleo público (arts. 69 a 77)"),
+        ("ex-13", "Cuestionario 3 · Provisión de puestos y movilidad (arts. 78 a 84)"),
+    ]),
+    ("Clase práctica nº 4 · Situaciones administrativas", [
+        ("ex-14", "Cuestionario teórico 1 · TREBEP (arts. 85 a 92)"),
+        ("caso-09", "Mini supuesto 1 · TREBEP (arts. 85 a 92)"),
+        ("caso-10", "Mini supuesto 2 · TREBEP (arts. 85 a 92)"),
+        ("ex-15", "Cuestionario teórico 2 · TREBEP (arts. 85 a 92)"),
+        ("ex-16", "Cuestionario teórico 3 · TREBEP y RD 365/1995"),
+        ("ex-17", "Cuestionario teórico 4 · TREBEP y RD 365/1995"),
+        ("caso-11", "Mini supuesto 3 · TREBEP y RD 365/1995"),
+        ("caso-12", "Mini supuesto 4 · TREBEP y RD 365/1995"),
+    ]),
 ]
 porcaso = {c["id"]: c for c in casos}
 for i, (_, items) in enumerate(CLASES):

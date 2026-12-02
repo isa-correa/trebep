@@ -1,0 +1,644 @@
+{
+ "ex-11-001": {
+  "bloque": "acceso",
+  "precepto": "Art. 55.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La publicidad de las convocatorias y de sus bases es el primer principio de la lista (**art. 55.2.a**).",
+   "No. Imparcialidad y profesionalidad de los órganos de selección figuran expresamente (**art. 55.2.c**).",
+   "Es esta. La descentralización territorial no aparece. Los principios son publicidad, transparencia, imparcialidad y profesionalidad, independencia y discrecionalidad técnica, adecuación y agilidad (**art. 55.2**).",
+   "No. La adecuación entre las pruebas y las funciones sí es principio (**art. 55.2.e**)."
+  ]
+ },
+ "ex-11-002": {
+  "bloque": "acceso",
+  "precepto": "Art. 56.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La capacidad funcional es requisito (**art. 56.1.b**).",
+   "No. No estar separado del servicio por expediente disciplinario es requisito (**art. 56.1.d**).",
+   "No. La titulación exigida es requisito (**art. 56.1.e**).",
+   "Es esta. La residencia en España no se pide. Los requisitos son nacionalidad, capacidad funcional, edad, no estar separado ni inhabilitado y titulación (**art. 56.1**)."
+  ]
+ },
+ "ex-11-003": {
+  "bloque": "acceso",
+  "precepto": "Art. 56.1.c del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Solo por ley podrá establecerse otra edad máxima distinta de la de jubilación forzosa (**art. 56.1.c**).",
+   "No. Un real decreto no basta: hay reserva de ley.",
+   "No. Una orden ministerial no basta: hay reserva de ley.",
+   "No. Una orden del departamento de adscripción tampoco: hay reserva de ley."
+  ]
+ },
+ "ex-11-004": {
+  "bloque": "acceso",
+  "precepto": "Art. 59.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El cupo del 7 % es correcto, pero dentro de él la discapacidad intelectual es al menos el 2 %, no el 5 %.",
+   "No. El cupo mínimo es del 7 %, no del 10 %.",
+   "Es esta. Cupo no inferior al 7 % de las vacantes y al menos el 2 % de las plazas para discapacidad intelectual (**art. 59.1**).",
+   "No. Ni el cupo es del 10 % ni la reserva intelectual del 3 %."
+  ]
+ },
+ "ex-11-005": {
+  "bloque": "acceso",
+  "precepto": "Art. 60.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El personal laboral temporal no está en la lista de excluidos del art. 60.2.",
+   "No. El funcionario de carrera es quien normalmente integra estos órganos.",
+   "Es esta. No pueden formar parte el personal de elección o designación política, los funcionarios interinos y el personal eventual (**art. 60.2**).",
+   "No. El personal laboral fijo no está excluido."
+  ]
+ },
+ "ex-11-006": {
+  "bloque": "acceso",
+  "precepto": "Art. 61.7 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La reserva de ley para el concurso es la regla de los funcionarios de carrera (**art. 61.6**), no del laboral fijo.",
+   "No. Esa es la regla de los funcionarios de carrera (**art. 61.6**).",
+   "Es esta. Oposición, concurso-oposición o concurso de valoración de méritos (**art. 61.7**).",
+   "No. El art. 61.7 sí regula los sistemas del personal laboral fijo."
+  ]
+ },
+ "ex-11-007": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 62.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es el primer requisito (**art. 62.1.a**).",
+   "No. Es el segundo (**art. 62.1.b**).",
+   "No. Es el tercero (**art. 62.1.c**).",
+   "Es esta. La ley dice «dentro del plazo que se establezca» (**art. 62.1.d**). No fija veinte días naturales."
+  ]
+ },
+ "ex-11-008": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 64 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No inhabilita: se puede volver a ingresar superando otro proceso (**art. 64.3**).",
+   "No. La aceptación ha de ser expresa, no tácita (**art. 64.1**).",
+   "No. Ha de manifestarse por escrito (**art. 64.1**).",
+   "Es esta. No puede aceptarse con expediente disciplinario, auto de procesamiento o de apertura de juicio oral (**art. 64.2**)."
+  ]
+ },
+ "ex-11-009": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 67.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es una clase de jubilación (**art. 67.1.a**).",
+   "No. Es una clase de jubilación (**art. 67.1.b**).",
+   "No. Es una clase de jubilación (**art. 67.1.c**).",
+   "Es esta. La ley habla de incapacidad permanente absoluta, o total para las funciones de su cuerpo o escala, no de la total o parcial para la profesión habitual (**art. 67.1.c**)."
+  ]
+ },
+ "ex-11-010": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 67.4 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La referencia es sin coeficiente reductor, no con él.",
+   "Es esta. La del Régimen General para la pensión contributiva sin coeficiente reductor por razón de la edad (**art. 67.4**).",
+   "No. Se toma la modalidad contributiva, no la no contributiva.",
+   "No. Ni es la modalidad no contributiva."
+  ]
+ },
+ "su-07-001": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 64.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las necesidades del servicio no permiten rechazar una renuncia.",
+   "Es esta. Con expediente disciplinario abierto la renuncia no puede aceptarse (**art. 64.2**).",
+   "No. No hay ningún plazo mínimo de cinco años para renunciar.",
+   "No. No siempre: el art. 64.2 prevé casos en que no puede aceptarse."
+  ]
+ },
+ "su-07-002": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 64.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La renuncia no inhabilita (**art. 64.3**).",
+   "No. La ley no limita a qué Administración puede volver.",
+   "No. La rehabilitación no se prevé para la renuncia (**art. 68**).",
+   "Es esta. Puede volver, pero a través del procedimiento de selección establecido (**art. 64.3**)."
+  ]
+ },
+ "su-07-003": {
+  "bloque": "adquisicion",
+  "precepto": "Arts. 56.1.d y 68 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La rehabilitación excepcional es para la pena de inhabilitación, no para la separación disciplinaria (**art. 68.2**).",
+   "No. No existe ese plazo de seis años ni rehabilitación tras la separación.",
+   "No. No puede presentarse: no haber sido separado es requisito para participar (**art. 56.1.d**).",
+   "Es esta. Ni rehabilitación (**art. 68**) ni nuevos procesos de acceso como funcionario (**art. 56.1.d**)."
+  ]
+ },
+ "su-07-004": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 67.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sesenta años no es la edad de jubilación forzosa.",
+   "Es esta. La jubilación forzosa se declara de oficio a los sesenta y cinco años (**art. 67.3**).",
+   "No. Setenta es el tope de la prolongación en activo, no la edad forzosa.",
+   "No. Setenta y cinco no aparece en el art. 67."
+  ]
+ },
+ "su-07-005": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 68.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hay regla general ligada a que la pena sea inferior a seis años.",
+   "Es esta. Los órganos de gobierno pueden concederla con carácter excepcional, según las circunstancias y entidad del delito (**art. 68.2**).",
+   "No. No hace falta ninguna ley de las Cortes.",
+   "No. Sí es posible, de forma excepcional (**art. 68.2**)."
+  ]
+ },
+ "su-07-006": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 56.1.d del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La inhabilitación impuesta fue de cinco años: cumplida, no impide para siempre.",
+   "No. La ley no lo limita al personal laboral.",
+   "No. No hay esa excepción: la limitación del ejercicio de poder público es para extranjeros (**art. 57.1**).",
+   "Es esta. Cumplida la pena ya no está inhabilitado, y puede participar si reúne los requisitos de la convocatoria (**art. 56.1**)."
+  ]
+ },
+ "su-07-007": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 65 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No en todo caso: hay una salvedad.",
+   "Es esta. Determina la pérdida salvo que simultáneamente adquiera la nacionalidad de uno de esos Estados (**art. 65**). Tailandia no está entre ellos.",
+   "No. La salvedad no depende del cuerpo al que pertenezca.",
+   "No. Sí puede implicarla (**art. 63.b**)."
+  ]
+ },
+ "su-07-008": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 68.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Desaparecida la causa, puede solicitarla y **le será concedida** (**art. 68.1**).",
+   "No. No es discrecional: la discrecional es la de la inhabilitación (**art. 68.2**).",
+   "No. No necesita superar otro proceso selectivo.",
+   "No. La pérdida no es definitiva: cabe rehabilitación (**art. 68.1**)."
+  ]
+ },
+ "su-08-001": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 67.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Motivar la solicitud no obliga a aceptarla.",
+   "No. La Administración puede aceptar o denegar.",
+   "No. Puede denegar, pero de forma motivada.",
+   "Es esta. Puede resolver en sentido negativo siempre que lo motive (**art. 67.3**)."
+  ]
+ },
+ "su-08-002": {
+  "bloque": "jornada",
+  "precepto": "Art. 48.i del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La reducción es retribuida, sin disminución de sueldo.",
+   "No. Es «de hasta» el cincuenta por ciento, no «al menos».",
+   "Es esta. Hasta el 50 % de la jornada, retribuida, por enfermedad muy grave de un familiar de primer grado y un máximo de un mes (**art. 48.i**).",
+   "No. El plazo máximo es un mes, no dos."
+  ]
+ },
+ "su-08-003": {
+  "bloque": "clases",
+  "precepto": "Art. 10.1.b del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El personal directivo no sirve para cubrir bajas.",
+   "No. La plaza tiene titular: no está vacante para una oferta de empleo.",
+   "No. Los nueve meses en dieciocho son para exceso o acumulación de tareas (**art. 10.1.d**).",
+   "Es esta. Es la sustitución transitoria de los titulares, durante el tiempo estrictamente necesario (**art. 10.1.b**)."
+  ]
+ },
+ "su-08-004": {
+  "bloque": "jornada",
+  "precepto": "Art. 48.a del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Intervención sin hospitalización con reposo domiciliario de un pariente de primer grado: cinco días hábiles (**art. 48.a**).",
+   "No. Cuatro días son para familiares de segundo grado.",
+   "No. Tres días son del permiso por fallecimiento, no de este.",
+   "No. La intervención con reposo domiciliario da derecho aunque no haya hospitalización."
+  ]
+ },
+ "su-08-005": {
+  "bloque": "jornada",
+  "precepto": "Art. 49.a y 49.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En la clave del aula se da por cierta, porque responde a la redacción anterior: hoy el permiso es de veinte semanas (**art. 49.a**).",
+   "Es esta. La ampliación por discapacidad es de dos semanas en total, una para cada progenitor, no dos para cada uno (**art. 49.2, regla 1.ª**).",
+   "No. Es cierta: se amplía por los días de hospitalización, con un máximo de trece semanas (**art. 49.a**).",
+   "No. Es cierta para las semanas posteriores al descanso obligatorio (**art. 49.2, regla 2.ª**)."
+  ],
+  "revisar": "Respondida con la clave del aula. Desde el 26 de noviembre de 2026 (Real Decreto-ley 42/2026) el permiso es de veinte semanas, así que la opción de diecinueve semanas tampoco sería cierta hoy."
+ },
+ "su-08-006": {
+  "bloque": "provision",
+  "precepto": "Art. 82.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La ley no lo configura como comisión de servicios.",
+   "No. No es una adscripción provisional.",
+   "No. Aunque lo mueva su necesidad de protección, la ley no lo llama voluntario.",
+   "Es esta. Este traslado tiene la consideración de traslado forzoso (**art. 82.1**)."
+  ]
+ },
+ "su-08-007": {
+  "bloque": "jornada",
+  "precepto": "Art. 48 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El permiso por matrimonio es de quince días, no quince días hábiles (**art. 48.l**).",
+   "No. El día es por traslado sin cambio de residencia (**art. 48.b**).",
+   "Es esta. Seis días al año por asuntos particulares (**art. 48.k**). A los interinos se les aplica el régimen de los funcionarios en lo compatible (**art. 10.5**).",
+   "No. Los interinos son personal funcionario: no se rigen por la legislación laboral."
+  ]
+ },
+ "su-08-008": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 64 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se acepta expresamente salvo en los casos del apartado 2, así que no «en todo caso».",
+   "Es esta. La renuncia no inhabilita para ingresar de nuevo por el procedimiento de selección (**art. 64.3**).",
+   "No. Con expediente disciplinario no puede aceptarse (**art. 64.2**).",
+   "No. La rehabilitación es para nacionalidad e incapacidad permanente, no para la renuncia (**art. 68.1**)."
+  ]
+ },
+ "su-08-009": {
+  "bloque": "clases",
+  "precepto": "Art. 10.1.c del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ampliación es de doce meses, no de seis.",
+   "No. No es la regla de los programas temporales.",
+   "Es esta. Tres años, ampliables hasta doce meses más por las leyes de Función Pública (**art. 10.1.c**).",
+   "No. No hay un tope de doce meses en veinticuatro."
+  ]
+ },
+ "su-08-010": {
+  "bloque": "jornada",
+  "precepto": "Art. 49.a del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Diecisiete semanas es inferior al permiso base.",
+   "Es esta. La clave del aula suma la semana de hospitalización a un permiso de diecinueve.",
+   "No. Serían nueve semanas de ampliación, y solo hubo una de hospitalización.",
+   "No. Treinta y dos era la cifra de monoparentalidad anterior a la reforma."
+  ],
+  "revisar": "Respondida con la clave del aula (19 semanas más 1 de hospitalización). Con el art. 49.a vigente desde el 26 de noviembre de 2026 serían 20 más 1, 21 semanas, y ninguna opción lo recoge."
+ },
+ "su-08-011": {
+  "bloque": "representacion",
+  "precepto": "Art. 41.1.d del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Quince horas corresponden a unidades electorales de hasta 100 funcionarios.",
+   "Es esta. Veinte horas es el tramo de 101 a 250 funcionarios (**art. 41.1.d**).",
+   "No. Veinticinco horas no está en la escala.",
+   "No. Treinta horas es el tramo de 251 a 500."
+  ],
+  "revisar": "Respondida con la clave del aula. «No supera los 200» incluye unidades de hasta 100 funcionarios, que tienen 15 horas: las 20 horas son del tramo de 101 a 250."
+ },
+ "su-08-012": {
+  "bloque": "derechos",
+  "precepto": "Art. 16.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La promoción interna horizontal es en el mismo Subgrupo, no a uno superior (**art. 16.3.d**).",
+   "No. La carrera vertical es por procedimientos de provisión de puestos, no por cambios de situación (**art. 16.3.b**).",
+   "Es esta. Progresión de grado, categoría o escalón sin cambiar de puesto (**art. 16.3.a**).",
+   "No. Lo descrito es la promoción interna horizontal; la vertical sube de Subgrupo (**art. 16.3.c**)."
+  ]
+ },
+ "su-08-013": {
+  "bloque": "jornada",
+  "precepto": "Art. 50.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En incapacidad temporal se pueden disfrutar después (**art. 50.2**).",
+   "No. No hay ese límite del 31 de enero.",
+   "No. El plazo es de dieciocho meses desde el final del año, no seis.",
+   "Es esta. Dieciocho meses desde el 31 de diciembre de 2024 llevan al 30 de junio de 2026 (**art. 50.2**)."
+  ]
+ },
+ "su-08-014": {
+  "bloque": "acceso",
+  "precepto": "Art. 57.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El cónyuge de un ciudadano de la UE sí puede.",
+   "No. La nacionalidad del cónyuge es indiferente.",
+   "No. El límite de veintiún años es para los descendientes, no para el cónyuge.",
+   "Es esta. Se extiende al cónyuge, cualquiera que sea su nacionalidad, si no están separados de derecho (**art. 57.2**)."
+  ]
+ },
+ "su-08-015": {
+  "bloque": "jornada",
+  "precepto": "Art. 47 bis del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es compatible con la modalidad presencial (**art. 47 bis.2**).",
+   "No. Es voluntario y reversible, no irreversible (**art. 47 bis.2**).",
+   "Es esta. La Administración proporciona y mantiene los medios tecnológicos (**art. 47 bis.4**).",
+   "No. La prevención de riesgos laborales sí se aplica (**art. 47 bis.3**)."
+  ]
+ },
+ "su-08-016": {
+  "bloque": "jornada",
+  "precepto": "Art. 50.3 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si la relación termina por causas ajenas a su voluntad, puede pedir compensación por las vacaciones no disfrutadas (**art. 50.3**).",
+   "No. La incapacidad temporal permite disfrutarlas más tarde, no cobrarlas.",
+   "No. En la renuncia voluntaria hay que garantizar el disfrute.",
+   "No. La jubilación voluntaria no es causa ajena a su voluntad."
+  ]
+ },
+ "su-08-017": {
+  "bloque": "jornada",
+  "precepto": "Art. 50.1 del TREBEP y normativa de la AGE",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Veinticinco corresponden con veinticinco o más años de servicio.",
+   "Es esta. Siete trienios son al menos veintiún años: en la AGE, con veinte años cumplidos son veinticuatro días hábiles.",
+   "No. Veintitrés es el tramo de quince años de servicio.",
+   "No. Veintidós es la regla general del art. 50.1, sin días por antigüedad."
+  ],
+  "ojo": "El Estatuto da veintidós días hábiles. Los días extra por antigüedad salen de la normativa de la AGE."
+ },
+ "su-08-018": {
+  "bloque": "clases",
+  "precepto": "Art. 10.1.d del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Tres años es el máximo para vacantes y programas.",
+   "Es esta. Plazo máximo de nueve meses dentro de un periodo de dieciocho (**art. 10.1.d**).",
+   "No. Esa es la duración de los programas temporales (**art. 10.1.c**).",
+   "No. Esa regla es de las vacantes, no de la acumulación de tareas."
+  ]
+ },
+ "su-08-019": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 68 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Cabe rehabilitación excepcional tras la inhabilitación (**art. 68.2**).",
+   "No. La pérdida de nacionalidad permite rehabilitación (**art. 68.1**).",
+   "No. La jubilación por incapacidad permanente permite rehabilitación (**art. 68.1**).",
+   "Es esta. La separación del servicio no tiene rehabilitación prevista (**art. 68**)."
+  ]
+ },
+ "su-08-020": {
+  "bloque": "acceso",
+  "precepto": "Art. 60 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Se tiende a la paridad, no se exige número igual (**art. 60.1**).",
+   "No. El personal laboral no está excluido; sí interinos, eventuales y cargos políticos (**art. 60.2**).",
+   "Es esta. La pertenencia es siempre a título individual (**art. 60.3**).",
+   "No. Los órganos de selección son colegiados (**art. 60.1**)."
+  ]
+ },
+ "ex-12-001": {
+  "bloque": "provision",
+  "precepto": "Art. 69.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Está entre las medidas posibles (**art. 69.2.b**).",
+   "No. Está entre las medidas de movilidad (**art. 69.2.c**).",
+   "Es esta. El texto habla de medidas de promoción interna, formación y **movilidad forzosa** (**art. 69.2.d**).",
+   "No. Está prevista (**art. 69.2.e**)."
+  ]
+ },
+ "ex-12-002": {
+  "bloque": "provision",
+  "precepto": "Art. 70.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El plazo no es de un año.",
+   "No. El plazo no es de dos años.",
+   "Es esta. Dentro del plazo improrrogable de tres años (**art. 70.1**).",
+   "No. El plazo es improrrogable."
+  ]
+ },
+ "ex-12-003": {
+  "bloque": "provision",
+  "precepto": "Art. 70.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las plazas comprometidas y hasta un diez por cien adicional (**art. 70.1**).",
+   "No. No es el quince por cien.",
+   "No. No es el veinte por cien.",
+   "No. No es el treinta por cien."
+  ]
+ },
+ "ex-12-004": {
+  "bloque": "provision",
+  "precepto": "Art. 70 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es cierta (**art. 70.3**).",
+   "No. Es cierta: se aprueba anualmente (**art. 70.2**).",
+   "No. Es cierta: se fija el plazo máximo de convocatoria (**art. 70.1**).",
+   "Es esta. Se publica en el **Diario oficial correspondiente**, no necesariamente en el BOE (**art. 70.2**)."
+  ]
+ },
+ "ex-12-005": {
+  "bloque": "provision",
+  "precepto": "Art. 71 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es cierta (**art. 71.1**).",
+   "No. Es cierta (**art. 71.3**).",
+   "No. Es cierta (**art. 71.3**).",
+   "Es esta. No quedan eximidas: la AGE y las comunidades autónomas cooperan con ellas (**art. 71.5**)."
+  ]
+ },
+ "ex-12-006": {
+  "bloque": "provision",
+  "precepto": "Art. 73.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí pueden, con condiciones.",
+   "No. No puede haber merma ni se habla de adaptar retribuciones a las nuevas funciones.",
+   "Es esta. Cuando lo justifiquen las necesidades del servicio y sin merma retributiva (**art. 73.2**).",
+   "No. No se limita al personal laboral."
+  ]
+ },
+ "ex-12-007": {
+  "bloque": "provision",
+  "precepto": "Art. 74 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los sistemas de provisión forman parte del contenido mínimo (**art. 74**).",
+   "No. Los cuerpos o escalas forman parte (**art. 74**).",
+   "No. Las retribuciones complementarias forman parte (**art. 74**).",
+   "Es esta. El régimen de ocupación no está en el contenido mínimo, que son denominación, grupos, cuerpos o escalas, provisión y complementarias (**art. 74**)."
+  ]
+ },
+ "ex-12-008": {
+  "bloque": "provision",
+  "precepto": "Art. 75.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los cuerpos y escalas se crean, modifican y suprimen por ley (**art. 75.2**).",
+   "No. Un real decreto no basta.",
+   "No. Una orden ministerial no basta.",
+   "No. Una orden de otro ministro tampoco: hay reserva de ley."
+  ]
+ },
+ "ex-12-009": {
+  "bloque": "provision",
+  "precepto": "Art. 76 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El título de Grado da acceso al Grupo A; el Subgrupo depende de la responsabilidad y las pruebas.",
+   "No. Por la misma razón no se puede afirmar que sea el A2.",
+   "No. No existe el Subgrupo A3.",
+   "Es esta. Con título de Grado se sabe que es el Grupo A; el dato no permite decir si A1 o A2 (**art. 76**)."
+  ]
+ },
+ "ex-12-010": {
+  "bloque": "provision",
+  "precepto": "Art. 76 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se pide diplomatura.",
+   "Es esta. Grupo B: título de Técnico Superior (**art. 76**).",
+   "No. No es el de Técnico medio.",
+   "No. Bachiller o Técnico es el Subgrupo C1."
+  ]
+ },
+ "ex-13-001": {
+  "bloque": "provision",
+  "precepto": "Art. 78.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son sistemas de selección, no de provisión.",
+   "No. Esa es la regla de selección de funcionarios (**art. 61.6**).",
+   "No. La oposición es un sistema selectivo.",
+   "Es esta. Concurso y libre designación con convocatoria pública (**art. 78.2**)."
+  ]
+ },
+ "ex-13-002": {
+  "bloque": "provision",
+  "precepto": "Art. 79.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Solo el concurso se califica de procedimiento normal.",
+   "No. La libre designación es para puestos de especial responsabilidad y confianza.",
+   "No. La oposición no es provisión de puestos.",
+   "Es esta. El concurso es el procedimiento normal de provisión (**art. 79.1**)."
+  ]
+ },
+ "ex-13-003": {
+  "bloque": "provision",
+  "precepto": "Arts. 78.1 y 79 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La provisión se basa en igualdad, mérito, capacidad y publicidad (**art. 78.1**).",
+   "No. Establecen el plazo **mínimo** de ocupación, no el máximo (**art. 79.2**).",
+   "No. «Podrá» establecerse, y para la antigüedad en los términos de la ley de víctimas (**art. 79.3**).",
+   "No. Sí puede suprimirse; entonces se asigna otro puesto (**art. 79.4**)."
+  ]
+ },
+ "ex-13-004": {
+  "bloque": "provision",
+  "precepto": "Art. 80 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es cierta (**art. 80.1**).",
+   "Es esta. El plazo mínimo de ocupación se prevé para el concurso (**art. 79.2**), no para la libre designación.",
+   "No. Es cierta (**art. 80.4**).",
+   "No. Es cierta (**art. 80.2**)."
+  ]
+ },
+ "ex-13-005": {
+  "bloque": "provision",
+  "precepto": "Art. 81.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Puede implicar cambio de residencia por motivos excepcionales.",
+   "No. No exige mantener el lugar de residencia.",
+   "Es esta. Si por motivos excepcionales implica cambiar de residencia, se prioriza la voluntariedad (**art. 81.2**).",
+   "No. El traslado forzoso está previsto (**art. 81.2**)."
+  ]
+ },
+ "ex-13-006": {
+  "bloque": "provision",
+  "precepto": "Art. 82.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se exige que la vacante sea de necesaria cobertura.",
+   "No. Esa es la regla de las víctimas de terrorismo (**art. 82.2**).",
+   "No. No existe esa regla.",
+   "Es esta. Sin necesidad de que sea vacante de necesaria cobertura (**art. 82.1**)."
+  ]
+ },
+ "ex-13-007": {
+  "bloque": "provision",
+  "precepto": "Art. 82.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Falta la segunda parte: dentro de la comunidad autónoma.",
+   "Es esta. Vacante de necesaria cobertura o, en caso contrario, dentro de la comunidad autónoma (**art. 82.2**).",
+   "No. La alternativa es dentro de la comunidad, no fuera.",
+   "No. Esa es la regla de violencia de género o sexual (**art. 82.1**)."
+  ]
+ },
+ "ex-13-008": {
+  "bloque": "situaciones",
+  "precepto": "Art. 84.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los servicios especiales tienen otros supuestos (**art. 87**).",
+   "No. Esa situación no es la de la movilidad entre Administraciones.",
+   "Es esta. Quedan en servicio en otras Administraciones Públicas (**art. 84.3**).",
+   "No. El activo lo es en la Administración de destino."
+  ]
+ },
+ "ex-13-009": {
+  "bloque": "situaciones",
+  "precepto": "Art. 84.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Queda en servicio en otras Administraciones Públicas.",
+   "No. Si el puesto era de concurso, permanece en la Administración de destino.",
+   "No. No se integra ni pierde su condición de funcionario de origen.",
+   "Es esta. Permanece en destino, que debe asignarle un puesto (**art. 84.3**)."
+  ]
+ },
+ "ex-13-010": {
+  "bloque": "situaciones",
+  "precepto": "Art. 84.3 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Durante ese mes se entiende que continúa en servicio activo en la Administración de destino (**art. 84.3**).",
+   "No. El plazo para pedir el reingreso es de un mes, no de quince días.",
+   "No. No hay excedencia forzosa en este caso.",
+   "No. La excedencia por interés particular solo llega si no pide el reingreso en plazo."
+  ]
+ }
+}
