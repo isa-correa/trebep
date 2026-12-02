@@ -47,12 +47,12 @@
  "su-05-005": {
   "bloque": "jornada",
   "precepto": "Art. 48.a del TREBEP",
-  "correcta": 2,
+  "correcta": 3,
   "justificaciones": [
    "No. Dos días hábiles no es plazo de este permiso.",
-   "No. Tres días son del permiso por fallecimiento, no de este.",
-   "Es esta. La hermana es familiar de segundo grado, así que son cuatro días hábiles por accidente grave (**art. 48.a, párrafo segundo**); la convivencia solo importa para quien no es familiar hasta el primer grado.",
-   "No. Cinco días son para cónyuge, pareja y primer grado, y para convivientes que no sean familiares dentro del permiso."
+   "No. Tres días no es el plazo de este permiso por accidente grave.",
+   "No. Cuatro días hábiles corresponden al familiar de segundo grado (**art. 48.a, párrafo segundo**), pero aquí además convive con Nuria y requiere su cuidado efectivo.",
+   "Es esta. La hermana convive en el mismo domicilio y requiere el cuidado efectivo de Nuria, así que entra en \"cualquier otra persona distinta de las anteriores\" que conviva: cinco días hábiles (**art. 48.a, párrafo primero**)."
   ]
  },
  "su-05-006": {
