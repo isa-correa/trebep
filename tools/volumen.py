@@ -61,6 +61,8 @@ HOJAS = {
     "20": ("t5-indemnizaciones", "Indemnizaciones y deducción de retribuciones", "28,30", "teoria"),
     "21": ("t5-practica", "Práctica: qué cobra y qué se le descuenta", "21-30", "practica"),
     "22": ("cifras", "Cifras y plazos", "", "cierre"),
+    "22b": ("cifras-2", "Cifras y plazos: arts. 31 a 51", "", "cierre"),
+    "23b": ("decide-2", "Quién decide: arts. 31 a 51", "", "cierre"),
     "23": ("decide", "Quién decide y qué no se aplica", "", "cierre"),
     "24": ("t6-derechos", "Tres derechos del art. 31", "31", "teoria"),
     "25": ("t6-quien", "Quién negocia y cómo", "32,33", "teoria"),
@@ -98,7 +100,7 @@ BLOQUES = [
     ("6", "06", "Negociación colectiva", "Arts. 31 a 38. Derechos de negociación, representación y participación, las mesas, pactos y acuerdos.", ["24", "25", "26", "27", "28", "29", "30", "31"]),
     ("7", "07", "Representación", "Arts. 39 a 46. Delegados y juntas de personal, garantías, elecciones, conflictos y reuniones.", ["32", "33", "34", "35", "36", "37"]),
     ("8", "08", "Jornada, permisos y vacaciones", "Arts. 47 a 51. Jornada y teletrabajo, permisos y vacaciones.", ["38", "39", "40", "41", "42", "43", "44", "45", "46"]),
-    ("9", "09", "Cierre", "Cifras y plazos y quién decide en los arts. 1 a 30. Para repasar.", ["22", "23"]),
+    ("9", "09", "Cierre", "Cifras y plazos y quién decide en los arts. 1 a 51. Para repasar.", ["22", "22b", "23", "23b"]),
 ]
 
 
@@ -137,7 +139,7 @@ def main():
         if len(pdfs) != 1:
             sys.exit("Falta la hoja %s (o hay más de una) en %s" % (n, carpeta))
         w, h = convertir(pdfs[0], os.path.join(salida, eid + "-1.webp"))
-        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp" % eid, "w": w, "h": h}], "a": arts}
+        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=8" % eid, "w": w, "h": h}], "a": arts}
 
     # quita las imágenes de hojas que ya no existen (por ejemplo, si cambia un id)
     for f in os.listdir(salida):
