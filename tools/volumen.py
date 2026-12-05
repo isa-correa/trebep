@@ -62,6 +62,29 @@ HOJAS = {
     "21": ("t5-practica", "Práctica: qué cobra y qué se le descuenta", "21-30", "practica"),
     "22": ("cifras", "Cifras y plazos", "", "cierre"),
     "23": ("decide", "Quién decide y qué no se aplica", "", "cierre"),
+    "24": ("t6-derechos", "Tres derechos del art. 31", "31", "teoria"),
+    "25": ("t6-quien", "Quién negocia y cómo", "32,33", "teoria"),
+    "26": ("t6-mesas", "Las cuatro mesas", "34,36", "teoria"),
+    "27": ("t6-arranque", "Cómo arranca una mesa", "34,35", "teoria"),
+    "28": ("t6-materias", "Qué se negocia y qué no", "37", "teoria"),
+    "29": ("t6-pactos", "Pactos y acuerdos", "38", "teoria"),
+    "30": ("t6-reglas", "Reglas de pactos y acuerdos", "38", "teoria"),
+    "31": ("t6-practica", "Práctica: test de los arts. 31 a 38", "31-38", "practica"),
+    "32": ("t7-delegados", "Delegados y juntas de personal", "39", "teoria"),
+    "33": ("t7-credito", "Crédito horario y garantías", "41", "teoria"),
+    "34": ("t7-funciones", "Qué hacen y qué no hacen", "40", "teoria"),
+    "35": ("t7-elecciones", "Elecciones y mandato", "42-44", "teoria"),
+    "36": ("t7-conflictos", "Conflictos y reuniones", "45,46", "teoria"),
+    "37": ("t7-practica", "Práctica: test de los arts. 39 a 46", "39-46", "practica"),
+    "38": ("t8-jornada", "Jornada y teletrabajo", "47", "teoria"),
+    "39": ("t8-nacimiento", "Permiso por nacimiento", "49", "teoria"),
+    "40": ("t8-adopcion", "Adopción y reglas comunes", "49", "teoria"),
+    "41": ("t8-otros", "Otros permisos del art. 49", "49", "teoria"),
+    "42": ("t8-fallecimiento", "Enfermedad grave y fallecimiento", "48", "teoria"),
+    "43": ("t8-resto", "El resto de permisos del art. 48", "48", "teoria"),
+    "44": ("t8-vacaciones", "Vacaciones y días por antigüedad", "50,51", "teoria"),
+    "45": ("t8-cambios", "Qué cambió el 26 de noviembre", "48,49", "teoria"),
+    "46": ("t8-practica", "Práctica: test de los arts. 47 a 51", "47-51", "practica"),
 }
 
 # bloques de la pestaña Apuntes: (id, etiqueta, nombre, descripción, hojas)
@@ -72,7 +95,10 @@ BLOQUES = [
     ("3", "03", "Derechos de los empleados", "Arts. 14 y 15. Derechos individuales y derechos individuales ejercidos colectivamente.", ["12", "13"]),
     ("4", "04", "Carrera profesional", "Arts. 16 a 20. Carrera, promoción interna y evaluación del desempeño.", ["14", "15", "16"]),
     ("5", "05", "Retribuciones", "Arts. 21 a 30. Estructura retributiva, sueldos, indemnizaciones y deducciones.", ["17", "18", "19", "20", "21"]),
-    ("6", "06", "Cierre", "Cifras y plazos y quién decide. Para repasar.", ["22", "23"]),
+    ("6", "06", "Negociación colectiva", "Arts. 31 a 38. Derechos de negociación, representación y participación, las mesas, pactos y acuerdos.", ["24", "25", "26", "27", "28", "29", "30", "31"]),
+    ("7", "07", "Representación", "Arts. 39 a 46. Delegados y juntas de personal, garantías, elecciones, conflictos y reuniones.", ["32", "33", "34", "35", "36", "37"]),
+    ("8", "08", "Jornada, permisos y vacaciones", "Arts. 47 a 51. Jornada y teletrabajo, permisos y vacaciones.", ["38", "39", "40", "41", "42", "43", "44", "45", "46"]),
+    ("9", "09", "Cierre", "Cifras y plazos y quién decide en los arts. 1 a 30. Para repasar.", ["22", "23"]),
 ]
 
 
