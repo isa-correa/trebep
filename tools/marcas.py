@@ -1,8 +1,8 @@
 """Lo que el profesor marca en TREBEP_apuntes_fuente.html como estrella, clave de examen o poco preguntado.
 
-Los apuntes todavía no están completos: llegan a la clase 1, arts. 1 a 30 (títulos I y II y capítulos I a III
-del título III). Falta desde el art. 31 (negociación colectiva). Cuando se actualice el HTML, se añaden aquí
-las marcas nuevas y se vuelve a ejecutar tools/construir.py.
+Los apuntes llegan al art. 84 (clases 1 a 3, hasta provisión de puestos y movilidad). Falta desde el art. 85
+(situaciones administrativas). Cuando se actualice el HTML, se añaden aquí las marcas nuevas y se vuelve a
+ejecutar tools/construir.py.
 
 Cada marca se ata a artículos del TREBEP. Una pregunta recibe la marca si su precepto cita ese artículo
 (o ese apartado: "10.4" atrapa "art. 10.4" y "art. 10.4.a)", pero no "art. 10.5").
@@ -32,6 +32,46 @@ MARCAS = [
     ("clave", "14.a", "Ya preguntado en Administrativo libre 2019 y en la estabilización de 2021: la inamovilidad es solo de los funcionarios de carrera."),
     ("clave", "14.p", "Marcado como IMP: la libre asociación profesional parece colectiva, pero es un derecho individual. Es trampa."),
     ("clave", "18", "Marcado como importante, con la nota «sí hay examen»: requisitos de ingreso, dos años en el subgrupo inferior y superar las pruebas."),
+
+    # ---------- Arts. 31 a 84 (clases 2 y 3) ----------
+    # Estrella
+    ("estrella", "37", "El profesor lo llama «súper importante» y dice que es el artículo que más cae: preguntas de «cuál de estas materias se negocia y cuál no». Con las exclusiones del apartado 2 se contesta más del 90 %."),
+    ("estrella", "39.5", "«Pregunta clarísima de examen» (Auxiliar, Administrativo e incluso Gestión): la escala de miembros de la junta de personal. Hay que saber dibujarla al empezar el examen."),
+    ("estrella", "48.a", "Es el permiso que más preguntan: enfermedad grave, hospitalización o intervención, con 5 días hábiles en 1.er grado y 4 en 2.º."),
+    ("estrella", "70.1", "«Preguntada cuatro o cinco veces literal»: la oferta de empleo público se ejecuta en un plazo improrrogable de tres años."),
+
+    # Clave de examen
+    ("clave", "48.i, 48.k, 48.l", "Marcados como IMP: reducción de hasta el 50 % con retribución íntegra (un mes), asuntos particulares (6 días) y matrimonio (15 días naturales)."),
+    ("clave", "48", "El profesor lo marca como el artículo que más preguntan: permisos por días. Los grados de parentesco son la base de casi todas las preguntas."),
+    ("clave", "35", "Marcado como importante: las mesas se constituyen con la mayoría absoluta sindical y ninguna parte supera los 15 miembros."),
+    ("clave", "36", "«El legislador no ha estado muy afortunado»: tres mesas generales con nombres casi idénticos. En el examen se suele escribir «mesa general de funcionarios y laborales» o «la del art. 36.3»."),
+    ("clave", "38", "Primera pregunta clásica: los funcionarios firman pactos y acuerdos, no convenios colectivos; el acuerdo necesita ratificación del órgano de gobierno."),
+    ("clave", "39.1, 39.2, 39.3, 39.4", "Marcado como importante: delegados de personal (de 6 a 49 funcionarios) y juntas de personal (desde 50). Es la primera pregunta clásica del artículo."),
+    ("clave", "40.1.c", "Marcado como IMP: se informa a la junta solo de las sanciones por faltas muy graves."),
+    ("clave", "41.1.d", "Marcado como IMP: el crédito de horas mensuales (15, 20, 30, 35 y 40, por tramos de funcionarios)."),
+    ("clave", "42", "Marcado como IMP: el mandato es de cuatro años, no cinco."),
+    ("clave", "44", "Marcado como importante; la letra d (juntas con listas cerradas y proporcional, delegados con listas abiertas y mayoritario) como IMP."),
+    ("clave", "46", "Marcada como pregunta habitual: quién puede convocar una reunión (incluido el 40 % de los empleados)."),
+    ("clave", "47.2, 47.3", "El profesor dice que pueden preguntar el teletrabajo (art. 47 bis): voluntario, reversible y con los mismos deberes y derechos."),
+    ("clave", "49.2, 49.d", "Marcados como IMP: las reglas comunes del disfrute interrumpido (preaviso de 15 días, semanas completas) y la reducción con retribución íntegra por violencia de género si es de un tercio o menos."),
+    ("clave", "50.2", "Pregunta de examen: las vacaciones que un permiso o una baja impiden disfrutar se pueden tomar hasta 18 meses después del final del año."),
+    ("clave", "50.3", "Marcado como IMP: las vacaciones no se compensan en dinero, salvo que la relación acabe por causas ajenas a la voluntad del funcionario."),
+    ("clave", "57.5", "Marcado como IMP: solo por ley se puede eximir del requisito de la nacionalidad para acceder como funcionario."),
+    ("clave", "59", "Marcado como IMP: cupo de reserva de al menos el 7 % para discapacidad (10 % en la AGE) y 2 % para discapacidad intelectual."),
+    ("clave", "60", "Marcado como IMP: los órganos de selección son colegiados, a título individual, y no los integran altos cargos, interinos ni eventuales."),
+    ("clave", "61.6, 61.7", "Marcados como IMP: el concurso solo es sistema selectivo de funcionarios por ley y de forma excepcional; el laboral fijo tiene oposición, concurso-oposición y concurso."),
+    ("clave", "64", "Marcado como muy preguntado: la renuncia no puede aceptarse con expediente disciplinario ni con auto de procesamiento o de apertura de juicio oral."),
+    ("clave", "70", "Marcado como IMP: oferta de empleo público de nuevo ingreso, hasta un 10 % adicional y tres años improrrogables."),
+    ("clave", "71.3", "Pregunta de examen: los contenidos mínimos de los registros se fijan mediante convenio de Conferencia Sectorial."),
+    ("clave", "73", "Marcado como IMP: derecho al desempeño de un puesto, movilidad funcional sin merma de retribuciones y agrupación de puestos."),
+    ("clave", "75.2", "«Pregunta regalo»: los cuerpos y escalas se crean, modifican y suprimen por ley."),
+    ("clave", "79.2", "Posible pregunta de examen: el plazo mínimo para volver a concursar lo fijan las leyes de Función Pública, no el TREBEP (en la AGE, dos años)."),
+    ("clave", "82", "El profesor dice que es lo que se pregunta tal cual: traslado forzoso, y la víctima de violencia de género no necesita vacante de necesaria cobertura, la del terrorismo sí."),
+
+    # Poco preguntado
+    ("poco", "31.6", "El profesor dice que no cree que lo pregunten, aunque viene en la ley: legitimación de los sindicatos más representativos para recurrir contra los órganos de selección."),
+    ("poco", "39.6", "El profesor lo considera poco importante: el reglamento de la junta se aprueba con dos tercios de sus miembros."),
+    ("poco", "69.2", "El profesor dice que no es pregunta habitual: el contenido de los planes de ordenación de recursos humanos."),
 ]
 
 
@@ -60,6 +100,7 @@ def citas(precepto):
         # Las disposiciones (DA 13.ª) no son artículos, y "47 bis.2" es el art. 47 bis, no el 2.
         nums = re.split(r"\s(?:de la|del|de)\s|\bTREBEP\b|\b(?:DA|DT|DF)\b", m.group(1))[0]
         nums = re.sub(r"(\d+)\s+bis\b", r"\1", nums)
+        nums = re.sub(r"(\.[a-z])\s+bis\b", r"\1bis", nums)  # "48.a bis" es el duelo, no la letra a
         for n in re.finditer(r"(\d+)((?:\.\w+)*)\)?(?:\s*(?:a|-)\s*(\d+))?", nums):
             a = int(n.group(1))
             if n.group(3) and not n.group(2):

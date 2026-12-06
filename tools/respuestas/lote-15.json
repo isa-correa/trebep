@@ -9,7 +9,7 @@
    "No. Los convenios colectivos no son instrumento de los funcionarios.\nSobran los convenios colectivos.",
    "No. Falta el Pacto y sobran los convenios colectivos.\nFalta el Pacto y sobran los convenios."
   ],
-  "ojo": "**Clave.** Los funcionarios concluyen **Pactos y Acuerdos**. Los **convenios colectivos** son del personal laboral (Estatuto de los Trabajadores). Si aparece «convenio» en la respuesta para funcionarios, es falsa."
+  "ojo":"**Clave.** Los funcionarios concluyen **Pactos y Acuerdos**. Los **convenios colectivos** son del personal laboral (Estatuto de los Trabajadores). Si aparece «convenio» en la respuesta para funcionarios, es falsa. En clase: los pactos y acuerdos los conciertan, en el seno de las mesas, los representantes de las Administraciones y las organizaciones sindicales legitimadas. Los funcionarios no firman convenios colectivos."
  },
  "ex-09-002": {
   "bloque": "negociacion",
@@ -21,7 +21,7 @@
    "No. Se llama Acuerdo cuando versa sobre materias de los órganos de gobierno (**art. 38.3**).\nAcuerdo es cuando decide el órgano de gobierno, no el que firma.",
    "No. Es Pacto, y además con eficacia directa.\nEs Pacto y con eficacia directa."
   ],
-  "ojo": "**Clave.** Pacto o Acuerdo según quién decide la materia: si el órgano que firma ya puede decidir, es **Pacto** y se aplica directamente. Si decide el órgano de gobierno, es **Acuerdo**, que necesita su aprobación."
+  "ojo":"**Clave.** Pacto o Acuerdo según quién decide la materia: si el órgano que firma ya puede decidir, es **Pacto** y se aplica directamente. Si decide el órgano de gobierno, es **Acuerdo**, que necesita su aprobación. En clase: pacto: versa sobre materias del ámbito competencial del órgano que lo suscribe y se aplica directamente. Ejemplo del profesor: el subdirector general de recursos humanos pacta con los sindicatos que el reloj de fichar esté en la planta baja; está dentro de su competencia y lo firma él."
  },
  "ex-09-003": {
   "bloque": "negociacion",
@@ -33,7 +33,7 @@
    "No. Ni es Pacto ni lo aprueban las Cortes.\nNi es Pacto ni las aprueban las Cortes.",
    "Es esta. Es un Acuerdo y para su validez y eficacia necesita la aprobación expresa y formal del órgano de gobierno, en la AGE el Gobierno (**art. 38.3**).\nEs esta: Acuerdo, aprobado por el Gobierno."
   ],
-  "ojo": "**Clave.** Materia del órgano de gobierno de la AGE = **Acuerdo**, y necesita la **aprobación expresa del Gobierno**, no de las Cortes. Los fallos mezclan Pacto o Cortes."
+  "ojo":"**Clave.** Materia del órgano de gobierno de la AGE = **Acuerdo**, y necesita la **aprobación expresa del Gobierno**, no de las Cortes. Los fallos mezclan Pacto o Cortes. En clase: acuerdo: versa sobre materias competencia de los órganos de gobierno y necesita su ratificación expresa. Ejemplo: el director general de Función Pública acuerda una oferta de empleo público; no es su competencia, es del Gobierno, y una vez ratificada por el Consejo de Ministros se aplica directamente. Si se acuerda reducir la jornada máxima, materia reservada a la ley, no tiene eficacia directa aunque lo ratifique el Consejo de Ministros: debe remitir un proyecto de ley a las Cortes Generales."
  },
  "ex-09-004": {
   "bloque": "negociacion",
@@ -45,7 +45,7 @@
    "No. La remisión a las Cortes solo se da con reserva de ley.\nLa remisión a las Cortes solo se da con reserva de ley.",
    "No. Exigir una ley de las Cortes solo vale para materias con reserva de ley.\nLa ley de las Cortes solo se exige con reserva de ley."
   ],
-  "ojo": "**Clave.** Caso: materia que el Consejo de Ministros decide definitivamente (dietas): el Acuerdo ratificado es **directamente aplicable**, aunque haya que adaptar los reglamentos. La falta de eficacia solo aparece con reserva de ley."
+  "ojo":"**Clave.** Caso: materia que el Consejo de Ministros decide definitivamente (dietas): el Acuerdo ratificado es **directamente aplicable**, aunque haya que adaptar los reglamentos. La falta de eficacia solo aparece con reserva de ley. En clase: acuerdo: versa sobre materias competencia de los órganos de gobierno y necesita su ratificación expresa. Ejemplo: el director general de Función Pública acuerda una oferta de empleo público; no es su competencia, es del Gobierno, y una vez ratificada por el Consejo de Ministros se aplica directamente. Si se acuerda reducir la jornada máxima, materia reservada a la ley, no tiene eficacia directa aunque lo ratifique el Consejo de Ministros: debe remitir un proyecto de ley a las Cortes Generales."
  },
  "ex-09-005": {
   "bloque": "negociacion",
@@ -57,7 +57,7 @@
    "No. Es incompleta: omite que carece de eficacia directa y que el Consejo de Ministros debe elaborar y remitir el proyecto de ley a las Cortes.\nEstá incompleta: falta que carece de eficacia directa y que el Consejo debe remitir el proyecto.",
    "Es esta. Carece de eficacia directa y el órgano de gobierno con iniciativa legislativa debe elaborar, aprobar y remitir a las Cortes el proyecto de ley conforme al Acuerdo (**art. 38.3, párrafo segundo**).\nEs esta: sin eficacia directa y con proyecto de ley a las Cortes."
   ],
-  "ojo": "**Clave.** Caso contrario: materia **con reserva de ley** (los días de permiso). El Acuerdo ratificado no tiene eficacia directa y el Consejo de Ministros debe **remitir un proyecto de ley a las Cortes**."
+  "ojo":"**Clave.** Caso contrario: materia **con reserva de ley** (los días de permiso). El Acuerdo ratificado no tiene eficacia directa y el Consejo de Ministros debe **remitir un proyecto de ley a las Cortes**. En clase: acuerdo: versa sobre materias competencia de los órganos de gobierno y necesita su ratificación expresa. Ejemplo: el director general de Función Pública acuerda una oferta de empleo público; no es su competencia, es del Gobierno, y una vez ratificada por el Consejo de Ministros se aplica directamente. Si se acuerda reducir la jornada máxima, materia reservada a la ley, no tiene eficacia directa aunque lo ratifique el Consejo de Ministros: debe remitir un proyecto de ley a las Cortes Generales."
  },
  "ex-09-006": {
   "bloque": "negociacion",
@@ -69,7 +69,7 @@
    "Es esta. Ante la falta de ratificación, se inicia la renegociación en el plazo de un mes si lo solicita al menos la mayoría de una de las partes (**art. 38.3, último párrafo**).\nEs esta: un mes.",
    "No. No hay que esperar tres meses: el plazo es de un mes.\nNo hay que esperar tres meses."
   ],
-  "ojo": "**Clave.** Si el Gobierno no ratifica y lo pide la mayoría de una de las partes, hay que **renegociar** en el plazo de **un mes**."
+  "ojo":"**Clave.** Si el Gobierno no ratifica y lo pide la mayoría de una de las partes, hay que **renegociar** en el plazo de **un mes**. En clase: acuerdo: versa sobre materias competencia de los órganos de gobierno y necesita su ratificación expresa. Ejemplo: el director general de Función Pública acuerda una oferta de empleo público; no es su competencia, es del Gobierno, y una vez ratificada por el Consejo de Ministros se aplica directamente. Si se acuerda reducir la jornada máxima, materia reservada a la ley, no tiene eficacia directa aunque lo ratifique el Consejo de Ministros: debe remitir un proyecto de ley a las Cortes Generales."
  },
  "ex-09-007": {
   "bloque": "negociacion",
@@ -81,7 +81,7 @@
    "Es esta. Salvo acuerdo en contrario, los Pactos y Acuerdos se prorrogan de año en año si no hay denuncia expresa de una de las partes (**art. 38.11**).\nEs esta: se prorroga por un año.",
    "No. No queda en suspenso: se prorroga de año en año.\nNo queda en suspenso: se prorroga."
   ],
-  "ojo": "**Clave.** Pacto próximo a terminar sin denuncia ni régimen de prórroga: se **prorroga de año en año**, no por el mismo periodo."
+  "ojo":"**Clave.** Pacto próximo a terminar sin denuncia ni régimen de prórroga: se **prorroga de año en año**, no por el mismo periodo. En clase: salvo acuerdo en contrario, los pactos y acuerdos se prorrogan de año en año si no hay denuncia expresa de una de las partes. Denunciar es avisar con antelación de que no se quiere la prórroga. Tras concluir su duración, su contenido sigue vigente en los términos que ellos mismos hubieren establecido."
  },
  "ex-09-008": {
   "bloque": "negociacion",
@@ -93,7 +93,7 @@
    "No. La derogación es íntegra, no solo de lo incompatible.\nDeroga todo, no solo lo incompatible.",
    "No. No conviven ambos hasta una denuncia: el nuevo deroga al anterior.\nNo conviven ambos: el nuevo deroga al anterior."
   ],
-  "ojo": "**Clave.** Un Pacto que sustituye a otro **deroga el anterior íntegramente**, salvo lo que se acuerde mantener expresamente. Las otras opciones lo plantean al revés o a medias."
+  "ojo":"**Clave.** Un Pacto que sustituye a otro **deroga el anterior íntegramente**, salvo lo que se acuerde mantener expresamente. Las otras opciones lo plantean al revés o a medias. En clase: los pactos y acuerdos que sucedan a otros anteriores los derogan en su integridad, salvo los aspectos que expresamente se acuerde mantener."
  },
  "ex-10-001": {
   "bloque": "representacion",
@@ -105,7 +105,7 @@
    "Es esta. Elegir representantes y constituir órganos unitarios para la interlocución con la Administración es el derecho de representación (**art. 31.1**, órganos del **art. 39**).\nEs esta: elegir representantes y constituir órganos unitarios.",
    "No. La sindicación es afiliarse a un sindicato.\nSindicación es afiliarse a un sindicato, otra cosa."
   ],
-  "ojo": "**Clave.** Tres derechos del art. 31 y cada uno es una acción distinta: **negociar** (colectiva), **elegir representantes** (representación), **participar en entes** (institucional). Sindicación es afiliarse, y no es de este grupo."
+  "ojo":"**Clave.** Tres derechos del art. 31 y cada uno es una acción distinta: **negociar** (colectiva), **elegir representantes** (representación), **participar en entes** (institucional). Sindicación es afiliarse, y no es de este grupo. En clase: tres vías para fijar las condiciones de trabajo, y cada una la ejerce un sujeto distinto. Negociación colectiva y participación institucional: las organizaciones sindicales. Representación: los órganos unitarios (delegados y juntas de personal), que eligen los propios funcionarios. No hay que confundir sindicatos con órganos de representación: el examen los mezcla."
  },
  "ex-10-002": {
   "bloque": "representacion",
@@ -117,7 +117,7 @@
    "No. Las Secciones Sindicales son estructura del sindicato, no órgano de representación unitaria.\nLas Secciones Sindicales son estructura del sindicato.",
    "Es esta. Los órganos específicos son los Delegados de Personal y las Juntas de Personal (**art. 39.1**).\nEs esta: Delegados de Personal y Juntas de Personal."
   ],
-  "ojo": "**Clave.** Órganos de representación unitaria de **funcionarios**: Delegados de Personal y Juntas de Personal. El Comité de Empresa es del **laboral**. Delegados y Secciones Sindicales son del sindicato, no unitarios."
+  "ojo":"**Clave.** Órganos de representación unitaria de **funcionarios**: Delegados de Personal y Juntas de Personal. El Comité de Empresa es del **laboral**. Delegados y Secciones Sindicales son del sindicato, no unitarios. En clase: primera pregunta clásica del profesor: los órganos específicos de representación de los funcionarios son los delegados de personal y las juntas de personal. Los laborales tienen un órgano equivalente a la junta, el comité de empresa. Cuál se elige depende solo del número de funcionarios de la unidad electoral."
  },
  "ex-10-003": {
   "bloque": "representacion",
@@ -129,7 +129,7 @@
    "No. Son tres, sí, pero actúan de forma conjunta y mancomunada, no independiente.\nSon tres, pero no actúan independientes: es mancomunadamente.",
    "No. La Junta de Personal exige un censo mínimo de 50 funcionarios (**art. 39.3**).\nLa Junta exige 50 funcionarios como mínimo."
   ],
-  "ojo": "**Clave.** Regla por censo: de 6 a 30 funcionarios, un Delegado; de 31 a 49, **tres Delegados**; desde 50, Junta de Personal. 42 cae en tres Delegados, que actúan conjunta y mancomunadamente."
+  "ojo":"**Clave.** Regla por censo: de 6 a 30 funcionarios, un Delegado; de 31 a 49, **tres Delegados**; desde 50, Junta de Personal. 42 cae en tres Delegados, que actúan conjunta y mancomunadamente. En clase: delegados de personal: unidades electorales de 6 o más y menos de 50 funcionarios. Hasta 30, un delegado. De 31 a 49, tres, que ejercen su representación conjunta y mancomunadamente (los tres de acuerdo). Con menos de 6 funcionarios no se elige delegado."
  },
  "ex-10-004": {
   "bloque": "representacion",
@@ -141,7 +141,7 @@
    "Es esta. De 751 a 1.000 funcionarios la Junta tiene 21 miembros (**art. 39.5**).\nEs esta: 785 está entre 751 y 1.000.",
    "No. Veinticinco no es ningún escalón de la escala.\nVeinticinco no es escalón de la escala."
   ],
-  "ojo": "**Clave.** Escala de la Junta: 251 a 500, 13; 501 a 750, 17; **751 a 1.000, 21**. Con 785 te sitúas en el tercer tramo."
+  "ojo":"**Clave.** Escala de la Junta: 251 a 500, 13; 501 a 750, 17; **751 a 1.000, 21**. Con 785 te sitúas en el tercer tramo. En clase: pregunta clarísima de examen (en Auxiliar, Administrativo e incluso Gestión), y no basta con memorizarla: hay que saber dibujar la escala al empezar el examen. Tramos: 50 a 100, 101 a 250, 251 a 500, 501 a 750, 751 a 1.000 y 1.001 en adelante. Miembros: 5, 9, 13, 17 y 21 (de 4 en 4). De 1.001 en adelante se suman 2 por cada 1.000 o fracción, con un máximo de 75: 1.001, 1.500 y 2.000 dan 23, y 2.001 da 25. Trampa del tramo: 503 y 587 dan 17, pero 785 ya da 21."
  },
  "ex-10-005": {
   "bloque": "representacion",
@@ -153,7 +153,7 @@
    "No. Con 1.500 funcionarios son 23, no 25, y el máximo es 75.\nCon 1.500 son 23, no 25.",
    "No. Ni 25 miembros ni un máximo de 100.\nNi 25 ni 100."
   ],
-  "ojo": "**Clave.** Hasta 1.000: 21. Desde 1.001, dos más por cada 1.000 o fracción: con 1.500 son 21 + 2 = 23. El tope es 75, no 100.\nEl texto del art. 39.5 dice solo «de 1.001 en adelante, dos por cada 1.000 o fracción». La lectura habitual, igual que en el art. 66 del Estatuto de los Trabajadores, es sumar esos dos a los 21 del escalón anterior."
+  "ojo":"**Clave.** Hasta 1.000: 21. Desde 1.001, dos más por cada 1.000 o fracción: con 1.500 son 21 + 2 = 23. El tope es 75, no 100.\nEl texto del art. 39.5 dice solo «de 1.001 en adelante, dos por cada 1.000 o fracción». La lectura habitual, igual que en el art. 66 del Estatuto de los Trabajadores, es sumar esos dos a los 21 del escalón anterior. En clase: pregunta clarísima de examen (en Auxiliar, Administrativo e incluso Gestión), y no basta con memorizarla: hay que saber dibujar la escala al empezar el examen. Tramos: 50 a 100, 101 a 250, 251 a 500, 501 a 750, 751 a 1.000 y 1.001 en adelante. Miembros: 5, 9, 13, 17 y 21 (de 4 en 4). De 1.001 en adelante se suman 2 por cada 1.000 o fracción, con un máximo de 75: 1.001, 1.500 y 2.000 dan 23, y 2.001 da 25. Trampa del tramo: 503 y 587 dan 17, pero 785 ya da 21."
  },
  "ex-10-006": {
   "bloque": "representacion",
@@ -165,7 +165,7 @@
    "No. Once es la mayoría simple de 21, no los dos tercios.\nOnce es la mayoría simple, no los dos tercios.",
    "Es esta. El reglamento exige los votos favorables de al menos dos tercios de sus miembros, no de los asistentes: dos tercios de 21 son 14 (**art. 39.6**).\nEs esta: dos tercios de 21 son 14."
   ],
-  "ojo": "**Clave.** Aprobar el reglamento exige dos tercios de **los miembros** (no de los asistentes): dos tercios de 21 son 14."
+  "ojo":"**Clave.** Aprobar el reglamento exige dos tercios de **los miembros** (no de los asistentes): dos tercios de 21 son 14. En clase: las juntas eligen de entre sus miembros un presidente y un secretario, y elaboran su propio reglamento de procedimiento, que se aprueba y modifica con los votos favorables de al menos dos tercios de sus miembros. El profesor lo considera poco importante."
  },
  "ex-10-007": {
   "bloque": "representacion",
@@ -177,7 +177,7 @@
    "Es esta. No les corresponde: la negociación en las Mesas la hacen las organizaciones sindicales (**art. 33**), no los órganos de representación unitaria.\nEsta es la que no: negociar en las Mesas es de las organizaciones sindicales.",
    "No. Sí les corresponde: conocer y ser oídos sobre jornada y horario (**art. 40.1.d**).\nLes corresponde: descártala."
   ],
-  "ojo": "**Clave.** Pregunta con «NO»: los órganos unitarios reciben información, emiten informes, son oídos y vigilan. **Negociar en las Mesas** es de los sindicatos."
+  "ojo":"**Clave.** Pregunta con «NO»: los órganos unitarios reciben información, emiten informes, son oídos y vigilan. **Negociar en las Mesas** es de los sindicatos. En clase: lo que no hacen es casi tan importante como lo que hacen: los representantes de personal no negocian (eso lo hacen los sindicatos). Informan, son informados y oídos, vigilan y colaboran: son interlocutores entre los empleados y la Administración."
  },
  "ex-10-008": {
   "bloque": "representacion",
@@ -189,7 +189,7 @@
    "No. Es al revés: la falta grave de Laura no entra.\nEs al revés.",
    "No. La sanción muy grave sí debe comunicarse.\nLa muy grave sí debe comunicarse."
   ],
-  "ojo": "**Clave.** Se informa a los órganos de representación solo de las sanciones por **faltas muy graves**. Laura (grave) no entra, Miguel (muy grave) sí."
+  "ojo":"**Clave.** Se informa a los órganos de representación solo de las sanciones por **faltas muy graves**. Laura (grave) no entra, Miguel (muy grave) sí. En clase: marcado como IMP: son informados de todas las sanciones impuestas por faltas muy graves. Solo las muy graves, no las graves ni las leves."
  },
  "ex-10-009": {
   "bloque": "representacion",
@@ -201,7 +201,7 @@
    "No. Con 75 funcionarios no hay Delegados sino Junta de Personal.\nCon 75 funcionarios no hay Delegados, hay Junta.",
    "No. No son Delegados, y en su caso actuarían mancomunadamente, no por separado.\nNo son Delegados y, de serlo, actuarían mancomunadamente."
   ],
-  "ojo": "**Clave.** Con 75 funcionarios hay **Junta de Personal** (mínimo 50, no Delegados). Para recurrir, actúa colegiadamente por **mayoría**, no por unanimidad."
+  "ojo":"**Clave.** Con 75 funcionarios hay **Junta de Personal** (mínimo 50, no Delegados). Para recurrir, actúa colegiadamente por **mayoría**, no por unanimidad. En clase: junta de personal: unidades electorales con un censo mínimo de 50 funcionarios. Están legitimados para iniciar, como interesados, procedimientos administrativos o judiciales en esas materias. La junta de personal decide colegiadamente, por mayoría de sus miembros (con 21 miembros sería casi imposible exigir unanimidad). Los delegados de personal, mancomunadamente: si hay tres, tienen que estar de acuerdo los tres."
  },
  "ex-10-010": {
   "bloque": "representacion",
@@ -213,7 +213,7 @@
    "No. No se limita a las faltas muy graves.\nNo se limita a faltas muy graves.",
    "No. El texto no exige relación con la actividad representativa.\nNo exige relación con la actividad representativa."
   ],
-  "ojo": "**Clave.** Garantía de audiencia a la Junta en los expedientes disciplinarios de sus miembros: durante el mandato **y el año siguiente**. Seis meses después aún está dentro."
+  "ojo":"**Clave.** Garantía de audiencia a la Junta en los expedientes disciplinarios de sus miembros: durante el mandato **y el año siguiente**. Seis meses después aún está dentro. En clase: si se abre un expediente disciplinario a un miembro del órgano, además de la audiencia al interesado se da audiencia a los restantes miembros, durante su mandato y durante el año inmediatamente posterior. Es para comprobar que no se abre por su condición de representante."
  },
  "ex-10-011": {
   "bloque": "representacion",
@@ -225,7 +225,7 @@
    "No. Si el mandato acaba por revocación o dimisión no hay protección posterior.\nSi se extingue por revocación o dimisión no hay protección posterior.",
    "Es esta. La protección dura durante el mandato y el año siguiente a su extinción, salvo que esta sea por revocación o dimisión (**art. 41.1.e**).\nEs esta: mandato y año siguiente, salvo revocación o dimisión."
   ],
-  "ojo": "**Clave.** Protección del representante: mandato **más un año**, salvo que el mandato acabe por **revocación o dimisión**."
+  "ojo":"**Clave.** Protección del representante: mandato **más un año**, salvo que el mandato acabe por **revocación o dimisión**. En clase: no pueden ser trasladados ni sancionados por causas relacionadas con el ejercicio de su mandato, ni durante su vigencia ni en el año siguiente a su extinción, salvo que la extinción sea por revocación (los propios electores lo echan) o dimisión."
  },
  "ex-10-012": {
   "bloque": "representacion",
@@ -237,7 +237,7 @@
    "Es esta. De 251 a 500 funcionarios corresponden 30 horas mensuales (**art. 41.1.d**).\nEs esta: 450 está entre 251 y 500.",
    "No. Treinta y cinco son de 501 a 750 funcionarios.\nTreinta y cinco son de 501 a 750."
   ],
-  "ojo": "**Clave.** Crédito horario mensual: 101 a 250, **20 h**; 251 a 500, **30 h**; 501 a 750, **35 h**. Con 450 estás en 30 horas."
+  "ojo":"**Clave.** Crédito horario mensual: 101 a 250, **20 h**; 251 a 500, **30 h**; 501 a 750, **35 h**. Con 450 estás en 30 horas. En clase: marcado como IMP. Crédito de horas mensuales, dentro de la jornada y retribuidas como de trabajo efectivo: hasta 100 funcionarios, 15; de 101 a 250, 20; de 251 a 500, 30; de 501 a 750, 35; de 751 en adelante, 40 (sube de 5 en 5 saltándose el 25). Los tramos son «hasta 100» y «de 751 en adelante», distintos de los de la escala de miembros. Ejemplo: un miembro de una junta de 700 funcionarios tiene 35 horas. Pueden acumular los créditos los miembros de la misma candidatura (las mismas siglas, no los independientes ni los de sindicatos distintos), previa comunicación a la jefatura de personal, sin autorización: así se crean los liberados sindicales."
  },
  "ex-10-013": {
   "bloque": "representacion",
@@ -249,7 +249,7 @@
    "No. Han de ser de la misma candidatura, no de distintas.\nHan de ser de la misma candidatura, no de cualquiera.",
    "No. Ni vale cualquier candidatura ni se exige autorización.\nNi cualquier candidatura ni autorización."
   ],
-  "ojo": "**Clave.** Acumular horas: misma **candidatura**, manifestarlo y **comunicarlo** a la Jefatura de Personal. No se pide autorización."
+  "ojo":"**Clave.** Acumular horas: misma **candidatura**, manifestarlo y **comunicarlo** a la Jefatura de Personal. No se pide autorización. En clase: marcado como IMP. Crédito de horas mensuales, dentro de la jornada y retribuidas como de trabajo efectivo: hasta 100 funcionarios, 15; de 101 a 250, 20; de 251 a 500, 30; de 501 a 750, 35; de 751 en adelante, 40 (sube de 5 en 5 saltándose el 25). Los tramos son «hasta 100» y «de 751 en adelante», distintos de los de la escala de miembros. Ejemplo: un miembro de una junta de 700 funcionarios tiene 35 horas. Pueden acumular los créditos los miembros de la misma candidatura (las mismas siglas, no los independientes ni los de sindicatos distintos), previa comunicación a la jefatura de personal, sin autorización: así se crean los liberados sindicales."
  },
  "ex-10-014": {
   "bloque": "representacion",
@@ -261,7 +261,7 @@
    "No. No hay un límite de dos años: el sigilo subsiste.\nNo hay límite de dos años.",
    "Es esta. El sigilo profesional sobre lo que la Administración señale como reservado subsiste aún después de expirar el mandato (**art. 41.3**).\nEs esta: el sigilo subsiste."
   ],
-  "ojo": "**Clave.** El deber de **sigilo** sobre lo reservado subsiste después del mandato. El año o los dos años no son el plazo del sigilo."
+  "ojo":"**Clave.** El deber de **sigilo** sobre lo reservado subsiste después del mandato. El año o los dos años no son el plazo del sigilo. En clase: sigilo profesional en los asuntos de carácter reservado, aun después de expirar el mandato. Ningún documento reservado entregado por la Administración puede usarse fuera de su ámbito ni para fines distintos de los que motivaron su entrega."
  },
  "ex-10-015": {
   "bloque": "representacion",
@@ -273,7 +273,7 @@
    "Es esta. El mandato es de cuatro años, pudiendo ser reelegidos (**art. 42**).\nEs esta: cuatro años, reelegibles.",
    "No. Ni cinco años ni sin reelección.\nNi cinco años ni sin reelección."
   ],
-  "ojo": "**Clave.** Mandato: **cuatro años**, con reelección. Cinco años y «sin reelección» son los señuelos."
+  "ojo":"**Clave.** Mandato: **cuatro años**, con reelección. Cinco años y «sin reelección» son los señuelos. En clase: marcado como IMP: el mandato es de cuatro años, no cinco, pudiendo ser reelegidos. Si a su término no se han promovido nuevas elecciones, se entiende prorrogado hasta que se nombren los nuevos representantes (que pueden ser los mismos). El examen pone cinco porque hay nombramientos de cuatro años y otros de cinco."
  },
  "ex-10-016": {
   "bloque": "representacion",
@@ -285,7 +285,7 @@
    "No. No depende de lo que acuerde la mayoría de los funcionarios.\nNo depende de lo que decida la mayoría.",
    "No. La prórroga no tiene un límite de un año: dura hasta que haya nuevas elecciones.\nNo tiene límite de un año."
   ],
-  "ojo": "**Clave.** Si no se promueven elecciones, el mandato se **prorroga** automáticamente, sin autorización y sin límite de un año, hasta que haya elecciones."
+  "ojo":"**Clave.** Si no se promueven elecciones, el mandato se **prorroga** automáticamente, sin autorización y sin límite de un año, hasta que haya elecciones. En clase: marcado como IMP: el mandato es de cuatro años, no cinco, pudiendo ser reelegidos. Si a su término no se han promovido nuevas elecciones, se entiende prorrogado hasta que se nombren los nuevos representantes (que pueden ser los mismos). El examen pone cinco porque hay nombramientos de cuatro años y otros de cinco."
  },
  "ex-10-017": {
   "bloque": "representacion",
@@ -297,7 +297,7 @@
    "No. Sí está legitimado: el 10 % en la unidad electoral afectada (**art. 43.1.d**).\nLegitimado (10 % en la unidad): descártala.",
    "No. Sí están legitimados: los funcionarios de la unidad, por acuerdo mayoritario (**art. 43.1.e**).\nLegitimados (los funcionarios por acuerdo mayoritario): descártala."
   ],
-  "ojo": "**Clave.** Pregunta con «NO»: quien no es más representativo necesita el **10 %** de los representantes, no el 5 %. Las otras tres opciones sí están legitimadas."
+  "ojo":"**Clave.** Pregunta con «NO»: quien no es más representativo necesita el **10 %** de los representantes, no el 5 %. Las otras tres opciones sí están legitimadas. En clase: pueden promover elecciones los sindicatos más representativos a nivel estatal (siempre) y a nivel de comunidad autónoma (si la unidad electoral está en su ámbito geográfico), los sindicatos que sin serlo tengan al menos el 10 % de los representantes en el conjunto de las Administraciones Públicas o en la unidad electoral, y los funcionarios de la unidad por acuerdo mayoritario, sin necesidad de pertenecer a ningún sindicato."
  },
  "ex-10-018": {
   "bloque": "representacion",
@@ -309,7 +309,7 @@
    "No. Los puestos con nombramiento por real decreto no son electores ni elegibles.\nLos puestos nombrados por real decreto no son electores ni elegibles.",
    "No. La excedencia voluntaria por agrupación familiar tampoco es servicio activo.\nLa excedencia voluntaria por agrupación familiar tampoco es servicio activo."
   ],
-  "ojo": "**Clave.** Elector y elegible: funcionario en **servicio activo**, sin exigir afiliación. Quedan fuera las excedencias voluntarias y los puestos con nombramiento por real decreto."
+  "ojo":"**Clave.** Elector y elegible: funcionario en **servicio activo**, sin exigir afiliación. Quedan fuera las excedencias voluntarias y los puestos con nombramiento por real decreto. En clase: son electores y elegibles los funcionarios en servicio activo, afiliados a un sindicato o no. No lo son los nombrados por real decreto o por decreto de los consejos de gobierno de las comunidades autónomas (los altos cargos: subsecretarios, secretarios generales, directores generales)."
  },
  "ex-10-019": {
   "bloque": "representacion",
@@ -321,7 +321,7 @@
    "No. Dieciocho es el doble de los miembros a elegir, y se exige el triple.\nDieciocho es el doble, y se exige el triple.",
    "Es esta. Con 240 funcionarios la Junta tiene 9 miembros (de 101 a 250), y el grupo de electores debe ser al menos el triple: 27 (**art. 44.c**).\nEs esta: 9 por 3 son 27."
   ],
-  "ojo": "**Clave.** Con 240 funcionarios la Junta tiene 9 miembros (101 a 250); el grupo que presenta candidatura debe ser **el triple**: 27."
+  "ojo":"**Clave.** Con 240 funcionarios la Junta tiene 9 miembros (101 a 250); el grupo que presenta candidatura debe ser **el triple**: 27. En clase: pregunta clarísima de examen (en Auxiliar, Administrativo e incluso Gestión), y no basta con memorizarla: hay que saber dibujar la escala al empezar el examen. Tramos: 50 a 100, 101 a 250, 251 a 500, 501 a 750, 751 a 1.000 y 1.001 en adelante. Miembros: 5, 9, 13, 17 y 21 (de 4 en 4). De 1.001 en adelante se suman 2 por cada 1.000 o fracción, con un máximo de 75: 1.001, 1.500 y 2.000 dan 23, y 2.001 da 25. Trampa del tramo: 503 y 587 dan 17, pero 785 ya da 21. Pueden presentar candidaturas las organizaciones sindicales legalmente constituidas o sus coaliciones, y los grupos de electores de la misma unidad electoral cuyo número equivalga, al menos, al triple de los miembros a elegir (3 delegados: 9 electores; una junta de 15: 45)."
  },
  "ex-10-020": {
   "bloque": "representacion",
@@ -333,7 +333,7 @@
    "No. No hay listas abiertas en las Juntas.\nNo hay listas abiertas en las Juntas.",
    "No. Ni listas abiertas ni sistema mayoritario: eso es de los Delegados.\nListas abiertas y mayoritario es de los Delegados."
   ],
-  "ojo": "**Clave.** Juntas: **listas cerradas** y sistema **proporcional corregido**: no se mezclan candidatos. Delegados: listas abiertas y sistema mayoritario."
+  "ojo":"**Clave.** Juntas: **listas cerradas** y sistema **proporcional corregido**: no se mezclan candidatos. Delegados: listas abiertas y sistema mayoritario. En clase: marcado como IMP: las juntas de personal se eligen con listas cerradas y sistema proporcional corregido; los delegados, con listas abiertas y sistema mayoritario. Regla del profesor: en el Congreso votas una lista cerrada y no puedes votar a un candidato suelto (la junta); en el Senado marcas los nombres que quieres (los delegados). En las juntas el mínimo para tener representantes es el 5 % de los votos, no el 3 % que se citó como ejemplo."
  },
  "ex-10-021": {
   "bloque": "representacion",
@@ -345,7 +345,7 @@
    "No. Son listas abiertas, pero el sistema es mayoritario, no proporcional corregido.\nSon listas abiertas, pero el sistema es mayoritario.",
    "Es esta. Con 38 funcionarios se eligen tres Delegados de Personal, mediante listas abiertas y sistema mayoritario, y puede votar candidatos de distintos sindicatos (**art. 44.d**).\nEs esta: listas abiertas y mayoritario."
   ],
-  "ojo": "**Clave.** Con 38 funcionarios hay **Delegados** de Personal: listas **abiertas** y sistema **mayoritario**. Se pueden mezclar candidatos de distintos sindicatos."
+  "ojo":"**Clave.** Con 38 funcionarios hay **Delegados** de Personal: listas **abiertas** y sistema **mayoritario**. Se pueden mezclar candidatos de distintos sindicatos. En clase: delegados de personal: unidades electorales de 6 o más y menos de 50 funcionarios. Hasta 30, un delegado. De 31 a 49, tres, que ejercen su representación conjunta y mancomunadamente (los tres de acuerdo). Con menos de 6 funcionarios no se elige delegado. Marcado como IMP: las juntas de personal se eligen con listas cerradas y sistema proporcional corregido; los delegados, con listas abiertas y sistema mayoritario. Regla del profesor: en el Congreso votas una lista cerrada y no puedes votar a un candidato suelto (la junta); en el Senado marcas los nombres que quieres (los delegados). En las juntas el mínimo para tener representantes es el 5 % de los votos, no el 3 % que se citó como ejemplo."
  },
  "ex-10-022": {
   "bloque": "representacion",
@@ -357,7 +357,7 @@
    "Es esta. Los sistemas podrán estar integrados por procedimientos de mediación y arbitraje (**art. 45.3**).\nEs esta: mediación y arbitraje.",
    "No. Ni negociación ni conciliación son los procedimientos que cita.\nNi negociación ni conciliación."
   ],
-  "ojo": "**Clave.** Solución extrajudicial de conflictos colectivos: **mediación y arbitraje**. La conciliación y la negociación no figuran."
+  "ojo":"**Clave.** Solución extrajudicial de conflictos colectivos: **mediación y arbitraje**. La conciliación y la negociación no figuran. En clase: para evitar la judicialización, las Administraciones y los sindicatos pueden acordar sistemas de solución extrajudicial de conflictos colectivos, con mediación y arbitraje. Mediación: obligatoria cuando la solicite una de las partes, y las propuestas del mediador pueden aceptarse o rechazarse libremente. Arbitraje: voluntario, hace falta el acuerdo de las dos partes, y lo que resuelve el tercero (el laudo arbitral) se acepta de antemano. El acuerdo de mediación o la resolución arbitral tiene la eficacia y la tramitación de los pactos y acuerdos del art. 38 y es susceptible de impugnación."
  },
  "ex-10-023": {
   "bloque": "representacion",
@@ -369,7 +369,7 @@
    "No. No es voluntaria si la pide una parte, y las propuestas no obligan.\nNo es voluntaria si la pide una parte, y las propuestas no obligan.",
    "No. Las propuestas son libres, pero la mediación es obligatoria cuando la solicita una de las partes.\nLas propuestas son libres, pero la mediación es obligatoria."
   ],
-  "ojo": "**Clave.** Mediación: **obligatoria** si la pide una parte, pero las propuestas se aceptan o rechazan **libremente**."
+  "ojo":"**Clave.** Mediación: **obligatoria** si la pide una parte, pero las propuestas se aceptan o rechazan **libremente**. En clase: para evitar la judicialización, las Administraciones y los sindicatos pueden acordar sistemas de solución extrajudicial de conflictos colectivos, con mediación y arbitraje. Mediación: obligatoria cuando la solicite una de las partes, y las propuestas del mediador pueden aceptarse o rechazarse libremente. Arbitraje: voluntario, hace falta el acuerdo de las dos partes, y lo que resuelve el tercero (el laudo arbitral) se acepta de antemano. El acuerdo de mediación o la resolución arbitral tiene la eficacia y la tramitación de los pactos y acuerdos del art. 38 y es susceptible de impugnación."
  },
  "ex-10-024": {
   "bloque": "representacion",
@@ -381,7 +381,7 @@
    "No. Deben acordarlo ambas, pero el compromiso es de aceptar de antemano, no de poder rechazar.\nDeben acordarlo ambas, pero se comprometen a aceptar, no pueden rechazar.",
    "Es esta. Las partes acuerdan voluntariamente encomendar la resolución a un tercero, comprometiéndose de antemano a aceptar su contenido (**art. 45.3, párrafo segundo**).\nEs esta: acuerdo de ambas y compromiso de aceptar."
   ],
-  "ojo": "**Clave.** Arbitraje: lo acuerdan **ambas** partes y se **comprometen de antemano** a aceptar la resolución. Es lo contrario de la mediación."
+  "ojo":"**Clave.** Arbitraje: lo acuerdan **ambas** partes y se **comprometen de antemano** a aceptar la resolución. Es lo contrario de la mediación. En clase: para evitar la judicialización, las Administraciones y los sindicatos pueden acordar sistemas de solución extrajudicial de conflictos colectivos, con mediación y arbitraje. Mediación: obligatoria cuando la solicite una de las partes, y las propuestas del mediador pueden aceptarse o rechazarse libremente. Arbitraje: voluntario, hace falta el acuerdo de las dos partes, y lo que resuelve el tercero (el laudo arbitral) se acepta de antemano. El acuerdo de mediación o la resolución arbitral tiene la eficacia y la tramitación de los pactos y acuerdos del art. 38 y es susceptible de impugnación."
  },
  "ex-10-025": {
   "bloque": "representacion",
@@ -393,6 +393,6 @@
    "Es esta. Los empleados públicos deben ser al menos el 40 % del colectivo convocado, no el 30 % (**art. 46.1.d**).\nEsta no está legitimada: hace falta el 40 %, no el 30 %.",
    "No. Sí está legitimado el Comité de Empresa (**art. 46.1.c**).\nLegitimado: descártala."
   ],
-  "ojo": "**Clave.** Pregunta con «NO»: para convocar una reunión, un grupo de empleados debe ser al menos el **40 %** del colectivo. Con el 30 % no basta."
+  "ojo":"**Clave.** Pregunta con «NO»: para convocar una reunión, un grupo de empleados debe ser al menos el **40 %** del colectivo. Con el 30 % no basta. En clase: marcada por el profesor como pregunta habitual: ¿quién está legitimado para convocar una reunión? Las organizaciones sindicales (directamente o por los delegados sindicales, que no se votan), los delegados de personal, las juntas de personal, los comités de empresa y los empleados públicos en número no inferior al 40 % del colectivo convocado. El examen cambia el porcentaje (30, 20 o 50) y no hay que olvidar a los delegados sindicales ni a los comités de empresa."
  }
 }

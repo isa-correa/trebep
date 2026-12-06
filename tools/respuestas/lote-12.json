@@ -392,7 +392,7 @@
 "No. El servicio a los ciudadanos no es uno de los principios del **art. 33.1**.",
 "No. La eficacia en la gestión de los recursos humanos no es uno de los principios.",
 "No. La eficiencia y la seguridad jurídica no son de la lista."
-]
+],"ojo":"En clase: seis principios: legalidad (nada contrario a la ley), cobertura presupuestaria (no se acuerda una subida sin crédito), obligatoriedad (lo obligatorio es sentarse a negociar, no llegar a un acuerdo), buena fe negocial, publicidad y transparencia. La negociación la ejercen los sindicatos mediante su capacidad representativa, en Mesas de Negociación donde están legitimados (no «invitados») la Administración, los sindicatos más representativos a nivel estatal y de comunidad autónoma, y los que tengan el 10 % o más de los representantes en el ámbito de la mesa."
 },
 "vo-05-002": {
 "bloque": "negociacion",
@@ -403,7 +403,7 @@
 "Es esta. Un mes desde que la mayoría de una de las partes legitimadas lo promueva (**art. 34.6**).",
 "No. El plazo es de un mes y no se habla de mayoría absoluta.",
 "No. El plazo es de un mes, pero no se habla de mayoría absoluta."
-]
+],"ojo":"En clase: si no hay acuerdo sobre la fecha, la negociación se inicia en el plazo máximo de un mes desde que la promueva la mayoría de una de las partes legitimadas, salvo causas legales o pactadas que lo impidan. Es uno de los «un mes, dos veces» (el otro es la renegociación del art. 38)."
 },
 "vo-05-003": {
 "bloque": "negociacion",
@@ -414,7 +414,7 @@
 "Es esta. Ninguna de las partes puede superar quince miembros (**art. 35.4**).",
 "No. El límite no es de 13.",
 "No. El límite no es de 17."
-]
+],"ojo":"En clase: pregunta clásica: el TREBEP no fija el número exacto de miembros de las mesas (lo hacen las normas de desarrollo). Lo único que fija es el límite máximo de 15 por cada parte."
 },
 "vo-05-004": {
 "bloque": "negociacion",
@@ -425,7 +425,7 @@
 "Es esta. Los poderes de dirección y control propios de la relación jerárquica quedan excluidos (**art. 37.2.d**).",
 "No. Los criterios de acción social son objeto de negociación (**art. 37.1.i**).",
 "No. Los planes de previsión social complementaria son objeto de negociación (**art. 37.1.e**)."
-]
+],"ojo":"En clase: no se negocian los poderes de dirección y control propios de la relación jerárquica: ni las instrucciones ni el control."
 },
 "vo-05-005": {
 "bloque": "negociacion",
@@ -436,7 +436,7 @@
 "No. Las propuestas sobre derechos sindicales y de participación son objeto de negociación (**art. 37.1.h**).",
 "No. Los criterios de evaluación del desempeño son objeto de negociación (**art. 37.1.d**).",
 "Es esta. La regulación del ejercicio de los derechos de los ciudadanos y usuarios queda excluida (**art. 37.2.b**)."
-]
+],"ojo":"En clase: los sindicatos negocian derechos de los trabajadores, no de los ciudadanos y usuarios (por ejemplo, acceder al expediente o el trámite de audiencia), ni el procedimiento de formación de los actos y disposiciones administrativas."
 },
 "vo-05-006": {
 "bloque": "negociacion",
@@ -447,7 +447,7 @@
 "No. No existe esa mayoría de dos tercios.",
 "No. La regla es la prórroga, no la no prórroga.",
 "No. La prórroga es anual y no exige unanimidad."
-]
+],"ojo":"En clase: salvo acuerdo en contrario, los pactos y acuerdos se prorrogan de año en año si no hay denuncia expresa de una de las partes. Denunciar es avisar con antelación de que no se quiere la prórroga. Tras concluir su duración, su contenido sigue vigente en los términos que ellos mismos hubieren establecido."
 },
 "vo-05-007": {
 "bloque": "representacion",
@@ -458,7 +458,7 @@
 "No. 13 representantes son para 251 a 500.",
 "Es esta. De 751 a 1.000 funcionarios, 21 representantes (**art. 39.5**).",
 "No. No hay una banda de 19 representantes en la escala."
-]
+],"ojo":"En clase: pregunta clarísima de examen (en Auxiliar, Administrativo e incluso Gestión), y no basta con memorizarla: hay que saber dibujar la escala al empezar el examen. Tramos: 50 a 100, 101 a 250, 251 a 500, 501 a 750, 751 a 1.000 y 1.001 en adelante. Miembros: 5, 9, 13, 17 y 21 (de 4 en 4). De 1.001 en adelante se suman 2 por cada 1.000 o fracción, con un máximo de 75: 1.001, 1.500 y 2.000 dan 23, y 2.001 da 25. Trampa del tramo: 503 y 587 dan 17, pero 785 ya da 21."
 },
 "vo-05-008": {
 "bloque": "representacion",
@@ -469,7 +469,7 @@
 "No. Las propuestas del mediador pueden ser libremente aceptadas o rechazadas (**art. 45.3**).",
 "No. En el arbitraje las partes se comprometen a aceptar la resolución, y las propuestas de mediación no se aplican aquí.",
 "No. El acuerdo tiene la eficacia jurídica de los Pactos y Acuerdos regulados en el Estatuto, no de los convenios colectivos (**art. 45.4**)."
-]
+],"ojo":"En clase: para evitar la judicialización, las Administraciones y los sindicatos pueden acordar sistemas de solución extrajudicial de conflictos colectivos, con mediación y arbitraje. Mediación: obligatoria cuando la solicite una de las partes, y las propuestas del mediador pueden aceptarse o rechazarse libremente. Arbitraje: voluntario, hace falta el acuerdo de las dos partes, y lo que resuelve el tercero (el laudo arbitral) se acepta de antemano. El acuerdo de mediación o la resolución arbitral tiene la eficacia y la tramitación de los pactos y acuerdos del art. 38 y es susceptible de impugnación."
 },
 "vo-05-009": {
 "bloque": "representacion",
@@ -480,7 +480,7 @@
 "No. Las Juntas de Empresarios no existen en el artículo.",
 "No. El órgano es la Junta de Personal, no un Comité de Personal.",
 "No. El porcentaje es del 40 %, no del 20 % (**art. 46.1.d**)."
-]
+],"ojo":"En clase: marcada por el profesor como pregunta habitual: ¿quién está legitimado para convocar una reunión? Las organizaciones sindicales (directamente o por los delegados sindicales, que no se votan), los delegados de personal, las juntas de personal, los comités de empresa y los empleados públicos en número no inferior al 40 % del colectivo convocado. El examen cambia el porcentaje (30, 20 o 50) y no hay que olvidar a los delegados sindicales ni a los comités de empresa."
 },
 "vo-05-010": {
 "bloque": "jornada",
@@ -491,7 +491,7 @@
 "No. También cabe a tiempo parcial.",
 "No. También cabe a tiempo completo.",
 "No. No existe el tiempo especial."
-]
+],"ojo":"En clase: la jornada puede ser a tiempo completo o a tiempo parcial. En la AGE se fija por Resolución de la Secretaría de Estado de Función Pública de 14 de abril de 2026 (en clase: 35 horas semanales a tiempo completo)."
 },
 "vo-05-011": {
 "bloque": "jornada",
@@ -510,7 +510,7 @@
 "Diez días hábiles.",
 "Tres días naturales cuando el suceso se produzca en la misma localidad, y cinco días naturales cuando sea en distinta localidad."
 ],
-"ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran tres o cinco días y se incluía el primer grado de afinidad en el mismo grupo."
+"ojo":"Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran tres o cinco días y se incluía el primer grado de afinidad en el mismo grupo. En clase: el profesor explicó el duelo con las cifras anteriores (3 días hábiles en la misma localidad y 5 en otra para 1.er grado, y 2 y 4 para 2.º). Con el RDL 42/2026, desde el 26-11-2026, son 10 días hábiles para el cónyuge, la pareja de hecho y los familiares de 1.er grado de consanguinidad, sin distinguir localidad, y 3 días en la misma localidad o 5 en otra para el 1.er grado de afinidad y el 2.º grado (consanguinidad o afinidad). Los 5 y 4 días de la enfermedad grave (letra a) no cambian."
 },
 "vo-05-012": {
 "bloque": "jornada",
@@ -521,7 +521,7 @@
 "Es esta. Un máximo de dos horas diarias, con retribuciones íntegras (**art. 48.g**).",
 "No. El máximo es de dos horas.",
 "No. El máximo es de dos horas."
-]
+],"ojo":"En clase: hijos prematuros u hospitalizados tras el parto: ausentarse hasta 2 horas con retribuciones íntegras, o reducir la jornada hasta 2 horas con disminución proporcional de retribuciones. El examen mezcla las dos."
 },
 "vo-05-013": {
 "bloque": "jornada",
@@ -532,7 +532,7 @@
 "No. Es con carácter retribuido.",
 "Es esta. Hasta el 50 % de la jornada, con carácter retribuido, por enfermedad muy grave y por un máximo de un mes (**art. 48.i**).",
 "No. Es hasta el 50 %, no el 40 %."
-]
+],"ojo":"En clase: marcado como IMP: reducción de hasta el 50 % de la jornada con retribución íntegra por cuidado de un familiar de 1.er grado con enfermedad muy grave, por el tiempo indispensable y con un máximo de un mes. Puede prorratearse. No confundir con la letra h, donde la retribución disminuye proporcionalmente."
 },
 "vo-05-014": {
 "bloque": "jornada",
@@ -550,7 +550,7 @@
 "El permiso por nacimiento para la madre biológica, tendrá una duración de 16 semanas y en el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso será de 38 semanas.",
 "El permiso por nacimiento para la madre biológica, tendrá una duración de 20 semanas y en el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso será de 34 semanas."
 ],
-"ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 19 y 32 semanas."
+"ojo":"Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 19 y 32 semanas. En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
 },
 "vo-05-015": {
 "bloque": "jornada",
@@ -561,7 +561,7 @@
 "Es esta. En caso de fallecimiento de la madre, el otro progenitor puede hacer uso de la totalidad o de la parte que reste (**art. 49.a**).",
 "No. No hay cesión del derecho por parte de la madre: es un derecho individual que no puede transferirse (**art. 49.a**).",
 "No. Sí puede, en caso de fallecimiento de la madre."
-]
+],"ojo":"En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
 },
 "vo-05-016": {
 "bloque": "jornada",
@@ -572,7 +572,7 @@
 "Es esta. Permiso de hasta dos meses, con exclusivamente las retribuciones básicas (**art. 49.b**).",
 "No. El permiso es de hasta dos meses, no cuatro semanas.",
 "No. El permiso es de hasta dos meses y solo con retribuciones básicas."
-]
+],"ojo":"En clase: adopción, guarda con fines de adopción o acogimiento (temporal de duración no inferior a un año, o permanente): misma duración que el nacimiento. Adopción internacional (IMP): hasta 4 semanas antes de la resolución judicial o administrativa para el desplazamiento al país de origen, y un permiso adicional de hasta 2 meses con solo las retribuciones básicas."
 },
 "vo-05-017": {
 "bloque": "jornada",
@@ -583,7 +583,7 @@
 "Es verdadera, así que no se marca. Es un derecho del **art. 49.d**.",
 "Es verdadera, así que no se marca. Mantienen las íntegras si reducen un tercio o menos (**art. 49.d**).",
 "Esta es la falsa, y por eso es la que hay que marcar. El umbral es un tercio o menos, no la mitad (**art. 49.d**)."
-]
+],"ojo":"En clase: marcado como IMP: violencia de género o sexual sobre la mujer funcionaria. Faltas de asistencia justificadas, reducción de jornada con disminución proporcional de la retribución y reordenación del tiempo de trabajo. Las retribuciones son íntegras si la reducción es de un tercio o menos."
 },
 "vo-05-018": {
 "bloque": "jornada",
@@ -594,14 +594,13 @@
 "No. Es hasta que el menor cumpla ocho años.",
 "No. No tiene carácter retribuido.",
 "Es esta. Es un derecho individual de progenitores, adoptantes o acogedores, hombres y mujeres, sin que pueda transferirse (**art. 49.c**)."
-]
+],"ojo":"En clase: permiso parental: hasta 8 semanas, no retribuido, hasta que el menor cumpla 8 años. Es un derecho individual, en semanas completas y con preaviso de 15 días."
 },
 "vo-05-019": {
 "bloque": "jornada",
 "precepto": "Art. 50 y DA 13ª y 14ª del TREBEP",
 "correcta": 3,
-"ojo": "El Estatuto fija 22 días de vacaciones (art. 50.1) y solo permite que cada Administración añada hasta cuatro por antigüedad (DA 14ª). Con 25 años de servicio, la AGE concede 25 días hábiles. En asuntos particulares, 6 base, dos más por el sexto trienio y uno más por el octavo: 9.",
-"revisar": "Respondida con el régimen que aplica la AGE (25 años: 25 días hábiles de vacaciones; 6 + 2 + 1 de asuntos particulares). El Estatuto solo permite hasta cuatro días extra y hasta dos más de asuntos, que cada Administración decide.",
+"ojo":"El Estatuto fija 22 días de vacaciones (art. 50.1) y solo permite que cada Administración añada hasta cuatro por antigüedad (DA 14ª). Con 25 años de servicio, la AGE concede 25 días hábiles. En asuntos particulares, 6 base, dos más por el sexto trienio y uno más por el octavo: 9. En clase: 22 días hábiles por año natural, o los que correspondan proporcionalmente si el tiempo de servicio fue menor. Los sábados no son hábiles salvo horarios especiales. Por antigüedad (D.A. 14.ª): 15 años, 23 días; 20 años, 24; 25 años, 25; 30 o más, 26. Máximo 4 días adicionales, desde el día siguiente al cumplimiento, en periodos mínimos de 5 días hábiles consecutivos y con autorización. En la AGE, Resolución de 14-04-2026. Asuntos particulares por antigüedad (D.A. 13.ª), además de los 6 días del art. 48.k: 2 días al cumplir el sexto trienio y 1 más por cada trienio a partir del octavo (el séptimo no suma).",
 "justificaciones": [
 "No. Con ocho días de asuntos particulares no se llega: seis base, dos por el sexto trienio y uno por el octavo suman nueve, y las vacaciones son 25.",
 "No. Los días de asuntos particulares son hábiles, no naturales (**art. 48.k**).",
