@@ -60,6 +60,36 @@
    "id": "caso-12",
    "titulo": "Mini supuesto 10",
    "texto": "Alonso Vega presta servicios en la Subdirección General de Recursos Humanos del Ministerio para la Transformación Digital y de la Función Pública. En las últimas semanas se han planteado consultas relativas a las situaciones administrativas de personal funcionario de carrera de la Administración General del Estado, a las que debe dar respuesta conforme al TREBEP y su normativa de desarrollo.\nTeniendo en cuenta la información planteada, responda las siguientes preguntas:"
+  },
+  "caso-13": {
+   "id": "caso-13",
+   "titulo": "Mini supuesto 11",
+   "texto": "Usted es funcionario de carrera del Cuerpo General Administrativo y se encuentra destinado en el Departamento de Personal, donde se encarga de tramitar los permisos y licencias del personal funcionario de su departamento. Con motivo de la reciente incorporación, mediante concurso de provisión de puestos de trabajo, de varios funcionarios provenientes de otros departamentos ministeriales, es preciso determinar cuántos días de vacaciones y cuántos días por asuntos particulares le corresponden a cada uno de ellos en este año 2025. En consecuencia, indique cuántos días hábiles le corresponderán a los siguientes funcionarios en concepto de vacaciones y asuntos particulares, respectivamente:"
+  },
+  "caso-14": {
+   "id": "caso-14",
+   "titulo": "Mini supuesto 12",
+   "texto": "Usted trabaja en el Departamento de Gestión de Recursos Humanos del Ministerio de Política Territorial y Memoria Democrática, teniendo entre sus funciones la tramitación, impulso y seguimiento de procedimientos disciplinarios, así como la ejecución de sanciones impuestas al personal funcionario del Ministerio. Actualmente tiene asignado un conjunto de expedientes disciplinarios cuya gestión se ha demorado en el tiempo. Ante el riesgo de que pueda producirse la prescripción, tanto de las infracciones cometidas como de las sanciones ya impuestas en firme, se le encomienda que determine las fechas límite máximas para: - Incoar en plazo los procedimientos disciplinarios pendientes, evitando así la prescripción de las infracciones cometidas. - Iniciar la ejecución de aquellas sanciones disciplinarias que ya han sido impuestas, evitando así su prescripción. En concreto debe resolver las siguientes cuestiones que se le plantean:"
+  },
+  "caso-15": {
+   "id": "caso-15",
+   "titulo": "Mini supuesto 13",
+   "texto": "En la Subdirección General de Recursos Humanos del Ministerio para la Transformación Digital y de la Función Pública, la Unidad de Régimen Interior tramita varios expedientes disciplinarios contra funcionarios de carrera destinados en el Departamento. En este contexto, se alternan dos tipos de preguntas: 1. Calificar la conducta imputada como falta muy grave, grave o leve.2. Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado."
+  },
+  "caso-16": {
+   "id": "caso-16",
+   "titulo": "Mini supuesto 14",
+   "texto": "Desde la Consejería de Educación de la Comunidad Autónoma de la Región de Murcia tienen que tramitar varios expedientes relativos a cambios de situaciones administrativas, permisos e incompatibilidades, entre otros. Se plantean las siguientes cuestiones:"
+  },
+  "caso-17": {
+   "id": "caso-17",
+   "titulo": "Supuesto práctico nº 3",
+   "texto": "Debido a las numerosas jubilaciones producidas durante el ejercicio, la Dirección General de Función Pública procedió al nombramiento de un alto número de funcionarios interinos del Cuerpo General Administrativo (C1), entre los que se encontraba Paula González, la cual fue destinada a la Secretaría de Estado de Educación. Durante el desempeño de su puesto de trabajo en su condición de funcionaria interina, Paula superó el proceso selectivo para el acceso al Cuerpo de Gestión de la Administración Civil del Estado (A2). Tras su nombramiento como funcionaria de carrera, Paula González fue destinada al Departamento de Recursos Humanos del Ministerio para la Transformación Digital y de la Función Pública. Entre las funciones asignadas a Paula se encuentra la tramitación y resolución de expedientes relativos a situaciones administrativas, permisos y licencias, así como procedimientos disciplinarios derivados de diversas circunstancias que afectan a funcionarios adscritos al Ministerio. Asimismo, Paula se encarga de gestionar asuntos relacionados con planes de empleo, reasignaciones de efectivos y diferentes modalidades de excedencias previstas en la normativa vigente. En relación con el supuesto planteado, se formulan las siguientes preguntas:"
+  },
+  "caso-18": {
+   "id": "caso-18",
+   "titulo": "Supuesto práctico nº 4",
+   "texto": "Fidel Casto es funcionario de carrera del Cuerpo Administrativo (subgrupo C1) de la Administración General de la Junta de Andalucía, y actualmente presta servicios en el Departamento de Gestión Económica y Contratación del Ministerio de Industria, Comercio y Turismo, tras haber obtenido dicho puesto mediante concurso de provisión convocado por dicho Ministerio abierto a funcionarios de Comunidades Autónomas. Desde el día 7 de enero de 2024, Fidel, inducido por su jefe directo, Nicolás Duro, funcionario del Cuerpo Superior de Administradores Generales (subgrupo A1), ha venido registrando diariamente los fichajes correspondientes a la entrada y salida del centro de trabajo de varios compañeros del departamento, con la intención de simular falsamente el cumplimiento del horario laboral por parte de dichos empleados. Fidel mantuvo esta práctica de forma continuada hasta el día 8 de mayo de 2024, fecha en la que, casualmente, advirtió la existencia de una cámara de vigilancia que podría estar grabando sus actos, por lo que inmediatamente cesó en esta conducta. En febrero de 2025, tras la investigación de estos hechos, la Administración acordó incoar sendos procedimientos disciplinarios contra Fidel Casto y contra Nicolás Duro. En el marco de estos procedimientos, se analizarán tanto la responsabilidad directa de Fidel en la realización de los fichajes como la conducta inductora de su superior jerárquico. Durante la instrucción de los procedimientos, Nicolás ha manifestado su intención de jubilarse voluntariamente, mientras que Fidel se plantea renunciar a su condición de funcionario de carrera. A partir de estos hechos, se formulan las siguientes preguntas."
   }
  },
  "preguntas": [
@@ -11405,6 +11435,149 @@
    ]
   },
   {
+   "id": "ex-18-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 1,
+   "enunciado": "Conforme al artículo 93 del Estatuto Básico del Empleado Público, los funcionarios públicos o el personal laboral que indujeren a otros a la realización de actos o conductas constitutivos de falta disciplinaria incurrirán en:",
+   "opciones": [
+    "Responsabilidad por falta muy grave.",
+    "Responsabilidad por falta grave.",
+    "Responsabilidad por falta leve.",
+    "La misma responsabilidad que éstos."
+   ]
+  },
+  {
+   "id": "ex-18-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 2,
+   "enunciado": "Conforme al TREBEP, cuando se derive daño grave para la Administración o los ciudadanos, incurrirán en responsabilidad los funcionarios públicos o personal laboral que encubrieren las faltas consumadas:",
+   "opciones": [
+    "Muy graves, exclusivamente.",
+    "Graves, exclusivamente.",
+    "Muy graves o graves.",
+    "Cualquiera que sea la calificación jurídica de las mismas."
+   ]
+  },
+  {
+   "id": "ex-18-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 3,
+   "enunciado": "De acuerdo con el TREBEP, la potestad disciplinaria se ejercerá de acuerdo con el principio de:",
+   "opciones": [
+    "Presunción de culpabibilidad.",
+    "Culpabilidad.",
+    "Retroactividad de las disposiciones sancionadoras no favorables.",
+    "Analogía."
+   ]
+  },
+  {
+   "id": "ex-18-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 4,
+   "enunciado": "De las siguientes, constituye falta disciplinaria muy grave, según el artículo 95 del TREBEP:",
+   "opciones": [
+    "La prevalencia de la condición de empleado público para obtener un beneficio indebido para sí o para otro.",
+    "Las conductas constitutivas de delito doloso relacionadas con el servicio.",
+    "Intervenir en un procedimiento administrativo cuando se dé alguna de las causas de abstención.",
+    "No guardar el debido sigilo respecto a los asuntos que se conozcan por razón del cargo."
+   ]
+  },
+  {
+   "id": "ex-18-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 5,
+   "enunciado": "Señale cuál de las siguientes NO es una falta disciplinaria muy grave prevista en el artículo 95 del TREBEP:",
+   "opciones": [
+    "El abandono del servicio, así como no hacerse cargo voluntariamente de las tareas o funciones que tienen encomendadas.",
+    "El abuso de autoridad en el ejercicio del cargo.",
+    "El notorio incumplimiento de las funciones esenciales inherentes al puesto de trabajo o funciones encomendadas.",
+    "El incumplimiento de las normas sobre incompatibilidades cuando ello dé lugar a una situación de incompatibilidad."
+   ]
+  },
+  {
+   "id": "ex-18-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 6,
+   "enunciado": "Señale la respuesta incorrecta. Según el TREBEP, por razón de la falta cometida podrán imponerse las siguientes sanciones:",
+   "opciones": [
+    "Suspensión firme de funciones, o de empleo y sueldo en el caso del personal laboral, con una duración máxima de 6 años.",
+    "Separación del servicio de los funcionarios, que sólo podrá sancionar la comisión de faltas muy graves o graves.",
+    "Traslado forzoso, con o sin cambio de localidad de residencia, por el período que en cada caso se establezca.",
+    "Demérito, que consistirá en la penalización a efectos de carrera, promoción o movilidad voluntaria."
+   ]
+  },
+  {
+   "id": "ex-18-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 7,
+   "enunciado": "Conforme al artículo 97 del TREBEP, las infracciones graves prescribirán a:",
+   "opciones": [
+    "Los tres años desde que se hubieran cometido.",
+    "Los tres años desde la firmeza de la resolución sancionadora.",
+    "Los dos años desde que se hubieran cometido.",
+    "Los dos años desde la firmeza de la resolución sancionadora."
+   ]
+  },
+  {
+   "id": "ex-18-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 8,
+   "enunciado": "Conforme al artículo 97 del TREBEP, las sanciones impuestas por faltas leves prescribirán:",
+   "opciones": [
+    "A los seis meses, desde que se hubieran cometido.",
+    "Al año, desde que se hubieran cometido.",
+    "A los seis meses, desde la firmeza de la resolución sancionadora.",
+    "Al año, desde la firmeza de la resolución sancionadora."
+   ]
+  },
+  {
+   "id": "ex-18-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 9,
+   "enunciado": "Señale la respuesta correcta en relación con el procedimiento disciplinario, según lo previsto en el artículo 98 del TREBEP:",
+   "opciones": [
+    "La imposición de sanciones por faltas leves se llevará a cabo por procedimiento sumario sin audiencia al interesado.",
+    "En el procedimiento quedará establecida la debida separación entre la fase instructora y la sancionadora.",
+    "Excepcionalmente, podrá sancionarse la comisión de falta grave mediante procedimiento sumario con audiencia al interesado.",
+    "Las fases instructora y sancionadora serán encomendadas al mismo órgano, salvo excepciones."
+   ]
+  },
+  {
+   "id": "ex-18-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 10,
+   "enunciado": "En caso de acordarse, la suspensión provisional durante la tramitación de un procedimiento judicial:",
+   "opciones": [
+    "No podrá exceder de 6 meses, en ningún caso.",
+    "No podrá exceder de 6 meses, salvo en caso de paralización del procedimiento imputable al interesado.",
+    "No podrá exceder de 6 meses, salvo en caso de paralización del procedimiento imputable a la Administración.",
+    "Se mantendrá por el tiempo a que se extienda la prisión provisional."
+   ]
+  },
+  {
+   "id": "ex-18-011",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 18) - Régimen disciplinario (arts. 93 a 100)",
+   "n": 11,
+   "enunciado": "Según el artículo 100 del TREBEP, el órgano de cooperación en materia de administración pública de la Administración General del Estado, las Administraciones de las comunidades autónomas, Ceuta y Melilla, y la Administración Local se denomina:",
+   "opciones": [
+    "Consejo Superior de Función Pública.",
+    "Conferencia Sectorial de Administración Pública.",
+    "Comité Superior de Personal.",
+    "Comisión de Coordinación del Empleo Público."
+   ]
+  },
+  {
    "id": "ej-01-001",
    "origen": "ejercicios",
    "test": "TREBEP (Ejercicio 1 - Materias objeto de negociación (art. 37))",
@@ -13638,6 +13811,1096 @@
     "Miguel, concejal de una corporación local en régimen de dedicación no exclusiva."
    ],
    "caso": "caso-12"
+  },
+  {
+   "id": "su-13-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 11)",
+   "n": 1,
+   "enunciado": "José Carlos A., funcionario en servicio activo desde junio de 2010:",
+   "opciones": [
+    "22 días hábiles y 6 días hábiles, respectivamente.",
+    "23 días hábiles y 6 días hábiles, respectivamente.",
+    "22 días hábiles y 8 días hábiles, respectivamente.",
+    "23 días hábiles y 8 días hábiles, respectivamente."
+   ],
+   "caso": "caso-13"
+  },
+  {
+   "id": "su-13-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 11)",
+   "n": 2,
+   "enunciado": "Lucas V., funcionario en servicio activo desde enero de 2001:",
+   "opciones": [
+    "25 días hábiles y 9 días hábiles, respectivamente.",
+    "24 días hábiles y 9 días hábiles, respectivamente.",
+    "24 días hábiles y 8 días hábiles, respectivamente.",
+    "25 días hábiles y 8 días hábiles, respectivamente."
+   ],
+   "caso": "caso-13"
+  },
+  {
+   "id": "su-13-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 11)",
+   "n": 3,
+   "enunciado": "Martina M., funcionaria en servicio activo desde agosto de 2003:",
+   "opciones": [
+    "22 días hábiles y 6 días hábiles, respectivamente.",
+    "23 días hábiles y 6 días hábiles, respectivamente.",
+    "24 días hábiles y 8 días hábiles, respectivamente.",
+    "24 días hábiles y 9 días hábiles, respectivamente."
+   ],
+   "caso": "caso-13"
+  },
+  {
+   "id": "su-13-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 11)",
+   "n": 4,
+   "enunciado": "D. Rogelio, que adquirió la condición de funcionario de carrera en 1999:",
+   "opciones": [
+    "26 días hábiles y 9 días hábiles, respectivamente.",
+    "25 días hábiles y 10 días hábiles, respectivamente.",
+    "25 días hábiles y 7 días hábiles, respectivamente.",
+    "25 días hábiles y 9 días hábiles, respectivamente."
+   ],
+   "caso": "caso-13"
+  },
+  {
+   "id": "su-13-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 11)",
+   "n": 5,
+   "enunciado": "Doña Antigua Velázquez, funcionaria en servicio activo desde marzo de 1985:",
+   "opciones": [
+    "26 días hábiles y 14 días hábiles, respectivamente.",
+    "27 días hábiles y 13 días hábiles, respectivamente.",
+    "28 días hábiles y 14 días hábiles, respectivamente.",
+    "28 días hábiles y 13 días hábiles, respectivamente."
+   ],
+   "caso": "caso-13"
+  },
+  {
+   "id": "su-13-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 11)",
+   "n": 6,
+   "enunciado": "Adán Martínez, funcionario desde julio de 2001, aunque permaneció dos años en excedencia por cuidado de familiares:",
+   "opciones": [
+    "24 días hábiles y 8 días hábiles, respectivamente.",
+    "23 días hábiles y 7 días hábiles, respectivamente.",
+    "24 días hábiles y 9 días hábiles, respectivamente.",
+    "23 días hábiles y 8 días hábiles, respectivamente."
+   ],
+   "caso": "caso-13"
+  },
+  {
+   "id": "su-13-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 11)",
+   "n": 7,
+   "enunciado": "Primitivo Murillo, funcionario en servicio activo desde marzo de 1973:",
+   "opciones": [
+    "26 días hábiles y 17 días hábiles, respectivamente.",
+    "26 días hábiles y 18 días hábiles, respectivamente.",
+    "30 días hábiles y 17 días hábiles, respectivamente.",
+    "30 días hábiles y 18 días hábiles, respectivamente."
+   ],
+   "caso": "caso-13"
+  },
+  {
+   "id": "su-13-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 11)",
+   "n": 8,
+   "enunciado": "Sandro H., funcionario desde enero de 1999, si bien ha permanecido durante 8 años en la situación administrativa de excedencia voluntaria por interés particular:",
+   "opciones": [
+    "25 días hábiles y 9 días hábiles, respectivamente.",
+    "25 días hábiles y 8 días hábiles, respectivamente.",
+    "24 días hábiles y 8 días hábiles, respectivamente.",
+    "23 días hábiles y 8 días hábiles, respectivamente."
+   ],
+   "caso": "caso-13"
+  },
+  {
+   "id": "su-14-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 1,
+   "enunciado": "Un funcionario cometió una infracción disciplinaria leve el pasado 15 de enero de 2025. ¿Hasta qué fecha podría incoarse válidamente el procedimiento disciplinario?",
+   "opciones": [
+    "Hasta el 15 de abril de 2025.",
+    "Hasta el 15 de julio de 2025.",
+    "Hasta el 15 de enero de 2026.",
+    "Hasta el 15 de enero de 2027."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-14-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 2,
+   "enunciado": "A un funcionario se le ha impuesto una sanción disciplinaria derivada de una infracción calificada como grave. Si la resolución sancionadora adquirió firmeza el 15 de abril de 2024, ¿cuál sería la fecha límite para iniciar la ejecución de la sanción impuesta?",
+   "opciones": [
+    "El 15 de abril de 2025.",
+    "El 15 de abril de 2026.",
+    "El 15 de abril de 2027.",
+    "El 15 de abril de 2028."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-14-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 3,
+   "enunciado": "Con fecha 20 de marzo de 2023, un funcionario del Departamento incurrió en la comisión de una falta grave. ¿Hasta qué fecha podría incoarse válidamente el procedimiento disciplinario?",
+   "opciones": [
+    "Hasta el 20 de marzo de 2024.",
+    "Hasta el 20 de marzo de 2025.",
+    "Hasta el 20 de marzo de 2026.",
+    "Hasta el 20 de marzo de 2027."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-14-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 4,
+   "enunciado": "Un funcionario fue sancionado por la comisión de una infracción que fue calificada como leve. La resolución sancionadora, dictada el 5 de agosto de 2024, adquirió firmeza el 5 de noviembre de 2024, ¿cuál sería la fecha límite para iniciar la ejecución de la sanción?",
+   "opciones": [
+    "5 de febrero de 2025.",
+    "5 de agosto de 2025.",
+    "5 de mayo de 2025.",
+    "5 de noviembre de 2025."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-14-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 5,
+   "enunciado": "Un funcionario incurrió el pasado 30 de mayo de 2022 en la comisión de una infracción disciplinaria calificada como muy grave. ¿Hasta qué fecha podría incoarse válidamente el procedimiento disciplinario?",
+   "opciones": [
+    "Hasta el 30 de mayo de 2027.",
+    "Hasta el 30 de mayo de 2026.",
+    "Hasta el 30 de mayo de 2025.",
+    "Hasta el 30 de mayo de 2024."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-14-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 6,
+   "enunciado": "A un funcionario le fue impuesta mediante resolución de fecha 12 de agosto de 2023 una sanción disciplinaria derivada de una infracción calificada como muy grave. Dicha resolución adquirió firmeza el 12 de septiembre de 2023. ¿Cuál sería la fecha límite para iniciar la ejecución de la sanción impuesta?",
+   "opciones": [
+    "12 de septiembre de 2026.",
+    "12 de septiembre de 2025.",
+    "12 de agosto de 2026.",
+    "12 de agosto de 2025."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-14-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 7,
+   "enunciado": "Un funcionario incurrió en la comisión de una infracción continuada de carácter grave. La conducta infractora, iniciada el 1 de junio de 2023, se mantuvo hasta el 15 de octubre de 2023. ¿Hasta qué fecha podría incoarse válidamente el procedimiento disciplinario?",
+   "opciones": [
+    "Hasta el 1 de junio de 2024.",
+    "Hasta el 15 de octubre de 2024.",
+    "Hasta el 1 de junio de 2025.",
+    "Hasta el 15 de octubre de 2025."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-14-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 8,
+   "enunciado": "A un funcionario le fue impuesta mediante resolución de fecha 12 de diciembre de 2024 una sanción disciplinaria derivada de una infracción tipificada como leve. Dicha resolución adquirió firmeza el 12 de enero de 2025. ¿Cuál sería la fecha límite para iniciar la ejecución de la sanción impuesta?",
+   "opciones": [
+    "12 de junio de 2025.",
+    "12 de julio de 2025.",
+    "12 de diciembre de 2025.",
+    "12 de enero de 2026."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-14-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 9,
+   "enunciado": "Un funcionario cometió una falta disciplinaria leve de carácter continuado. El infractor persistió en su conducta ilícita desde el 1 de febrero de 2025 hasta el 15 de marzo del mismo año. ¿Hasta qué fecha podría incoarse válidamente el procedimiento disciplinario?",
+   "opciones": [
+    "Hasta el 1 de agosto de 2025.",
+    "Hasta el 15 de septiembre de 2025.",
+    "Hasta el 1 de febrero de 2026.",
+    "Hasta el 15 de marzo de 2026."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-14-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 12)",
+   "n": 10,
+   "enunciado": "A un funcionario le fue impuesta mediante resolución de fecha 12 de diciembre de 2023 una sanción disciplinaria derivada de una infracción calificada como leve. Si la prescripción de la sanción se produjo el pasado 10 de julio de 2025, ¿con qué fecha debió adquirir firmeza la resolución sancionadora?",
+   "opciones": [
+    "El 10 de julio de 2024.",
+    "El 10 de enero de 2025.",
+    "El 12 de diciembre de 2024.",
+    "El 12 de junio de 2024."
+   ],
+   "caso": "caso-14"
+  },
+  {
+   "id": "su-15-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 1,
+   "enunciado": "Conducta: D. Javier Molina, tras una discusión en la oficina, pierde los nervios y, causando daños graves, rompe a golpes el escáner de la unidad.",
+   "opciones": [
+    "Falta muy grave.",
+    "Falta grave.",
+    "Falta leve."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-15-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 2,
+   "enunciado": "Sanción: En la propuesta de resolución notificada a D. Javier Molina, la unidad instructora propone la imposición de una sanción de:",
+   "opciones": [
+    "Separación del servicio.",
+    "Suspensión de funciones por dos años.",
+    "Traslado con cambio de residencia por tres años.",
+    "Apercibimiento."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-15-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 3,
+   "enunciado": "Conducta: Dña. Laura Ríos, sin causa justificada, entra tarde y se marcha antes de finalizar su turno de forma reiterada y, como resultado, acumula un incumplimiento injustificado de la jornada de trabajo de 8 horas en un mismo mes.",
+   "opciones": [
+    "Falta muy grave.",
+    "Falta grave.",
+    "Falta leve."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-15-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 4,
+   "enunciado": "Sanción: En la propuesta de resolución notificada a Dña. Laura Ríos, la unidad instructora propone la imposición de una sanción de:",
+   "opciones": [
+    "Separación del servicio.",
+    "Suspensión de funciones por un año.",
+    "Traslado con cambio de residencia por un año.",
+    "Apercibimiento."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-15-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 5,
+   "enunciado": "Conducta: D. Carlos Paredes, con acceso a secretos oficiales, se lleva una carpeta con documentación clasificada y la deja en su coche. Tras un robo, esa documentación desaparece y, pocos días después, parte de su contenido aparece publicado en prensa y redes, pasando a ser de conocimiento general, apreciándose negligencia en la custodia de secretos oficiales.",
+   "opciones": [
+    "Falta muy grave.",
+    "Falta grave.",
+    "Falta leve."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-15-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 6,
+   "enunciado": "Sanción: En la propuesta de resolución notificada a D. Carlos Paredes, la unidad instructora propone la imposición de una sanción de:",
+   "opciones": [
+    "Despido disciplinario.",
+    "Suspensión de funciones por dos años.",
+    "Traslado con cambio de residencia por tres años.",
+    "Suspensión de empleo y sueldo por cuatro años."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-15-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 7,
+   "enunciado": "Conducta: D. Álvaro Roldán, jefe de servicio de contratación, dicta un acuerdo manifiestamente ilegal por el que adjudica un contrato millonario sin procedimiento y sin los informes preceptivos, pese a advertencias previas. Como consecuencia, la Administración sufre un perjuicio grave.",
+   "opciones": [
+    "Falta muy grave.",
+    "Falta grave.",
+    "Falta leve."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-15-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 8,
+   "enunciado": "Sanción: En la propuesta de resolución notificada a D. Álvaro Roldán, la unidad instructora propone la imposición de una sanción de:",
+   "opciones": [
+    "Despido disciplinario.",
+    "Suspensión de funciones por dos años.",
+    "Traslado con cambio de residencia por un año.",
+    "Suspensión de funciones por cuatro años."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-15-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 9,
+   "enunciado": "Conducta: Dña. Nuria Beltrán, instructora de un expediente sancionador, firma la propuesta de resolución en un procedimiento en el que la presunta infractora es su hermana. Pese a esa relación, no se aparta del asunto y continúa tramitándolo hasta elevar la propuesta.",
+   "opciones": [
+    "Falta muy grave.",
+    "Falta grave.",
+    "Falta leve."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-15-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 13)",
+   "n": 10,
+   "enunciado": "Sanción: En la propuesta de resolución notificada a Dña Nuria Beltrán, la unidad instructora propone la imposición de una sanción de:",
+   "opciones": [
+    "Separación del servicio.",
+    "Suspensión de funciones por dos años.",
+    "Traslado con cambio de residencia por tres años.",
+    "Apercibimiento."
+   ],
+   "caso": "caso-15"
+  },
+  {
+   "id": "su-16-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 1,
+   "enunciado": "Un funcionario de nuevo ingreso en la Administración Regional solicita una excedencia para el cuidado de su suegra y se plantea cuánto tiempo puede permanecer en esta situación de acuerdo con el TREBEP:",
+   "opciones": [
+    "Hasta dos años con derecho de reserva de un puesto en la misma localidad.",
+    "Hasta dos años, con derecho de reserva de puesto.",
+    "No se le puede conceder la excedencia porque no lleva dos años como funcionario.",
+    "Hasta tres años, con derecho de reserva del puesto desempeñado durante, al menos, dos años."
+   ],
+   "caso": "caso-16"
+  },
+  {
+   "id": "su-16-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 2,
+   "enunciado": "Uno de los funcionarios está inmerso en la tramitación de un expediente disciplinario por desobediencia abierta a las órdenes de un superior. De acuerdo con el TREBEP esta conducta se califica como:",
+   "opciones": [
+    "Falta grave.",
+    "Falta muy grave.",
+    "Falta leve.",
+    "No está tipificada en el TREBEP."
+   ],
+   "caso": "caso-16"
+  },
+  {
+   "id": "su-16-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 3,
+   "enunciado": "Indique cuando prescribiría la infracción disciplinaria cometida por el funcionario al que se refiere la pregunta anterior:",
+   "opciones": [
+    "A los tres años.",
+    "A los dos años.",
+    "A los seis meses.",
+    "Al año."
+   ],
+   "caso": "caso-16",
+   "sigueA": "su-16-002"
+  },
+  {
+   "id": "su-16-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 4,
+   "enunciado": "Según el TREBEP, en el caso de que a este funcionario se le impusiera una sanción de demérito, la misma consistiría en:",
+   "opciones": [
+    "Traslado con cambio de residencia.",
+    "Separación del servicio.",
+    "Suspensión de empleo y sueldo.",
+    "Penalización a efectos de carrera, promoción o movilidad voluntaria."
+   ],
+   "caso": "caso-16"
+  },
+  {
+   "id": "su-16-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 5,
+   "enunciado": "Señale la respuesta incorrecta. La potestad disciplinaria se ejercerá de acuerdo con los siguientes principios:",
+   "opciones": [
+    "Principio de culpabilidad.",
+    "Principio de presunción de inocencia.",
+    "Principio de proporcionalidad.",
+    "Principio de retroactividad de las disposiciones sancionadoras no favorables."
+   ],
+   "caso": "caso-16"
+  },
+  {
+   "id": "su-16-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 6,
+   "enunciado": "Una funcionaria de nuevo ingreso solicita excedencia voluntaria por agrupación familiar alegando que su cónyuge, funcionario interino de la Junta de Andalucía, reside en otra Comunidad Autónoma. ¿Se le puede denegar su concesión?",
+   "opciones": [
+    "Sí, al tratarse de una funcionaria de nuevo ingreso.",
+    "Sí, puesto que su cónyuge presta servicios en otra Administración Pública.",
+    "Sí, al ser su cónyuge funcionario interino.",
+    "No, al residir su cónyuge en otra localidad y ser empleado público."
+   ],
+   "caso": "caso-16"
+  },
+  {
+   "id": "su-16-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 7,
+   "enunciado": "Uno de los funcionarios de la Dirección General ha sido sancionado por la comisión de una falta leve, debido a la negligencia en el ejercicio de sus funciones. De acuerdo con el TREBEP, ¿cuál es el plazo de prescripción de la sanción impuesta?",
+   "opciones": [
+    "Tres meses.",
+    "Seis meses.",
+    "Nueve meses.",
+    "Un año."
+   ],
+   "caso": "caso-16"
+  },
+  {
+   "id": "su-16-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 8,
+   "enunciado": "Un funcionario de la Consejería es declarado en situación de suspensión provisional. De acuerdo con el TREBEP:",
+   "opciones": [
+    "En esta situación se tiene derecho a percibir las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo.",
+    "El tiempo de permanencia en suspensión provisional no servirá para el cómputo de la suspensión firme.",
+    "Si la suspensión se eleva a firme, el tiempo de duración de la misma se computa como de servicio activo.",
+    "Cuando, por cualquier motivo, la suspensión provisional exceda de seis meses, supondrá la pérdida de su puesto de trabajo."
+   ],
+   "caso": "caso-16"
+  },
+  {
+   "id": "su-16-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 9,
+   "enunciado": "A otro funcionario de la Dirección General se le ofrece la posibilidad de cambiar de puesto y ocupar uno en el que se le adscribiría al Defensor del Pueblo. De aceptar, ¿en qué situación administrativa quedaría respecto a la Administración General del Estado?",
+   "opciones": [
+    "No habría ningún cambio, seguiría estando en servicio activo al seguir prestando servicios en una Institución del Estado.",
+    "Excedencia voluntaria por servicios en el sector público.",
+    "Servicio en otras Administraciones Públicas.",
+    "Servicios especiales."
+   ],
+   "caso": "caso-16"
+  },
+  {
+   "id": "su-16-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Mini supuesto 14)",
+   "n": 10,
+   "enunciado": "Virginia, que dio a luz a su hijo el 6 de enero de 2024, es funcionaria de carrera desde el 11 de enero de 2022. Próximo a finalizar el permiso por maternidad, solicitó una excedencia por cuidado de hijos con comienzo el 1 de julio de 2024. Según el TREBEP:",
+   "opciones": [
+    "No se le puede conceder al no tener todavía cinco años de antigüedad en servicio activo.",
+    "Se le puede conceder y podrá estar en dicha situación hasta el 1 de julio de 2027.",
+    "Se le puede conceder y el puesto de trabajo desempeñado se le reservará durante todo el periodo de excedencia.",
+    "Se le puede conceder y podrá estar en dicha situación hasta el 6 de enero de 2027."
+   ],
+   "caso": "caso-16"
+  },
+  {
+   "id": "su-17-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 1,
+   "enunciado": "Señale cuál pudo ser la circunstancia que habilitara el nombramiento de Paula González como funcionaria interina del Cuerpo General Administrativo:",
+   "opciones": [
+    "El exceso o acumulación de tareas por plazo máximo de seis meses, dentro de un periodo de doce meses.",
+    "La existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera, por un máximo de tres años.",
+    "La ejecución de programas de carácter temporal, que no podrán tener una duración superior a cinco años, no ampliables.",
+    "La sustitución transitoria de los titulares, durante el tiempo necesario, con un mínimo de 6 meses."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 2,
+   "enunciado": "Cuando cese en su puesto de trabajo en la Secretaría de Estado de Educación y se incorpore a su nuevo destino como funcionaria de carrera del Cuerpo de Gestión de la Administración Civil del Estado, ¿en qué situación administrativa le corresponde quedar a Paula González con respecto al Cuerpo General Administrativo?",
+   "opciones": [
+    "En servicio activo.",
+    "En situación de servicio en otras Administraciones Públicas.",
+    "En excedencia voluntaria por prestación de servicios en el sector público.",
+    "En ninguna de las anteriores, dada su condición de funcionaria interina en el Cuerpo General Administrativo."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 3,
+   "enunciado": "¿Cuál de los siguientes NO es uno de los requisitos exigidos a Paula González para la adquisición de la condición de funcionaria de carrera del Cuerpo de Gestión de la Administración Civil del Estado, según el artículo 62 del TREBEP?",
+   "opciones": [
+    "Superación del proceso selectivo.",
+    "Nombramiento por el órgano o autoridad competente.",
+    "Acto de acatamiento de la Constitución y del resto del Ordenamiento Jurídico.",
+    "Toma de posesión dentro del plazo de veinte días."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 4,
+   "enunciado": "Según el TREBEP, la inamovilidad es un derecho de individual que, en correspondencia con la naturaleza jurídica de su relación de servicio, corresponde:",
+   "opciones": [
+    "A todos los empleados públicos.",
+    "Únicamente a los funcionarios de carrera.",
+    "Solamente a los funcionarios de carrera y a los funcionarios interinos.",
+    "Solamente a los funcionarios de carrera y al personal laboral fijo al servicio de las Administraciones Públicas."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 5,
+   "enunciado": "Dos funcionarios adscritos a la Secretaría de Estado de Función Pública tienen una antigüedad de 25 y 23 años, respectivamente. Según la Resolución de 14 de abril de 2026, sobre jornada y horarios de los empleados públicos, este año les corresponderá disfrutar en concepto de vacaciones:",
+   "opciones": [
+    "24 y 23 días hábiles, respectivamente.",
+    "24 días hábiles en ambos casos.",
+    "25 días hábiles en ambos casos.",
+    "25 y 24 días hábiles, respectivamente."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 6,
+   "enunciado": "Continuando con la pregunta anterior, los días de permiso por asuntos particulares que tendrán derecho a disfrutar los funcionarios a que se refiere la misma son:",
+   "opciones": [
+    "9 y 8 días hábiles, respectivamente.",
+    "9 días hábiles en ambos casos.",
+    "8 días hábiles en ambos casos.",
+    "8 y 6 días hábiles, respectivamente."
+   ],
+   "caso": "caso-17",
+   "sigueA": "su-17-005"
+  },
+  {
+   "id": "su-17-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 7,
+   "enunciado": "De conformidad con el Estatuto Básico del Empleado Público, ¿cuál de los siguientes es un permiso de los citados funcionarios?",
+   "opciones": [
+    "Por traslado de domicilio sin cambio de residencia, dos días.",
+    "Por registro o constitución formalizada por documento público de pareja de hecho, quince días.",
+    "Por fallecimiento de familiar del primer grado de afinidad, 5 días hábiles cuando el suceso se produzca en la misma localidad.",
+    "Por accidente o enfermedad grave de un familiar del tercer grado, dos días hábiles."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 8,
+   "enunciado": "Otro funcionario de carrera de la Secretaría de Estado de Función Pública, que desempeñaba un puesto de trabajo con carácter definitivo, obtenido mediante el sistema de libre designación, ha sido declarado en la situación administrativa de servicios especiales. Según el Real Decreto 365/1995, de 10 de marzo, cuando se produzca su reingreso al servicio activo, se le adjudicará:",
+   "opciones": [
+    "Con carácter definitivo, un puesto de igual nivel y similares retribuciones en el mismo municipio.",
+    "Con carácter definitivo, un puesto no inferior en más de dos niveles al de su grado personal en el mismo municipio.",
+    "Con carácter provisional, un puesto de igual nivel y similares retribuciones en el mismo municipio.",
+    "Con carácter provisional, un puesto no inferior en más de dos niveles al de su grado personal en el mismo municipio."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 9,
+   "enunciado": "Otro de los funcionarios de carrera adscrito al Ministerio ha obtenido la condición de personal laboral fijo en el Ayuntamiento de Cártama. ¿En qué situación administrativa se deberá declarar a este funcionario en la AGE cuando se incorpore a su puesto en el Ayuntamiento de Cártama?",
+   "opciones": [
+    "Servicios en entidad local.",
+    "Servicio activo.",
+    "Excedencia voluntaria por prestación de servicios en el sector público.",
+    "Servicio en otras Administraciones Publicas."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 10,
+   "enunciado": "Por la comisión de una falta se impuso a Juan Roldán, uno de los funcionarios de carrera del Departamento, una sanción de suspensión de funciones durante 4 años. ¿Cuál de las siguientes pudo ser la falta cometida por Juan Roldán?",
+   "opciones": [
+    "La grave desconsideración con los superiores, compañeros o subordinados.",
+    "No guardar el debido sigilo respecto a los asuntos que se conozcan por razón del cargo, utilizados en provecho propio.",
+    "Conductas constitutivas de delito doloso relacionadas con el servicio.",
+    "La prevalencia de la condición de empleado público para obtener un beneficio indebido para sí o para otro."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-011",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 11,
+   "enunciado": "¿En qué momento debió solicitar Juan Roldán su reingreso al servicio activo desde la situación administrativa de suspensión firme?",
+   "opciones": [
+    "Dentro del mes siguiente a la finalización del período de duración de la suspensión.",
+    "Dentro de los quince días siguientes a la finalización del período de duración de la suspensión.",
+    "Con un mes de antelación a la finalización del período de duración de la suspensión.",
+    "Con quince días de antelación a la finalización del período de duración de la suspensión."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-012",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 12,
+   "enunciado": "A pesar de solicitar en plazo su reingreso al servicio activo, Juan Roldán fue declarado en la situación de excedencia forzosa. ¿Cuál de las siguientes circunstancias pudo originar dicha declaración?",
+   "opciones": [
+    "El funcionario decidió voluntariamente no aceptar el puesto que se le ofreció.",
+    "El funcionario solicitó expresamente su pase a esta situación administrativa.",
+    "La Administración no le concedió el reingreso al servicio activo en el plazo de seis meses desde su solicitud.",
+    "La Administración no le concedió el reingreso en el plazo de tres meses desde la extinción de la responsabilidad disciplinaria."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-013",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 13,
+   "enunciado": "Durante el tiempo que permanezca en la situación de excedencia forzosa, Juan Roldán tendrá derecho a percibir:",
+   "opciones": [
+    "Las retribuciones básicas, además se le computará el tiempo en dicha situación a efectos de derechos pasivos y de trienios.",
+    "Las retribuciones íntegras, además se le computará el tiempo en dicha situación a efectos de derechos pasivos y de trienios.",
+    "Las retribuciones básicas, pero no se le computará el tiempo en dicha situación a efectos de derechos pasivos y de trienios.",
+    "Las retribuciones íntegras, pero no se le computará el tiempo en dicha situación a efectos de derechos pasivos y de trienios."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-014",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 14,
+   "enunciado": "¿Tendría derecho Juan Roldan a pasar, a su solicitud, a la situación administrativa de excedencia voluntaria incentivada?",
+   "opciones": [
+    "Sí, debiendo permanecer en dicha situación durante un periodo de diez años.",
+    "Sí, debiendo permanecer en dicha situación durante un periodo de cinco años.",
+    "Sí, debiendo permanecer en dicha situación durante un periodo de dos años.",
+    "No, Juan Roldan no se encuentra en ninguno de los supuestos que permiten el pase a la excedencia voluntaria incentivada."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-015",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 15,
+   "enunciado": "Otro funcionario que había sido suspendido de funciones por un periodo de tres meses, no solicitó el reingreso al servicio activo con un mes de antelación a la finalización del período de duración de la suspensión. ¿Qué consecuencias tendrá para este funcionario el incumplimiento de dicha obligación?",
+   "opciones": [
+    "Será declarado de oficio en excedencia voluntaria por interés particular, en la que deberá permanecer, al menos, cinco años.",
+    "Será declarado de oficio en excedencia voluntaria por interés particular, en la que deberá permanecer, al menos, de dos años.",
+    "Será declarado en la situación de excedencia forzosa.",
+    "Este funcionario no estaba obligado a solicitar el reingreso con un mes de antelación a la finalización del período de suspensión."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-016",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 16,
+   "enunciado": "Otro de los funcionarios del Departamento, Marcial Tostado, se ha visto afectado por la supresión de su puesto de trabajo como consecuencia de un plan de empleo y actualmente se encuentra en la primera fase del proceso de reasignación de efectivos. ¿En qué situación administrativa se encuentra Marcial?",
+   "opciones": [
+    "Excedencia forzosa.",
+    "Servicio activo.",
+    "Excedencia voluntaria por interés particular.",
+    "Expectativa de destino."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-017",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 17,
+   "enunciado": "Si Marcial Tostado no obtuviera destino en la primera fase de reasignación de efectivos, ¿en qué situación administrativa se encontraría?",
+   "opciones": [
+    "Servicio activo.",
+    "Excedencia forzosa, en la que podría permanecer un máximo de un año.",
+    "Expectativa de destino, en la que podría permanecer un máximo de seis meses.",
+    "Expectativa de destino, en la que podría permanecer un máximo de un año."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-018",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 18,
+   "enunciado": "Marcial Tostado, tras no obtener destino en las fases anteriores del proceso de reasignación de efctivos, ha pasado a la situación administrativa de expectativa de destino. ¿Qué retribuciones percibirá mientras permanezca en esta situación?",
+   "opciones": [
+    "Únicamente las básicas.",
+    "Las básicas y el complemento de destino del puesto que desempeñaba.",
+    "Las básicas, así como el 50% del complemento de destino y el complemento específico del puesto que desempeñaba.",
+    "Las básicas, así como el complemento de destino y el 50% del complemento específico del puesto que desempeñaba."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-019",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 19,
+   "enunciado": "¿A qué órgano correspondió efectuar la declaración de Marcial Tostado en la situación administrativa de expectativa de destino y durante qué periodo máximo podría permanecer en la misma?",
+   "opciones": [
+    "Al Secretario de Estado de Función Pública, pudiendo permanecer en dicha situación administrativa un máximo de seis meses.",
+    "Al Secretario de Estado de Función Pública, pudiendo permanecer en dicha situación administrativa un máximo de un año.",
+    "Al Subsecretario del Departamento, pudiendo permanecer en dicha situación administrativa un máximo de seis meses.",
+    "Al Subsecretario del Departamento, pudiendo permanecer en dicha situación administrativa un máximo de un año."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-17-020",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 3)",
+   "n": 20,
+   "enunciado": "Mientras se encontraba en expectativa de destino, Marcial Tostado rechazó un puesto de trabajo ubicado en la misma provincia y de características similares al que desempeñaba antes de la aplicación del Plan de Empleo. ¿Qué consecuencias tendrá dicho rechazo?",
+   "opciones": [
+    "Marcial Tostado será declarado en excedencia forzosa.",
+    "Marcial Tostado será declarado en la situación de excedencia voluntaria por interés particular.",
+    "Marcial Tostado continuará en expectativa de destino hasta agotar el periodo máximo de permanencia en dicha situación.",
+    "Marcial Tostado perderá la condición de funcionario de carrera."
+   ],
+   "caso": "caso-17"
+  },
+  {
+   "id": "su-18-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 1,
+   "enunciado": "En su opinión, ¿es constitutiva de falta la conducta realizada por Fidel Casto al impedir que sean detectados los incumplimientos injustificados de la jornada de trabajo de sus compañeros?",
+   "opciones": [
+    "Sí, dicha conducta está tipificada como falta muy grave.",
+    "Sí, dicha conducta está tipificada como falta grave.",
+    "Sí, dicha conducta está tipificada como falta leve.",
+    "No, dicha conducta debe ser considerada como un acto de buen compañerismo."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 2,
+   "enunciado": "¿Ha podido incurrir en responsabilidad Nicolás Duro, jefe directo de Fidel Casto?",
+   "opciones": [
+    "No, solo ha incurrido en responsabilidad Fidel Casto, autor directo de la conducta infractora.",
+    "No, salvo que de la conducta infractora se derive daño grave para la Administración.",
+    "Sí, inducir a la comisión de una falta disciplinaria está tipificado como falta grave.",
+    "Sí, Nicolás Duro, en su condición de inductor, habrá incurrido en la misma responsabilidad que Fidel Casto."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 3,
+   "enunciado": "Indique cuál de los siguientes no es uno de los principios recogidos en el artículo 94 del TREBEP que rige la actuación de la Administración Pública en el ejercicio de la potestad disciplinaria:",
+   "opciones": [
+    "Principio de irretroactividad de toda disposición de naturaleza sancionadora.",
+    "Principio de proporcionalidad.",
+    "Principio de culpabilidad",
+    "Principio de presunción de inocencia."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 4,
+   "enunciado": "De acuerdo con lo dispuesto en el artículo 29 del Real Decreto 33/1986, ¿a cuál de los siguientes órganos correspondería ordenar la incoación de los expedientes disciplinarios instruidos contra Fidel y Nicolás?",
+   "opciones": [
+    "Al Ministro de Industria, Comercio y Turismo.",
+    "Al Subsecretario de Industria, Comercio y Turismo.",
+    "Al Secretario de Estado de Función Pública.",
+    "Al Director General de Función Pública."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 5,
+   "enunciado": "En la resolución por la que se incoan los procedimientos disciplinarios seguidos contra Nicolas y Fidel se ha nombrado instructor a don Justo, funcionario de carrera del Cuerpo de Gestión de la Administración Civil del Estado (Subgrupo A2). De acuerdo con el artículo 30 del Real Decreto 33/1986, ¿podría don Justo instruir tales procedimientos?",
+   "opciones": [
+    "Solo podría instruir el procedimiento disciplinario seguido contra Nicolás.",
+    "Solo podría instruir el procedimiento disciplinario seguido contra Fidel.",
+    "Sí, podría instruir ambos procedimientos disciplinarios.",
+    "No, no podría instruir ninguno de los procedimientos disciplinarios."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 6,
+   "enunciado": "Asimismo, en la citada resolución de incoación, se ha nombrado Secretario de los procedimientos a don Antonio Escribano, funcionario de carrera del Cuerpo General Administrativo de la Administración General del Estado (Subgrupo C1). De acuerdo con el artículo 30 del Real Decreto 33/1986, ¿podría el señor Escribano desempeñar dicha función?",
+   "opciones": [
+    "Solo en el procedimiento disciplinario seguido contra Nicolás.",
+    "Solo en el procedimiento disciplinario seguido contra Fidel.",
+    "Sí, en ambos procedimientos disciplinarios.",
+    "No, en ninguno de los procedimientos disciplinarios."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 7,
+   "enunciado": "Teniendo en cuenta que el instructor del expediente calificó como grave la falta presuntamente cometida por Fidel, ¿se inició en plazo el procedimiento disciplinario seguido contra él?",
+   "opciones": [
+    "No, dado que la infracción prescribió el 7 de enero de 2025.",
+    "Sí, el procedimiento podía iniciarse hasta el 7 de enero de 2026, fecha de prescripción de la infracción.",
+    "Sí, el procedimiento podía iniciarse hasta el 8 de mayo de 2025, fecha de prescripción de la infracción.",
+    "Sí, el procedimiento podía iniciarse hasta el 8 de mayo de 2026, fecha de prescripción de la infracción."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 8,
+   "enunciado": "Dado que el instructor calificó como grave la falta cometida por Fidel, ¿cuál de las siguientes sanciones NO pudo incluir en su propuesta de resolución?",
+   "opciones": [
+    "Separación del servicio.",
+    "Suspensión de funciones.",
+    "Traslado forzoso.",
+    "Demérito."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 9,
+   "enunciado": "En caso de que el instructor, atendiendo a su calificación de la infracción, propusiera imponer a Fidel la sanción de suspensión de funciones, ¿qué duración podría tener la misma?",
+   "opciones": [
+    "No superior a un año.",
+    "No superior a tres años.",
+    "No superior a seis años.",
+    "No superior a seis años ni inferior a tres."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 10,
+   "enunciado": "En caso de que el instructor, atendiendo a su calificación de la infracción, propusiera imponer a Fidel la sanción de traslado con cambio de residencia, ¿durante cuánto tiempo no podría este obtener nuevo destino en la localidad desde la que fuera trasladado?",
+   "opciones": [
+    "Durante un año.",
+    "Durante dos años.",
+    "Durante tres años.",
+    "Durante cinco años."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-011",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 11,
+   "enunciado": "¿Desde qué momento se computaría, en su caso, el plazo de duración de la sanción a la que se refiere la pregunta anterior?",
+   "opciones": [
+    "Desde la comisión de la falta de la que trae causa.",
+    "Desde que se dictara la resolución sancionadora.",
+    "Desde que la resolución sancionadora adquiriera firmeza.",
+    "Desde el momento en que se efectuara el traslado."
+   ],
+   "caso": "caso-18",
+   "sigueA": "su-18-010"
+  },
+  {
+   "id": "su-18-012",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 12,
+   "enunciado": "Señale la opción incorrecta en relación con el procedimiento disciplinario seguido contra Fidel por la comisión de la infracción tipificada como grave:",
+   "opciones": [
+    "Se establecerá la debida separación entre la fase instructora y la sancionadora, encomendándose a órganos distintos.",
+    "Se estructurará atendiendo a los principios de eficacia, celeridad y economía procesal.",
+    "Podrá tramitarse de forma sumaria, aunque deberá respetarse en todo caso el derecho de audiencia al interesado.",
+    "No podrá imponerse sanción sino mediante el procedimiento previamente establecido."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-013",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 13,
+   "enunciado": "Fidel, debido a la ansiedad que le genera la tramitación del expediente disciplinario, opta por presentar su renuncia a la condición de funcionario de carrera. De acuerdo con el TREBEP, dicha renuncia:",
+   "opciones": [
+    "Habrá de ser manifestada por escrito y será aceptada expresamente por la Administración.",
+    "Le inhabilita para ingresar de nuevo en la Administración Pública.",
+    "Podrá serle denegada por necesidades del servicio debidamente motivadas.",
+    "No podrá ser aceptada."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-014",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 14,
+   "enunciado": "Por otro lado, en la instrucción del procedimiento disciplinario seguido contra Nicolás Duro, se acuerda adoptar, como medida cautelar, la suspensión de funciones con carácter provisional. De acuerdo con el TREBEP, dicha suspensión:",
+   "opciones": [
+    "No podrá exceder de seis meses, salvo en caso de paralización del procedimiento imputable al interesado.",
+    "No podrá exceder de seis meses, salvo en caso de paralización del procedimiento imputable a la Administración.",
+    "No podrá exceder de doce meses, salvo en caso de paralización del procedimiento imputable al interesado.",
+    "No podrá exceder de doce meses, en ningún caso."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-015",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 15,
+   "enunciado": "¿Qué retribuciones tendrá derecho a percibir Nicolás Duro durante el periodo de suspensión provisional?",
+   "opciones": [
+    "Sus retribuciones íntegras.",
+    "Únicamente el sueldo del subgrupo A1, al cual se encuentra adscrito.",
+    "Únicamente las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo.",
+    "Durante el periodo de suspensión provisional no tendrá derecho a percibir retribución alguna."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-016",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 16,
+   "enunciado": "Insatisfecho y decepcionado, Nicolás decide jubilarse de forma voluntaria. ¿Qué efectos producirá su jubilación sobre el procedimiento disciplinario que se sigue contra él?",
+   "opciones": [
+    "El procedimiento se declarará extinguido, en todo caso.",
+    "El procedimiento se declarará extinguido, salvo que por parte interesada se inste la continuación del mismo.",
+    "La jubilación de Nicolas no producirá ningún efecto sobre el procedimiento disciplinario, el cuál continuará su tramitación.",
+    "Nicolas no puede jubilarse durante la sustanciación de un procedimiento sancionador."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-017",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 17,
+   "enunciado": "Finalmente, con fecha 7 de julio de 2025 se dictó resolución sancionadora contra Fidel, la cual le fue notificada el día 10 de julio. Mediante la citada resolución, que adquirió firmeza el 11 de agosto de 2025, se impuso a Fidel una suspensión de funciones por periodo de seis meses. ¿Cuál sería el último día del que dispondría la Administración para iniciar la ejecución de la sanción?",
+   "opciones": [
+    "El 11 de julio de 2026.",
+    "El 7 de julio de 2027.",
+    "El 11 de julio de 2027.",
+    "El 11 de agosto de 2027."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-018",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 18,
+   "enunciado": "Señale la respuesta correcta en relación con los efectos de la sanción impuesta a Fidel:",
+   "opciones": [
+    "No supondrá la pérdida de su puesto de trabajo.",
+    "Supondrá la pérdida de su condición de funcionario de carrera.",
+    "Durante el tiempo de permanencia en la misma Fidel tendrá derecho a percibir las retribuciones básicas.",
+    "Fidel deberá solicitar el reingreso al servicio activo con un mes de antelación a la finalización del período de suspensión."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-019",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 19,
+   "enunciado": "En el hipotético caso de que la falta cometida por Fidel hubiese sido calificada como leve, ¿cuál de las siguientes sanciones podría haberle sido impuesta?",
+   "opciones": [
+    "Suspensión de funciones por periodo de un mes.",
+    "Deducción proporcional de retribuciones.",
+    "Traslado forzoso sin cambio de residencia.",
+    "Apercibimiento."
+   ],
+   "caso": "caso-18"
+  },
+  {
+   "id": "su-18-020",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 4)",
+   "n": 20,
+   "enunciado": "Indique cuál de las siguientes NO es una causa de extinción de la responsabilidad disciplinaria, de acuerdo con el Real Decreto 33/1986:",
+   "opciones": [
+    "La incapacidad temporal.",
+    "El indulto.",
+    "La amnistía.",
+    "El cumplimiento de la sanción."
+   ],
+   "caso": "caso-18"
   }
  ]
 }
