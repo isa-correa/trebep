@@ -62,7 +62,9 @@ HOJAS = {
     "21": ("t5-practica", "Práctica: qué cobra y qué se le descuenta", "21-30", "practica"),
     "22": ("cifras", "Cifras y plazos", "", "cierre"),
     "22b": ("cifras-2", "Cifras y plazos: arts. 31 a 51", "", "cierre"),
+    "22c": ("cifras-3", "Cifras y plazos: arts. 52 a 84", "", "cierre"),
     "23b": ("decide-2", "Quién decide: arts. 31 a 51", "", "cierre"),
+    "23c": ("decide-3", "Quién decide: arts. 52 a 84", "", "cierre"),
     "23": ("decide", "Quién decide y qué no se aplica", "", "cierre"),
     "24": ("t6-derechos", "Tres derechos del art. 31", "31", "teoria"),
     "25": ("t6-quien", "Quién negocia y cómo", "32,33", "teoria"),
@@ -87,6 +89,30 @@ HOJAS = {
     "44": ("t8-vacaciones", "Vacaciones y días por antigüedad", "50,51", "teoria"),
     "45": ("t8-cambios", "Qué cambió el 26 de noviembre", "48,49", "teoria"),
     "46": ("t8-practica", "Práctica: test de los arts. 47 a 51", "47-51", "practica"),
+    "47": ("t9-principios", "Principios éticos y PIP del art. 53", "53", "teoria"),
+    "48": ("t9-conducta", "¿Ético o de conducta? Arts. 52 a 54", "52-54", "teoria"),
+    "49": ("t10-requisitos", "Requisitos de acceso", "56", "teoria"),
+    "50": ("t10-principios", "Principios de acceso y los tres impedimentos", "55,56", "teoria"),
+    "51": ("t10-nacionalidad", "Nacionalidad para acceder", "57,58", "teoria"),
+    "52": ("t10-discapacidad", "Personas con discapacidad", "59", "teoria"),
+    "53": ("t10-seleccion", "Órganos y sistemas de selección", "60,61", "teoria"),
+    "54": ("t10-condicion", "Adquirir la condición de funcionario", "62", "teoria"),
+    "55": ("t10-practica", "Práctica: ¿puedo presentarme?", "55-62", "practica"),
+    "56": ("t11-causas", "Causas de pérdida de la condición", "63", "teoria"),
+    "57": ("t11-renuncia", "La renuncia", "64", "teoria"),
+    "58": ("t11-nacionalidad", "Pérdida de nacionalidad e inhabilitación", "65,66", "teoria"),
+    "59": ("t11-jubilacion", "La jubilación", "67", "teoria"),
+    "60": ("t11-rehabilitacion", "La rehabilitación", "68", "teoria"),
+    "61": ("t12-planificacion", "Planificación de recursos humanos", "69", "teoria"),
+    "62": ("t12-oferta", "Oferta de empleo y registros de personal", "70,71", "teoria"),
+    "63": ("t12-puestos", "Puestos, cuerpos y escalas", "72-75", "teoria"),
+    "64": ("t12-grupos", "Los grupos de clasificación", "76", "teoria"),
+    "65": ("t13-provision", "Provisión de puestos", "78", "teoria"),
+    "66": ("t13-concurso", "Concurso frente a libre designación", "79,80", "teoria"),
+    "67": ("t13-movilidad", "Movilidad", "81,83", "teoria"),
+    "68": ("t13-violencia", "Violencia de género y terrorismo", "82", "teoria"),
+    "69": ("t13-entre-admin", "Movilidad entre administraciones", "84", "teoria"),
+    "70": ("ciclo-vida", "El ciclo de vida del funcionario", "", "cierre"),
 }
 
 # bloques de la pestaña Apuntes: (id, etiqueta, nombre, descripción, hojas)
@@ -100,7 +126,12 @@ BLOQUES = [
     ("6", "06", "Negociación colectiva", "Arts. 31 a 38. Derechos de negociación, representación y participación, las mesas, pactos y acuerdos.", ["24", "25", "26", "27", "28", "29", "30", "31"]),
     ("7", "07", "Representación", "Arts. 39 a 46. Delegados y juntas de personal, garantías, elecciones, conflictos y reuniones.", ["32", "33", "34", "35", "36", "37"]),
     ("8", "08", "Jornada, permisos y vacaciones", "Arts. 47 a 51. Jornada y teletrabajo, permisos y vacaciones.", ["38", "39", "40", "41", "42", "43", "44", "45", "46"]),
-    ("9", "09", "Cierre", "Cifras y plazos y quién decide en los arts. 1 a 51. Para repasar.", ["22", "22b", "23", "23b"]),
+    ("9", "09", "Código de conducta", "Arts. 52 a 54. Deberes, principios éticos y de conducta, y qué es cada cosa.", ["47", "48"]),
+    ("10", "10", "Acceso al empleo público", "Arts. 55 a 62. Principios, requisitos, nacionalidad, discapacidad, selección y toma de la condición de funcionario.", ["49", "50", "51", "52", "53", "54", "55"]),
+    ("11", "11", "Pérdida y rehabilitación", "Arts. 63 a 68. Causas de pérdida de la condición, renuncia, inhabilitación, jubilación y rehabilitación.", ["56", "57", "58", "59", "60"]),
+    ("12", "12", "Planificación y estructura", "Arts. 69 a 77. Planificación, oferta de empleo, registros, puestos, cuerpos y grupos de clasificación.", ["61", "62", "63", "64"]),
+    ("13", "13", "Provisión y movilidad", "Arts. 78 a 84. Provisión de puestos, concurso y libre designación, movilidad y movilidad entre administraciones.", ["65", "66", "67", "68", "69"]),
+    ("14", "14", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 84. Para repasar.", ["22", "22b", "22c", "23", "23b", "23c", "70"]),
 ]
 
 
@@ -139,7 +170,7 @@ def main():
         if len(pdfs) != 1:
             sys.exit("Falta la hoja %s (o hay más de una) en %s" % (n, carpeta))
         w, h = convertir(pdfs[0], os.path.join(salida, eid + "-1.webp"))
-        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=8" % eid, "w": w, "h": h}], "a": arts}
+        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=9" % eid, "w": w, "h": h}], "a": arts}
 
     # quita las imágenes de hojas que ya no existen (por ejemplo, si cambia un id)
     for f in os.listdir(salida):
