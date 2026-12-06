@@ -15,7 +15,7 @@
    "A veinte semanas.",
    "A veintidós semanas."
   ],
-  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 21 semanas (19 más 2)."
+  "ojo":"Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 21 semanas (19 más 2). En clase: marcado como IMP, sobre todo el disfrute interrumpido. Las 6 semanas obligatorias son ininterrumpidas y a jornada completa; el resto, a tiempo completo o parcial si lo permite el servicio. El disfrute interrumpido necesita preaviso de 15 días y se hace en semanas completas. Si los dos progenitores trabajan en la misma unidad y el disfrute perturba gravemente el servicio, la unidad puede aplazar las semanas de cuidado hasta los 8 años por un periodo razonable, por escrito y tras ofrecer una alternativa más flexible. Los cursos de formación solo tras las 6 semanas obligatorias. Si fallece un progenitor, el otro disfruta de todo el permiso o de lo que quede. Ampliaciones: 2 semanas más por discapacidad del hijo (1 por progenitor; las dos, en monoparental); 2 semanas más por cada hijo a partir del segundo en partos, adopciones, guardas o acogimientos múltiples; y, por hospitalización del neonato más de 7 días, tantos días como dure, con un máximo de 13 semanas adicionales. 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-002": {
   "bloque": "jornada",
@@ -26,7 +26,7 @@
    "No. Son seis semanas, no ocho.",
    "Es esta. Seis semanas ininterrumpidas inmediatamente posteriores al parto, a jornada completa (**art. 49.a, 1.º**).",
    "No. Deben ser ininterrumpidas, no acumuladas o interrumpidas."
-  ]
+  ],"ojo":"En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-003": {
   "bloque": "jornada",
@@ -37,7 +37,7 @@
    "No. El preaviso es de quince días, no de diez.",
    "No. No se pueden disfrutar días sueltos, sino semanas completas.",
    "No. Ni diez días de preaviso ni días sueltos."
-  ]
+  ],"ojo":"En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-004": {
   "bloque": "jornada",
@@ -55,7 +55,7 @@
    "A treinta y cinco semanas.",
    "A treinta y seis semanas."
   ],
-  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 34 semanas (21 más 13)."
+  "ojo":"Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 34 semanas (21 más 13). En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-005": {
   "bloque": "jornada",
@@ -66,7 +66,7 @@
    "Es esta. La quinta semana cae en las seis de descanso obligatorio, y solo después de ese período se puede participar en los cursos (**art. 49.a**).",
    "No. No depende del horario.",
    "No. Basta con que haya finalizado el descanso obligatorio, no todo el permiso."
-  ]
+  ],"ojo":"En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-006": {
   "bloque": "jornada",
@@ -83,7 +83,7 @@
    "Sí, con el único requisito de preavisar con al menos quince días de antelación.",
    "Sí, cuando las necesidades del servicio lo permitan y en los términos reglamentariamente establecidos.",
    "Sí, pero únicamente las tres semanas que puede disfrutar hasta que sus hijos cumplan ocho años."
-  ]
+  ],"ojo":"En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-007": {
   "bloque": "jornada",
@@ -101,7 +101,7 @@
    "Permiso parental.",
    "Permiso del progenitor diferente de la madre biológica."
   ],
-  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes se llamaba permiso del progenitor diferente de la madre biológica."
+  "ojo":"Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes se llamaba permiso del progenitor diferente de la madre biológica. En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-008": {
   "bloque": "jornada",
@@ -119,7 +119,7 @@
    "Treinta y cuatro semanas.",
    "Treinta y ocho semanas."
   ],
-  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 32 semanas."
+  "ojo":"Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran 32 semanas. En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-009": {
   "bloque": "jornada",
@@ -137,7 +137,7 @@
    "Once semanas.",
    "Trece semanas."
   ],
-  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran cuatro semanas en monoparentalidad (dos en el ordinario)."
+  "ojo":"Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. Antes eran cuatro semanas en monoparentalidad (dos en el ordinario). En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-010": {
   "bloque": "jornada",
@@ -149,7 +149,7 @@
    "No. Son ocho semanas, no seis.",
    "No. Puede disfrutarse hasta los ocho años y la hija tiene seis."
   ],
-  "ojo": "Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. La respuesta no cambia: el permiso parental pasa de la letra g a la c."
+  "ojo":"Cambiado por el Real Decreto-ley 42/2026, en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación en el Congreso. La respuesta no cambia: el permiso parental pasa de la letra g a la c. En clase: permiso parental: hasta 8 semanas, no retribuido, hasta que el menor cumpla 8 años. Es un derecho individual, en semanas completas y con preaviso de 15 días."
  },
  "su-01-011": {
   "bloque": "jornada",
@@ -160,7 +160,7 @@
    "Es esta. La duración no se reduce, salvo que, terminadas las seis semanas obligatorias, se solicite la reincorporación (**art. 49.a**).",
    "No. No se puede reincorporar antes de las seis semanas.",
    "No. No se extingue."
-  ]
+  ],"ojo":"En clase: 6 semanas obligatorias, ininterrumpidas, a jornada completa e inmediatamente posteriores al parto; después, libre disposición (11 semanas, 22 en monoparental) hasta que el menor cumpla 12 meses; y cuidado hasta los 8 años (3 semanas, 6 en monoparental). Total: 20 y 34. Las 6 obligatorias son iguales en los dos casos: lo que se duplica es el bloque de libre disposición y el de cuidado. El profesor aún tiene en sus fotos 2 y 4 semanas para el último bloque; ahora son 3 y 6."
  },
  "su-01-012": {
   "bloque": "jornada",
@@ -171,7 +171,7 @@
    "No. Son solo las retribuciones básicas, no las íntegras.",
    "No. No son cuatro semanas, sino hasta dos meses.",
    "No. Ni cuatro semanas ni retribuciones íntegras."
-  ]
+  ],"ojo":"En clase: adopción, guarda con fines de adopción o acogimiento (temporal de duración no inferior a un año, o permanente): misma duración que el nacimiento. Adopción internacional (IMP): hasta 4 semanas antes de la resolución judicial o administrativa para el desplazamiento al país de origen, y un permiso adicional de hasta 2 meses con solo las retribuciones básicas."
  },
  "su-01-013": {
   "bloque": "jornada",
@@ -182,7 +182,7 @@
    "Es esta. El permiso por adopción internacional puede iniciarse hasta cuatro semanas antes de la resolución judicial (**art. 49.b**).",
    "No. No son seis semanas.",
    "No. No son dos meses: eso es otro permiso."
-  ]
+  ],"ojo":"En clase: adopción, guarda con fines de adopción o acogimiento (temporal de duración no inferior a un año, o permanente): misma duración que el nacimiento. Adopción internacional (IMP): hasta 4 semanas antes de la resolución judicial o administrativa para el desplazamiento al país de origen, y un permiso adicional de hasta 2 meses con solo las retribuciones básicas."
  },
  "su-01-014": {
   "bloque": "jornada",
@@ -199,7 +199,7 @@
    "Sí, siempre que el permiso disfrutado entre los dos no supere cuarenta semanas.",
    "No, porque cada adoptante tiene un derecho individual cuyo ejercicio no puede transferirse.",
    "No, porque por un mismo menor solo uno de los adoptantes puede disfrutar del permiso."
-  ]
+  ],"ojo":"En clase: adopción, guarda con fines de adopción o acogimiento (temporal de duración no inferior a un año, o permanente): misma duración que el nacimiento. Adopción internacional (IMP): hasta 4 semanas antes de la resolución judicial o administrativa para el desplazamiento al país de origen, y un permiso adicional de hasta 2 meses con solo las retribuciones básicas."
  },
  "su-01-015": {
   "bloque": "jornada",
@@ -211,7 +211,7 @@
    "No. Los ocho años son para las tres semanas del apartado 3.º.",
    "No. El cómputo no empieza al terminar el descanso obligatorio."
   ],
-  "enunciado": "Marta y Álvaro han disfrutado las seis semanas de descanso obligatorio y reservan tres para cuando su hijo cumpla cinco años. Según el artículo 49 del TREBEP, ¿hasta cuándo podrán disfrutar cada uno las once semanas restantes?"
+  "enunciado": "Marta y Álvaro han disfrutado las seis semanas de descanso obligatorio y reservan tres para cuando su hijo cumpla cinco años. Según el artículo 49 del TREBEP, ¿hasta cuándo podrán disfrutar cada uno las once semanas restantes?","ojo":"En clase: adopción, guarda con fines de adopción o acogimiento (temporal de duración no inferior a un año, o permanente): misma duración que el nacimiento. Adopción internacional (IMP): hasta 4 semanas antes de la resolución judicial o administrativa para el desplazamiento al país de origen, y un permiso adicional de hasta 2 meses con solo las retribuciones básicas."
  },
  "su-01-016": {
   "bloque": "jornada",
@@ -223,7 +223,7 @@
    "No. No se exige la conformidad de los adoptantes.",
    "Es esta. Puede aplazarse por un período razonable, justificándolo por escrito y tras ofrecer una alternativa más flexible (**art. 49.b**)."
   ],
-  "enunciado": "Marta y Álvaro solicitan disfrutar en las mismas fechas las tres semanas de permiso utilizables hasta que su hijo cumpla ocho años. Si ello altera seriamente el funcionamiento de la unidad, ¿podrá aplazarse su disfrute según el artículo 49 del TREBEP?"
+  "enunciado": "Marta y Álvaro solicitan disfrutar en las mismas fechas las tres semanas de permiso utilizables hasta que su hijo cumpla ocho años. Si ello altera seriamente el funcionamiento de la unidad, ¿podrá aplazarse su disfrute según el artículo 49 del TREBEP?","ojo":"En clase: adopción, guarda con fines de adopción o acogimiento (temporal de duración no inferior a un año, o permanente): misma duración que el nacimiento. Adopción internacional (IMP): hasta 4 semanas antes de la resolución judicial o administrativa para el desplazamiento al país de origen, y un permiso adicional de hasta 2 meses con solo las retribuciones básicas."
  },
  "su-01-017": {
   "bloque": "jornada",
@@ -234,7 +234,7 @@
    "Es esta. La reducción es de al menos la mitad de la jornada, con retribuciones íntegras (**art. 49.e**).",
    "No. Las retribuciones son íntegras.",
    "No. Ni es hasta la mitad ni se disminuyen las retribuciones."
-  ]
+  ],"ojo":"En clase: hijo menor con cáncer u otra enfermedad grave: reducción de al menos la mitad de la jornada, con retribuciones íntegras, hasta los 23 años (26 si la discapacidad igual o superior al 65 % está reconocida antes de los 23). La Ley 4/2026, en vigor desde el 23-10-2026, permite ampliarlo en casos de discapacidad grave o dependencia de grado III y repartirlo hasta el 100 % entre ambos progenitores; si los dos trabajan y el otro no cobra íntegro, solo uno percibe retribución íntegra."
  },
  "su-01-018": {
   "bloque": "jornada",
@@ -245,7 +245,7 @@
    "No. La mitad conlleva disminución proporcional.",
    "No. Dos tercios conllevan disminución proporcional.",
    "No. Hay un caso en que se mantienen: un tercio o menos."
-  ]
+  ],"ojo":"En clase: marcado como IMP: violencia de género o sexual sobre la mujer funcionaria. Faltas de asistencia justificadas, reducción de jornada con disminución proporcional de la retribución y reordenación del tiempo de trabajo. Las retribuciones son íntegras si la reducción es de un tercio o menos."
  },
  "su-01-019": {
   "bloque": "jornada",
@@ -256,7 +256,7 @@
    "No. Dieciocho meses desde el final de 2026 no llegan a diciembre de 2027.",
    "Es esta. Pueden disfrutarse mientras no hayan pasado más de dieciocho meses desde el final del año en que se originó la situación: 31 de diciembre de 2026 más dieciocho meses, 30 de junio de 2028 (**art. 50.2**).",
    "No. Sería exceder los dieciocho meses."
-  ]
+  ],"ojo":"En clase: pregunta de examen: si un permiso por nacimiento, una incapacidad temporal o el riesgo durante el embarazo o la lactancia impiden disfrutar las vacaciones en el año natural, pueden disfrutarse aunque haya terminado el año, siempre que no hayan pasado 18 meses desde el final del año en que se originaron (también si sobreviene una vez iniciado el periodo vacacional)."
  },
  "su-01-020": {
   "bloque": "jornada",
@@ -267,6 +267,6 @@
    "No. La jubilación forzosa por edad no se menciona expresamente.",
    "No. Las vacaciones no pueden sustituirse por una cuantía económica (**art. 50.3**).",
    "Es esta. El artículo menciona en particular la jubilación por incapacidad permanente y el fallecimiento (**art. 50.3, párrafo segundo**)."
-  ]
+  ],"ojo":"En clase: marcado como IMP: las vacaciones no se sustituyen por dinero. Solo si la relación termina por causas ajenas a la voluntad del funcionario (en particular, jubilación por incapacidad permanente o fallecimiento) hay compensación económica por las devengadas y no disfrutadas, hasta un máximo de 18 meses. Si hay renuncia voluntaria, hay que garantizar el disfrute de las devengadas."
  }
 }
