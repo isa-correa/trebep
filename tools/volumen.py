@@ -170,7 +170,7 @@ def main():
         if len(pdfs) != 1:
             sys.exit("Falta la hoja %s (o hay más de una) en %s" % (n, carpeta))
         w, h = convertir(pdfs[0], os.path.join(salida, eid + "-1.webp"))
-        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=11" % eid, "w": w, "h": h}], "a": arts}
+        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=12" % eid, "w": w, "h": h}], "a": arts}
 
     # quita las imágenes de hojas que ya no existen (por ejemplo, si cambia un id)
     for f in os.listdir(salida):
