@@ -778,7 +778,8 @@
       if (punto && !lista) { h += "<ul>"; lista = true; }
       if (!punto && lista) { h += "</ul>"; lista = false; }
       if (punto) h += "<li>" + esc(t.slice(2)) + "</li>";
-      else if (/^\d+\. /.test(t) && t.length < 90 || /^Publicación \d+$/.test(t)) h += '<p class="sub">' + esc(t) + "</p>";
+      /* Subtítulo: «1. ...» corto, «Publicación 2» o un nombre suelto sin punto final («Marta López»). */
+      else if (/^\d+\. /.test(t) && t.length < 90 || /^Publicación \d+$/.test(t) || t.length < 40 && /[^.:;?!)]$/.test(t)) h += '<p class="sub">' + esc(t) + "</p>";
       else if (/^[a-e]\) /.test(t)) h += '<p class="apartado">' + esc(t) + "</p>";
       else h += "<p>" + esc(t) + "</p>";
     });
