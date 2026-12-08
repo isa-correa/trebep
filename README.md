@@ -8,7 +8,7 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
 
 - Las **1034 preguntas** del aula virtual están extraídas en `tools/preguntas.json` (con id estable): 16 tests de autoevaluación (275), 10 oficiales (195), 5 de votaciones (162), 17 exámenes (241), 2 ejercicios (27) y 12 supuestos (134).
 - Las respuestas razonadas se van añadiendo en `tools/respuestas/*.json`. Solo entran en la web las preguntas con respuesta, y un supuesto solo sale cuando tiene todas las suyas.
-- Los apuntes del profesor (`TREBEP_apuntes_fuente.html`) llegan a la clase 3, arts. 1 a 84. Lo que marca como estrella, clave de examen o poco preguntado está en `tools/marcas.py`, y sus explicaciones y ejemplos de clase van en el campo `ojo` de cada pregunta, empezando por «En clase:». Falta desde el art. 85 (situaciones administrativas).
+- Los apuntes del profesor (`TREBEP_apuntes_fuente.html`) llegan a los arts. 1 a 92 y el RD 365/1995. Lo que marca como estrella, clave de examen o poco preguntado está en `tools/marcas.py`, y sus explicaciones y ejemplos de clase van en el campo `ojo` de cada pregunta, empezando por «En clase:». Falta desde el art. 93 (régimen disciplinario).
 
 ## Flujo
 
@@ -29,7 +29,7 @@ Autoevaluación, Oficiales, Votaciones, Exámenes y Ejercicios salen en Examen. 
 
 ## Apuntes (tools/volumen.py)
 
-La pestaña Apuntes lleva el volumen «TREBEP · Apuntes» (78 hojas A4 apaisadas, arts. 1 a 84): una entrada con el método del supuesto y los señuelos, trece bloques con su teoría y su práctica (ámbito, clases de empleados, derechos, carrera, retribuciones, negociación colectiva, representación, jornada, permisos y vacaciones, código de conducta, acceso, pérdida de la condición, planificación y estructura, y provisión y movilidad) y un cierre con cifras y plazos, quién decide y el ciclo de vida del funcionario. Se importa con:
+La pestaña Apuntes lleva el volumen «TREBEP · Apuntes» (94 hojas A4 apaisadas, arts. 1 a 92 y RD 365/1995): una entrada con el método del supuesto y los señuelos, catorce bloques con su teoría y su práctica (ámbito, clases de empleados, derechos, carrera, retribuciones, negociación colectiva, representación, jornada, permisos y vacaciones, código de conducta, acceso, pérdida de la condición, planificación y estructura, provisión y movilidad, y situaciones administrativas) y un cierre con cifras y plazos, quién decide y el ciclo de vida del funcionario. Se importa con:
 
 ```bash
 python3 tools/construir.py                                  # primero, para que data/trebep.js tenga las preguntas
@@ -37,7 +37,7 @@ mkdir -p /tmp/hojas && cp /ruta/a/2_Apuntes_por_bloques/*/*.pdf /tmp/hojas/
 python3 -I tools/volumen.py /tmp/hojas                     # PDF -> img/esquemas/*.webp y data/esquemas.js
 ```
 
-Hace falta PyMuPDF y Pillow. Cada hoja declara en `HOJAS` qué artículos cubre, y cada pregunta recibe hasta 5 hojas de teoría cuyos artículos coinciden con los de su precepto (las más concretas primero), que salen en el botón «Consultar apuntes». Las hojas de entrada, práctica y cierre salen en Apuntes pero no cuelgan de ninguna pregunta. Para añadir una hoja nueva: ponla en la carpeta con su número (una hoja intercalada lleva letra, como la 05b), añade una línea a `HOJAS` (y a `BLOQUES` si hay bloque nuevo) y vuelve a ejecutar. Sube el número `?v=` de `esquemas.js` en `index.html` para que el móvil no use la versión guardada.
+Hace falta PyMuPDF y Pillow. Cada hoja declara en `HOJAS` qué artículos cubre (con apartado, como `87.1`, si es más concreta; los del RD 365/1995 con prefijo, como `RD365 12`), y cada pregunta recibe hasta 5 hojas de teoría cuyos artículos coinciden con los de su precepto (las más concretas primero), que salen en el botón «Consultar apuntes». Las hojas de entrada, práctica y cierre salen en Apuntes pero no cuelgan de ninguna pregunta. Para añadir una hoja nueva: ponla en la carpeta con su número (una hoja intercalada lleva letra, como la 05b), añade una línea a `HOJAS` (y a `BLOQUES` si hay bloque nuevo) y vuelve a ejecutar. Sube el número `?v=` de `esquemas.js` en `index.html` para que el móvil no use la versión guardada.
 
 ## Movimiento
 
