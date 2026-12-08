@@ -4,6 +4,7 @@ Si algo no cuadra, avisa y para. Uso (desde la raíz): python3 tools/construir.p
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from marcas import marca  # lo que el profesor marca como muy preguntado o poco preguntado
+from notas import estructurar  # la nota «Ojo» en apartados y viñetas
 
 D = json.load(open("tools/preguntas.json", encoding="utf8"))
 R = {}
@@ -68,6 +69,8 @@ for p in D["preguntas"]:
     if re.search("[—–]", json.dumps(r, ensure_ascii=False)):
         err.append(f"{p['id']}: lleva raya o semirraya")
     q = {**p, **r}
+    if q.get("ojo"):
+        q["ojo"] = estructurar(q["ojo"])
     m = marca(q)
     if m:
         q["marca"] = m

@@ -71,6 +71,26 @@
 
   function esc(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   function rico(t) { return esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>"); } /* Un salto de línea en la justificación separa los pasos. */
+  /* Nota «Ojo»: apartados («# Título») con viñetas («- ») y subviñetas («  - »), como la deja tools/notas.py.
+     Un apartado de una sola frase se pinta como párrafo. */
+  function htmlOjo(t) {
+    var secciones = [], s = null;
+    t.split("\n").forEach(function (l) {
+      if (/^# /.test(l)) { s = { titulo: l.slice(2), items: [] }; secciones.push(s); return; }
+      if (!s) { s = { titulo: "Ojo", items: [] }; secciones.push(s); }
+      if (/^\s+- /.test(l) && s.items.length) s.items[s.items.length - 1].hijos.push(l.replace(/^\s+- /, ""));
+      else if (l.trim()) s.items.push({ texto: l.replace(/^- /, ""), hijos: [] });
+    });
+    function lista(items) {
+      return "<ul>" + items.map(function (it) {
+        return "<li>" + rico(it.texto) + (it.hijos.length ? "<ul>" + it.hijos.map(function (x) { return "<li>" + rico(x) + "</li>"; }).join("") + "</ul>" : "") + "</li>";
+      }).join("") + "</ul>";
+    }
+    return '<div class="ojo">' + secciones.map(function (x) {
+      var solo = x.items.length === 1 && !x.items[0].hijos.length;
+      return '<p class="ojo-tit">' + esc(x.titulo) + "</p>" + (solo ? "<p>" + rico(x.items[0].texto) + "</p>" : lista(x.items));
+    }).join("") + "</div>";
+  }
   function barajar(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function coma(n) { return n.toFixed(2).replace(".", ","); }
   function reloj(s) {
@@ -822,7 +842,7 @@
     p.opciones.forEach(function (o, i) {
       h += '<div class="razon' + (ok.indexOf(i) >= 0 ? " es" : "") + '"><b class="l">' + LETRAS[i] + ")</b><span>" + rico(p.justificaciones[i]) + "</span></div>";
     });
-    if (p.ojo) h += '<p class="ojo"><b>Ojo:</b> ' + rico(p.ojo) + "</p>";
+    if (p.ojo) h += htmlOjo(p.ojo);
     if (p.revisar) h += '<p class="revisar"><b>Por confirmar:</b> ' + rico(p.revisar) + " Comprueba esta respuesta con tu academia.</p>";
     if (tieneApuntes(id)) h += '<button type="button" class="btn-apoyo" data-a="apuntes" data-v="' + id + '">' + ICONOS.libro + "Consultar apuntes</button>";
     return h + "</div></article>";
