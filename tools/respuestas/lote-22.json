@@ -188,7 +188,7 @@
    "Es esta. Cuenta todo el tiempo: 24 años, 24 días de vacaciones y 8 trienios (9 días de asuntos particulares). La excedencia por cuidado de familiares es computable a efectos de trienios (**art. 89.4**).",
    "No. Resta los 2 años de excedencia, que sí computan (**art. 89.4**); además, con 22 años le corresponderían 24 días de vacaciones, no 23."
   ],
-  "ojo": "Trampa: no toda excedencia resta. La excedencia por cuidado de familiares computa para trienios (art. 89.4); la voluntaria por interés particular no (art. 89.2)."
+  "ojo": "Trampa: no toda excedencia resta. La excedencia por cuidado de familiares computa para trienios (art. 89.4); la voluntaria por interés particular no (art. 89.2). En clase: la excedencia por cuidado de familiares computa a efectos de trienios, carrera y Seguridad Social."
  },
  "su-13-007": {
   "bloque": "jornada",
@@ -210,7 +210,8 @@
    "No. Tampoco descuenta bien los 8 años de excedencia voluntaria por interés particular, que no se computan (**art. 89.2**).",
    "No. Con 18 años de servicio efectivo corresponden 23 días de vacaciones (tramo de 15 años), no 24.",
    "Es esta. 26 años desde 1999, menos los 8 de excedencia voluntaria por interés particular, que no computan (**art. 89.2**): 18 años de servicio. Vacaciones: 22 + 1 = 23 (tramo de 15 años). Son 6 trienios: 6 + 2 = 8 días de asuntos particulares."
-  ]
+  ],
+  "ojo": "En clase: en la excedencia voluntaria por interés particular no se computa el tiempo a efectos de ascensos, trienios ni Seguridad Social."
  },
  "su-14-001": {
   "bloque": "disciplina",
@@ -438,7 +439,8 @@
    "No. El máximo son tres años, no dos.",
    "No. La excedencia por cuidado de familiares no exige antigüedad mínima. Los cinco años son un requisito de la voluntaria por interés particular (**art. 89.2**).",
    "Es esta. La suegra es familiar de primer grado de afinidad, dentro del segundo grado que cubre el **art. 89.4**: hasta tres años, con reserva del puesto desempeñado al menos dos años, y después un puesto en la misma localidad de igual retribución."
-  ]
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
  },
  "su-16-002": {
   "bloque": "disciplina",
@@ -493,7 +495,8 @@
    "No. Que el cónyuge preste servicios en otra Administración no es el obstáculo: el requisito es que resida en otra localidad desempeñando un puesto definitivo como funcionario de carrera o laboral fijo en cualquier Administración (**art. 89.3**).",
    "Es esta. El cónyuge debe tener un puesto de carácter definitivo como funcionario de carrera o como laboral fijo (**art. 89.3**). Un interino no cumple, y por eso puede denegarse.",
    "No. Residir en otra localidad siendo empleado público no basta: falta que sea funcionario de carrera o laboral fijo con puesto definitivo (**art. 89.3**)."
-  ]
+  ],
+  "ojo": "En clase: el cónyuge (no la pareja de hecho, según el profesor) ha de residir en otra localidad con un puesto definitivo como funcionario de carrera o laboral fijo. Si es interino, laboral temporal o su puesto es provisional, no sirve. No exige servicios previos (se puede pedir desde el primer día) y no da ningún derecho: ni retribuciones, ni cómputo, ni reserva. Es para reunirse con el cónyuge, no para cuidar a la familia. En la AGE dura entre dos y quince años."
  },
  "su-16-007": {
   "bloque": "disciplina",
@@ -518,7 +521,7 @@
   ]
  },
  "su-16-009": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 87.1.d del TREBEP y art. 4.e del RD 365/1995",
   "correcta": 3,
   "justificaciones": [
@@ -526,10 +529,11 @@
    "No. La excedencia voluntaria por prestación de servicios en el sector público es para quien pasa a otro cuerpo o a personal laboral fijo, no para quien tiene una causa propia de servicios especiales.",
    "No. El servicio en otras Administraciones Públicas es para quien obtiene destino en una Administración distinta (**art. 88**), no para quien se adscribe al Defensor del Pueblo.",
    "Es esta. Ser adscrito a los servicios del Tribunal Constitucional o del Defensor del Pueblo es causa de servicios especiales (**art. 87.1.d**; **art. 4.e del RD 365/1995**)."
-  ]
+  ],
+  "ojo": "En clase: adscrito al Tribunal Constitucional o al Defensor del Pueblo, siempre servicios especiales. En el Tribunal de Cuentas depende: por libre designación, servicios especiales; por concurso, servicio activo. Pregunta rebuscada que ya ha caído."
  },
  "su-16-010": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 89.4 del TREBEP y art. 14 del RD 365/1995",
   "correcta": 3,
   "justificaciones": [
@@ -537,7 +541,8 @@
    "No. Los tres años cuentan desde la fecha de nacimiento (6 de enero de 2024), no desde que comienza la excedencia: hasta el 6 de enero de 2027.",
    "No. El puesto se reserva al menos dos años; después, la reserva pasa a un puesto en la misma localidad y de igual retribución (**art. 89.4**).",
    "Es esta. La excedencia por cuidado de hijos dura hasta tres años desde el nacimiento (**art. 89.4**): hasta el 6 de enero de 2027."
-  ]
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución. En clase: hay que pedir el reingreso antes de que acabe la excedencia. Si se acaban los tres años sin pedirlo, EVIP de oficio: se pierde la reserva y hay que cumplir dos años y concursar."
  },
  "su-17-001": {
   "bloque": "clases",
@@ -552,7 +557,7 @@
   "ojo": "Cifras del art. 10 tras la reforma: vacantes 3 años; programas temporales 3 años, ampliables 12 meses; exceso de tareas 9 meses dentro de 18."
  },
  "su-17-002": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 10.5 del TREBEP y art. 15.1 del RD 365/1995",
   "correcta": 3,
   "justificaciones": [
@@ -560,7 +565,8 @@
    "No. El servicio en otras Administraciones Públicas es para funcionarios de carrera que obtienen destino en otra Administración (**art. 88**).",
    "No. La excedencia por prestación de servicios en el sector público exige ser funcionario de carrera; el desempeño de un puesto como interino no habilita para pasar a ella (**art. 15.1 del RD 365/1995**).",
    "Es esta. Como interina no tiene situación administrativa respecto del Cuerpo General Administrativo: su relación simplemente se formaliza como terminada al cesar (**art. 10.3**)."
-  ]
+  ],
+  "ojo": "En clase: las situaciones administrativas solo se predican de los funcionarios de carrera, no de interinos, laborales ni eventuales."
  },
  "su-17-003": {
   "bloque": "acceso",
@@ -619,7 +625,7 @@
   "ojo": "Reforma del 26-11-2026 (RDL 42/2026): el fallecimiento del cónyuge, la pareja de hecho y los familiares de primer grado de consanguinidad pasa a 10 días hábiles; el primer grado de afinidad sigue en 3 o 5 días."
  },
  "su-17-008": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 7.1.a del RD 365/1995",
   "correcta": 2,
   "justificaciones": [
@@ -627,10 +633,11 @@
    "No. La fórmula de «no inferior en más de dos niveles a su grado personal» no es la del reingreso desde servicios especiales.",
    "Es esta. Si el puesto anterior se obtuvo por libre designación, al reingresar desde servicios especiales se le adjudica con carácter provisional un puesto de igual nivel y similares retribuciones en el mismo municipio (**art. 7.1.a**).",
    "No. Lo provisional es correcto, pero el nivel no es «no inferior en más de dos niveles»: es de igual nivel y similares retribuciones (**art. 7.1.a**)."
-  ]
+  ],
+  "ojo": "En clase: pregunta de examen y de caso práctico. Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio. Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
  },
  "su-17-009": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 15.1 del RD 365/1995",
   "correcta": 2,
   "justificaciones": [
@@ -638,7 +645,8 @@
    "No. Al pasar a personal laboral fijo deja de prestar servicios como funcionario de carrera: no sigue en servicio activo.",
    "Es esta. Quien pasa a prestar servicios como personal laboral fijo en una entidad del sector público, como un Ayuntamiento, queda en excedencia voluntaria por prestación de servicios en el sector público (**art. 15.1**).",
    "No. El servicio en otras Administraciones Públicas es para quien obtiene destino como funcionario en otra Administración (**art. 88**); aquí pasa a personal laboral fijo."
-  ]
+  ],
+  "ojo": "En clase: «la más difícil». Se llega al superar un proceso selectivo de otro cuerpo o al pasar al sector público en un régimen distinto del de funcionario de carrera (por ejemplo, laboral fijo). No confundir con el servicio en otras Administraciones Públicas, al que se llega sin examen. Ejemplo de Tina: tiene los cuerpos administrativo y auxiliar, trabaja como administrativa y queda en esta excedencia en el auxiliar. Reingreso: un mes desde el cese o EVIP de oficio, sin reserva."
  },
  "su-17-010": {
   "bloque": "disciplina",
@@ -652,7 +660,7 @@
   ]
  },
  "su-17-011": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 22.3 del RD 365/1995",
   "correcta": 2,
   "justificaciones": [
@@ -660,10 +668,11 @@
    "No. Es antes de que acabe la suspensión, no después, y el plazo no es de quince días.",
    "Es esta. Quien pierde el puesto por la suspensión firme (aquí, cuatro años, más de seis meses) debe solicitar el reingreso con un mes de antelación a la finalización de la suspensión (**art. 22.3**).",
    "No. El plazo es de un mes de antelación, no de quince días."
-  ]
+  ],
+  "ojo": "En clase: pregunta de examen. Quien ha perdido el puesto pide el reingreso con un mes de antelación a que termine la suspensión (peor trato que en servicios especiales). Si no lo pide, EVIP de oficio. Si lo pide, la Administración tiene seis meses para darle puesto; si no, excedencia forzosa de oficio. Si es funcionario de varios cuerpos, la suspensión firme se declara en todos."
  },
  "su-17-012": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Arts. 22.5 y 13.1.b del RD 365/1995",
   "correcta": 2,
   "justificaciones": [
@@ -671,10 +680,11 @@
    "No. La excedencia forzosa no se solicita: se declara de oficio.",
    "Es esta. Si, solicitado el reingreso, no se concede en el plazo de seis meses, se le declara de oficio en excedencia forzosa (**art. 22.5**; **art. 13.1.b**).",
    "No. El plazo es de seis meses, no de tres."
-  ]
+  ],
+  "ojo": "En clase: pregunta de examen. Quien ha perdido el puesto pide el reingreso con un mes de antelación a que termine la suspensión (peor trato que en servicios especiales). Si no lo pide, EVIP de oficio. Si lo pide, la Administración tiene seis meses para darle puesto; si no, excedencia forzosa de oficio. Si es funcionario de varios cuerpos, la suspensión firme se declara en todos."
  },
  "su-17-013": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 13.6 del RD 365/1995",
   "correcta": 0,
   "justificaciones": [
@@ -682,10 +692,11 @@
    "No. No perciben retribuciones íntegras, solo las básicas.",
    "No. Perciben las básicas, y el tiempo sí se computa para derechos pasivos y trienios.",
    "No. Ni son íntegras ni deja de computarse el tiempo: perciben las básicas y el tiempo cuenta."
-  ]
+  ],
+  "ojo": "En clase: IMP. Se llega al agotar el año de expectativa de destino o incumplir sus obligaciones, o cuando un suspenso pide el reingreso y no recibe puesto en seis meses. Solo cobra las retribuciones básicas y sigue cotizando a la Seguridad Social, pero según el profesor no es tiempo de carrera ni de promoción interna. Debe aceptar cualquier puesto de su cuerpo, sin límite de provincia. Si trabaja en el sector público, pasa a excedencia voluntaria."
  },
  "su-17-014": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 18 del RD 365/1995",
   "correcta": 3,
   "justificaciones": [
@@ -693,10 +704,11 @@
    "No. Dura cinco años, pero solo para afectados por un plan de empleo o una reasignación de efectivos: Juan está en suspensión firme.",
    "No. Dos años es el mínimo de la excedencia voluntaria por interés particular, no de la incentivada.",
    "Es esta. La excedencia voluntaria incentivada es para los afectados por un proceso de reasignación de efectivos en sus primeras fases, o en expectativa de destino o excedencia forzosa por un plan de empleo (**art. 18.1 y 18.2**). Juan, en suspensión firme, no está en ninguno de esos supuestos."
-  ]
+  ],
+  "ojo": "En clase: la salida «pactada» de la reasignación. Solo la piden quienes están en las dos primeras fases, en expectativa de destino o en excedencia forzosa por un plan de empleo, no en la forzosa que viene de una suspensión. Dura cinco años y en el mes siguiente hay que pedir el reingreso (si no, EVIP). Indemnización: una mensualidad por año completo de servicio, máximo doce, sin pagas extra ni productividad. No se puede trabajar en el sector público; en el privado, sí."
  },
  "su-17-015": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 22.1, 22.3 y 22.4 del RD 365/1995",
   "correcta": 3,
   "justificaciones": [
@@ -705,10 +717,10 @@
    "No. La excedencia forzosa llega si pide el reingreso y no se le concede en seis meses (**art. 22.5**).",
    "Es esta. Solo debe pedir el reingreso con un mes de antelación quien pierde el puesto por la sanción, y la suspensión firme no lo hace perder cuando no excede de seis meses (**art. 22.1**). Con tres meses, no estaba obligado."
   ],
-  "ojo": "Trampa: el mes de antelación depende de que se haya perdido el puesto. Hasta seis meses de suspensión firme, el puesto se conserva."
+  "ojo": "Trampa: el mes de antelación depende de que se haya perdido el puesto. Hasta seis meses de suspensión firme, el puesto se conserva. En clase: pregunta de examen. Quien ha perdido el puesto pide el reingreso con un mes de antelación a que termine la suspensión (peor trato que en servicios especiales). Si no lo pide, EVIP de oficio. Si lo pide, la Administración tiene seis meses para darle puesto; si no, excedencia forzosa de oficio. Si es funcionario de varios cuerpos, la suspensión firme se declara en todos."
  },
  "su-17-016": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 12.1 del RD 365/1995",
   "correcta": 1,
   "justificaciones": [
@@ -716,10 +728,11 @@
    "Es esta. Quien está en las primeras fases de la reasignación de efectivos sigue en servicio activo: solo pasa a expectativa de destino si no obtiene puesto en ellas (**art. 12.1**).",
    "No. La excedencia voluntaria por interés particular no se produce por estar en un proceso de reasignación.",
    "No. Todavía no ha agotado las fases de reasignación: la expectativa de destino viene después (**art. 12.1**)."
-  ]
+  ],
+  "ojo": "En clase: IMP. Pasan a ella quienes no obtienen puesto en las dos primeras fases de la reasignación de efectivos (6 meses en el mismo ministerio y 3 en cualquiera, las dos en servicio activo). Dura como máximo un año (pregunta repetida cuatro o cinco veces); sin destino, excedencia forzosa. Cobra básicas, complemento de destino y el 50 % del específico, y computa para todo. Debe aceptar puestos de su cuerpo y similares en la misma provincia, concursar y hacer los cursos; si incumple, excedencia forzosa."
  },
  "su-17-017": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 12.1 y 12.2 del RD 365/1995",
   "correcta": 3,
   "justificaciones": [
@@ -728,10 +741,11 @@
    "No. El máximo en expectativa de destino es de un año, no de seis meses (**art. 12.2**).",
    "Es esta. Sin puesto en la reasignación, pasa a expectativa de destino, donde puede permanecer un máximo de un año; después, a excedencia forzosa (**art. 12.2**)."
   ],
-  "revisar": "El art. 12.1 del RD 365/1995 dice que pasan a expectativa de destino quienes no obtienen puesto en las dos primeras fases, y la pregunta habla solo de la primera. Se da por buena la expectativa de un año, que es lo que se pregunta, pero conviene confirmarlo con el profesor."
+  "revisar": "El art. 12.1 del RD 365/1995 dice que pasan a expectativa de destino quienes no obtienen puesto en las dos primeras fases, y la pregunta habla solo de la primera. Se da por buena la expectativa de un año, que es lo que se pregunta, pero conviene confirmarlo con el profesor.",
+  "ojo": "En clase: IMP. Pasan a ella quienes no obtienen puesto en las dos primeras fases de la reasignación de efectivos (6 meses en el mismo ministerio y 3 en cualquiera, las dos en servicio activo). Dura como máximo un año (pregunta repetida cuatro o cinco veces); sin destino, excedencia forzosa. Cobra básicas, complemento de destino y el 50 % del específico, y computa para todo. Debe aceptar puestos de su cuerpo y similares en la misma provincia, concursar y hacer los cursos; si incumple, excedencia forzosa."
  },
  "su-17-018": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 12.5 del RD 365/1995",
   "correcta": 3,
   "justificaciones": [
@@ -739,10 +753,11 @@
    "No. Además de las básicas y el complemento de destino, perciben el 50 % del complemento específico.",
    "No. Se invierte: el complemento de destino se percibe íntegro y el específico al 50 %.",
    "Es esta. En expectativa de destino se perciben las retribuciones básicas, el complemento de destino y el 50 % del complemento específico del puesto que desempeñaban (**art. 12.5**)."
-  ]
+  ],
+  "ojo": "En clase: IMP. Pasan a ella quienes no obtienen puesto en las dos primeras fases de la reasignación de efectivos (6 meses en el mismo ministerio y 3 en cualquiera, las dos en servicio activo). Dura como máximo un año (pregunta repetida cuatro o cinco veces); sin destino, excedencia forzosa. Cobra básicas, complemento de destino y el 50 % del específico, y computa para todo. Debe aceptar puestos de su cuerpo y similares en la misma provincia, concursar y hacer los cursos; si incumple, excedencia forzosa."
  },
  "su-17-019": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 12.2 y 12.4 del RD 365/1995",
   "correcta": 1,
   "justificaciones": [
@@ -750,10 +765,11 @@
    "Es esta. Corresponde a la Secretaría de Estado de Función Pública declarar y cesar la expectativa de destino, y el máximo es de un año (**art. 12.2 y 12.4**).",
    "No. No corresponde al Subsecretario del Departamento, y el máximo no es de seis meses.",
    "No. El año es correcto, pero la declaración la hace la Secretaría de Estado, no el Subsecretario (**art. 12.4**)."
-  ]
+  ],
+  "ojo": "En clase: IMP. Pasan a ella quienes no obtienen puesto en las dos primeras fases de la reasignación de efectivos (6 meses en el mismo ministerio y 3 en cualquiera, las dos en servicio activo). Dura como máximo un año (pregunta repetida cuatro o cinco veces); sin destino, excedencia forzosa. Cobra básicas, complemento de destino y el 50 % del específico, y computa para todo. Debe aceptar puestos de su cuerpo y similares en la misma provincia, concursar y hacer los cursos; si incumple, excedencia forzosa."
  },
  "su-17-020": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 12.3 y 13.1.a del RD 365/1995",
   "correcta": 0,
   "justificaciones": [
@@ -761,7 +777,8 @@
    "No. La excedencia voluntaria por interés particular es la consecuencia de incumplir las obligaciones de la excedencia forzosa (**art. 13.4**), no de la expectativa de destino.",
    "No. Rechazar un puesto de características similares no deja seguir en expectativa: el incumplimiento lo saca de ella.",
    "No. Perder la condición de funcionario no es consecuencia de rechazar un puesto."
-  ]
+  ],
+  "ojo": "En clase: IMP. Pasan a ella quienes no obtienen puesto en las dos primeras fases de la reasignación de efectivos (6 meses en el mismo ministerio y 3 en cualquiera, las dos en servicio activo). Dura como máximo un año (pregunta repetida cuatro o cinco veces); sin destino, excedencia forzosa. Cobra básicas, complemento de destino y el 50 % del específico, y computa para todo. Debe aceptar puestos de su cuerpo y similares en la misma provincia, concursar y hacer los cursos; si incumple, excedencia forzosa."
  },
  "su-18-001": {
   "bloque": "disciplina",
@@ -953,7 +970,7 @@
   ]
  },
  "su-18-018": {
-  "bloque": "situaciones",
+  "bloque": "rd365",
   "precepto": "Art. 90.1 del TREBEP y art. 22 del RD 365/1995",
   "correcta": 0,
   "justificaciones": [
@@ -961,7 +978,8 @@
    "No. La pérdida de la condición de funcionario es la separación del servicio, que no se impone por una falta grave.",
    "No. El suspenso queda privado de todos los derechos inherentes a su condición durante la suspensión (**art. 90.1**).",
    "No. El mes de antelación para pedir el reingreso solo lo exige quien pierde el puesto, y con seis meses de suspensión no se pierde (**art. 22.3 del RD 365/1995**)."
-  ]
+  ],
+  "ojo": "En clase: la suspensión firme se impone por sentencia en causa criminal o por sanción disciplinaria. El límite de seis años es solo para la sanción disciplinaria; por sentencia penal rige lo que diga la condena. Priva de las funciones y de todos los derechos, y no se puede trabajar en ninguna Administración. El puesto se pierde cuando la suspensión excede de seis meses: con justo seis, no."
  },
  "su-18-019": {
   "bloque": "disciplina",

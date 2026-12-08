@@ -1,7 +1,7 @@
 """Lo que el profesor marca en TREBEP_apuntes_fuente.html como estrella, clave de examen o poco preguntado.
 
-Los apuntes llegan al art. 84 (clases 1 a 3, hasta provisión de puestos y movilidad). Falta desde el art. 85
-(situaciones administrativas). Cuando se actualice el HTML, se añaden aquí las marcas nuevas y se vuelve a
+Los apuntes llegan al art. 92 (clases 1 a 4) y al RD 365/1995, que se estudia con el Título VI. Falta desde el
+art. 93 (régimen disciplinario). Cuando se actualice el HTML, se añaden aquí las marcas nuevas y se vuelve a
 ejecutar tools/construir.py.
 
 Cada marca se ata a artículos del TREBEP. Una pregunta recibe la marca si su precepto cita ese artículo
@@ -11,6 +11,8 @@ Entre dos del mismo nivel gana la que va antes en la lista: por eso las concreta
 
 Para añadir una marca: una línea más en MARCAS con (nivel, artículos, lo que dice el profesor).
 Los artículos van separados por comas; "75-83" es un rango de artículos enteros.
+Los del RD 365/1995 llevan delante "RD365 " ("RD365 12, RD365 13"): así el art. 13 del RD no se confunde con
+el art. 13 del TREBEP. Un precepto que cita otra norma (Ley 30/1984, RD 33/1986...) no recibe marcas del TREBEP.
 Después, volver a ejecutar python3 tools/construir.py.
 """
 import re
@@ -68,6 +70,22 @@ MARCAS = [
     ("clave", "79.2", "Posible pregunta de examen: el plazo mínimo para volver a concursar lo fijan las leyes de Función Pública, no el TREBEP (en la AGE, dos años)."),
     ("clave", "82", "El profesor dice que es lo que se pregunta tal cual: traslado forzoso, y la víctima de violencia de género no necesita vacante de necesaria cobertura, la del terrorismo sí."),
 
+    # ---------- Arts. 85 a 92 (clase 4, situaciones administrativas) ----------
+    ("estrella", "87.1", "IMP y «pregunta clarísima»: la lista de servicios especiales es de las más repetidas, con matices cada vez más rebuscados (misión de más de seis meses, Tribunal de Cuentas, alcaldes con dedicación exclusiva, asesores de grupos parlamentarios)."),
+    ("clave", "85", "Pregunta típica: cuál no es situación básica. Expectativa de destino, excedencia forzosa, incentivada y por servicios en el sector público son del RD 365/1995, no del art. 85.1."),
+    ("clave", "87", "Servicios especiales, marcado como IMP: se cobra lo del cargo más los trienios, computa para todo y no hay reserva del puesto concreto."),
+    ("clave", "88", "Se preguntaba a menudo con el nombre cambiado: es «servicio en otras Administraciones Públicas», no el antiguo «servicio en Comunidades Autónomas»."),
+    ("clave", "89.2", "Marcada como IMP: la excedencia voluntaria por interés particular, con cinco años de servicios previos, sin derechos y sin poder concederse con un expediente disciplinario en curso."),
+    ("clave", "89.4", "Pregunta de examen: los aspectos comunes de la excedencia por cuidado de familiares (periodo único por sujeto causante, cómputo y dos años de reserva)."),
+    ("clave", "89.5", "Marcada como IMP: violencia de género o sexual, con dos meses de retribuciones íntegras y seis de reserva, prorrogables hasta dieciocho."),
+
+    # ---------- RD 365/1995 (se estudia con el Título VI) ----------
+    ("clave", "RD365 7", "Pregunta de examen y de caso práctico: a qué puesto se reingresa desde servicios especiales, según se obtuviera el último por libre designación o por concurso."),
+    ("clave", "RD365 12", "Marcada como IMP: la expectativa de destino. El máximo de un año se ha preguntado cuatro o cinco veces."),
+    ("clave", "RD365 13", "Marcada como IMP: la excedencia forzosa, a la que se llega tras la expectativa de destino o tras una suspensión sin puesto en seis meses."),
+    ("clave", "RD365 15", "El profesor la llama «la más difícil» y está entre las tres situaciones no básicas más preguntadas: no confundirla con el servicio en otras AAPP."),
+    ("clave", "RD365 22", "Pregunta de examen: el reingreso desde la suspensión firme se pide con un mes de antelación y la Administración tiene seis meses para dar puesto."),
+
     # Poco preguntado
     ("poco", "31.6", "El profesor dice que no cree que lo pregunten, aunque viene en la ley: legitimación de los sindicatos más representativos para recurrir contra los órganos de selección."),
     ("poco", "39.6", "El profesor lo considera poco importante: el reglamento de la junta se aprueba con dos tercios de sus miembros."),
@@ -80,23 +98,33 @@ def _specs(texto):
     res = []
     for parte in texto.split(","):
         parte = parte.strip()
+        pre = ""
+        if parte.startswith("RD365 "):
+            pre, parte = "RD365:", parte[6:].strip()
         m = re.fullmatch(r"(\d+)-(\d+)", parte)
         if m:
-            res += [(str(a), "") for a in range(int(m.group(1)), int(m.group(2)) + 1)]
+            res += [(pre + str(a), "") for a in range(int(m.group(1)), int(m.group(2)) + 1)]
             continue
         m = re.fullmatch(r"(\d+)((?:\.\w+)*)", parte)
         if m:
-            res.append((m.group(1), m.group(2).lstrip(".")))
+            res.append((pre + m.group(1), m.group(2).lstrip(".")))
     return res
 
 
 def citas(precepto):
-    """Artículos que cita un precepto: 'Art. 10.4 del TREBEP' -> {('10', '4')}."""
+    """Artículos que cita un precepto: 'Art. 10.4 del TREBEP' -> {('10', '4')}; 'Art. 12.1 del RD 365/1995' -> {('RD365:12', '1')}."""
     res = set()
     for trozo in re.split(r";|\s+y\s+(?=arts?\b)|,\s*(?=arts?\b)", precepto, flags=re.I):
         m = re.search(r"\barts?\b\.?\s*(.*)", trozo, re.I)
         if not m:
             continue
+        # De qué norma es el trozo: el RD 365/1995 lleva prefijo; otra ley o reglamento no cuenta como TREBEP.
+        if "365/1995" in trozo:
+            pre = "RD365:"
+        elif "TREBEP" not in trozo and re.search(r"\b(?:Ley|LO|RD|Real Decreto|Orden|CE|Constituci)", trozo):
+            continue
+        else:
+            pre = ""
         # Las disposiciones (DA 13.ª) no son artículos, y "47 bis.2" es el art. 47 bis, no el 2.
         nums = re.split(r"\s(?:de la|del|de)\s|\bTREBEP\b|\b(?:DA|DT|DF)\b", m.group(1))[0]
         nums = re.sub(r"(\d+)\s+bis\b", r"\1", nums)
@@ -106,9 +134,9 @@ def citas(precepto):
             if n.group(3) and not n.group(2):
                 b = int(n.group(3))
                 if b - a <= 20:
-                    res.update((str(x), "") for x in range(a, b + 1))
+                    res.update((pre + str(x), "") for x in range(a, b + 1))
                 continue
-            res.add((str(a), n.group(2).lstrip(".")))
+            res.add((pre + str(a), n.group(2).lstrip(".")))
     return res
 
 
