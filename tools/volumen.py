@@ -25,7 +25,7 @@ from PIL import Image
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "tools"))
-from marcas import citas  # artículos que cita un precepto
+from marcas import citas, _specs, _toca  # artículos que cita un precepto y cómo se comparan
 
 ANCHO = 2400          # píxeles de ancho: suficiente para acercar el zoom sin ver borroso
 MAX_POR_PREGUNTA = 5  # hojas como máximo en el botón de una pregunta
@@ -113,6 +113,24 @@ HOJAS = {
     "68": ("t13-violencia", "Violencia de género y terrorismo", "82", "teoria"),
     "69": ("t13-entre-admin", "Movilidad entre administraciones", "84", "teoria"),
     "70": ("ciclo-vida", "El ciclo de vida del funcionario", "", "cierre"),
+    # Bloque 14. Un apartado ("87.1") afina: la hoja va antes en las preguntas de ese apartado.
+    # "RD365 12" es el art. 12 del RD 365/1995, no el del TREBEP.
+    "71": ("t14-mapa", "El mapa de las situaciones", "85,86,91,92", "teoria"),
+    "72": ("t14-especiales", "Servicios especiales: los supuestos", "87.1,RD365 4,RD365 5,RD365 6", "teoria"),
+    "73": ("t14-frontera", "¿Activo o especiales? Los casos frontera", "87.1,RD365 3,RD365 4", "teoria"),
+    "74": ("t14-especiales-vuelta", "Servicios especiales: efectos y vuelta", "87.2,87.3,RD365 7,RD365 8,RD365 9", "teoria"),
+    "75": ("t14-otras-aapp", "¿Sin examen o con examen? Otras AAPP o sector público", "88,RD365 10,RD365 11,RD365 15", "teoria"),
+    "76": ("t14-escalera", "La escalera de las excedencias", "89.1", "teoria"),
+    "77": ("t14-evip", "EVIP y agrupación familiar", "89.2,89.3,RD365 16,RD365 17", "teoria"),
+    "78": ("t14-cuidado", "Excedencia por cuidado de familiares", "89.4,RD365 14", "teoria"),
+    "79": ("t14-violencia", "Excedencia por violencia de género, sexual o terrorista", "89.5,89.6", "teoria"),
+    "80": ("t14-suspension", "Suspensión de funciones", "90,RD365 21,RD365 22", "teoria"),
+    "81": ("t14-reasignacion", "La reasignación de efectivos", "RD365 3,RD365 12", "teoria"),
+    "82": ("t14-expectativa", "Expectativa, forzosa e incentivada", "RD365 12,RD365 13,RD365 18", "teoria"),
+    "83": ("t14-pasarelas", "Todos los caminos llevan a la EVIP", "89.2", "teoria"),
+    "84": ("t14-matriz", "Reserva y cómputo", "85-90", "teoria"),
+    "22d": ("cifras-4", "Cifras y plazos: arts. 85 a 92", "", "cierre"),
+    "23d": ("decide-4", "Quién decide: arts. 85 a 92", "", "cierre"),
 }
 
 # bloques de la pestaña Apuntes: (id, etiqueta, nombre, descripción, hojas)
@@ -131,20 +149,49 @@ BLOQUES = [
     ("11", "11", "Pérdida y rehabilitación", "Arts. 63 a 68. Causas de pérdida de la condición, renuncia, inhabilitación, jubilación y rehabilitación.", ["56", "57", "58", "59", "60"]),
     ("12", "12", "Planificación y estructura", "Arts. 69 a 77. Planificación, oferta de empleo, registros, puestos, cuerpos y grupos de clasificación.", ["61", "62", "63", "64"]),
     ("13", "13", "Provisión y movilidad", "Arts. 78 a 84. Provisión de puestos, concurso y libre designación, movilidad y movilidad entre administraciones.", ["65", "66", "67", "68", "69"]),
-    ("14", "14", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 84. Para repasar.", ["22", "22b", "22c", "23", "23b", "23c", "70"]),
+    ("14", "14", "Situaciones administrativas", "Arts. 85 a 92 y RD 365/1995. Las situaciones, servicios especiales, otras administraciones, excedencias, suspensión, reasignación y el embudo del funcionario que sobra.", ["71", "72", "73", "74", "75", "76", "77", "78", "79", "80", "81", "82", "83", "84"]),
+    ("15", "15", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 92. Para repasar.", ["22", "22b", "22c", "22d", "23", "23b", "23c", "23d", "70"]),
 ]
 
 
 def articulos(spec):
-    """'8-9,12-13' -> {8, 9, 12, 13}"""
-    res = set()
-    for t in spec.split(","):
-        t = t.strip()
-        if not t:
-            continue
-        a, _, b = t.partition("-")
-        res.update(range(int(a), int(b or a) + 1))
-    return res
+    """'8-9,12-13' -> {8, 9, 12, 13}: los artículos del TREBEP, sin apartados ni los del RD."""
+    return {int(a) for a, _ in _specs(spec) if not a.startswith("RD")}
+
+
+def rd(spec):
+    """'87.1,RD365 4,RD365 12' -> [4, 12]"""
+    return sorted({int(a[6:]) for a, _ in _specs(spec) if a.startswith("RD365:")})
+
+
+def compactar(nums):
+    """[4, 5, 6, 91, 92] -> '4-6,91,92'"""
+    out, nums = [], sorted(nums)
+    for n in nums:
+        if out and out[-1][1] == n - 1:
+            out[-1][1] = n
+        else:
+            out.append([n, n])
+    # dos seguidos van sueltos («14, 15»); desde tres, en rango («4 a 6»)
+    return ",".join(str(a) if a == b else "%d,%d" % (a, b) if b == a + 1 else "%d-%d" % (a, b) for a, b in out)
+
+
+def encaje(cs, spec):
+    """Cuánto encaja una hoja con las citas de una pregunta: None si no toca; si toca, cuántas citas
+    caen en un apartado que la hoja nombra (más es más concreta). Una cita sin apartado toca cualquier
+    hoja de su artículo."""
+    ss = _specs(spec)
+    toca = finos = 0
+    for c in cs:
+        for s_ in ss:
+            if _toca(c, s_):
+                toca += 1
+                finos += bool(s_[1])
+                break
+            if c[0] == s_[0] and not c[1]:
+                toca += 1
+                break
+    return finos if toca else None
 
 
 def convertir(pdf, destino):
@@ -170,7 +217,9 @@ def main():
         if len(pdfs) != 1:
             sys.exit("Falta la hoja %s (o hay más de una) en %s" % (n, carpeta))
         w, h = convertir(pdfs[0], os.path.join(salida, eid + "-1.webp"))
-        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=12" % eid, "w": w, "h": h}], "a": arts}
+        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=12" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
+        if rd(arts):
+            catalogo[eid]["rd"] = compactar(rd(arts))
 
     # quita las imágenes de hojas que ya no existen (por ejemplo, si cambia un id)
     for f in os.listdir(salida):
@@ -191,15 +240,20 @@ def main():
     # pregunta -> hojas que cubren los artículos de su precepto (primero las más concretas)
     s = open(os.path.join(RAIZ, "data", "trebep.js"), encoding="utf-8").read()
     preguntas = json.loads(s[s.index('{"id"'):s.rindex("}") + 1])["preguntas"]
-    candidatas = [(len(articulos(a)), n, eid) for n, (eid, t, a, tipo) in HOJAS.items() if tipo == "teoria" and a]
+    candidatas = [(len(_specs(a)), n, eid, a) for n, (eid, t, a, tipo) in HOJAS.items() if tipo == "teoria" and a]
     por_pregunta = {}
     for p in preguntas:
-        cit = {int(a) for a, _ in citas(p.get("precepto", ""))}
-        if not cit or max(cit) - min(cit) > RANGO_MAX:
+        cs = citas(p.get("precepto", ""))
+        trebep = [int(a) for a, _ in cs if not a.startswith("RD")]
+        if not cs or (trebep and max(trebep) - min(trebep) > RANGO_MAX):
             continue
-        ok = sorted((n_arts, n, eid) for n_arts, n, eid in candidatas if articulos(catalogo[eid]["a"]) & cit)
+        ok = []
+        for tam, n, eid, a in candidatas:
+            e = encaje(cs, a)
+            if e is not None:
+                ok.append((-e, tam, n, eid))
         if ok:
-            por_pregunta[p["id"]] = [eid for _, _, eid in ok[:MAX_POR_PREGUNTA]]
+            por_pregunta[p["id"]] = [eid for *_, eid in sorted(ok)[:MAX_POR_PREGUNTA]]
 
     with open(os.path.join(RAIZ, "data", "esquemas.js"), "w", encoding="utf-8") as f:
         f.write("window.ESQUEMAS = " + json.dumps(catalogo, ensure_ascii=False) + ";\n")
