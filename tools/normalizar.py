@@ -23,34 +23,31 @@ def titulo_caso(t):
     return m.group(1) if m else t
 
 
-# Supuestos que el aula repite pregunta a pregunta: la ficha y la instrucción comunes pasan al enunciado
-# del caso y cada pregunta se queda con lo que cambia. Clave: título del test; "enunciados" va por número.
-FICHA_REINGRESO = "Todos estaban en servicio activo antes de pasar a servicios especiales y su último puesto estaba en Murcia."
-REESCRITOS = {
+# Retoques puntuales sobre el texto del aula, por título del test y número de pregunta:
+#   "negrita": líneas del enunciado que empiezan así van en negrita (lo que cambia de un caso a otro).
+#   "cambios": (texto, por) que corrige una errata del aula.
+RETOQUES = {
+    # Seis casos de reingreso: 1 y 2 son la misma funcionaria con distinta forma de provisión, 3 y 4 igual,
+    # y 5 y 6 solo cambian de grado. La 6 nombra a Abel Rosado, pero la ficha es de María Martín.
     "TREBEP (Mini supuesto 9)": {
-        "caso": "\n".join([
-            "A continuación, se presentan diversos supuestos en los que funcionarios de carrera que se encontraban en situación de servicios especiales solicitan su reingreso al servicio activo. " + FICHA_REINGRESO,
-            "Teniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse al funcionario en el momento de su reingreso.",
-            "Marta López",
-            "- Grado personal: 22.",
-            "- Último puesto: Jefa de Departamento, nivel 24, complemento específico de 10.000 euros, Ministerio de Turismo.",
-            "Abel Rosado",
-            "- Grado personal: 20.",
-            "- Último puesto: Técnico de control, nivel 22, complemento específico de 6.500 euros, Ministerio de Consumo.",
-            "Marta Marín",
-            "- Grado personal: 20.",
-            "- Último puesto: Jefa de Negociado, nivel 20, complemento específico de 7.000 euros, Ministerio del Interior.",
-            "María Martín",
-            "- Grado personal: 22.",
-            "- Último puesto: Jefa de Negociado, nivel 20, complemento específico de 7.000 euros, Ministerio del Interior.",
-        ]),
-        # El aula pregunta por Abel Rosado en la 6, pero la ficha es de María Martín.
-        "enunciados": {n: "%s obtuvo su último puesto por %s. ¿Qué características tendrá el puesto que se le adjudique al reingresar?" % x
-                       for n, x in {1: ("Marta López", "libre designación"), 2: ("Marta López", "concurso"),
-                                    3: ("Abel Rosado", "libre designación"), 4: ("Abel Rosado", "concurso"),
-                                    5: ("Marta Marín", "concurso"), 6: ("María Martín", "concurso")}.items()},
+        "negrita": {1: ["- Forma de provisión"], 2: ["- Forma de provisión"], 3: ["- Forma de provisión"],
+                    4: ["- Forma de provisión"], 5: ["- Grado personal"], 6: ["- Grado personal"]},
+        "cambios": {6: [("adjudicarse a Abel Rosado", "adjudicarse a María Martín")]},
     },
 }
+
+
+def retocar(test, n, texto):
+    r = RETOQUES.get(test, {})
+    for viejo, nuevo in r.get("cambios", {}).get(n, []):
+        assert viejo in texto, (test, n, viejo)
+        texto = texto.replace(viejo, nuevo)
+    lineas = texto.split("\n")
+    for i, l in enumerate(lineas):
+        for ini in r.get("negrita", {}).get(n, []):
+            if l.startswith(ini):
+                lineas[i] = "- **" + l[2:] + "**" if l.startswith("- ") else "**" + l + "**"
+    return "\n".join(lineas)
 
 
 def main(origen, destino):
@@ -61,10 +58,10 @@ def main(origen, destino):
             cid = None
             if grupo == "supuestos":
                 cid = f"caso-{it:02d}"
-                casos[cid] = {"id": cid, "titulo": titulo_caso(t["test"]), "texto": parrafos(REESCRITOS.get(t["test"], {}).get("caso") or t.get("caso", ""))}
+                casos[cid] = {"id": cid, "titulo": titulo_caso(t["test"]), "texto": parrafos(t.get("caso", ""))}
             for q in t["preguntas"]:
                 r = {"id": f"{abr}-{it:02d}-{q['n']:03d}", "origen": grupo, "test": t["test"], "n": q["n"],
-                     "enunciado": parrafos(REESCRITOS.get(t["test"], {}).get("enunciados", {}).get(q["n"]) or q["enunciado"]), "opciones": [limpio(o) for o in q["opciones"]]}
+                     "enunciado": retocar(t["test"], q["n"], parrafos(q["enunciado"])), "opciones": [limpio(o) for o in q["opciones"]]}
                 if cid:
                     r["caso"] = cid
                 if re.search(r"pregunta anterior", r["enunciado"], re.I):

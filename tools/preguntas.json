@@ -54,7 +54,7 @@
   "caso-11": {
    "id": "caso-11",
    "titulo": "Mini supuesto 9",
-   "texto": "A continuación, se presentan diversos supuestos en los que funcionarios de carrera que se encontraban en situación de servicios especiales solicitan su reingreso al servicio activo. Todos estaban en servicio activo antes de pasar a servicios especiales y su último puesto estaba en Murcia.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse al funcionario en el momento de su reingreso.\nMarta López\n- Grado personal: 22.\n- Último puesto: Jefa de Departamento, nivel 24, complemento específico de 10.000 euros, Ministerio de Turismo.\nAbel Rosado\n- Grado personal: 20.\n- Último puesto: Técnico de control, nivel 22, complemento específico de 6.500 euros, Ministerio de Consumo.\nMarta Marín\n- Grado personal: 20.\n- Último puesto: Jefa de Negociado, nivel 20, complemento específico de 7.000 euros, Ministerio del Interior.\nMaría Martín\n- Grado personal: 22.\n- Último puesto: Jefa de Negociado, nivel 20, complemento específico de 7.000 euros, Ministerio del Interior."
+   "texto": "A continuación, se presentan diversos supuestos en los que funcionarios de carrera que se encontraban en situación de servicios especiales, solicitan su reingreso al servicio activo."
   },
   "caso-12": {
    "id": "caso-12",
@@ -13557,7 +13557,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 1,
-   "enunciado": "Marta López obtuvo su último puesto por libre designación. ¿Qué características tendrá el puesto que se le adjudique al reingresar?",
+   "enunciado": "Funcionaria: Marta López.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Departamento.\n- Nivel del puesto: 24.\n- Complemento específico: 10.000 euros.\n- Municipio: Murcia.\n- Ministerio: Turismo.\n- **Forma de provisión: Libre designación.**\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta López en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 22.",
     "Nivel del puesto 24.",
@@ -13577,7 +13577,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 2,
-   "enunciado": "Marta López obtuvo su último puesto por concurso. ¿Qué características tendrá el puesto que se le adjudique al reingresar?",
+   "enunciado": "Funcionaria: Marta López.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Departamento.\n- Nivel del puesto: 24.\n- Complemento específico: 10.000 euros.\n- Municipio: Murcia.\n- Ministerio: Turismo.\n- **Forma de provisión: Concurso.**\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta López en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 22.",
     "Nivel del puesto: 24",
@@ -13597,7 +13597,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 3,
-   "enunciado": "Abel Rosado obtuvo su último puesto por libre designación. ¿Qué características tendrá el puesto que se le adjudique al reingresar?",
+   "enunciado": "Funcionaria: Abel Rosado.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Técnico de control.\n- Nivel del puesto: 22.\n- Complemento específico: 6.500 euros.\n- Municipio: Murcia.\n- Ministerio: Consumo.\n- **Forma de provisión: Libre designación.**\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 20.",
     "Nivel del puesto: 22.",
@@ -13617,7 +13617,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 4,
-   "enunciado": "Abel Rosado obtuvo su último puesto por concurso. ¿Qué características tendrá el puesto que se le adjudique al reingresar?",
+   "enunciado": "Funcionaria: Abel Rosado.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Técnico de control.\n- Nivel del puesto: 22.\n- Complemento específico: 6.500 euros.\n- Municipio: Murcia.\n- Ministerio: Consumo.\n- **Forma de provisión: Concurso.**\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 22.",
     "Nivel del puesto 20.",
@@ -13637,7 +13637,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 5,
-   "enunciado": "Marta Marín obtuvo su último puesto por concurso. ¿Qué características tendrá el puesto que se le adjudique al reingresar?",
+   "enunciado": "Funcionaria: Marta Marín.\n- **Grado personal: 20.**\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Negociado.\n- Nivel del puesto: 20.\n- Complemento específico: 7.000 euros.\n- Municipio: Murcia.\n- Ministerio: Interior.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta Marín en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 20.",
     "Nivel del puesto 18.",
@@ -13657,7 +13657,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 6,
-   "enunciado": "María Martín obtuvo su último puesto por concurso. ¿Qué características tendrá el puesto que se le adjudique al reingresar?",
+   "enunciado": "Funcionaria: María Martín.\n- **Grado personal: 22.**\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Negociado.\n- Nivel del puesto: 20.\n- Complemento específico: 7.000 euros.\n- Municipio: Murcia.\n- Ministerio: Interior.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a María Martín en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 22.",
     "Nivel del puesto: 20.",

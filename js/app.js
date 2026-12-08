@@ -70,6 +70,14 @@
   var aviso = document.getElementById("aviso");
 
   function esc(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  /* Enunciado: las líneas de ficha («- Nivel del puesto: 24.») van en peso normal, y en negrita solo lo que
+     cambia de un caso a otro («**...**»). */
+  function enunciado(t) {
+    return esc(t).split("\n").map(function (l) {
+      l = l.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+      return /^- /.test(l) ? '<span class="dato">' + l + "</span>" : l;
+    }).join("\n");
+  }
   function rico(t) { return esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>"); } /* Un salto de línea en la justificación separa los pasos. */
   /* Nota «Ojo»: apartados («# Título») con viñetas («- ») y subviñetas («  - »), como la deja tools/notas.py.
      Un apartado de una sola frase se pinta como párrafo. */
@@ -591,7 +599,7 @@
     h += '<div class="progreso" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '" aria-label="Avance del examen"><i style="width:' + pct + '%"></i></div>';
     h += '<div class="pila"><div class="tarjeta"><div class="tarjeta-cuerpo" data-scroll>';
     h += '<div class="col-preg" data-scroll><div class="etiqueta"><span>' + esc(BLOQUES[p.bloque]) + "</span>" + htmlMarca(p) + "</div>";
-    h += '<h1 class="enunciado" id="enunciado" tabindex="-1">' + esc(p.enunciado) + "</h1>";
+    h += '<h1 class="enunciado" id="enunciado" tabindex="-1">' + enunciado(p.enunciado) + "</h1>";
     if (p.calendario) h += '<button class="btn-apoyo" data-a="calendario" data-v="' + p.calendario + '">' + ICONOS.calendario + "Ver calendario</button>";
     h += '</div><div class="col-opc" data-scroll>' + htmlOpciones(p, r, respondida);
     h += '</div></div></div><div class="pista-scroll" id="pista" hidden aria-hidden="true">Desliza para ver más</div></div>';
@@ -638,7 +646,7 @@
     h += '<div class="pila"><div class="tarjeta"><div class="tarjeta-cuerpo" data-scroll>';
     /* Escritorio: el caso, que no cambia, fijo a la izquierda; la pregunta y sus opciones a la derecha. */
     h += '<div class="col-caso">' + htmlCasoComun(c) + "</div>";
-    h += '<div class="col-preg" data-scroll><h1 class="enunciado" id="enunciado" tabindex="-1">' + esc(p.enunciado) + '</h1><div class="col-opc">' + htmlOpcionesUno(p) + "</div></div></div></div>";
+    h += '<div class="col-preg" data-scroll><h1 class="enunciado" id="enunciado" tabindex="-1">' + enunciado(p.enunciado) + '</h1><div class="col-opc">' + htmlOpcionesUno(p) + "</div></div></div></div>";
     h += '<div class="pista-scroll" id="pista" hidden aria-hidden="true">Desliza para ver más</div></div>';
     h += '<div class="pie pie-uno"><button class="btn btn-principal" data-a="' + (ultima ? "corregir" : "siguiente") + '">' + (ultima ? "Corregir" : "Siguiente") + "</button></div></div>";
     raiz.innerHTML = h;
@@ -739,7 +747,7 @@
     h += '<section class="lista-preg" data-flip-id="lista" aria-label="Preguntas" tabindex="0">' + consigna(c);
     ses.ids.forEach(function (id, n) {
       var p = PREGUNTAS[id], r = ses.resp[id];
-      h += '<article class="preg">' + (p.marca ? '<p class="etiqueta">' + htmlMarca(p) + "</p>" : "") + "<h3><span>" + (n + 1) + ".</span> " + esc(p.enunciado) + "</h3>";
+      h += '<article class="preg">' + (p.marca ? '<p class="etiqueta">' + htmlMarca(p) + "</p>" : "") + "<h3><span>" + (n + 1) + ".</span> " + enunciado(p.enunciado) + "</h3>";
       if (p.calendario) h += '<button class="btn-apoyo" data-a="calendario" data-v="' + p.calendario + '">' + ICONOS.calendario + "Ver calendario</button>";
       if (esMulti(p)) h += '<p class="nota">Marca todas las correctas. Solo cuenta si marcas exactamente las que son.</p>';
       h += '<div class="opciones" role="group" aria-label="Opciones de la pregunta ' + (n + 1) + '">';
@@ -778,8 +786,7 @@
       if (punto && !lista) { h += "<ul>"; lista = true; }
       if (!punto && lista) { h += "</ul>"; lista = false; }
       if (punto) h += "<li>" + esc(t.slice(2)) + "</li>";
-      /* Subtítulo: «1. ...» corto, «Publicación 2» o un nombre suelto sin punto final («Marta López»). */
-      else if (/^\d+\. /.test(t) && t.length < 90 || /^Publicación \d+$/.test(t) || t.length < 40 && /[^.:;?!)]$/.test(t)) h += '<p class="sub">' + esc(t) + "</p>";
+      else if (/^\d+\. /.test(t) && t.length < 90 || /^Publicación \d+$/.test(t)) h += '<p class="sub">' + esc(t) + "</p>";
       else if (/^[a-e]\) /.test(t)) h += '<p class="apartado">' + esc(t) + "</p>";
       else h += "<p>" + esc(t) + "</p>";
     });
@@ -829,7 +836,7 @@
     var p = PREGUNTAS[id], r = ses.resp[id], e = estado(id);
     var rotulo = { acierto: ["estado-ok", "Acertada"], fallo: ["estado-ko", "Fallada"], blanco: ["estado-nu", "En blanco"] }[e];
     var h = '<article class="resultado" id="res-' + id + '" tabindex="-1" data-estado="' + e + '"' + (esClave(p) ? ' data-clave="1"' : "") + '><div class="resultado-cab"><span>Pregunta ' + (n + 1) + " · " + esc(NOMBRE_ORIGEN[p.origen] || "") + htmlMarca(p) + '</span><span class="' + rotulo[0] + '">' + rotulo[1] + "</span></div>";
-    h += '<p class="resultado-q">' + esc(p.enunciado) + "</p>";
+    h += '<p class="resultado-q">' + enunciado(p.enunciado) + "</p>";
     if (p.calendario) h += '<button class="btn-apoyo" data-a="calendario" data-v="' + p.calendario + '">' + ICONOS.calendario + "Ver calendario</button>";
     var ok = esMulti(p) ? p.correctas : [p.correcta], mias = marcadas(r);
     p.opciones.forEach(function (o, i) {
