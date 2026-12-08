@@ -225,8 +225,8 @@ legend{padding:0;margin-bottom:var(--e2);font-size:var(--t-l);font-weight:700}
 .ojo .ojo-tit{font-weight:700}
 .ojo .ojo-tit+p{margin-top:var(--e1)}
 .ojo .ojo-tit~.ojo-tit{margin-top:var(--e3)}
-.ojo ul{margin:var(--e1) 0 0;padding-left:var(--e5)}
-.ojo ul ul{margin-top:var(--e1)}
+.ojo ul,.ojo ol{margin:var(--e1) 0 0;padding-left:var(--e5)}
+.ojo li ul{margin-top:var(--e1)}
 .ojo li+li{margin-top:var(--e1)}
 /* Marca del profesor: texto con icono en la línea de cabecera, sin caja propia. */
 .sello{display:inline-flex;align-items:center;gap:var(--e1);font-weight:700;color:var(--violeta-oscuro);white-space:nowrap}

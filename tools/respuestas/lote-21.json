@@ -851,18 +851,18 @@
    8
   ],
   "justificaciones": [
-   "No. El nivel es el del puesto desempeñado (24), no el grado personal.",
-   "Es correcta. Igual nivel que el último puesto: 24.",
-   "No. Venía de libre designación: no es definitivo.",
-   "Es correcta. Venía de libre designación: se adjudica con carácter provisional.",
-   "No. La ley no garantiza el mismo Ministerio en libre designación.",
-   "Es correcta. En libre designación solo se garantiza nivel, retribuciones y municipio.",
-   "Es correcta. Similares retribuciones.",
-   "No. Las retribuciones similares sí están garantizadas.",
-   "Es correcta. Mismo municipio.",
-   "No. El municipio sí está garantizado."
+   "No. El 22 es su grado personal. El art. 7 no mira el grado: le da el nivel del puesto que tenía, que era 24.",
+   "Es correcta. Vuelve con el mismo nivel que tenía su último puesto: 24.",
+   "No. Su puesto era de libre designación, de confianza: al volver no se lo dan fijo.",
+   "Es correcta. Como venía de libre designación, le dan un puesto provisional hasta que consiga otro por concurso.",
+   "No. En libre designación no le garantizan volver a Turismo.",
+   "Es correcta. Como el puesto era de libre designación, nadie le garantiza volver a Turismo.",
+   "Es correcta. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "No. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "Es correcta. La ciudad se garantiza siempre: vuelve a Murcia.",
+   "No. El municipio se garantiza siempre: vuelve a Murcia."
   ],
-  "ojo": "Libre designación: puesto provisional y sin garantía de Ministerio. Resto de casos: definitivo y en el mismo Ministerio (art. 7.1). En clase: pregunta de examen y de caso práctico. Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio. Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
+  "ojo": "# Cómo se razona\n1. **Mira cómo consiguió su último puesto.** Marta López lo consiguió por libre designación, que es un puesto de confianza: se lo dan a dedo y se lo pueden quitar cuando quieran.\n2. **Por eso, al volver no le dan un puesto fijo.** Le dan uno **provisional**, hasta que consiga otro por concurso.\n3. **Lo que le aseguran siempre:**\n  - el **nivel** del puesto que tenía (24, no su grado 22);\n  - un **sueldo parecido**;\n  - el **mismo municipio** (Murcia).\n4. **Lo que no le aseguran:** el **mismo ministerio**. Puede volver a Turismo o a otro.\n# Truco para el examen\n- En libre designación le devuelven nivel, sueldo y ciudad, pero sin puesto fijo ni ministerio. En concurso, todo eso y además fijo y en su ministerio.\n# Ojo\n- **Libre designación:** puesto provisional y sin garantía de Ministerio.\n- **Resto de casos:** definitivo y en el mismo Ministerio (art. 7.1).\n# En clase\n- Pregunta de examen y de caso práctico.\n- Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio.\n- Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
  },
  "su-11-002": {
   "bloque": "rd365",
@@ -876,18 +876,18 @@
    8
   ],
   "justificaciones": [
-   "No. El nivel es el del puesto (24), no el grado personal.",
-   "Es correcta. Igual nivel que el último puesto: 24.",
-   "Es correcta. Fuera de la libre designación, el puesto es definitivo.",
-   "No. No es provisional.",
-   "Es correcta. Mismo Ministerio.",
-   "No. Sí está garantizado el Ministerio.",
-   "Es correcta. Similares retribuciones.",
-   "No. Las retribuciones similares sí están garantizadas.",
-   "Es correcta. Mismo municipio.",
-   "No. El municipio sí está garantizado."
+   "No. El 22 es su grado personal. El art. 7 no mira el grado: le da el nivel del puesto que tenía, que era 24.",
+   "Es correcta. Vuelve con el mismo nivel que tenía su último puesto: 24.",
+   "Es correcta. El puesto lo ganó por concurso, así que al volver se lo dan fijo.",
+   "No. El puesto provisional es solo para quien venía de libre designación. Marta López venía de concurso: definitivo.",
+   "Es correcta. Venía de concurso: le garantizan volver a su ministerio, Turismo.",
+   "No. Venía de concurso, así que el ministerio sí está garantizado.",
+   "Es correcta. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "No. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "Es correcta. La ciudad se garantiza siempre: vuelve a Murcia.",
+   "No. El municipio se garantiza siempre: vuelve a Murcia."
   ],
-  "ojo": "En clase: pregunta de examen y de caso práctico. Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio. Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
+  "ojo": "# Cómo se razona\n1. **Mira cómo consiguió su último puesto.** Marta López lo consiguió por concurso, compitiendo con sus méritos: ese puesto era suyo de forma fija.\n2. **Por eso, al volver le dan un puesto definitivo,** no provisional.\n3. **Le aseguran todo:**\n  - el **nivel** del puesto que tenía (24, no su grado 22);\n  - un **sueldo parecido**;\n  - el **mismo municipio** (Murcia);\n  - y además el **mismo ministerio** (Turismo).\n# Truco para el examen\n- En libre designación le devuelven nivel, sueldo y ciudad, pero sin puesto fijo ni ministerio. En concurso, todo eso y además fijo y en su ministerio.\n# En clase\n- Pregunta de examen y de caso práctico.\n- Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio.\n- Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
  },
  "su-11-003": {
   "bloque": "rd365",
@@ -901,18 +901,18 @@
    8
   ],
   "justificaciones": [
-   "No. El nivel es el del puesto (22), no el grado personal.",
-   "Es correcta. Igual nivel que el último puesto: 22.",
-   "No. Venía de libre designación: no es definitivo.",
-   "Es correcta. Venía de libre designación: carácter provisional.",
-   "No. En libre designación no se garantiza el Ministerio.",
-   "Es correcta. No necesariamente en Consumo.",
-   "Es correcta. Similares retribuciones.",
-   "No. Las retribuciones similares sí están garantizadas.",
-   "Es correcta. Mismo municipio.",
-   "No. El municipio sí está garantizado."
+   "No. El 20 es su grado personal. El art. 7 no mira el grado: le da el nivel del puesto que tenía, que era 22.",
+   "Es correcta. Vuelve con el mismo nivel que tenía su último puesto: 22.",
+   "No. Su puesto era de libre designación, de confianza: al volver no se lo dan fijo.",
+   "Es correcta. Como venía de libre designación, le dan un puesto provisional hasta que consiga otro por concurso.",
+   "No. En libre designación no le garantizan volver a Consumo.",
+   "Es correcta. Como el puesto era de libre designación, nadie le garantiza volver a Consumo.",
+   "Es correcta. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "No. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "Es correcta. La ciudad se garantiza siempre: vuelve a Murcia.",
+   "No. El municipio se garantiza siempre: vuelve a Murcia."
   ],
-  "ojo": "En clase: pregunta de examen y de caso práctico. Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio. Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
+  "ojo": "# Cómo se razona\n1. **Mira cómo consiguió su último puesto.** Abel Rosado lo consiguió por libre designación, que es un puesto de confianza: se lo dan a dedo y se lo pueden quitar cuando quieran.\n2. **Por eso, al volver no le dan un puesto fijo.** Le dan uno **provisional**, hasta que consiga otro por concurso.\n3. **Lo que le aseguran siempre:**\n  - el **nivel** del puesto que tenía (22, no su grado 20);\n  - un **sueldo parecido**;\n  - el **mismo municipio** (Murcia).\n4. **Lo que no le aseguran:** el **mismo ministerio**. Puede volver a Consumo o a otro.\n# Truco para el examen\n- En libre designación le devuelven nivel, sueldo y ciudad, pero sin puesto fijo ni ministerio. En concurso, todo eso y además fijo y en su ministerio.\n# En clase\n- Pregunta de examen y de caso práctico.\n- Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio.\n- Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
  },
  "su-11-004": {
   "bloque": "rd365",
@@ -926,18 +926,18 @@
    8
   ],
   "justificaciones": [
-   "Es correcta. Igual nivel que el último puesto: 22.",
-   "No. El nivel es el del puesto (22), no el grado personal.",
-   "Es correcta. Fuera de la libre designación, definitivo.",
-   "No. No es provisional.",
-   "Es correcta. Mismo Ministerio.",
-   "No. Sí está garantizado el Ministerio.",
-   "Es correcta. Similares retribuciones.",
-   "No. Las retribuciones similares sí están garantizadas.",
-   "Es correcta. Mismo municipio.",
-   "No. El municipio sí está garantizado."
+   "Es correcta. Vuelve con el mismo nivel que tenía su último puesto: 22.",
+   "No. El 20 es su grado personal. El art. 7 no mira el grado: le da el nivel del puesto que tenía, que era 22.",
+   "Es correcta. El puesto lo ganó por concurso, así que al volver se lo dan fijo.",
+   "No. El puesto provisional es solo para quien venía de libre designación. Abel Rosado venía de concurso: definitivo.",
+   "Es correcta. Venía de concurso: le garantizan volver a su ministerio, Consumo.",
+   "No. Venía de concurso, así que el ministerio sí está garantizado.",
+   "Es correcta. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "No. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "Es correcta. La ciudad se garantiza siempre: vuelve a Murcia.",
+   "No. El municipio se garantiza siempre: vuelve a Murcia."
   ],
-  "ojo": "En clase: pregunta de examen y de caso práctico. Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio. Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
+  "ojo": "# Cómo se razona\n1. **Mira cómo consiguió su último puesto.** Abel Rosado lo consiguió por concurso, compitiendo con sus méritos: ese puesto era suyo de forma fija.\n2. **Por eso, al volver le dan un puesto definitivo,** no provisional.\n3. **Le aseguran todo:**\n  - el **nivel** del puesto que tenía (22, no su grado 20);\n  - un **sueldo parecido**;\n  - el **mismo municipio** (Murcia);\n  - y además el **mismo ministerio** (Consumo).\n# Truco para el examen\n- En libre designación le devuelven nivel, sueldo y ciudad, pero sin puesto fijo ni ministerio. En concurso, todo eso y además fijo y en su ministerio.\n# En clase\n- Pregunta de examen y de caso práctico.\n- Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio.\n- Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
  },
  "su-11-005": {
   "bloque": "rd365",
@@ -951,18 +951,18 @@
    8
   ],
   "justificaciones": [
-   "Es correcta. Nivel del último puesto: 20.",
-   "No. El nivel no baja a 18.",
-   "Es correcta. Obtenido por concurso: definitivo.",
-   "No. No es provisional.",
-   "Es correcta. Mismo Ministerio.",
-   "No. Sí está garantizado el Ministerio.",
-   "Es correcta. Similares retribuciones.",
-   "No. Las retribuciones similares sí están garantizadas.",
-   "Es correcta. Mismo municipio.",
-   "No. El municipio sí está garantizado."
+   "Es correcta. Vuelve con el mismo nivel que tenía su último puesto: 20.",
+   "No. Nadie le baja el nivel: vuelve con el de su último puesto, 20.",
+   "Es correcta. El puesto lo ganó por concurso, así que al volver se lo dan fijo.",
+   "No. El puesto provisional es solo para quien venía de libre designación. Marta Marín venía de concurso: definitivo.",
+   "Es correcta. Venía de concurso: le garantizan volver a su ministerio, Interior.",
+   "No. Venía de concurso, así que el ministerio sí está garantizado.",
+   "Es correcta. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "No. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "Es correcta. La ciudad se garantiza siempre: vuelve a Murcia.",
+   "No. El municipio se garantiza siempre: vuelve a Murcia."
   ],
-  "ojo": "En clase: pregunta de examen y de caso práctico. Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio. Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
+  "ojo": "# Cómo se razona\n1. **Mira cómo consiguió su último puesto.** Marta Marín lo consiguió por concurso, compitiendo con sus méritos: ese puesto era suyo de forma fija.\n2. **Por eso, al volver le dan un puesto definitivo,** no provisional.\n3. **Le aseguran todo:**\n  - el **nivel** del puesto que tenía (20);\n  - un **sueldo parecido**;\n  - el **mismo municipio** (Murcia);\n  - y además el **mismo ministerio** (Interior).\n# Truco para el examen\n- En libre designación le devuelven nivel, sueldo y ciudad, pero sin puesto fijo ni ministerio. En concurso, todo eso y además fijo y en su ministerio.\n# En clase\n- Pregunta de examen y de caso práctico.\n- Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio.\n- Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
  },
  "su-11-006": {
   "bloque": "rd365",
@@ -976,137 +976,137 @@
    8
   ],
   "justificaciones": [
-   "No. El 22 es el grado personal; el puesto era de nivel 20.",
-   "Es correcta. Igual nivel que el último puesto: 20.",
-   "Es correcta. Obtenido por concurso: definitivo.",
-   "No. No es provisional.",
-   "Es correcta. Mismo Ministerio.",
-   "No. Sí está garantizado el Ministerio.",
-   "Es correcta. Similares retribuciones.",
-   "No. Las retribuciones similares sí están garantizadas.",
-   "Es correcta. Mismo municipio.",
-   "No. El municipio sí está garantizado."
+   "No. El 22 es su grado personal. El art. 7 no mira el grado: le da el nivel del puesto que tenía, que era 20.",
+   "Es correcta. Vuelve con el mismo nivel que tenía su último puesto: 20.",
+   "Es correcta. El puesto lo ganó por concurso, así que al volver se lo dan fijo.",
+   "No. El puesto provisional es solo para quien venía de libre designación. María Martín venía de concurso: definitivo.",
+   "Es correcta. Venía de concurso: le garantizan volver a su ministerio, Interior.",
+   "No. Venía de concurso, así que el ministerio sí está garantizado.",
+   "Es correcta. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "No. El sueldo parecido se garantiza siempre, venga de libre designación o de concurso.",
+   "Es correcta. La ciudad se garantiza siempre: vuelve a Murcia.",
+   "No. El municipio se garantiza siempre: vuelve a Murcia."
   ],
-  "ojo": "El enunciado del aula nombra al final a Abel Rosado, pero los datos son de María Martín. Se responde con los datos del supuesto. En clase: pregunta de examen y de caso práctico. Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio. Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
+  "ojo": "# Cómo se razona\n1. **Mira cómo consiguió su último puesto.** María Martín lo consiguió por concurso, compitiendo con sus méritos: ese puesto era suyo de forma fija.\n2. **Por eso, al volver le dan un puesto definitivo,** no provisional.\n3. **Le aseguran todo:**\n  - el **nivel** del puesto que tenía (20, no su grado 22);\n  - un **sueldo parecido**;\n  - el **mismo municipio** (Murcia);\n  - y además el **mismo ministerio** (Interior).\n4. **Ojo con el grado:** su grado personal (22) es más alto que el nivel del puesto (20). La pregunta pide solo lo que dice el art. 7 del RD, y ese artículo habla del nivel del puesto, no del grado.\n# Truco para el examen\n- En libre designación le devuelven nivel, sueldo y ciudad, pero sin puesto fijo ni ministerio. En concurso, todo eso y además fijo y en su ministerio.\n# En clase\n- Pregunta de examen y de caso práctico.\n- Manda cómo se obtuvo el último puesto: por libre designación, puesto provisional del mismo nivel, retribuciones similares y mismo municipio; por concurso, definitivo, y además en el mismo ministerio.\n- Trampa de 2017: vuelve al nivel del último puesto, no al grado consolidado, que es solo el mínimo del TREBEP."
  },
  "su-12-001": {
   "bloque": "situaciones",
   "precepto": "Art. 88.1 del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. Un puesto por concurso no da servicios especiales.",
-   "No. Sigue siendo funcionaria por un procedimiento de provisión, no ingresa en otro cuerpo.",
-   "Es esta. Destino en otra Administración por concurso (**art. 88.1**).",
-   "No. No ha pedido excedencia."
+   "No. Servicios especiales es para cargos como ministro, diputado o alto cargo (art. 87). Ganar un concurso en otra Administración no está en esa lista.",
+   "No. Esa es para quien aprueba un examen y entra en otro cuerpo. Nerea no ha hecho examen: solo ha cambiado de puesto por concurso.",
+   "Es esta. Ha ido a otra Administración sin examen, por concurso: en el Estado queda en servicio en otras Administraciones Públicas (**art. 88.1**).",
+   "No. La excedencia por interés particular se pide para dejar de trabajar por motivos personales. Nerea no deja de trabajar: se va a la Junta."
   ],
-  "ojo": "En clase: ejemplo de Marta, administrativa del Estado que pasa a la Junta de Andalucía sin examen: en la Junta está en servicio activo y en el Estado en servicio en otras Administraciones Públicas, sin perder su condición de funcionaria del Estado. Se llega por transferencia (obligatoria, con integración plena en la CCAA) o por concurso o libre designación (conserva la condición y puede concursar en origen). El tiempo en destino computa como servicio activo en el cuerpo de origen. Ojo con el nombre: el antiguo «servicio en Comunidades Autónomas» no vale como respuesta."
+  "ojo": "# Cómo se razona\n1. **Nerea se va a trabajar a otra Administración,** la Junta de Andalucía. La pregunta clave es: **¿ha hecho un examen para entrar en un cuerpo de la Junta?**\n2. **No.** Ha ido por concurso, que es cambiar de puesto, como quien pide un traslado.\n3. **Sin examen,** en el Estado queda en **servicio en otras Administraciones Públicas** (art. 88.1). Si hubiera aprobado una oposición de la Junta, quedaría en excedencia voluntaria por prestación de servicios en el sector público.\n# Truco para el examen\n- ¿Se va a otra Administración? Sin examen, servicio en otras Administraciones Públicas. Con examen, excedencia voluntaria por prestación de servicios en el sector público.\n# En clase\n- Ejemplo de Marta, administrativa del Estado que pasa a la Junta de Andalucía sin examen: en la Junta está en servicio activo y en el Estado en servicio en otras Administraciones Públicas, sin perder su condición de funcionaria del Estado.\n- Se llega por transferencia (obligatoria, con integración plena en la CCAA) o por concurso o libre designación (conserva la condición y puede concursar en origen).\n- El tiempo en destino computa como servicio activo en el cuerpo de origen.\n- **Ojo con el nombre:** el antiguo «servicio en Comunidades Autónomas» no vale como respuesta."
  },
  "su-12-002": {
   "bloque": "situaciones",
   "precepto": "Art. 89.4 del TREBEP",
   "correcta": 3,
   "justificaciones": [
-   "No. No conlleva reserva de puesto.",
-   "No. No conlleva reserva.",
-   "No. No conlleva reserva del puesto de origen.",
-   "Es esta. Reserva el puesto al menos dos años (**art. 89.4**)."
+   "No. La expectativa de destino es para quien se queda sin puesto porque lo han suprimido: no hay puesto que guardar.",
+   "No. Es una excedencia voluntaria para irse a vivir donde trabaja el cónyuge: no se guarda el puesto.",
+   "No. Se va a trabajar a otra Administración y su puesto de origen no se guarda. Puede volver, pero concursando.",
+   "Es esta. La excedencia por cuidado de familiares guarda el puesto los dos primeros años (**art. 89.4**)."
   ],
-  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+  "ojo": "# Cómo se razona\n1. **Reservar el puesto** significa que te lo guardan: cuando vuelves, vuelves a tu mismo puesto.\n2. **Repasa cada opción con esa pregunta:** ¿le guardan el puesto?\n3. **Solo la excedencia por cuidado de familiares lo guarda,** durante los dos primeros años (art. 89.4). Después le guardan un puesto en la misma localidad y con igual sueldo, pero ya no el suyo.\n# Truco para el examen\n- Las voluntarias (interés particular, agrupación familiar) no guardan nada. La de cuidado de familiares guarda el puesto los dos primeros años.\n# En clase\n- Hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa.\n- Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide).\n- Un nuevo sujeto causante abre un periodo nuevo y corta el anterior.\n- No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto.\n- Computa para trienios, carrera y Seguridad Social.\n- Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
  },
  "su-12-003": {
   "bloque": "situaciones",
   "precepto": "Art. 87.1.a del TREBEP",
   "correcta": 3,
   "justificaciones": [
-   "No. Un Subdirector General Adjunto no es alto cargo.",
-   "No. Un Subdirector General no es alto cargo.",
-   "No. Un puesto de secretaría de apoyo no es alto cargo.",
-   "Es esta. Un consejero autonómico es miembro del órgano de gobierno de una comunidad (**art. 87.1.a**)."
+   "No. Está incluso por debajo del subdirector general, que ya no es alto cargo. Sigue en servicio activo.",
+   "No. El subdirector general es la trampa clásica: no es alto cargo, así que sigue en servicio activo.",
+   "No. Ojo a la palabra: no es el secretario de Estado, sino quien trabaja de secretario en esa oficina. Es un puesto normal: servicio activo.",
+   "Es esta. Un consejero del Gobierno de Aragón es miembro del órgano de gobierno de una comunidad autónoma (**art. 87.1.a**)."
   ],
-  "ojo": "En clase: los miembros del Gobierno y de los órganos de gobierno de las CCAA, y los altos cargos, pasan a servicios especiales. Ojo con el subdirector general: no es alto cargo y sigue en servicio activo."
+  "ojo": "# Cómo se razona\n1. **Servicios especiales es para cargos políticos de arriba:** ministros, consejeros autonómicos, altos cargos, diputados (art. 87.1).\n2. **La línea la marca el subdirector general:** el director general y los de más arriba son altos cargos; el subdirector general y los de más abajo, no.\n3. **Busca la única opción que es de verdad un cargo de gobierno:** un consejero de una comunidad autónoma es miembro de su gobierno (art. 87.1.a).\n# Truco para el examen\n- El subdirector general es la trampa de siempre: no es alto cargo, así que sigue en servicio activo.\n# En clase\n- Los miembros del Gobierno y de los órganos de gobierno de las CCAA, y los altos cargos, pasan a servicios especiales.\n- **Ojo con el subdirector general:** no es alto cargo y sigue en servicio activo."
  },
  "su-12-004": {
   "bloque": "situaciones",
   "precepto": "Art. 87.1 del TREBEP",
   "correcta": 1,
   "justificaciones": [
-   "No. Obtener un puesto por concurso no es estar destinado en los términos del art. 87.1.d.",
-   "Es esta. Los consejos de justicia autonómicos dan servicios especiales (**art. 87.1.g**).",
-   "No. La misión ha de ser **superior** a seis meses (**art. 87.1.b**).",
-   "No. La libre designación es provisión de puestos: sigue en activo."
+   "No. El Tribunal de Cuentas da servicios especiales solo si se va por libre designación. Sergio ha ido por concurso: sigue en servicio activo (**art. 87.1.d**).",
+   "Es esta. Formar parte de un consejo de justicia de una comunidad autónoma está en la lista sin condiciones (**art. 87.1.g**).",
+   "No. La misión tiene que durar **más** de seis meses. Con justo seis, sigue en servicio activo (**art. 87.1.b**).",
+   "No. Conseguir un puesto por libre designación es solo cambiar de puesto dentro de la Administración: sigue en servicio activo."
   ],
-  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+  "ojo": "# Cómo se razona\n1. **No basta con cambiar de puesto:** servicios especiales es solo para los casos de la lista del art. 87.1, y muchos llevan un «solo si».\n2. **Repasa cada persona con su «solo si»:**\n  - Sergio, Tribunal de Cuentas: solo si va por libre designación. Va por concurso: servicio activo.\n  - Elena, misión internacional: solo si dura **más** de seis meses. La suya dura justo seis: servicio activo.\n  - Irene, puesto directivo por libre designación en un ministerio: es cambiar de puesto, no está en la lista. Servicio activo.\n  - Almudena, consejo de justicia de una comunidad autónoma: está en la lista sin condiciones. **Servicios especiales** (art. 87.1.g).\n# Truco para el examen\n- Memoriza los «solo si»: misión de más de seis meses, Tribunal de Cuentas por libre designación, concejal con sueldo y dedicación exclusiva.\n# En clase\n- IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada.\n- **Los «solo si» que se preguntan:**\n  - Misión superior a seis meses (justo seis es servicio activo).\n  - Tribunal de Cuentas por libre designación (por concurso, servicio activo).\n  - Asambleas autonómicas solo con retribuciones periódicas.\n  - Alcalde o concejal solo retribuido y con dedicación exclusiva.\n  - Eventual que no opte por el servicio activo.\n  - Asesor solo de grupos de las Cortes o de asambleas autonómicas.\n- El subdirector general no es alto cargo: sigue en servicio activo."
  },
  "su-12-005": {
   "bloque": "situaciones",
   "precepto": "Art. 88.1 del TREBEP",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Ingresar por proceso selectivo en un cuerpo propio no es transferencia ni provisión (**art. 88.1**).",
-   "No. El concurso sí la lleva a esa situación.",
-   "No. La libre designación sí lo lleva a esa situación.",
-   "No. La transferencia sí lo lleva a esa situación."
+   "Es esta. Ana ha entrado en la Junta aprobando un examen de un cuerpo propio. Eso no es concurso, ni libre designación, ni transferencia: en el Estado queda en excedencia por servicios en el sector público (**art. 88.1**).",
+   "No. Va por concurso, sin examen: sí queda en servicio en otras Administraciones Públicas.",
+   "No. Va por libre designación, sin examen: sí queda en servicio en otras Administraciones Públicas.",
+   "No. La transferencia es cuando el Estado pasa un servicio a la comunidad y sus funcionarios se van con él. Sin examen: sí queda en servicio en otras Administraciones Públicas."
   ],
-  "ojo": "En clase: la clave es el examen. Sin examen (transferencia, concurso o libre designación), servicio en otras Administraciones Públicas. Si supera un proceso selectivo de un cuerpo propio de la otra Administración, en el Estado queda en excedencia voluntaria por prestación de servicios en el sector público (ejemplo de Marta, que aprueba una oposición en la Junta de Andalucía)."
+  "ojo": "# Cómo se razona\n1. **Los cuatro se van a la Junta de Extremadura.** La pregunta clave otra vez: **¿ha hecho un examen para entrar en un cuerpo de la Junta?**\n2. **Sin examen** (concurso, libre designación o transferencia), en el Estado quedan en **servicio en otras Administraciones Públicas** (art. 88.1). Así están Carmen, Óscar y Marcos.\n3. **Con examen:** Ana ha aprobado una oposición de un cuerpo propio de la Junta. En el Estado no queda en servicio en otras Administraciones Públicas, sino en **excedencia voluntaria por prestación de servicios en el sector público**.\n# Truco para el examen\n- ¿Se va a otra Administración? Sin examen, servicio en otras Administraciones Públicas. Con examen, excedencia voluntaria por prestación de servicios en el sector público.\n# En clase\n- La clave es el examen.\n- Sin examen (transferencia, concurso o libre designación), servicio en otras Administraciones Públicas.\n- Si supera un proceso selectivo de un cuerpo propio de la otra Administración, en el Estado queda en excedencia voluntaria por prestación de servicios en el sector público (ejemplo de Marta, que aprueba una oposición en la Junta de Andalucía)."
  },
  "su-12-006": {
   "bloque": "rd365",
   "precepto": "Art. 14.3 del RD 365/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Ha de pedirlo antes de que termine el periodo (**art. 14.3**).",
-   "No. El mes de antelación es de la suspensión firme.",
-   "No. No hay un plazo de quince días posterior.",
-   "No. El mes posterior es de otras situaciones, como los servicios especiales."
+   "Es esta. Basta con pedir el reingreso antes de que termine el periodo de excedencia (**art. 14.3 del RD 365/1995**).",
+   "No. Pedirlo con un mes de antelación es la regla de la suspensión firme, no de la excedencia por cuidado de hijos.",
+   "No. No hay quince días después: si el periodo se acaba sin haberlo pedido, ya es tarde.",
+   "No. Un mes después es la regla de los servicios especiales, contado desde que se deja el cargo. Aquí hay que pedirlo antes de que termine."
   ],
-  "ojo": "En clase: hay que pedir el reingreso antes de que acabe la excedencia. Si se acaban los tres años sin pedirlo, EVIP de oficio: se pierde la reserva y hay que cumplir dos años y concursar."
+  "ojo": "# Cómo se razona\n1. **Lucas está en excedencia por cuidado de hijos,** que tiene un final: como mucho, tres años.\n2. **Para volver, tiene que pedirlo antes de que se acabe** (art. 14.3 del RD 365/1995). No hay un plazo de días: basta con pedirlo dentro del periodo.\n3. **Si se le pasa,** le declaran de oficio en excedencia voluntaria por interés particular y pierde el puesto guardado.\n# Truco para el examen\n- Cada situación tiene su plazo para volver, y el examen los mezcla. Cuidado de familiares: antes de que acabe. Suspensión firme: un mes antes de que acabe. Servicios especiales: un mes después de dejar el cargo.\n# En clase\n- Hay que pedir el reingreso antes de que acabe la excedencia.\n- Si se acaban los tres años sin pedirlo, EVIP de oficio: se pierde la reserva y hay que cumplir dos años y concursar."
  },
  "su-12-007": {
   "bloque": "situaciones",
   "precepto": "Art. 87.1.i del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. La regla es al revés.",
-   "No. No viene de servicios especiales.",
-   "Es esta. Pasa a servicios especiales si no opta por permanecer en activo (**art. 87.1.i**).",
-   "No. No estaba en servicios especiales."
+   "No. Es al revés: por defecto pasa a servicios especiales, y lo que tiene que elegir es quedarse en activo.",
+   "No. Marta no estaba en servicios especiales: venía de servicio activo, así que no puede «permanecer» en ellos.",
+   "Es esta. El personal eventual pasa a servicios especiales, salvo que elija quedarse en servicio activo (**art. 87.1.i**).",
+   "No. Para «continuar» en servicios especiales tendría que estar ya en ellos, y venía de servicio activo."
   ],
-  "ojo": "En clase: el personal eventual pasa por defecto a servicios especiales, pero puede optar por quedarse en servicio activo."
+  "ojo": "# Cómo se razona\n1. **Marta pasa a ser personal eventual,** es decir, de confianza de un ministro: trabaja en su gabinete.\n2. **El personal eventual pasa a servicios especiales,** salvo que elija quedarse en servicio activo (art. 87.1.i). Si no dice nada, servicios especiales.\n3. **Que su puesto anterior fuera de libre designación no cambia nada:** venía de servicio activo, como cualquier otro funcionario.\n# En clase\n- El personal eventual pasa por defecto a servicios especiales, pero puede optar por quedarse en servicio activo."
  },
  "su-12-008": {
   "bloque": "situaciones",
   "precepto": "Art. 89.5 del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. Seis meses es la reserva inicial, sin las prórrogas.",
-   "No. No es el máximo.",
-   "Es esta. Seis meses prorrogables de tres en tres hasta un máximo de dieciocho (**art. 89.5**).",
-   "No. No llega a veinticuatro."
+   "No. Seis meses es solo la reserva del principio, sin las prórrogas.",
+   "No. Doce meses se queda a mitad de las prórrogas: el máximo es mayor.",
+   "Es esta. Seis meses, que se pueden alargar de tres en tres hasta dieciocho en total (**art. 89.5**).",
+   "No. El máximo con prórrogas es dieciocho: nunca llega a veinticuatro."
   ],
-  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+  "ojo": "# Cómo se razona\n1. **Reserva de puesto:** le guardan el puesto para que pueda volver a él.\n2. **Al principio, seis meses** (art. 89.5).\n3. **Si los juzgados lo necesitan, se alarga de tres en tres meses,** hasta un máximo de **dieciocho**, contando los seis primeros.\n  - 6 + 3 + 3 + 3 + 3 = 18.\n# En clase\n- IMP.\n- La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección.\n- Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo).\n- Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas.\n- Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
  },
  "su-12-009": {
   "bloque": "situaciones",
   "precepto": "Art. 89.4 del TREBEP",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Tres años a contar desde el nacimiento: 18 de agosto de 2028 (**art. 89.4**).",
-   "No. Serían solo dos años.",
-   "No. El plazo no empieza al pasar a la excedencia.",
-   "No. Ni empieza en esa fecha ni dura más de tres años desde el nacimiento."
+   "Es esta. Tres años desde el nacimiento (18 de agosto de 2025): 18 de agosto de 2028 (**art. 89.4**).",
+   "No. Es contar solo dos años desde el nacimiento.",
+   "No. Los tres años empiezan a contar el día que nace el hijo, no cuando empieza la excedencia, y esta fecha no sale de ninguna de las dos cuentas.",
+   "No. Es contar tres años desde que empieza la excedencia (3 de febrero de 2026), y se cuentan desde el nacimiento."
   ],
-  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+  "ojo": "# Cómo se razona\n1. **¿Desde cuándo se cuentan los tres años?** Desde el **nacimiento** del hijo, no desde que empieza la excedencia (art. 89.4).\n2. **El hijo nació el 18 de agosto de 2025.** Tres años después: **18 de agosto de 2028**.\n3. **Los permisos de antes no alargan nada:** el de nacimiento y la lactancia van dentro de esos tres años. Por eso empezar la excedencia en febrero de 2026 no mueve la fecha final.\n# Truco para el examen\n- Los tres años se cuentan desde el nacimiento, o desde la resolución de adopción o acogida; nunca desde que se pide la excedencia.\n# En clase\n- Hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa.\n- Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide).\n- Un nuevo sujeto causante abre un periodo nuevo y corta el anterior.\n- No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto.\n- Computa para trienios, carrera y Seguridad Social.\n- Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
  },
  "su-12-010": {
   "bloque": "situaciones",
   "precepto": "Art. 87.1.l del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. La adscripción provisional es servicio activo.",
-   "No. Las dos primeras fases de reasignación son servicio activo (**art. 3.j del RD 365/1995**).",
-   "Es esta. El reservista voluntario activado pasa a servicios especiales (**art. 87.1.l**).",
-   "No. Concejal sin dedicación exclusiva sigue en activo (**art. 3.g del RD 365/1995**)."
+   "No. Que la cesen en libre designación y le den un puesto provisional no la saca de servicio activo.",
+   "No. En las dos primeras fases de la reasignación sigue en servicio activo (**art. 3.j del RD 365/1995**). Pasaría a expectativa de destino después.",
+   "Es esta. El reservista voluntario activado para servir en las Fuerzas Armadas pasa a servicios especiales (**art. 87.1.l**).",
+   "No. Un concejal solo pasa a servicios especiales si tiene sueldo y dedicación exclusiva. Miguel no tiene dedicación exclusiva: sigue en servicio activo."
   ],
-  "ojo": "En clase: los reservistas voluntarios activados para prestar servicios en las Fuerzas Armadas son el último supuesto de la lista (letra l): servicios especiales."
+  "ojo": "# Cómo se razona\n1. **La pregunta pide al que NO está en servicio activo.** Busca al único que ha cambiado de situación.\n2. **Repasa cada uno:**\n  - Elena: la cesan en libre designación y le dan un puesto provisional. Sigue trabajando en su Administración: servicio activo.\n  - Carlos: en las dos primeras fases de la reasignación de efectivos sigue en servicio activo (art. 3 del RD 365/1995).\n  - Miguel: concejal sin dedicación exclusiva. Solo pasaría a servicios especiales con sueldo y dedicación exclusiva: servicio activo.\n  - Marcos: reservista voluntario activado en las Fuerzas Armadas. Está en la lista del art. 87.1.l: **servicios especiales**.\n# En clase\n- Los reservistas voluntarios activados para prestar servicios en las Fuerzas Armadas son el último supuesto de la lista (letra l): servicios especiales."
  }
 }

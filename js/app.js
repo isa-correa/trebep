@@ -89,15 +89,26 @@
       if (/^\s+- /.test(l) && s.items.length) s.items[s.items.length - 1].hijos.push(l.replace(/^\s+- /, ""));
       else if (l.trim()) s.items.push({ texto: l.replace(/^- /, ""), hijos: [] });
     });
+    /* Pasos «1. ...», «2. ...»: lista numerada. */
     function lista(items) {
-      return "<ul>" + items.map(function (it) {
-        return "<li>" + rico(it.texto) + (it.hijos.length ? "<ul>" + it.hijos.map(function (x) { return "<li>" + rico(x) + "</li>"; }).join("") + "</ul>" : "") + "</li>";
-      }).join("") + "</ul>";
+      var ol = items.every(function (it) { return /^\d+\. /.test(it.texto); }), tag = ol ? "ol" : "ul";
+      return "<" + tag + ">" + items.map(function (it) {
+        return "<li>" + rico(ol ? it.texto.replace(/^\d+\. /, "") : it.texto) + (it.hijos.length ? "<ul>" + it.hijos.map(function (x) { return "<li>" + rico(x) + "</li>"; }).join("") + "</ul>" : "") + "</li>";
+      }).join("") + "</" + tag + ">";
     }
     return '<div class="ojo">' + secciones.map(function (x) {
       var solo = x.items.length === 1 && !x.items[0].hijos.length;
       return '<p class="ojo-tit">' + esc(x.titulo) + "</p>" + (solo ? "<p>" + rico(x.items[0].texto) + "</p>" : lista(x.items));
     }).join("") + "</div>";
+  }
+  /* Separa la nota en [razonamiento, resto]: los apartados «Cómo se razona» y «Truco para el examen» van aparte. */
+  function partirOjo(t) {
+    var antes = [], despues = [], dest = despues;
+    t.split("\n").forEach(function (l) {
+      if (/^# /.test(l)) dest = /^# (Cómo se razona|Truco para el examen)$/.test(l) ? antes : despues;
+      dest.push(l);
+    });
+    return [antes.join("\n"), despues.join("\n")];
   }
   function barajar(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function coma(n) { return n.toFixed(2).replace(".", ","); }
@@ -847,10 +858,13 @@
     });
     h += '<button class="acordeon" data-a="acordeon" aria-expanded="false" aria-controls="j-' + id + '"><span>Ver justificación</span>' + ICONOS.flecha + "</button>";
     h += '<div class="justificacion" id="j-' + id + '" hidden><p class="precepto">' + esc(p.precepto) + "</p>" + htmlNotaMarca(p);
+    /* «Cómo se razona» y su truco van antes de las opciones; el resto de la nota, después. */
+    var notas = partirOjo(p.ojo || "");
+    if (notas[0]) h += htmlOjo(notas[0]);
     p.opciones.forEach(function (o, i) {
       h += '<div class="razon' + (ok.indexOf(i) >= 0 ? " es" : "") + '"><b class="l">' + LETRAS[i] + ")</b><span>" + rico(p.justificaciones[i]) + "</span></div>";
     });
-    if (p.ojo) h += htmlOjo(p.ojo);
+    if (notas[1]) h += htmlOjo(notas[1]);
     if (p.revisar) h += '<p class="revisar"><b>Por confirmar:</b> ' + rico(p.revisar) + " Comprueba esta respuesta con tu academia.</p>";
     if (tieneApuntes(id)) h += '<button type="button" class="btn-apoyo" data-a="apuntes" data-v="' + id + '">' + ICONOS.libro + "Consultar apuntes</button>";
     return h + "</div></article>";
