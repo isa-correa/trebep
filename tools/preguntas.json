@@ -13557,7 +13557,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 1,
-   "enunciado": "Funcionaria: Marta López.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Departamento.\n- Nivel del puesto: 24.\n- Complemento específico: 10.000 euros.\n- Municipio: Murcia.\n- Ministerio: Turismo.\n- Forma de provisión: Libre designación.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta López en el momento de su reingreso:",
+   "enunciado": "Funcionaria: Marta López.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Departamento.\n- Nivel del puesto: 24.\n- Complemento específico: 10.000 euros.\n- Municipio: Murcia.\n- Ministerio: Turismo.\n- **Forma de provisión: Libre designación.**\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta López en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 22.",
     "Nivel del puesto 24.",
@@ -13577,7 +13577,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 2,
-   "enunciado": "Funcionaria: Marta López.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Departamento.\n- Nivel del puesto: 24.\n- Complemento específico: 10.000 euros.\n- Municipio: Murcia.\n- Ministerio: Turismo.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta López en el momento de su reingreso:",
+   "enunciado": "Funcionaria: Marta López.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Departamento.\n- Nivel del puesto: 24.\n- Complemento específico: 10.000 euros.\n- Municipio: Murcia.\n- Ministerio: Turismo.\n- **Forma de provisión: Concurso.**\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta López en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 22.",
     "Nivel del puesto: 24",
@@ -13597,7 +13597,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 3,
-   "enunciado": "Funcionaria: Abel Rosado.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Técnico de control.\n- Nivel del puesto: 22.\n- Complemento específico: 6.500 euros.\n- Municipio: Murcia.\n- Ministerio: Consumo.\n- Forma de provisión: Libre designación.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
+   "enunciado": "Funcionaria: Abel Rosado.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Técnico de control.\n- Nivel del puesto: 22.\n- Complemento específico: 6.500 euros.\n- Municipio: Murcia.\n- Ministerio: Consumo.\n- **Forma de provisión: Libre designación.**\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 20.",
     "Nivel del puesto: 22.",
@@ -13617,7 +13617,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 4,
-   "enunciado": "Funcionaria: Abel Rosado.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Técnico de control.\n- Nivel del puesto: 22.\n- Complemento específico: 6.500 euros.\n- Municipio: Murcia.\n- Ministerio: Consumo.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
+   "enunciado": "Funcionaria: Abel Rosado.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Técnico de control.\n- Nivel del puesto: 22.\n- Complemento específico: 6.500 euros.\n- Municipio: Murcia.\n- Ministerio: Consumo.\n- **Forma de provisión: Concurso.**\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 22.",
     "Nivel del puesto 20.",
@@ -13637,7 +13637,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 5,
-   "enunciado": "Funcionaria: Marta Marín.\n- Grado personal: 20.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Negociado.\n- Nivel del puesto: 20.\n- Complemento específico: 7.000 euros.\n- Municipio: Murcia.\n- Ministerio: Interior.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta Marín en el momento de su reingreso:",
+   "enunciado": "Funcionaria: Marta Marín.\n- **Grado personal: 20.**\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Negociado.\n- Nivel del puesto: 20.\n- Complemento específico: 7.000 euros.\n- Municipio: Murcia.\n- Ministerio: Interior.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Marta Marín en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 20.",
     "Nivel del puesto 18.",
@@ -13657,7 +13657,7 @@
    "origen": "supuestos",
    "test": "TREBEP (Mini supuesto 9)",
    "n": 6,
-   "enunciado": "Funcionaria: María Martín.\n- Grado personal: 22.\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Negociado.\n- Nivel del puesto: 20.\n- Complemento específico: 7.000 euros.\n- Municipio: Murcia.\n- Ministerio: Interior.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a Abel Rosado en el momento de su reingreso:",
+   "enunciado": "Funcionaria: María Martín.\n- **Grado personal: 22.**\n- Situación anterior a servicios especiales: servicio activo.\nÚltimo puesto desempeñado en servicio activo: Jefa de Negociado.\n- Nivel del puesto: 20.\n- Complemento específico: 7.000 euros.\n- Municipio: Murcia.\n- Ministerio: Interior.\n- Forma de provisión: Concurso.\nTeniendo en cuenta exclusivamente lo dispuesto en el artículo 7 del Real Decreto 365/1995, de 10 de marzo, indique, para cada supuesto, las características del puesto de trabajo que deberá adjudicarse a María Martín en el momento de su reingreso:",
    "opciones": [
     "Nivel del puesto: 22.",
     "Nivel del puesto: 20.",

@@ -23,6 +23,33 @@ def titulo_caso(t):
     return m.group(1) if m else t
 
 
+# Retoques puntuales sobre el texto del aula, por título del test y número de pregunta:
+#   "negrita": líneas del enunciado que empiezan así van en negrita (lo que cambia de un caso a otro).
+#   "cambios": (texto, por) que corrige una errata del aula.
+RETOQUES = {
+    # Seis casos de reingreso: 1 y 2 son la misma funcionaria con distinta forma de provisión, 3 y 4 igual,
+    # y 5 y 6 solo cambian de grado. La 6 nombra a Abel Rosado, pero la ficha es de María Martín.
+    "TREBEP (Mini supuesto 9)": {
+        "negrita": {1: ["- Forma de provisión"], 2: ["- Forma de provisión"], 3: ["- Forma de provisión"],
+                    4: ["- Forma de provisión"], 5: ["- Grado personal"], 6: ["- Grado personal"]},
+        "cambios": {6: [("adjudicarse a Abel Rosado", "adjudicarse a María Martín")]},
+    },
+}
+
+
+def retocar(test, n, texto):
+    r = RETOQUES.get(test, {})
+    for viejo, nuevo in r.get("cambios", {}).get(n, []):
+        assert viejo in texto, (test, n, viejo)
+        texto = texto.replace(viejo, nuevo)
+    lineas = texto.split("\n")
+    for i, l in enumerate(lineas):
+        for ini in r.get("negrita", {}).get(n, []):
+            if l.startswith(ini):
+                lineas[i] = "- **" + l[2:] + "**" if l.startswith("- ") else "**" + l + "**"
+    return "\n".join(lineas)
+
+
 def main(origen, destino):
     d = json.load(open(origen, encoding="utf8"))
     preguntas, casos = [], {}
@@ -34,7 +61,7 @@ def main(origen, destino):
                 casos[cid] = {"id": cid, "titulo": titulo_caso(t["test"]), "texto": parrafos(t.get("caso", ""))}
             for q in t["preguntas"]:
                 r = {"id": f"{abr}-{it:02d}-{q['n']:03d}", "origen": grupo, "test": t["test"], "n": q["n"],
-                     "enunciado": parrafos(q["enunciado"]), "opciones": [limpio(o) for o in q["opciones"]]}
+                     "enunciado": retocar(t["test"], q["n"], parrafos(q["enunciado"])), "opciones": [limpio(o) for o in q["opciones"]]}
                 if cid:
                     r["caso"] = cid
                 if re.search(r"pregunta anterior", r["enunciado"], re.I):
