@@ -502,12 +502,13 @@
   function metaApunte(id) {
     var e = ESQUEMAS[id], m = [];
     if (textoArts(e.a)) m.push(textoArts(e.a));
+    if (e.rd) m.push("RD 365/1995, " + textoArts(e.rd));
     if (e.paginas.length > 1) m.push(e.paginas.length + " páginas");
     return m.join(" · ");
   }
   function encaja(id, bloque) {
     if (!busqueda.trim()) return true;
-    var e = ESQUEMAS[id], texto = sinTildes(e.titulo + " " + bloque.nombre), nums = numerosDe(e.a).concat(numerosDe(e.mas));
+    var e = ESQUEMAS[id], texto = sinTildes(e.titulo + " " + bloque.nombre + (e.rd ? " rd 365/1995" : "")), nums = numerosDe(e.a).concat(numerosDe(e.mas), numerosDe(e.rd));
     return sinTildes(busqueda).split(/\s+/).filter(Boolean).every(function (t) {
       return /^\d+$/.test(t) ? nums.indexOf(+t) >= 0 || new RegExp("\\b" + t + "\\b").test(texto) : texto.indexOf(t) >= 0;
     });
