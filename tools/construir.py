@@ -21,7 +21,9 @@ BLOQUES = [("ambito", "Ámbito de aplicación (arts. 1 a 7)"), ("clases", "Clase
            ("provision", "Ordenación de la actividad profesional y provisión (arts. 69 a 84)"),
            ("situaciones", "Situaciones administrativas (arts. 85 a 92)"),
            ("disciplina", "Régimen disciplinario (arts. 93 a 98)"),
-           ("otros", "Otras normas relacionadas")]
+           ("otros", "Otras normas relacionadas"),
+           # Normas que se estudian junto al TREBEP, cada una en su bloque y con su nombre, como salen en el test.
+           ("rd365", "RD 365/1995 · Situaciones administrativas de los funcionarios de la AGE")]
 validos = {b for b, _ in BLOQUES}
 norm = lambda x: re.sub(r"\W+", "", x.lower())
 clave = lambda p: norm(p["enunciado"]) + "|" + "|".join(sorted(map(norm, p["opciones"])))
