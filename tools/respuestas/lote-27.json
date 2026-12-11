@@ -1,0 +1,325 @@
+{
+ "vo-09-001": {
+  "bloque": "deberes",
+  "precepto": "Art. 52 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí está en la lista (art. 52).",
+   "No. Sí está en la lista (art. 52).",
+   "Es esta. El ajuste a las necesidades corporativas no está entre los principios del código de conducta (**art. 52**).",
+   "No. Sí está en la lista (art. 52)."
+  ]
+ },
+ "vo-09-002": {
+  "bloque": "deberes",
+  "precepto": "Art. 53.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Respetar la Constitución y los derechos fundamentales es el primer principio ético (**art. 53.1**).",
+   "No. Los principios de conducta están en el art. 54.",
+   "No. El TREBEP no lo llama así.",
+   "No. El TREBEP no lo llama así."
+  ],
+  "ojo": "En clase: el apartado 7 es el de «privilegio»: art. 53, principios éticos (doce apartados), con el esquema PIP: Principios (3, 8 y 11), Intereses (2, 5 y 6) y Privilegio (7 y 9), más cuatro recordatorios: Constitución (1), derechos fundamentales (4), cumplirán con diligencia (10) y guardarán secreto (12). Si el enunciado habla de «privilegio», «conflicto de intereses» o «secreto», es el art. 53; si habla de «regalos», «órdenes», «jornada» o «lengua», es el art. 54."
+ },
+ "vo-09-003": {
+  "bloque": "deberes",
+  "precepto": "Art. 54.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los principios éticos están en el art. 53.",
+   "Es esta. Tratar con atención y respeto a los ciudadanos es el primer principio de conducta (**art. 54.1**).",
+   "No. El TREBEP no lo llama así.",
+   "No. El TREBEP no lo llama así."
+  ],
+  "ojo": "En clase: art. 54, principios de conducta (once apartados). Si el enunciado habla de «regalos», «órdenes», «jornada» o «lengua», es el art. 54; si habla de «privilegio», «conflicto de intereses» o «secreto», es el art. 53. En el art. 52 hay quince principios. La orden manifiestamente ilegal se comunica a los órganos de inspección, no a un superior cualquiera."
+ },
+ "vo-09-004": {
+  "bloque": "deberes",
+  "precepto": "Art. 53.8 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El TREBEP lo recoge como principio ético.",
+   "No. El TREBEP lo recoge como principio ético.",
+   "Es esta. Eficacia, economía y eficiencia, vigilando la consecución del interés general (**art. 53.8**).",
+   "No. Los principios de conducta están en el art. 54."
+  ],
+  "ojo": "En clase: el apartado 8 es el de «principios»: art. 53, principios éticos (doce apartados), con el esquema PIP: Principios (3, 8 y 11), Intereses (2, 5 y 6) y Privilegio (7 y 9), más cuatro recordatorios: Constitución (1), derechos fundamentales (4), cumplirán con diligencia (10) y guardarán secreto (12). Si el enunciado habla de «privilegio», «conflicto de intereses» o «secreto», es el art. 53; si habla de «regalos», «órdenes», «jornada» o «lengua», es el art. 54."
+ },
+ "vo-09-005": {
+  "bloque": "acceso",
+  "precepto": "Art. 55.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La eficacia no está en la lista del art. 55.2.",
+   "No. La concurrencia no está en la lista del art. 55.2 (la libre concurrencia es del art. 61.1).",
+   "Es esta. Publicidad de las convocatorias y de sus bases y transparencia (**art. 55.2.a y b**).",
+   "No. La no discriminación no está en la lista del art. 55.2."
+  ],
+  "ojo": "En clase: igualdad, mérito y capacidad vienen de la Constitución (la igualdad, del art. 23 CE; el mérito y la capacidad, del art. 103.3 CE). El TREBEP añade seis principios: publicidad de las convocatorias y de sus bases; transparencia; imparcialidad y profesionalidad de los miembros de los órganos de selección; independencia y discrecionalidad técnica de esos órganos; adecuación entre el contenido de los procesos y las funciones a desarrollar; y agilidad, sin perjuicio de la objetividad."
+ },
+ "vo-09-006": {
+  "bloque": "acceso",
+  "precepto": "Art. 56.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí lo es (art. 56.1.e).",
+   "Sí lo es (art. 56.1.b).",
+   "Sí lo es (art. 56.1.c).",
+   "Es esta, la incorrecta. El requisito es no haber sido separado por expediente disciplinario ni estar inhabilitado por resolución judicial, no «sancionado penalmente» (**art. 56.1.d**)."
+  ],
+  "ojo": "En clase: edad mínima: 16 años cumplidos. La máxima es la de jubilación forzosa, y solo por ley puede fijarse otra edad máxima distinta para el acceso."
+ },
+ "vo-09-007": {
+  "bloque": "acceso",
+  "precepto": "Art. 57.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son menores de veintiún años.",
+   "No. Es separados de derecho y menores de veintiún años.",
+   "Es esta. No separados de derecho, menores de veintiún años o mayores dependientes (**art. 57.2**).",
+   "No. Es separados de derecho y menores de veintiún años."
+  ],
+  "ojo": "En clase: funcionarios: españoles y nacionales de otros Estados de la UE, en igualdad; también, sea cual sea su nacionalidad, el cónyuge de españoles y de nacionales de la UE (no separado de derecho), sus descendientes y los de su cónyuge menores de 21 años o mayores dependientes, y las personas incluidas en tratados de la UE con libre circulación de trabajadores. Excepción: solo españoles en los empleos que impliquen participación en el ejercicio del poder público o salvaguardia de los intereses del Estado o de las Administraciones; los órganos de gobierno de cada Administración determinan esas agrupaciones. Laborales: los anteriores y los extranjeros con residencia legal en España, en igualdad con los españoles, y sin excepción equivalente."
+ },
+ "vo-09-008": {
+  "bloque": "acceso",
+  "precepto": "Art. 59 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Del 7 %, al menos el 2 % es para discapacidad intelectual.",
+   "No. Las cifras están cambiadas: del 7 %, al menos el 2 % es para discapacidad intelectual.",
+   "Es esta. Cupo no inferior al siete por ciento de las vacantes (**art. 59.1**).",
+   "No. Son ajustes de tiempos y medios, no de preguntas (art. 59.2)."
+  ],
+  "ojo": "En clase: marcado como IMP: cupo de reserva no inferior al 7 % de las vacantes para personas con discapacidad (grado igual o superior al 33 %), con al menos el 2 % de las plazas ofertadas para discapacidad intelectual. El objetivo es llegar al 2 % de los efectivos totales de cada Administración. Atención: el TREBEP dice 7 %, pero en la AGE el RDL 6/2023 eleva el mínimo al 10 %, manteniendo el 2 % para discapacidad intelectual. Una pregunta «según el TREBEP» y otra «en la AGE» tienen respuestas distintas."
+ },
+ "vo-09-009": {
+  "bloque": "acceso",
+  "precepto": "Art. 60 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son imparcialidad y profesionalidad (art. 60.1).",
+   "Es esta. Siempre a título individual (**art. 60.3**).",
+   "No. El personal eventual no puede formar parte (art. 60.2).",
+   "No. Solo se tenderá a la paridad entre mujer y hombre (art. 60.1)."
+  ],
+  "ojo": "En clase: marcado como IMP: no pueden formar parte de los órganos de selección el personal de elección o designación política (altos cargos), los funcionarios interinos y el personal eventual (que es de designación política)."
+ },
+ "vo-09-010": {
+  "bloque": "acceso",
+  "precepto": "Art. 61.6 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La libre designación es un procedimiento de provisión de puestos (art. 78.2).",
+   "No. Falta el concurso, que cabe con carácter excepcional y solo por ley.",
+   "Es esta. Oposición y concurso-oposición; el concurso solo en virtud de ley y con carácter excepcional (**art. 61.6**).",
+   "No. Falta el concurso-oposición y el concurso es excepcional."
+  ],
+  "ojo": "En clase: marcado como IMP: funcionarios de carrera, oposición y concurso-oposición; el concurso solo en virtud de ley, con carácter excepcional y consistiendo únicamente en la valoración de méritos. No confundir los dos «concursos»: el de este artículo sirve para acceder a la condición de funcionario; el del art. 79 es el sistema normal para cambiar de puesto."
+ },
+ "vo-09-011": {
+  "bloque": "acceso",
+  "precepto": "Art. 62.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El nombramiento es el segundo paso (art. 62.1.b).",
+   "No. El acatamiento es el tercer paso (art. 62.1.c).",
+   "Es esta. El primero de los requisitos sucesivos es superar el proceso selectivo (**art. 62.1.a**).",
+   "No. El nombramiento publicado es el segundo paso (art. 62.1.b)."
+  ],
+  "ojo": "En clase: cuatro requisitos sucesivos, en este orden: superar el proceso selectivo; nombramiento por la autoridad competente, publicado en el Diario Oficial; acatamiento de la Constitución (y del Estatuto de Autonomía) y del resto del ordenamiento; y toma de posesión en el plazo que se establezca. El TREBEP no fija el plazo de la toma de posesión: lo decide cada Administración."
+ },
+ "vo-09-012": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 63 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Separación del servicio con carácter firme (**art. 63.d**).",
+   "No. La pena de inhabilitación tiene que ser firme (art. 63.e), y la opción no lo dice.",
+   "No. No es causa de pérdida de la condición.",
+   "No. Solo la pérdida de la nacionalidad (art. 63.b)."
+  ],
+  "ojo": "En clase: cinco causas: renuncia, pérdida de la nacionalidad, jubilación total (total, no parcial: los funcionarios no tienen jubilación parcial), sanción disciplinaria de separación del servicio y pena principal o accesoria de inhabilitación absoluta o especial. La separación y la inhabilitación deben ser firmes: si el enunciado dice que se pierde la condición por la mera instrucción de un procedimiento disciplinario o de un proceso penal, es falso."
+ },
+ "vo-09-013": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 64.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Tiene que ser por escrito.",
+   "No. Además la Administración la tiene que aceptar expresamente.",
+   "Es esta. Por escrito y aceptada expresamente por la Administración (**art. 64.1**).",
+   "No. Tiene que ser por escrito."
+  ],
+  "ojo": "En clase: muy preguntada. La renuncia es voluntaria, por escrito y aceptada expresamente por la Administración. No puede aceptarse si el funcionario está sujeto a expediente disciplinario o se ha dictado contra él auto de procesamiento o de apertura de juicio oral por algún delito: así se evita el fraude de ley de quien renuncia antes de una separación o una inhabilitación para poder presentarse de nuevo. La renuncia no inhabilita para ingresar otra vez, pero hay que superar el procedimiento de selección."
+ },
+ "vo-09-014": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 68 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La remoción del puesto no hace perder la condición de funcionario.",
+   "No. La separación del servicio no permite la rehabilitación.",
+   "Es esta. Pérdida de la nacionalidad, incapacidad permanente e inhabilitación (**art. 68.1 y 68.2**).",
+   "No. La suspensión de funciones no hace perder la condición de funcionario."
+  ],
+  "ojo": "En clase: rehabilitar es devolver la condición de funcionario sin hacer examen; no es lo mismo que volver a presentarse a las oposiciones, que sí puede hacer quien renunció (superando el proceso selectivo). Pérdida de la nacionalidad e incapacidad permanente: se concede a solicitud, al desaparecer la causa. Inhabilitación: excepcional y discrecional, la concede el órgano de gobierno a petición del interesado, tras cumplir la pena, y si no resuelve en plazo, silencio desestimatorio. Renuncia y separación del servicio: no cabe rehabilitación, y la separación además inhabilita para el acceso (art. 56.1.d)."
+ },
+ "vo-09-015": {
+  "bloque": "provision",
+  "precepto": "Art. 69.2.c del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Oferta de empleo público es para el personal de nuevo ingreso (art. 70).",
+   "No. No es un instrumento del TREBEP.",
+   "Es esta. Los Planes de ordenación de recursos humanos (**art. 69.2.c**).",
+   "No. Las RPT ordenan los puestos de trabajo (art. 74)."
+  ],
+  "ojo": "En clase: el profesor dice que no es pregunta habitual. Los planes para la ordenación de recursos humanos pueden incluir análisis de disponibilidades y necesidades (número de efectivos y perfiles), sistemas de organización del trabajo y estructura de puestos (la RPT), medidas de movilidad (suspender incorporaciones externas a un ámbito saturado y convocar concursos limitados a personal de ámbitos que se determinen, para que los deficitarios no pierdan a su gente), movilidad forzosa, promoción interna y formación, y previsión de oferta de empleo público."
+ },
+ "vo-09-016": {
+  "bloque": "provision",
+  "precepto": "Art. 70 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Es cierta (art. 70.3).",
+   "Es cierta (art. 70.1).",
+   "Es cierta (art. 70.2).",
+   "Es esta. Las tres están en el **art. 70**."
+  ],
+  "ojo": "En clase: es la pregunta típica, «preguntada cuatro o cinco veces literal»: la oferta de empleo público se ejecuta en un plazo improrrogable de tres años. Aprobada, hay que convocar las plazas comprometidas y hasta un 10 % adicional. El TREBEP no dice cuándo se entiende ejecutada, y el profesor cree que no lo preguntarán."
+ },
+ "vo-09-017": {
+  "bloque": "provision",
+  "precepto": "Art. 71 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El artículo dice que cooperarán, no que colaborarán (art. 71.5).",
+   "No. Se regula por convenio de Conferencia Sectorial (art. 71.3).",
+   "Es esta. Impulsarán la gestión integrada de recursos humanos (**art. 71.4**).",
+   "No. Son los contenidos mínimos comunes, no los máximos (art. 71.3)."
+  ],
+  "ojo": "En clase: pregunta de examen: los contenidos mínimos comunes de los registros y los criterios de intercambio homogéneo de información entre Administraciones se establecen mediante convenio de Conferencia Sectorial (la de Administración Pública)."
+ },
+ "vo-09-018": {
+  "bloque": "provision",
+  "precepto": "Art. 73.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Funciones adecuadas a su clasificación, grado o categoría, por necesidades del servicio y sin merma en las retribuciones (**art. 73.2**).",
+   "No. Tienen que ser adecuadas a su clasificación, grado o categoría.",
+   "No. Es sin merma en las retribuciones.",
+   "No. Tienen que ser adecuadas y justificadas por las necesidades del servicio."
+  ],
+  "ojo": "En clase: marcado como IMP: movilidad funcional. Si lo justifican las necesidades del servicio, pueden asignarse funciones distintas a las del puesto, adecuadas a la clasificación, grado o categoría y sin merma en las retribuciones. Ejemplo del profesor: a quien expide DNI en una comisaría casi vacía se le pueden asignar otras funciones del mismo nivel, pero no mandarlo a fregar el suelo. Cambian las funciones, no el puesto."
+ },
+ "vo-09-019": {
+  "bloque": "provision",
+  "precepto": "Art. 74 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí aparece.",
+   "No. Sí aparece.",
+   "No. Sí aparece.",
+   "Es esta. El artículo habla de retribuciones complementarias, no básicas (**art. 74**)."
+  ],
+  "ojo": "En clase: las Administraciones se estructuran mediante relaciones de puestos de trabajo (RPT) u otros instrumentos similares, que son públicos y comprenden al menos cinco contenidos: denominación de los puestos, grupos de clasificación, cuerpos o escalas a que están adscritos, sistemas de provisión (L, libre designación, o C, concurso) y retribuciones complementarias. Las básicas no: están en la ley de presupuestos. Que el puesto esté vacante o su nivel no son contenido obligatorio."
+ },
+ "vo-09-020": {
+  "bloque": "provision",
+  "precepto": "Art. 75.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Hace falta una ley.",
+   "No. También las asambleas legislativas de las comunidades autónomas.",
+   "Es esta. Ley de las Cortes Generales o de las asambleas legislativas autonómicas (**art. 75.2**).",
+   "No. Hace falta una ley."
+  ],
+  "ojo": "En clase: pregunta regalo: los cuerpos y escalas de funcionarios se crean, modifican y suprimen por ley de las Cortes Generales o de las asambleas legislativas de las Comunidades Autónomas. Cuando la ley habla de cuerpos y escalas, se entiende comprendida cualquier otra agrupación de funcionarios (categoría, especialidad)."
+ },
+ "vo-09-021": {
+  "bloque": "provision",
+  "precepto": "Art. 76 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es del subgrupo C1.",
+   "No. Es del subgrupo C1.",
+   "No. Es del grupo B.",
+   "Es esta. Graduado en Educación Secundaria Obligatoria (**art. 76**)."
+  ],
+  "ojo": "En clase: grupos por titulación: A (subgrupos A1 y A2, Grado; que sea A1 o A2 depende del nivel de responsabilidad de las funciones y de las pruebas de acceso), B (Técnico Superior, de nueva creación), C1 (Bachiller o Técnico) y C2 (Graduado en ESO). Equivalencias antiguas: A es A1, B es A2, C es C1, D es C2 y E las agrupaciones sin requisito de titulación. El antiguo B, que exigía diplomatura, es el actual A2. Los C1 con la titulación pueden promocionar al grupo A sin pasar por el B; el Supremo entiende que ese salto es al A2, «de uno en uno»."
+ },
+ "vo-09-022": {
+  "bloque": "provision",
+  "precepto": "Art. 78.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son concurso y libre designación con convocatoria pública.",
+   "No. La oposición es un sistema selectivo (art. 61.6).",
+   "Es esta. Concurso y libre designación con convocatoria pública (**art. 78.2**).",
+   "No. La movilidad del art. 81.2 la pueden prever las leyes de Función Pública (art. 78.3)."
+  ],
+  "ojo": "En clase: la provisión se lleva a cabo por concurso y libre designación con convocatoria pública. Son obligatorios y existen en todas las Administraciones; el concurso es el sistema normal. Los otros procedimientos (movilidad por necesidades del servicio, permutas, reingreso, supresión de puestos) los pueden establecer las leyes de Función Pública y son potestativos."
+ },
+ "vo-09-023": {
+  "bloque": "provision",
+  "precepto": "Art. 79.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El TREBEP no fija el plazo: lo dejan a las leyes de Función Pública.",
+   "Es esta. Lo establecerán las leyes de Función Pública que desarrollen el Estatuto (**art. 79.2**).",
+   "No. El TREBEP no fija el plazo.",
+   "No. El TREBEP no fija el plazo."
+  ],
+  "ojo": "En clase: posible pregunta de examen: el plazo mínimo de ocupación para volver a concursar lo fijan las leyes de Función Pública y el TREBEP no dice cuál es. En la AGE, el art. 41 del RD 364/1995 pide dos años en el destino definitivo, salvo en el ámbito de una Secretaría de Estado o, en su defecto, de un Departamento ministerial. Si una pregunta atribuye «dos años» al TREBEP, es falso."
+ },
+ "vo-09-024": {
+  "bloque": "provision",
+  "precepto": "Art. 80 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Es cierta (art. 80.1).",
+   "Es cierta (art. 80.3).",
+   "Es cierta (art. 80.4).",
+   "Es esta, la incorrecta. Son puestos de especial responsabilidad y confianza, no de «confianza y asesoramiento especial» (**art. 80.2**)."
+  ],
+  "ojo": "En clase: la libre designación valora la idoneidad, apreciada discrecionalmente, no los méritos («a dedo, pero entre funcionarios»). Es para puestos de especial responsabilidad y confianza (en la RPT lleva una L, y el concurso una C), el órgano competente puede recabar especialistas y los ocupantes pueden ser cesados discrecionalmente, asignándoles un puesto conforme al sistema de carrera. El plazo mínimo de ocupación del art. 79.2 es del concurso, no de la libre designación. No confundir con el personal eventual: es de confianza o asesoramiento especial y cesa cuando cesa la autoridad a la que asesora; los de libre designación son funcionarios de carrera."
+ },
+ "vo-09-025": {
+  "bloque": "provision",
+  "precepto": "Art. 81 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son las indemnizaciones de los traslados forzosos (art. 81.2).",
+   "No. Es urgente e inaplazable necesidad (art. 81.3).",
+   "No. Se respetan también las condiciones esenciales de trabajo (art. 81.2).",
+   "Es esta. Se da prioridad a la voluntariedad de los traslados (**art. 81.2**)."
+  ],
+  "ojo": "En clase: las Administraciones pueden trasladar de forma motivada a sus funcionarios a unidades o entidades distintas de su destino, por necesidades del servicio o funcionales, respetando sus retribuciones y condiciones esenciales de trabajo (si trabajabas por la mañana, seguirás por la mañana). Si los planes de ordenación de recursos, por motivos excepcionales, implican cambio de lugar de residencia, se da prioridad a la voluntariedad de los traslados, y hay derecho a las indemnizaciones de los traslados forzosos (RD 462/2002)."
+ },
+ "vo-09-026": {
+  "bloque": "provision",
+  "precepto": "Art. 82 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Traslado sin necesidad de que sea vacante de necesaria cobertura (**art. 82.1**).",
+   "No. Para las víctimas del terrorismo, cuando la vacante sea de necesaria cobertura o, si no, dentro de la comunidad autónoma (art. 82.2).",
+   "No. Tiene la consideración de traslado forzoso (art. 82.1).",
+   "No. Son las vacantes de la misma localidad o de las que solicite (art. 82.1)."
+  ],
+  "ojo": "En clase: el profesor lo trata como algo que se pregunta tal cual. Violencia de género o sexual (82.1): si se ven obligadas a abandonar el puesto en la localidad, traslado a otro puesto de análogas características propio de su cuerpo, escala o categoría, sin que tenga que ser vacante de necesaria cobertura; la Administración les comunica las vacantes de la misma localidad o las que soliciten. Víctimas del terrorismo (82.2): previo reconocimiento del Ministerio del Interior o sentencia judicial firme, traslado a otro puesto vacante de análogas características, de necesaria cobertura o, si no, dentro de la comunidad autónoma. En ambos casos es traslado forzoso, con la indemnización correspondiente. El profesor considera injustificado el distinto trato, pero es lo que dice la norma."
+ },
+ "vo-09-027": {
+  "bloque": "provision",
+  "precepto": "Art. 84 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Quedan en servicio en otras Administraciones Públicas (art. 84.3).",
+   "No. Ese plazo de un mes es para el cese en un puesto de libre designación (art. 84.3).",
+   "No. Eso es para la remoción o supresión del puesto, no para el cese (art. 84.3).",
+   "Es esta. Criterios generales para las homologaciones necesarias para la movilidad (**art. 84.2**)."
+  ],
+  "ojo": "En clase: quien obtiene destino en otra Administración queda, respecto de la de origen, en servicio en otras Administraciones Públicas. Si se suprime o remueve el puesto obtenido por concurso, permanece en la de destino, que debe asignarle un puesto. Cese en un puesto de libre designación: la de destino tiene un mes desde el día siguiente al cese para adscribirlo a otro puesto o comunicarle que no lo hará (sigue en servicio activo); después, el funcionario tiene un mes para pedir el reingreso en la de origen, que debe asignarle un puesto con efectos desde que lo solicitó; si no lo pide, se le declara de oficio en excedencia voluntaria por interés particular. Es el «un mes, dos veces»."
+ }
+}
