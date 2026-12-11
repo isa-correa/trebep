@@ -131,6 +131,18 @@ HOJAS = {
     "84": ("t14-matriz", "Reserva y cómputo", "85-90", "teoria"),
     "22d": ("cifras-4", "Cifras y plazos: arts. 85 a 92", "", "cierre"),
     "23d": ("decide-4", "Quién decide: arts. 85 a 92", "", "cierre"),
+    # Bloque 15. Régimen disciplinario.
+    "85": ("t15-vistazo", "El régimen disciplinario de un vistazo", "93-98", "teoria"),
+    "86": ("t15-quien", "¿Quién responde?", "93", "teoria"),
+    "87": ("t15-tres", "Un hecho, tres responsabilidades", "94.1,94.3", "teoria"),
+    "88": ("t15-principios", "Los cinco principios", "94.2", "teoria"),
+    "89": ("t15-muy-graves", "Las faltas muy graves", "95.2", "teoria"),
+    "90": ("t15-clases", "Muy grave, grave o leve", "95.1,95.2,95.3,95.4", "teoria"),
+    "91": ("t15-sanciones", "La escalera de las sanciones", "96.1", "teoria"),
+    "92": ("t15-separacion", "Separación frente a despido", "96.1,96.2,96.3", "teoria"),
+    "93": ("t15-prescripcion", "Los dos relojes de la prescripción", "97", "teoria"),
+    "94": ("t15-procedimiento", "Procedimiento y suspensión provisional", "98", "teoria"),
+    "22e": ("cifras-5", "Cifras y plazos: arts. 93 a 98", "", "cierre"),
 }
 
 # bloques de la pestaña Apuntes: (id, etiqueta, nombre, descripción, hojas)
@@ -150,7 +162,8 @@ BLOQUES = [
     ("12", "12", "Planificación y estructura", "Arts. 69 a 77. Planificación, oferta de empleo, registros, puestos, cuerpos y grupos de clasificación.", ["61", "62", "63", "64"]),
     ("13", "13", "Provisión y movilidad", "Arts. 78 a 84. Provisión de puestos, concurso y libre designación, movilidad y movilidad entre administraciones.", ["65", "66", "67", "68", "69"]),
     ("14", "14", "Situaciones administrativas", "Arts. 85 a 92 y RD 365/1995. Las situaciones, servicios especiales, otras administraciones, excedencias, suspensión, reasignación y el embudo del funcionario que sobra.", ["71", "72", "73", "74", "75", "76", "77", "78", "79", "80", "81", "82", "83", "84"]),
-    ("15", "15", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 92. Para repasar.", ["22", "22b", "22c", "22d", "23", "23b", "23c", "23d", "70"]),
+    ("15", "15", "Régimen disciplinario", "Arts. 93 a 98. Quién responde, los principios, las faltas muy graves, las sanciones, la prescripción, el procedimiento y la suspensión provisional.", ["85", "86", "87", "88", "89", "90", "91", "92", "93", "94"]),
+    ("16", "16", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 98. Para repasar.", ["22", "22b", "22c", "22d", "22e", "23", "23b", "23c", "23d", "70"]),
 ]
 
 
@@ -217,7 +230,7 @@ def main():
         if len(pdfs) != 1:
             sys.exit("Falta la hoja %s (o hay más de una) en %s" % (n, carpeta))
         w, h = convertir(pdfs[0], os.path.join(salida, eid + "-1.webp"))
-        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=12" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
+        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=13" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
         if rd(arts):
             catalogo[eid]["rd"] = compactar(rd(arts))
 
