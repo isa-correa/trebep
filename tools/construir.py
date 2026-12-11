@@ -168,9 +168,19 @@ for i, (_, items) in enumerate(CLASES):
         ids = sorted(p["id"] for p in salida if p["id"].startswith(src + "-"))
         if ids:
             casos.append({"id": "cl-" + src, "titulo": nombre, "texto": "", "corto": True, "ids": ids, "clase": i, "orden": j})
-t = {"id": "trebep", "nombre": "TREBEP, Estatuto Básico del Empleado Público", "bloques": [{"id": a, "nombre": b} for a, b in BLOQUES],
-     "calendarios": {}, "clases": [n for n, _ in CLASES], "casos": casos, "preguntas": salida}
+# Cada norma anexa es un tema aparte en la app, con su único bloque; el TREBEP se queda con sus bloques y los supuestos.
+ANEXOS = ["rd365", "rd364", "rd33", "d315"]
+nombres = dict(BLOQUES)
+temas = [{"id": "trebep", "nombre": "TREBEP, Estatuto Básico del Empleado Público",
+          "bloques": [{"id": a, "nombre": b} for a, b in BLOQUES if a not in ANEXOS],
+          "calendarios": {}, "clases": [n for n, _ in CLASES], "casos": casos,
+          "preguntas": [p for p in salida if p["bloque"] not in ANEXOS]}]
+for a in ANEXOS:
+    temas.append({"id": a, "nombre": nombres[a], "bloques": [{"id": a, "nombre": nombres[a]}],
+                  "calendarios": {}, "clases": [], "casos": [], "preguntas": [p for p in salida if p["bloque"] == a]})
 with open("data/trebep.js", "w", encoding="utf8") as f:
-    f.write("window.BANCO = window.BANCO || [];\nwindow.BANCO.push(" + json.dumps(t, ensure_ascii=False, separators=(",", ":")) + ");\n")
+    f.write("window.BANCO = window.BANCO || [];\n")
+    for t in temas:
+        f.write("window.BANCO.push(" + json.dumps(t, ensure_ascii=False, separators=(",", ":")) + ");\n")
 print(len(salida), "preguntas con respuesta de", len(D["preguntas"]), "·", len(ok), "supuestos completos ·",
       len(casos) - len(ok), "cuestionarios y ejercicios en Supuestos · data/trebep.js")

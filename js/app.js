@@ -143,8 +143,8 @@
   var casoPlegado = false, casoGrande = false, casoMovilAbierto = null; /* null: abierto solo en la primera pregunta */
   var scrollCaso = { lista: 0, texto: 0 };
   var temasAbiertos = {};
-  /* Con un solo tema, se abre solo: no hay nada que elegir antes. */
-  if (BANCO.length === 1) { temasAbiertos[BANCO[0].id] = true; temasAbiertos["s-" + BANCO[0].id] = true; }
+  /* El primer tema (el TREBEP) sale abierto; las normas anexas, que van detrás, cerradas. */
+  if (BANCO.length) { temasAbiertos[BANCO[0].id] = true; temasAbiertos["s-" + BANCO[0].id] = true; }
   var intervalo = null;
   var saliendo = false; // el reloj se para mientras está abierto el aviso de salir
   var observador = null;
@@ -408,6 +408,12 @@
       var abierto = temasAbiertos[t.id];
       var delTema = todas.filter(function (p) { return p.tema === t.id && ajustes.origenes.indexOf(p.origen) >= 0; });
       var total = delTema.length;
+      /* Un tema de un solo bloque (las normas anexas) no se despliega: se marca entero desde la cabecera. */
+      if (propios.length === 1) {
+        h += '<div class="tema"><div class="tema-cab"><input type="checkbox" id="tm-' + t.id + '" data-a="tema" value="' + t.id + '"' + (marcados ? " checked" : "") + ">";
+        h += '<label class="tema-abrir" for="tm-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + total + " preguntas</small><small>" + textoConteo(contar(delTema, cx)) + "</small>" + barraConteo(contar(delTema, cx)) + "</span></label></div></div>";
+        return;
+      }
       h += '<div class="tema"><div class="tema-cab"><input type="checkbox" data-a="tema" value="' + t.id + '" aria-label="Marcar todo: ' + esc(t.nombre) + '"' + (marcados && marcados === propios.length ? " checked" : "") + (marcados && marcados < propios.length ? " data-parcial" : "") + ">";
       h += '<button type="button" class="tema-abrir" data-a="tema-abrir" data-v="' + t.id + '" aria-expanded="' + !!abierto + '" aria-controls="t-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + marcados + " de " + propios.length + " marcados · " + total + " preguntas</small><small>" + textoConteo(contar(delTema, cx)) + "</small>" + barraConteo(contar(delTema, cx)) + "</span>" + ICONOS.flecha + "</button></div>";
       h += '<div class="tema-dentro" id="t-' + t.id + '"' + (abierto ? "" : " hidden") + ">";
