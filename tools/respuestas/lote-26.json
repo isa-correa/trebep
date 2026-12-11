@@ -1,0 +1,1891 @@
+{
+ "au-25-001": {
+  "bloque": "rd364",
+  "precepto": "Art. 24.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Repetir más tarde solo cabe a quien no pudo hacerlo por fuerza mayor (art. 24.2), no a quien no lo supera.",
+   "No. No superarlo sí afecta al nombramiento.",
+   "Es esta. Pierde el derecho a ser nombrado funcionario de carrera (**art. 24.1**).",
+   "No. El RD no prohíbe presentarse a la siguiente convocatoria."
+  ]
+ },
+ "au-25-002": {
+  "bloque": "rd364",
+  "precepto": "Art. 8.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La aprueba el Gobierno.",
+   "No. La aprueba el Gobierno; Hacienda solo informa.",
+   "Es esta. El Gobierno, a propuesta del Ministro de Función Pública y con informe favorable de Hacienda (**art. 8.1**).",
+   "No. El Ministro propone, no autoriza."
+  ]
+ },
+ "au-25-003": {
+  "bloque": "rd364",
+  "precepto": "Art. 11 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Número impar, no inferior a cinco, todos funcionarios de carrera.",
+   "No. Tiene que ser impar y el mínimo es cinco.",
+   "No. El mínimo es cinco.",
+   "Es esta. Impar, funcionarios de carrera, no inferior a cinco (**art. 11**)."
+  ]
+ },
+ "au-25-004": {
+  "bloque": "rd364",
+  "precepto": "Art. 29 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La reasignación de efectivos es una forma de provisión.",
+   "Es esta. Oposición, concurso-oposición y concurso (**art. 29**).",
+   "No. La libre designación es una forma de provisión.",
+   "No. La reasignación de efectivos es una forma de provisión."
+  ]
+ },
+ "au-25-005": {
+  "bloque": "rd364",
+  "precepto": "Art. 16.j del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Mínimo de setenta y dos horas y máximo de cuarenta y cinco días naturales (**art. 16.j**).",
+   "No. Son setenta y dos horas y cuarenta y cinco días.",
+   "No. El máximo es de cuarenta y cinco días.",
+   "No. El mínimo es de setenta y dos horas."
+  ]
+ },
+ "au-25-006": {
+  "bloque": "rd364",
+  "precepto": "Art. 18.3 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es la autoridad convocante.",
+   "No. Es la autoridad convocante.",
+   "Es esta. La autoridad convocante, por sí o a propuesta del Presidente del órgano de selección (**art. 18.3**).",
+   "No. Es la autoridad convocante."
+  ]
+ },
+ "au-25-007": {
+  "bloque": "rd364",
+  "precepto": "Art. 12.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Orden del Ministerio, previo acuerdo, en su caso, con el Departamento de adscripción (**art. 12.2**).",
+   "No. Es por Orden ministerial.",
+   "No. El acuerdo previo es con el Departamento, no con el Consejo de Ministros.",
+   "No. Es por Orden del Ministerio de Función Pública."
+  ]
+ },
+ "au-25-008": {
+  "bloque": "rd364",
+  "precepto": "Art. 13.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Pueden formar parte; lo que no pueden es ser mayoría (art. 13.1).",
+   "No. No hay esa prohibición.",
+   "No. Son cinco años.",
+   "Es esta. Cinco años anteriores a la publicación de la convocatoria (**art. 13.2**)."
+  ]
+ },
+ "au-25-009": {
+  "bloque": "rd364",
+  "precepto": "Art. 20.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son hábiles.",
+   "Es esta. Diez días hábiles (**art. 20.1**).",
+   "No. Son diez días hábiles.",
+   "No. Son diez días hábiles."
+  ]
+ },
+ "au-25-010": {
+  "bloque": "rd364",
+  "precepto": "Art. 18.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es la fecha en que termina el plazo.",
+   "Es esta. Fecha de expiración del plazo de presentación (**art. 18.2**).",
+   "No. Es la fecha en que termina el plazo de solicitudes.",
+   "No. Es la fecha en que termina el plazo de solicitudes."
+  ]
+ },
+ "au-25-011": {
+  "bloque": "rd364",
+  "precepto": "Art. 21 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Si es uno nuevo son veinticuatro horas.",
+   "No. Esos son los plazos entre ejercicios (art. 16.j).",
+   "Es esta. Doce horas si es el mismo ejercicio y veinticuatro si es uno nuevo (**art. 21**).",
+   "No. Son doce y veinticuatro horas."
+  ]
+ },
+ "au-25-012": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los nombra el Secretario de Estado.",
+   "No. Los nombra el Secretario de Estado.",
+   "Es esta. El RD dice Secretario de Estado para la Administración Pública, hoy de Función Pública (**art. 25.1**).",
+   "No. Los nombra el Secretario de Estado."
+  ]
+ },
+ "au-25-013": {
+  "bloque": "rd364",
+  "precepto": "Art. 18.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son veinte días naturales.",
+   "Es esta. Veinte días naturales desde el siguiente a la publicación en el BOE (**art. 18.1**).",
+   "No. Son veinte días.",
+   "No. Son veinte días naturales."
+  ]
+ },
+ "au-25-014": {
+  "bloque": "rd364",
+  "precepto": "Art. 18.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Lo aprueba la Secretaría de Estado.",
+   "No. Lo aprueba la Secretaría de Estado.",
+   "Es esta. Modelo oficial aprobado por la Secretaría de Estado (**art. 18.1**).",
+   "No. Lo aprueba la Secretaría de Estado."
+  ]
+ },
+ "au-25-015": {
+  "bloque": "rd364",
+  "precepto": "Art. 12.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son las Comisiones Permanentes de Selección.",
+   "No. Ese órgano no existe; las Comisiones de Valoración son de los concursos de provisión.",
+   "No. No existe esa figura.",
+   "Es esta. Comisiones Permanentes de Selección (**art. 12.1**)."
+  ]
+ },
+ "au-25-016": {
+  "bloque": "rd364",
+  "precepto": "Art. 2.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "Es cierta (art. 2.2), pero también la b y la c.",
+   "Es cierta (art. 2.2), pero también la a y la c.",
+   "Es cierta (art. 2.2), pero también la a y la b.",
+   "Es esta. Selección externa, promoción interna y provisión de puestos (**art. 2.2**)."
+  ]
+ },
+ "au-25-017": {
+  "bloque": "rd364",
+  "precepto": "Art. 7 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es la oferta de empleo público.",
+   "No. Es la oferta de empleo público.",
+   "Es esta. Oferta de empleo público, si hay crédito y conviene cubrirlas en el ejercicio (**art. 7**).",
+   "No. La libre designación es una forma de provisión."
+  ]
+ },
+ "au-25-018": {
+  "bloque": "rd364",
+  "precepto": "Art. 16 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí la contiene (art. 16.i).",
+   "Sí la contiene (art. 16.k).",
+   "Es esta, la incorrecta. La puntuación mínima para adjudicar destino es de los concursos de provisión (**art. 44.6**), no de las convocatorias de ingreso.",
+   "Sí la contiene (art. 16.c)."
+  ]
+ },
+ "au-25-019": {
+  "bloque": "rd364",
+  "precepto": "Art. 24.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son funcionarios en prácticas.",
+   "No. No existe esa figura.",
+   "Es esta. Funcionarios en prácticas (**art. 24.1**).",
+   "No. Son funcionarios en prácticas."
+  ]
+ },
+ "au-25-020": {
+  "bloque": "rd364",
+  "precepto": "Art. 26.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Definitivo, equivalente a todos los efectos a los obtenidos por concurso (**art. 26.1**).",
+   "No. Equivale a los obtenidos por concurso.",
+   "No. Es definitivo.",
+   "No. Es definitivo."
+  ]
+ },
+ "au-25-021": {
+  "bloque": "rd364",
+  "precepto": "Art. 27.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es el Director General de la Función Pública.",
+   "No. El Subsecretario nombra en los demás Cuerpos y Escalas.",
+   "No. Es el Director General de la Función Pública.",
+   "Es esta. Director General de la Función Pública (**art. 27.1**)."
+  ]
+ },
+ "au-25-022": {
+  "bloque": "rd364",
+  "precepto": "Art. 9 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Convoca el Departamento de adscripción.",
+   "Es esta. El Departamento de adscripción, previo informe favorable de la Dirección General de la Función Pública (**art. 9**).",
+   "No. La Dirección General solo informa.",
+   "No. El Gobierno aprueba la oferta, no convoca."
+  ]
+ },
+ "au-25-023": {
+  "bloque": "rd364",
+  "precepto": "Art. 11 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "Es cierta (art. 11).",
+   "Es esta, la incorrecta. El mínimo es cinco, no tres (**art. 11**).",
+   "Es cierta (art. 11).",
+   "Es cierta (art. 11)."
+  ]
+ },
+ "au-25-024": {
+  "bloque": "rd364",
+  "precepto": "Arts. 11 y 13 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "Es cierta (art. 13.1), pero también la b y la c.",
+   "Es cierta para los Tribunales (art. 11), pero también la a y la c.",
+   "Es cierta (art. 13.3), pero también la a y la b.",
+   "Es esta. Las tres están en los **arts. 11 y 13**."
+  ]
+ },
+ "au-25-025": {
+  "bloque": "rd364",
+  "precepto": "Art. 11 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "Es cierta (art. 11).",
+   "Es cierta (art. 11).",
+   "Es esta, la incorrecta. Se designa el mismo número de suplentes que de miembros, no dos (**art. 11**).",
+   "Es cierta (art. 11)."
+  ]
+ },
+ "au-26-001": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son dos años.",
+   "Es esta. Dos años en el puesto de destino definitivo (**art. 41.2**).",
+   "No. Son dos años.",
+   "No. Hay un mínimo de dos años, con excepciones."
+  ]
+ },
+ "au-26-002": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Tres días hábiles (**art. 48.1**).",
+   "No. Son hábiles.",
+   "No. Son tres días hábiles.",
+   "No. Son tres días hábiles."
+  ]
+ },
+ "au-26-003": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los suspensos en firme no pueden mientras dure la suspensión (art. 41.1).",
+   "Es esta. La supresión del puesto es una de las excepciones a los dos años (**art. 41.2**).",
+   "No. Grupo igual o superior, no necesariamente superior (art. 46.1).",
+   "No. Los suspensos en firme no pueden participar (art. 41.1)."
+  ]
+ },
+ "au-26-004": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.1.b del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En relación con el nivel de los puestos solo si lo dice la convocatoria.",
+   "Es esta. En todo caso en sentido positivo según su posición en el intervalo (**art. 44.1.b**).",
+   "No. El grado se valora en todo caso.",
+   "No. En los específicos también se valora, en la primera fase (art. 45.1)."
+  ]
+ },
+ "au-26-005": {
+  "bloque": "rd364",
+  "precepto": "Art. 47.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son dos meses.",
+   "No. Se cuentan desde el día siguiente al fin del plazo de solicitudes.",
+   "No. Son dos meses desde el fin del plazo de solicitudes.",
+   "Es esta. Dos meses desde el día siguiente al fin del plazo de solicitudes (**art. 47.1**)."
+  ]
+ },
+ "au-26-006": {
+  "bloque": "rd364",
+  "precepto": "Art. 37 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son tres días hábiles.",
+   "No. Son tres días hábiles.",
+   "No. Son hábiles.",
+   "Es esta. Tres días hábiles (**art. 37**)."
+  ]
+ },
+ "au-26-007": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son tres días hábiles.",
+   "No. El reingreso lleva un mes.",
+   "Es esta. Un mes si hay cambio de residencia (**art. 48.1**).",
+   "No. Es un mes."
+  ]
+ },
+ "au-26-008": {
+  "bloque": "rd364",
+  "precepto": "Art. 39 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las Comisiones Permanentes de Selección son de ingreso.",
+   "No. Autoriza la Secretaría de Estado.",
+   "Es esta. La Secretaría de Estado, a iniciativa de los Departamentos (**art. 39**).",
+   "No. Autoriza la Secretaría de Estado."
+  ]
+ },
+ "au-26-009": {
+  "bloque": "rd364",
+  "precepto": "Art. 47.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son dos meses.",
+   "No. Se cuentan desde el fin del plazo de solicitudes.",
+   "Es esta. Dos meses desde el día siguiente al fin del plazo de solicitudes, salvo que la convocatoria diga otro (**art. 47.1**).",
+   "No. Sí lo fija."
+  ]
+ },
+ "au-26-010": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.4 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Primero los méritos específicos.",
+   "Es esta. Se va a los méritos del apartado 1 por su orden, y el primero son los específicos (**art. 44.4 y 44.1.a**).",
+   "No. Va en segundo lugar.",
+   "No. Va en último lugar."
+  ]
+ },
+ "au-26-011": {
+  "bloque": "rd364",
+  "precepto": "Art. 42.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son quince días hábiles.",
+   "No. Son hábiles y desde el día siguiente.",
+   "Es esta. Quince días hábiles desde el siguiente a la publicación en el BOE (**art. 42.2**).",
+   "No. Son quince días hábiles."
+  ]
+ },
+ "au-26-012": {
+  "bloque": "rd364",
+  "precepto": "Art. 49 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "Es cierta (art. 49.1).",
+   "Es cierta (art. 49.2).",
+   "Es esta, la incorrecta. Al ser voluntarios no generan indemnización, salvo las excepciones de las indemnizaciones por razón del servicio (**art. 49.2**).",
+   "Es cierta (art. 49.1)."
+  ]
+ },
+ "au-26-013": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.3 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Convivencia familiar y destino de ambos en el mismo municipio (**art. 41.3**).",
+   "No. Tiene que ser en el mismo municipio.",
+   "No. Eso es un mérito (art. 44.2.a), no la petición condicionada.",
+   "No. Es el mismo municipio."
+  ]
+ },
+ "au-26-014": {
+  "bloque": "rd364",
+  "precepto": "Art. 49.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es una excepción.",
+   "No. Solo si obtiene otro destino por convocatoria pública.",
+   "No. No es una excepción.",
+   "Es esta. Otro destino por convocatoria pública antes de que acabe el plazo de toma de posesión (**art. 49.1**)."
+  ]
+ },
+ "au-26-015": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "Sí lo es (art. 44.1.a).",
+   "Es esta. Las titulaciones no están entre los méritos del **art. 44.1**.",
+   "Sí lo es (art. 44.1.b).",
+   "Sí lo es (art. 44.1.c)."
+  ]
+ },
+ "au-26-016": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En el ámbito de una Secretaría de Estado (**art. 41.2**).",
+   "No. El Departamento ministerial solo cuenta en defecto de Secretaría de Estado.",
+   "No. No es una excepción.",
+   "No. No es una excepción."
+  ]
+ },
+ "au-26-017": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.1.e del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "Es cierta (art. 44.1.e).",
+   "Es cierta (art. 44.1.e).",
+   "Es esta, la incorrecta. Los servicios simultáneos no se computan (**art. 44.1.e**).",
+   "Es cierta (art. 44.1.e)."
+  ]
+ },
+ "au-26-018": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Destino previo del cónyuge funcionario por convocatoria pública (**art. 44.2.a**).",
+   "No. Hasta que el hijo cumpla doce años.",
+   "No. Hasta el segundo grado de consanguinidad o afinidad.",
+   "No. El RD habla del cónyuge."
+  ]
+ },
+ "au-26-019": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.3 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Máximo 40 % y mínimo 10 %.",
+   "No. Máximo 40 % y mínimo 10 %.",
+   "No. El mínimo es el 10 %.",
+   "Es esta. Ni más del 40 % ni menos del 10 % (**art. 44.3**)."
+  ]
+ },
+ "au-26-020": {
+  "bloque": "rd364",
+  "precepto": "Art. 45 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "Es cierta (art. 45.1).",
+   "Es esta, la incorrecta. Se suman los resultados de las dos fases (**art. 45.6**).",
+   "Es cierta (art. 45.3).",
+   "Es cierta (art. 45.1)."
+  ]
+ },
+ "au-26-021": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Hasta veinte días hábiles (**art. 48.2**).",
+   "No. Son hábiles.",
+   "No. Son veinte días hábiles.",
+   "No. Son veinte días hábiles."
+  ]
+ },
+ "au-26-022": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Hasta tres meses, contando la prórroga del Subsecretario (**art. 48.2**).",
+   "No. Son tres meses.",
+   "No. Son tres meses.",
+   "No. Veinte días hábiles es lo que puede diferirlo el Subsecretario."
+  ]
+ },
+ "au-26-023": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.4 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Hay excepciones.",
+   "Es cierta (art. 48.4), pero también la c.",
+   "Es cierta (art. 48.4), pero también la b.",
+   "Es esta. Las dos excepciones del **art. 48.4**."
+  ]
+ },
+ "au-26-024": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "Es cierta (art. 48.2).",
+   "Es cierta (art. 48.2).",
+   "Es esta, la incorrecta. Solo a solicitud del interesado, no de oficio (**art. 48.2**).",
+   "Es cierta (art. 48.2)."
+  ]
+ },
+ "au-26-025": {
+  "bloque": "rd364",
+  "precepto": "Art. 50.5 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Provisional, no inferior en más de dos niveles a su grado personal, en el mismo municipio (**art. 50.5**).",
+   "No. Puede ser hasta dos niveles inferior.",
+   "No. La referencia es el grado personal, no el puesto.",
+   "No. La referencia es el grado personal."
+  ]
+ },
+ "au-26-026": {
+  "bloque": "rd364",
+  "precepto": "Art. 58.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es provisional.",
+   "No. Es provisional.",
+   "No. Son dos niveles.",
+   "Es esta. Provisional, no inferior en más de dos niveles a su grado (**art. 58.2**)."
+  ]
+ },
+ "au-26-027": {
+  "bloque": "rd364",
+  "precepto": "Art. 53 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son hábiles.",
+   "Es esta. Quince días hábiles (**art. 53**).",
+   "No. Son quince días hábiles.",
+   "No. Son quince días hábiles."
+  ]
+ },
+ "au-26-028": {
+  "bloque": "rd364",
+  "precepto": "Art. 51.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí se provee así (art. 51.2).",
+   "Sí se provee así (art. 51.2).",
+   "Es esta. Un Jefe de Negociado no está en la lista del **art. 51.2** y se provee por concurso.",
+   "Sí se provee así (art. 51.2)."
+  ]
+ },
+ "au-26-029": {
+  "bloque": "rd364",
+  "precepto": "Art. 56.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Un mes, prorrogable hasta un mes más (**art. 56.1**).",
+   "No. La prórroga es de un mes.",
+   "No. Es un mes.",
+   "No. Es un mes, prorrogable otro."
+  ]
+ },
+ "au-26-030": {
+  "bloque": "rd364",
+  "precepto": "Art. 58.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son dos niveles.",
+   "No. En el mismo municipio, salvo los destinados en el exterior.",
+   "No. Son dos niveles y en el mismo municipio.",
+   "Es esta. Dos niveles, en el mismo municipio (**art. 58.2**)."
+  ]
+ },
+ "of-21-001": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Convoca el Departamento, pero nombra el Secretario de Estado.",
+   "No. El tribunal califica y propone; no nombra.",
+   "Es esta. Secretario de Estado de Función Pública (**art. 25.1**).",
+   "No. El Director General nombra interinos de los Cuerpos de la Secretaría de Estado (art. 27.1)."
+  ],
+  "ojo": "Ojo: el RD dice Secretario de Estado para la Administración Pública; hoy es el Secretario de Estado de Función Pública."
+ },
+ "of-21-002": {
+  "bloque": "rd364",
+  "precepto": "Art. 11 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Tiene que ser impar y no inferior a cinco.",
+   "Es esta. No inferior a cinco (**art. 11**).",
+   "No. Tiene que ser impar y no inferior a cinco.",
+   "No. El mínimo es cinco."
+  ]
+ },
+ "of-21-003": {
+  "bloque": "rd364",
+  "precepto": "Art. 8.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La aprueba el Gobierno.",
+   "Es esta. El Gobierno, a propuesta del Ministro de Función Pública (**art. 8.1**).",
+   "No. Hacienda solo informa.",
+   "No. La aprueba el Gobierno."
+  ]
+ },
+ "of-21-004": {
+  "bloque": "rd364",
+  "precepto": "Art. 4.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. También el concurso-oposición.",
+   "Es esta. La oposición es el ordinario; el concurso-oposición según las funciones y el concurso, excepcionalmente (**art. 4.1**).",
+   "No. Hay tres sistemas.",
+   "No. También, excepcionalmente, el concurso."
+  ]
+ },
+ "of-21-005": {
+  "bloque": "rd364",
+  "precepto": "Art. 26.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Definitivo, equivalente a todos los efectos a los obtenidos por concurso (**art. 26.1**).",
+   "No. Equivale a los obtenidos por concurso.",
+   "No. Es definitivo.",
+   "No. Es definitivo."
+  ]
+ },
+ "of-21-006": {
+  "bloque": "rd364",
+  "precepto": "Art. 11 del RD 364/1995 y art. 60 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No inferior a cinco.",
+   "No. El personal eventual no puede formar parte (art. 60.2 del TREBEP).",
+   "No. Los interinos tampoco pueden (art. 60.2 del TREBEP).",
+   "Es esta. Titulación igual o superior a la exigida para el ingreso (**art. 11**)."
+  ]
+ },
+ "of-21-007": {
+  "bloque": "rd364",
+  "precepto": "Art. 27.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Secretario de Estado nombra a los de carrera (art. 25.1).",
+   "No. El Subsecretario nombra interinos de los Cuerpos adscritos a su Departamento; el General Administrativo depende de la Secretaría de Estado de Función Pública.",
+   "Es esta. El Cuerpo General Administrativo depende de la Secretaría de Estado de Función Pública, así que nombra el Director General de la Función Pública (**art. 27.1**).",
+   "No. El INAP no nombra interinos."
+  ]
+ },
+ "of-21-008": {
+  "bloque": "rd364",
+  "precepto": "Art. 8.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La aprueba el Gobierno, por Real Decreto, a propuesta del Ministro de Función Pública (**art. 8.1**).",
+   "No. Hacienda informa, no propone.",
+   "No. La aprueba el Gobierno.",
+   "No. Propone el Ministro de Función Pública."
+  ]
+ },
+ "of-21-009": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los funcionarios de carrera los nombra siempre el Secretario de Estado (**art. 25.1**).",
+   "No. La Subsecretaría convoca, pero no nombra a los de carrera.",
+   "No. El Director General nombra interinos (art. 27.1).",
+   "No. Nombra el Secretario de Estado."
+  ],
+  "ojo": "Ojo: el RD dice Secretario de Estado para la Administración Pública; hoy es el Secretario de Estado de Función Pública."
+ },
+ "of-21-010": {
+  "bloque": "rd364",
+  "precepto": "Art. 27.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Director General de la Función Pública (**art. 27.1**).",
+   "No. El Secretario de Estado nombra a los de carrera.",
+   "No. El Subsecretario nombra interinos de los demás Cuerpos.",
+   "No. Es el Director General."
+  ]
+ },
+ "of-21-011": {
+  "bloque": "rd364",
+  "precepto": "Art. 8.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El Gobierno (**art. 8.1**).",
+   "No. La aprueba el Gobierno.",
+   "No. La aprueba el Gobierno.",
+   "No. El Ministro propone."
+  ]
+ },
+ "of-21-012": {
+  "bloque": "rd364",
+  "precepto": "Art. 12.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es por Orden ministerial.",
+   "Es esta. Orden del Ministerio de Función Pública (**art. 12.2**).",
+   "No. Es Orden del Ministerio de Función Pública.",
+   "No. Es Orden del Ministerio de Función Pública."
+  ]
+ },
+ "of-21-013": {
+  "bloque": "rd364",
+  "precepto": "Art. 9 del RD 364/1995 y art. 63.1.m de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Dentro del Departamento la competencia es del Subsecretario.",
+   "Es esta. El RD dice que convoca el Departamento de adscripción (art. 9); dentro de él, convocar las pruebas selectivas es del Subsecretario (**art. 63.1.m de la Ley 40/2015**).",
+   "No. La Dirección General solo informa antes.",
+   "No. Convoca el Departamento de adscripción."
+  ]
+ },
+ "of-21-014": {
+  "bloque": "rd364",
+  "precepto": "Art. 7 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Oferta de empleo público (**art. 7**).",
+   "No. El concurso es para quienes ya son funcionarios.",
+   "No. Es la oferta de empleo público.",
+   "No. Es la oferta de empleo público."
+  ]
+ },
+ "of-21-015": {
+  "bloque": "rd364",
+  "precepto": "Art. 4.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es excepcional.",
+   "No. Solo cuando lo aconseja la naturaleza de las funciones.",
+   "Es esta. La oposición (**art. 4.1**).",
+   "No. Sí lo establece: la oposición."
+  ]
+ },
+ "of-21-016": {
+  "bloque": "rd364",
+  "precepto": "Art. 3 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las bases de la convocatoria, ajustadas al RD y a las normas específicas (**art. 3**).",
+   "No. Ese Secretario General no dicta reglamentos de ingreso.",
+   "No. Rigen las bases de la convocatoria.",
+   "No. Rigen las bases de la convocatoria."
+  ]
+ },
+ "of-21-017": {
+  "bloque": "rd364",
+  "precepto": "Art. 33.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Falta superar el periodo de prueba.",
+   "Es esta. Al superar el periodo de prueba (**art. 33.2**).",
+   "No. Falta superar el periodo de prueba.",
+   "No. Es al superar el periodo de prueba."
+  ]
+ },
+ "of-21-018": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Se publican en el BOE.",
+   "No. Ahí se publica la relación de aprobados (art. 22.1).",
+   "Es esta. En el BOE (**art. 25.2**).",
+   "No. Tienen que publicarse."
+  ]
+ },
+ "of-21-019": {
+  "bloque": "rd364",
+  "precepto": "Art. 29 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las medidas de discapacidad se aplican también al laboral (art. 59 del TREBEP).",
+   "No. Cabe la contratación no permanente (art. 35).",
+   "Es esta. Oposición, concurso-oposición y concurso (**art. 29**).",
+   "No. Es hasta que se formaliza el contrato y se incorporan al puesto (art. 33.1)."
+  ]
+ },
+ "of-21-020": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Secretario de Estado de Función Pública (**art. 25.1**).",
+   "No. Nombra el Secretario de Estado.",
+   "No. Nombra el Secretario de Estado.",
+   "No. La Directora General nombra interinos (art. 27.1)."
+  ],
+  "ojo": "Ojo: el RD dice Secretario de Estado para la Administración Pública; hoy es el Secretario de Estado de Función Pública."
+ },
+ "of-21-021": {
+  "bloque": "rd364",
+  "precepto": "Art. 13 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es al revés.",
+   "Es esta. No pueden ser mayoría los del mismo Cuerpo o Escala (**art. 13.1**).",
+   "No. Eso es de los órganos de selección del personal laboral (art. 30).",
+   "No. Los asesores colaboran en sus especialidades, pero no forman parte del órgano (art. 13.3)."
+  ]
+ },
+ "of-21-022": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Nombra el Secretario de Estado.",
+   "No. Nombra el Secretario de Estado.",
+   "Es esta. Secretario de Estado de Función Pública (**art. 25.1**).",
+   "No. Nombra el Secretario de Estado."
+  ],
+  "ojo": "Ojo: el RD dice Secretario de Estado para la Administración Pública; hoy es el Secretario de Estado de Función Pública."
+ },
+ "of-21-023": {
+  "bloque": "rd364",
+  "precepto": "Art. 26.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Definitivo y equivalente a los obtenidos por concurso (**art. 26.1**).",
+   "No. El RD no lo exige.",
+   "No. No en todo caso: si pasa voluntariamente a uno de nivel inferior, consolida ese (art. 70.3).",
+   "No. El RD no lo exige."
+  ]
+ },
+ "of-21-024": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Nombra el Secretario de Estado.",
+   "No. La Subsecretaría convoca, pero no nombra.",
+   "Es esta. Sea cual sea el Ministerio de adscripción, nombra el Secretario de Estado de Función Pública (**art. 25.1**).",
+   "No. El Director General nombra interinos."
+  ],
+  "ojo": "Ojo: el RD dice Secretario de Estado para la Administración Pública; hoy es el Secretario de Estado de Función Pública."
+ },
+ "of-21-025": {
+  "bloque": "rd364",
+  "precepto": "Art. 10 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son los Tribunales y las Comisiones Permanentes de Selección.",
+   "No. Son los Tribunales y las Comisiones Permanentes de Selección.",
+   "No. Son los Tribunales y las Comisiones Permanentes de Selección.",
+   "Es esta. Tribunales y Comisiones Permanentes de Selección (**art. 10**)."
+  ]
+ },
+ "of-21-026": {
+  "bloque": "rd364",
+  "precepto": "Art. 4.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Oposición, concurso-oposición o concurso libres (**art. 4.1**).",
+   "No. La promoción interna no es un sistema de ingreso, sino de ascenso (art. 73).",
+   "No. Falta el concurso y sobra la promoción interna.",
+   "No. Falta el concurso-oposición y sobra la promoción interna."
+  ]
+ },
+ "of-22-001": {
+  "bloque": "rd364",
+  "precepto": "Art. 46.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Tienen derecho a participar.",
+   "No. No depende de que haya afiliados.",
+   "No. Voz sin voto tienen los asesores expertos.",
+   "Es esta. Participan como miembros, sin igualar ni superar a los de la Administración (**art. 46.1**)."
+  ]
+ },
+ "of-22-002": {
+  "bloque": "rd364",
+  "precepto": "Arts. 38, 39, 45 y 46 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "Es cierta (art. 39).",
+   "Es esta, la incorrecta. En los concursos específicos, al menos un miembro se designa a propuesta del centro directivo de los puestos (**art. 46.1**).",
+   "Es cierta (art. 38.2).",
+   "Es cierta: en los concursos específicos (art. 45.1)."
+  ]
+ },
+ "of-22-003": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.1.e del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Cada Ministerio convoca y resuelve los suyos (art. 40.1).",
+   "No. Los suspensos en firme no pueden (art. 41.1).",
+   "No. Solo los incluidos en la convocatoria (art. 44.1.d).",
+   "Es esta. Se computan los servicios reconocidos anteriores (**art. 44.1.e**)."
+  ]
+ },
+ "of-22-004": {
+  "bloque": "rd364",
+  "precepto": "Art. 42.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quince días hábiles (**art. 42.2**).",
+   "No. Son hábiles.",
+   "No. Son quince días hábiles.",
+   "No. Son quince días hábiles."
+  ]
+ },
+ "of-22-005": {
+  "bloque": "rd364",
+  "precepto": "Art. 46.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Como mínimo cuatro.",
+   "Es esta. Mínimo cuatro, uno al menos a propuesta del centro directivo de personal (**art. 46.1**).",
+   "No. Más del 10 %.",
+   "No. Grupo igual o superior."
+  ]
+ },
+ "of-22-006": {
+  "bloque": "rd364",
+  "precepto": "Art. 37 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son tres días hábiles.",
+   "Es esta. Tres días hábiles (**art. 37**).",
+   "No. Son tres días hábiles.",
+   "No. Son tres días hábiles."
+  ]
+ },
+ "of-22-007": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son tres días hábiles.",
+   "Es esta. Tres días hábiles o un mes (**art. 48.1**).",
+   "No. Lo fija el RD.",
+   "No. Son hábiles."
+  ]
+ },
+ "of-22-008": {
+  "bloque": "rd364",
+  "precepto": "Art. 45.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En el general también se valoran (art. 44.1.a).",
+   "Es esta. En el específico se valoran en una segunda fase (**art. 45.1**).",
+   "No. El RD no lo limita por nivel.",
+   "No. En la primera fase se valoran grado, trabajo, cursos y antigüedad."
+  ]
+ },
+ "of-22-009": {
+  "bloque": "rd364",
+  "precepto": "Art. 49.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es una excepción.",
+   "Es esta. Otro destino por convocatoria pública antes de que acabe el plazo posesorio (**art. 49.1**).",
+   "No. No es una excepción.",
+   "No. Solo si obtiene otro destino."
+  ]
+ },
+ "of-22-010": {
+  "bloque": "rd364",
+  "precepto": "Art. 46.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cuatro miembros (**art. 46.1**).",
+   "No. Son cuatro.",
+   "No. Son cuatro.",
+   "No. Son cuatro."
+  ]
+ },
+ "of-22-011": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Hay excepciones.",
+   "No. Son dos años, con excepciones.",
+   "No. Necesita dos años salvo excepción.",
+   "Es esta. Dentro de la misma Secretaría de Estado no se exigen los dos años (**art. 41.2**)."
+  ]
+ },
+ "of-22-012": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Tres meses es el aplazamiento excepcional de la Secretaría de Estado.",
+   "Es esta. Hasta veinte días hábiles (**art. 48.2**).",
+   "No. Son veinte.",
+   "No. Sí es posible."
+  ]
+ },
+ "of-22-013": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Suspensos en firme mientras dure la suspensión (**art. 41.1**).",
+   "No. Cualquier situación vale salvo la suspensión firme.",
+   "No. Lo que se exige son dos años en el puesto, no de antigüedad, y con excepciones.",
+   "No. Pueden participar."
+  ]
+ },
+ "of-22-014": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son tres.",
+   "Es esta. Tres días hábiles o un mes (**art. 48.1**).",
+   "No. Son tres hábiles.",
+   "No. Son hábiles."
+  ]
+ },
+ "of-22-015": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El destino de nuevo ingreso es definitivo (art. 26.1).",
+   "No. La Subsecretaría no está en el ámbito de esa Secretaría de Estado.",
+   "Es esta. No ha cumplido los dos años y el puesto no es de su Secretaría de Estado (**art. 41.2**).",
+   "No. No se exige eso."
+  ]
+ },
+ "of-22-016": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Ese puede diferir el cese.",
+   "No. Esa aplaza el cese hasta tres meses.",
+   "No. Es el Subsecretario del nuevo destino.",
+   "Es esta. Subsecretario del Departamento de destino, hasta veinte días hábiles (**art. 48.2**)."
+  ]
+ },
+ "of-22-017": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Subsecretario difiere hasta veinte días.",
+   "No. El de destino concede la prórroga de incorporación.",
+   "Es esta. Secretaría de Estado de Función Pública (**art. 48.2**).",
+   "No. Es la Secretaría de Estado."
+  ]
+ },
+ "of-22-018": {
+  "bloque": "rd364",
+  "precepto": "Art. 42.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quince días hábiles, también en los específicos (**art. 42.2**).",
+   "No. Son hábiles.",
+   "No. Son quince días hábiles.",
+   "No. El plazo es el mismo."
+  ]
+ },
+ "of-22-019": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.4 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es transcurrido el primer año y falta la excedencia voluntaria.",
+   "No. Hay excepciones.",
+   "No. Sí se considera servicio activo.",
+   "Es esta. Con las dos excepciones del **art. 48.4**."
+  ]
+ },
+ "of-22-020": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí puede (art. 44.2.b).",
+   "Sí puede (art. 44.2.c).",
+   "Sí puede (art. 44.2.c).",
+   "Es esta. Solo el destino previo del cónyuge funcionario (**art. 44.2.a**)."
+  ]
+ },
+ "of-22-021": {
+  "bloque": "rd364",
+  "precepto": "Art. 36.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Para eso está la comisión de servicios (art. 64).",
+   "Es esta. Cuando lo determine la RPT por la naturaleza de las funciones (**art. 36.1**).",
+   "No. Hay más puestos (art. 51.2).",
+   "No. Eso es personal eventual."
+  ]
+ },
+ "of-22-022": {
+  "bloque": "rd364",
+  "precepto": "Art. 47.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son dos meses desde el fin del plazo de solicitudes.",
+   "No. Son dos meses.",
+   "Es esta. Dos meses (**art. 47.1**).",
+   "No. Son dos meses."
+  ]
+ },
+ "of-22-023": {
+  "bloque": "rd364",
+  "precepto": "Arts. 39, 41, 42 y 46 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La autoriza la Secretaría de Estado de Función Pública (art. 39).",
+   "No. Como mínimo cuatro (art. 46.1).",
+   "Es esta. Quince días hábiles (**art. 42.2**).",
+   "No. No pueden mientras dure la suspensión (art. 41.1)."
+  ]
+ },
+ "of-22-024": {
+  "bloque": "rd364",
+  "precepto": "Art. 47.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son dos meses.",
+   "No. Son dos meses.",
+   "Es esta. Dos meses (**art. 47.1**).",
+   "No. Son dos meses."
+  ]
+ },
+ "of-22-025": {
+  "bloque": "rd364",
+  "precepto": "Art. 51.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es una forma temporal de cubrirlo (art. 36.3).",
+   "No. Es para funcionarios cuyo puesto se suprime por un Plan de Empleo (art. 60).",
+   "Es esta. El Secretario General Técnico es alto cargo y su secretaría se provee por libre designación (**art. 51.2**).",
+   "No. Es secretaría de alto cargo."
+  ]
+ },
+ "of-22-026": {
+  "bloque": "rd364",
+  "precepto": "Art. 56.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un mes más.",
+   "Es esta. Hasta un mes más (**art. 56.1**).",
+   "No. Un mes más.",
+   "No. Un mes más."
+  ]
+ },
+ "of-22-027": {
+  "bloque": "rd364",
+  "precepto": "Art. 58.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No inferior en más de dos niveles a su grado 28: nivel 26 (**art. 58.2**).",
+   "No. Puede ser hasta dos niveles inferior a su grado.",
+   "No. No tiene reserva de puesto.",
+   "No. Hay un límite de nivel."
+  ]
+ },
+ "of-22-028": {
+  "bloque": "rd364",
+  "precepto": "Arts. 36.1 y 51.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un Subdirector General no es alto cargo.",
+   "No. Es una forma temporal de cubrirlo (art. 36.3).",
+   "Es esta. No es secretaría de alto cargo: concurso, el sistema normal (**art. 36.1**).",
+   "No. Es para funcionarios cuyo puesto se suprime por un Plan de Empleo (art. 60)."
+  ]
+ },
+ "of-22-029": {
+  "bloque": "rd364",
+  "precepto": "Art. 36.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Lo determina la RPT.",
+   "No. Si queda desierto cabe la comisión de servicios (art. 64.2).",
+   "Es esta. Lo determina la relación de puestos de trabajo (**art. 36.1**).",
+   "No. Lo determina la RPT."
+  ]
+ },
+ "of-22-030": {
+  "bloque": "rd364",
+  "precepto": "Art. 51.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es: secretaría de alto cargo (art. 51.2).",
+   "Sí lo es: secretaría de alto cargo (art. 51.2).",
+   "Es esta. El Subdirector General no es alto cargo (**art. 51.2**).",
+   "Sí lo es: secretaría de alto cargo (art. 51.2)."
+  ]
+ },
+ "vo-08-001": {
+  "bloque": "rd364",
+  "precepto": "Art. 4.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es excepcional.",
+   "No. Solo cuando lo aconseja la naturaleza de las funciones.",
+   "Es esta. La oposición (**art. 4.1**).",
+   "No. Sí lo establece: la oposición."
+  ]
+ },
+ "vo-08-002": {
+  "bloque": "rd364",
+  "precepto": "Art. 9 del RD 364/1995 y art. 63.1.m de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El INAP no convoca.",
+   "Es esta. Convoca el Departamento de adscripción (art. 9) y, dentro de él, el Subsecretario (**art. 63.1.m de la Ley 40/2015**).",
+   "No. La Dirección General solo informa antes.",
+   "No. Convoca el Departamento de adscripción."
+  ]
+ },
+ "vo-08-003": {
+  "bloque": "rd364",
+  "precepto": "Art. 8.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Real Decreto del Consejo de Ministros, a propuesta del Ministro de Función Pública (**art. 8.1**).",
+   "No. Hacienda informa, no propone.",
+   "No. La aprueba el Gobierno.",
+   "No. Propone el Ministro de Función Pública."
+  ]
+ },
+ "vo-08-004": {
+  "bloque": "rd364",
+  "precepto": "Art. 11 del RD 364/1995 y art. 60 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No inferior a cinco.",
+   "No. El personal eventual no puede (art. 60.2 del TREBEP).",
+   "No. Los interinos no pueden (art. 60.2 del TREBEP).",
+   "Es esta. Titulación igual o superior a la exigida para el ingreso (**art. 11**)."
+  ]
+ },
+ "vo-08-005": {
+  "bloque": "rd364",
+  "precepto": "Art. 13 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son cinco años (art. 13.2).",
+   "No. Los asesores colaboran, pero no forman parte del órgano (art. 13.3).",
+   "Es esta. No pueden ser mayoría los del mismo Cuerpo o Escala (**art. 13.1**).",
+   "No. Eso es del personal laboral (art. 30)."
+  ]
+ },
+ "vo-08-006": {
+  "bloque": "rd364",
+  "precepto": "Art. 14.2 del RD 364/1995 y art. 121.1 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El recurso lo resuelve quien nombró al Presidente.",
+   "Es esta. Resuelve la autoridad que nombró al Presidente del Tribunal (**art. 14.2**; hoy recurso de alzada, art. 121.1 de la Ley 39/2015).",
+   "No. Es quien nombró al Presidente.",
+   "No. Sí cabe recurso."
+  ]
+ },
+ "vo-08-007": {
+  "bloque": "rd364",
+  "precepto": "Art. 16.j del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Setenta y dos horas y cuarenta y cinco días naturales (**art. 16.j**).",
+   "No. Son setenta y dos horas y cuarenta y cinco días.",
+   "No. El máximo es de cuarenta y cinco días.",
+   "No. El mínimo es de setenta y dos horas."
+  ]
+ },
+ "vo-08-008": {
+  "bloque": "rd364",
+  "precepto": "Art. 18.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es la fecha en que termina el plazo.",
+   "Es esta. Fecha de expiración del plazo de presentación (**art. 18.2**).",
+   "No. Es la fecha en que termina el plazo de solicitudes.",
+   "No. Es la fecha en que termina el plazo de solicitudes."
+  ]
+ },
+ "vo-08-009": {
+  "bloque": "rd364",
+  "precepto": "Art. 18.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Lo aprueba la Secretaría de Estado.",
+   "No. Lo aprueba la Secretaría de Estado.",
+   "Es esta. Secretaría de Estado de Función Pública (**art. 18.1**).",
+   "No. Lo aprueba la Secretaría de Estado."
+  ]
+ },
+ "vo-08-010": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Nombra el Secretario de Estado.",
+   "No. El Subsecretario convoca, pero no nombra a los de carrera.",
+   "No. Nombra el Secretario de Estado.",
+   "Es esta. Sea cual sea el Ministerio de adscripción (**art. 25.1**)."
+  ],
+  "ojo": "Ojo: el RD dice Secretario de Estado para la Administración Pública; hoy es el Secretario de Estado de Función Pública."
+ },
+ "vo-08-011": {
+  "bloque": "rd364",
+  "precepto": "Art. 27.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Nombra a los de carrera.",
+   "No. El Subsecretario nombra interinos de los Cuerpos de su Departamento.",
+   "Es esta. El General Administrativo depende de la Secretaría de Estado de Función Pública (**art. 27.1**).",
+   "No. El INAP no nombra interinos."
+  ]
+ },
+ "vo-08-012": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Secretario de Estado de Función Pública (**art. 25.1**).",
+   "No. Nombra el Secretario de Estado.",
+   "No. Nombra el Secretario de Estado.",
+   "No. La Directora General nombra interinos."
+  ],
+  "ojo": "Ojo: el RD dice Secretario de Estado para la Administración Pública; hoy es el Secretario de Estado de Función Pública."
+ },
+ "vo-08-013": {
+  "bloque": "rd364",
+  "precepto": "Art. 27.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Nombra el Subsecretario.",
+   "Es esta. Subsecretario del Departamento de adscripción del Cuerpo (**art. 27.1**).",
+   "No. Nombra el Subsecretario.",
+   "No. Nombra el Subsecretario; el Director General solo en los Cuerpos de la Secretaría de Estado."
+  ]
+ },
+ "vo-08-014": {
+  "bloque": "rd364",
+  "precepto": "Art. 33.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Falta superar el periodo de prueba.",
+   "Es esta. Al superar el periodo de prueba (**art. 33.2**).",
+   "No. Falta superar el periodo de prueba.",
+   "No. Es al superar el periodo de prueba."
+  ]
+ },
+ "vo-08-015": {
+  "bloque": "rd364",
+  "precepto": "Art. 29 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí se aplican (art. 59 del TREBEP).",
+   "No. Cabe la no permanente (art. 35).",
+   "Es esta. Oposición, concurso-oposición y concurso (**art. 29**).",
+   "No. Nunca pueden exceder; sería nulo de pleno derecho (art. 32)."
+  ]
+ },
+ "vo-08-016": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Hay excepciones.",
+   "No. Son dos años, con excepciones.",
+   "No. Necesita dos años salvo excepción.",
+   "Es esta. Excepción de la Secretaría de Estado o, en su defecto, del Departamento (**art. 41.2**)."
+  ]
+ },
+ "vo-08-017": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Suspensos en firme mientras dure la suspensión (**art. 41.1**).",
+   "No. Pueden participar.",
+   "No. Lo que se exige son dos años en el puesto, no de antigüedad, y con excepciones.",
+   "No. Pueden participar."
+  ]
+ },
+ "vo-08-018": {
+  "bloque": "rd364",
+  "precepto": "Art. 42.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quince días hábiles, también en los específicos (**art. 42.2**).",
+   "No. Son hábiles.",
+   "No. Son quince días hábiles.",
+   "No. El plazo es el mismo."
+  ]
+ },
+ "vo-08-019": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí puede (art. 44.2.b).",
+   "Sí puede (art. 44.2.c).",
+   "Sí puede (art. 44.2.c).",
+   "Es esta. Solo se valora el del cónyuge funcionario (**art. 44.2.a**)."
+  ]
+ },
+ "vo-08-020": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.1.e del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Cada Ministerio convoca y resuelve los suyos (art. 40.1).",
+   "No. Los suspensos en firme no pueden (art. 41.1).",
+   "No. Solo los incluidos en la convocatoria (art. 44.1.d).",
+   "Es esta. Se computan los servicios reconocidos anteriores (**art. 44.1.e**)."
+  ]
+ },
+ "vo-08-021": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.4 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El orden es el del art. 44.1.",
+   "Es esta. Méritos específicos y luego grado personal, por el orden del art. 44.1 (**art. 44.4**).",
+   "No. Primero los méritos específicos.",
+   "No. El segundo es el grado."
+  ]
+ },
+ "vo-08-022": {
+  "bloque": "rd364",
+  "precepto": "Art. 47.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son dos meses desde el fin del plazo de solicitudes.",
+   "No. Son dos meses, salvo que la convocatoria diga otra cosa.",
+   "Es esta. Dos meses, salvo que la convocatoria fije otro (**art. 47.1**).",
+   "No. Son dos meses."
+  ]
+ },
+ "vo-08-023": {
+  "bloque": "rd364",
+  "precepto": "Art. 46.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cuatro miembros (**art. 46.1**).",
+   "No. Son cuatro.",
+   "No. Son cuatro.",
+   "No. Son cuatro."
+  ]
+ },
+ "vo-08-024": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son tres.",
+   "Es esta. Tres días hábiles (**art. 48.1**).",
+   "No. Son tres hábiles.",
+   "No. Son hábiles."
+  ]
+ },
+ "vo-08-025": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Tres meses es el aplazamiento excepcional de la Secretaría de Estado.",
+   "Es esta. Hasta veinte días hábiles (**art. 48.2**).",
+   "No. Son veinte.",
+   "No. Sí es posible."
+  ]
+ },
+ "vo-08-026": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Subsecretario difiere hasta veinte días.",
+   "No. El de destino concede la prórroga de incorporación.",
+   "Es esta. Secretaría de Estado de Función Pública (**art. 48.2**).",
+   "No. Es la Secretaría de Estado."
+  ]
+ },
+ "vo-08-027": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Ese puede diferir el cese.",
+   "No. Esa aplaza el cese hasta tres meses.",
+   "No. Es el Subsecretario del nuevo destino.",
+   "Es esta. Subsecretario del Departamento de destino (**art. 48.2**)."
+  ]
+ },
+ "vo-08-028": {
+  "bloque": "rd364",
+  "precepto": "Art. 49.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es una excepción.",
+   "Es esta. Otro destino por convocatoria pública antes de que acabe el plazo posesorio (**art. 49.1**).",
+   "No. No es una excepción.",
+   "No. Solo si obtiene otro destino."
+  ]
+ },
+ "vo-08-029": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.4 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es transcurrido el primer año.",
+   "Es esta. Excedencia voluntaria o por cuidado de hijos pasado el primer año (**art. 48.4**).",
+   "No. No es una de las excepciones.",
+   "No. No es una de las excepciones."
+  ]
+ },
+ "vo-08-030": {
+  "bloque": "rd364",
+  "precepto": "Art. 36.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Para eso está la comisión de servicios (art. 64).",
+   "Es esta. Cuando lo determine la RPT por la naturaleza de las funciones (**art. 36.1**).",
+   "No. Hay más puestos (art. 51.2).",
+   "No. Eso es personal eventual."
+  ]
+ },
+ "vo-08-031": {
+  "bloque": "rd364",
+  "precepto": "Arts. 36.1 y 51.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un Subdirector General no es alto cargo.",
+   "No. Es una forma temporal de cubrirlo (art. 36.3).",
+   "Es esta. No es secretaría de alto cargo: concurso, el sistema normal (**art. 36.1**).",
+   "No. Es para funcionarios cuyo puesto se suprime por un Plan de Empleo (art. 60)."
+  ]
+ },
+ "vo-08-032": {
+  "bloque": "rd364",
+  "precepto": "Art. 51.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es una forma temporal de cubrirlo (art. 36.3).",
+   "No. Es para funcionarios cuyo puesto se suprime por un Plan de Empleo (art. 60).",
+   "Es esta. Secretaría de alto cargo (**art. 51.2**).",
+   "No. Es secretaría de alto cargo."
+  ]
+ },
+ "vo-08-033": {
+  "bloque": "rd364",
+  "precepto": "Art. 56.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La prórroga es de un mes.",
+   "No. Es un mes, prorrogable otro.",
+   "Es esta. Un mes, prorrogable hasta un mes más (**art. 56.1**).",
+   "No. Es un mes, prorrogable otro."
+  ]
+ },
+ "vo-08-034": {
+  "bloque": "rd364",
+  "precepto": "Art. 53 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quince días hábiles (**art. 53**).",
+   "No. Son quince.",
+   "No. Son quince.",
+   "No. Son quince días hábiles."
+  ]
+ },
+ "vo-08-035": {
+  "bloque": "rd364",
+  "precepto": "Art. 58.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Puede ser hasta dos niveles inferior.",
+   "No. El límite está por debajo de su grado, no por encima.",
+   "No. No en todo caso: puede ser hasta dos niveles inferior.",
+   "Es esta. No inferior en más de dos niveles a su grado 26: nivel 24 (**art. 58.2**)."
+  ]
+ },
+ "vo-12-001": {
+  "bloque": "rd364",
+  "precepto": "Art. 2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Mejor utilizar los recursos es la finalidad de los Planes Operativos (art. 2.1).",
+   "No. Los objetivos los especifican los Planes Integrales (art. 2.1).",
+   "No. Son selección externa, promoción interna o provisión de puestos (art. 2.2).",
+   "Es esta. El RD dice Secretario de Estado para la Administración Pública, hoy de Función Pública (**art. 2.3**)."
+  ]
+ },
+ "vo-12-002": {
+  "bloque": "rd364",
+  "precepto": "Art. 4.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es excepcional.",
+   "No. Solo cuando lo aconseja la naturaleza de las funciones.",
+   "No. La libre designación es una forma de provisión.",
+   "Es esta. La oposición (**art. 4.1**)."
+  ]
+ },
+ "vo-12-003": {
+  "bloque": "rd364",
+  "precepto": "Art. 5 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es el texto del **art. 5.1**.",
+   "No. Deberán consistir, no podrán (art. 5.2).",
+   "No. Pueden incluirlos, no deben (art. 5.2).",
+   "No. Al menos uno, no dos (art. 5.2)."
+  ]
+ },
+ "vo-12-004": {
+  "bloque": "rd364",
+  "precepto": "Art. 8.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es el texto del **art. 8.1**.",
+   "No. El Gobierno y en el primer trimestre.",
+   "No. La aprueba el Gobierno.",
+   "No. Propone el Ministro para las Administraciones Públicas, con informe de Hacienda."
+  ]
+ },
+ "vo-12-005": {
+  "bloque": "rd364",
+  "precepto": "Arts. 11 y 12 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es de las Comisiones Permanentes (art. 12.1).",
+   "No. Eso es de los Tribunales (art. 11).",
+   "Es esta. Impar, funcionarios de carrera, no inferior a cinco (**art. 11**).",
+   "No. Igual o superior."
+  ]
+ },
+ "vo-12-006": {
+  "bloque": "rd364",
+  "precepto": "Art. 13 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "Es cierta (art. 13.1).",
+   "Es esta, la incorrecta. Son cinco años (**art. 13.2**).",
+   "Es cierta (art. 13.3).",
+   "Es cierta (art. 13.4): el RD remitía a la Ley 30/1992; hoy la abstención está en el art. 23 de la Ley 40/2015."
+  ]
+ },
+ "vo-12-007": {
+  "bloque": "rd364",
+  "precepto": "Art. 16 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es el **art. 16.a**.",
+   "No. Debe declarar que no se podrá superar (art. 16.b).",
+   "No. Mínimo de setenta y dos horas (art. 16.j).",
+   "No. Plazo máximo y periodo de prácticas (art. 16.l)."
+  ]
+ },
+ "vo-12-008": {
+  "bloque": "rd364",
+  "precepto": "Art. 18.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es el texto del **art. 18.1**.",
+   "No. Lo aprueba la Secretaría de Estado.",
+   "No. Son veinte días naturales.",
+   "No. La Secretaría de Estado y veinte días naturales."
+  ]
+ },
+ "vo-12-009": {
+  "bloque": "rd364",
+  "precepto": "Art. 20.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un mes y en el BOE.",
+   "Es esta. Plazo máximo de un mes y publicación en el BOE (**art. 20.1**).",
+   "No. Un mes como máximo y en el BOE.",
+   "No. Es un plazo máximo de un mes."
+  ]
+ },
+ "vo-12-010": {
+  "bloque": "rd364",
+  "precepto": "Art. 21 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Doce y veinticuatro horas.",
+   "No. Doce y veinticuatro horas.",
+   "Es esta. Doce horas o veinticuatro (**art. 21**).",
+   "No. Si es uno nuevo, veinticuatro horas."
+  ]
+ },
+ "vo-12-011": {
+  "bloque": "rd364",
+  "precepto": "Art. 25.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Subsecretario nombra interinos de su Departamento.",
+   "No. Nombra el Secretario de Estado.",
+   "Es esta. Secretario de Estado de Función Pública (**art. 25.1**).",
+   "No. El Director General nombra interinos de los Cuerpos de la Secretaría de Estado."
+  ],
+  "ojo": "Ojo: el RD dice Secretario de Estado para la Administración Pública; hoy es el Secretario de Estado de Función Pública."
+ },
+ "vo-12-012": {
+  "bloque": "rd364",
+  "precepto": "Art. 27.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Ese nombra a los de los demás Cuerpos.",
+   "No. Nombra el Director General.",
+   "No. El Secretario de Estado nombra a los de carrera.",
+   "Es esta. Director General de la Función Pública (**art. 27.1**)."
+  ]
+ },
+ "vo-12-013": {
+  "bloque": "rd364",
+  "precepto": "Art. 33.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Contratos formalizados e incorporación al puesto (**art. 33.1**).",
+   "No. Son contratos, no nombramientos.",
+   "No. Hace falta incorporarse.",
+   "No. Se formalizan, no se licitan."
+  ]
+ },
+ "vo-12-014": {
+  "bloque": "rd364",
+  "precepto": "Art. 36 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "Es cierta (art. 36.1).",
+   "Es cierta (art. 36.1).",
+   "Es esta, la incorrecta. Está al revés: la que viene de un Plan de Empleo es la reasignación (**art. 36.2**).",
+   "Es cierta (art. 36.3)."
+  ]
+ },
+ "vo-12-015": {
+  "bloque": "rd364",
+  "precepto": "Art. 37 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son hábiles.",
+   "Es esta. Tres días hábiles (**art. 37**).",
+   "No. Son tres.",
+   "No. Son tres."
+  ]
+ },
+ "vo-12-016": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son dos años.",
+   "Es esta. Es el texto del **art. 41.2**.",
+   "No. Primero la Secretaría de Estado y, en su defecto, el Departamento.",
+   "No. Son dos años; los suspensos en firme no pueden concursar."
+  ]
+ },
+ "vo-12-017": {
+  "bloque": "rd364",
+  "precepto": "Art. 42.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quince días hábiles (**art. 42.2**).",
+   "No. Son hábiles.",
+   "No. El plazo es fijo, no mínimo.",
+   "No. Son quince días hábiles, fijos."
+  ]
+ },
+ "vo-12-018": {
+  "bloque": "rd364",
+  "precepto": "Art. 44.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "Es cierta (art. 44.1.a).",
+   "Es cierta (art. 44.1.b).",
+   "Es cierta (art. 44.1.d).",
+   "Es esta, la incorrecta. Se valora por años y sí se computan los servicios anteriores reconocidos (**art. 44.1.e**)."
+  ]
+ },
+ "vo-12-019": {
+  "bloque": "rd364",
+  "precepto": "Art. 46.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Mínimo de cuatro.",
+   "Es esta. Es el texto del **art. 46.1**.",
+   "No. Es un mínimo.",
+   "No. Mínimo de cuatro y uno al menos."
+  ]
+ },
+ "vo-12-020": {
+  "bloque": "rd364",
+  "precepto": "Art. 47.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso se parece a la libre designación (art. 56.1).",
+   "No. Desde el fin del plazo de solicitudes.",
+   "Es esta. Es el texto del **art. 47.1**.",
+   "No. No hay prórroga; cabe otro plazo si lo fija la convocatoria."
+  ]
+ },
+ "vo-12-021": {
+  "bloque": "rd364",
+  "precepto": "Art. 48 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son tres días hábiles.",
+   "No. El Subsecretario difiere hasta veinte días hábiles.",
+   "No. La Secretaría de Estado aplaza hasta tres meses.",
+   "Es esta. Es el texto del **art. 48.4**."
+  ]
+ },
+ "vo-12-022": {
+  "bloque": "rd364",
+  "precepto": "Art. 49 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son irrenunciables.",
+   "Es esta. Es el texto del **art. 49.1**.",
+   "No. No generan derecho a indemnización.",
+   "No. Son voluntarios."
+  ]
+ },
+ "vo-12-023": {
+  "bloque": "rd364",
+  "precepto": "Art. 51.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es (art. 51.2).",
+   "Sí lo es (art. 51.2).",
+   "Es esta. El Subdirector General no es alto cargo (**art. 51.2**).",
+   "Sí lo es: secretaría de alto cargo (art. 51.2)."
+  ]
+ },
+ "vo-12-024": {
+  "bloque": "rd364",
+  "precepto": "Art. 56.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es el texto del **art. 56.1**.",
+   "No. Es un mes.",
+   "No. Ese es el plazo de los concursos (art. 47.1).",
+   "No. Es un mes, prorrogable otro."
+  ]
+ },
+ "vo-12-025": {
+  "bloque": "rd364",
+  "precepto": "Art. 58.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es el texto del **art. 58.2**.",
+   "No. En el mismo municipio, salvo los destinados en el exterior.",
+   "No. La referencia es el grado personal.",
+   "No. Con efectos del día siguiente al cese."
+  ]
+ }
+}
