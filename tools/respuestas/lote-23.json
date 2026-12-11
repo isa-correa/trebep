@@ -600,7 +600,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Eso es de las faltas; las sanciones, desde la firmeza de la resolución.",
-   "Es esta. En las faltas continuadas se cuenta desde el cese de su comisión (**art. 97.2**).",
+   "Es esta. «Comisión» aquí es cometer la falta, no una comisión de servicios. Una falta continuada es la que se repite en el tiempo, con la misma ocasión y el mismo método, y el plazo no empieza a contar hasta que se deja de cometer (**art. 97.2**).",
    "No. Desde la firmeza, no desde que se dicta.",
    "No. Desde la firmeza, no desde la notificación."
   ],
@@ -661,7 +661,7 @@
   "justificaciones": [
    "No. Eso es de las faltas, no de las sanciones.",
    "No. Desde la firmeza, no desde la resolución.",
-   "Es esta. Dos años, desde la firmeza de la resolución sancionadora (**art. 97**).",
+   "Es esta. Dos años, desde la firmeza de la resolución sancionadora, cuando ya no cabe recurso (**art. 97**).",
    "No. Al año prescriben las sanciones por faltas leves."
   ],
   "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
@@ -827,8 +827,8 @@
   "precepto": "Art. 97.2 del TREBEP",
   "correcta": 1,
   "justificaciones": [
-   "No. En las continuadas, desde el cese de su comisión.",
-   "Es esta. Desde que se cometieron y, si son continuadas, desde el cese de su comisión (**art. 97.2**).",
+   "No. En las continuadas no cuenta desde que se cometió, sino desde que se deja de cometer.",
+   "Es esta. Regla general: desde que se cometió la falta. Si es continuada, es decir, si se repite una y otra vez, desde que cesa su comisión: desde que se deja de cometer (**art. 97.2**).",
    "No. Las continuadas tienen regla propia.",
    "No. Eso es de las sanciones."
   ],
@@ -1762,7 +1762,7 @@
   "justificaciones": [
    "No. Las sanciones por faltas muy graves prescriben a los tres años, desde la firmeza.",
    "No. Las de faltas graves, a los dos años y desde la firmeza.",
-   "Es esta. Al año, desde la firmeza de la resolución sancionadora (**art. 97**).",
+   "Es esta. Al año, desde la firmeza de la resolución sancionadora, cuando ya no cabe recurso (**art. 97**).",
    "No. Desde la firmeza, no desde el fin de la vía administrativa."
   ],
   "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
@@ -1907,7 +1907,7 @@
    "No. Son dos años y desde la firmeza.",
    "No. Desde la firmeza, no desde la comisión.",
    "No. Eso es de las faltas, no de las sanciones.",
-   "Es esta. Dos años desde la firmeza de la resolución sancionadora (**art. 97**)."
+   "Es esta. Dos años desde la firmeza de la resolución sancionadora, cuando ya no cabe recurso (**art. 97**)."
   ],
   "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
  },
@@ -2000,10 +2000,10 @@
   "precepto": "Art. 97.2 del TREBEP",
   "correcta": 2,
   "justificaciones": [
-   "No. Eso es de las sanciones.",
-   "No. Esa es la regla general; las continuadas tienen la suya.",
-   "Es esta. Desde el cese de su comisión (**art. 97.2**).",
-   "No. El TREBEP no cuenta desde que la Administración lo sabe."
+   "No. La firmeza de la resolución es el punto de partida de las sanciones, no de las faltas.",
+   "No. Esa es la regla general (desde que se comete) y no sirve si la falta se repite: las continuadas cuentan desde que cesan.",
+   "Es esta. «Comisión» aquí es cometer la falta, no una comisión de servicios. Una falta continuada es la que se repite en el tiempo, con la misma ocasión y el mismo método, y el plazo no empieza a contar hasta que se deja de cometer (**art. 97.2**).",
+   "No. Da igual cuándo se entere la Administración: el plazo no cuenta desde su conocimiento."
   ],
   "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
  },
@@ -2110,7 +2110,7 @@
   "justificaciones": [
    "No. Las faltas graves prescriben a los dos años desde que se cometieron.",
    "No. Las sanciones por faltas leves prescriben al año desde la firmeza.",
-   "Es esta. Tres años desde la firmeza de la resolución sancionadora (**art. 97**).",
+   "Es esta. Tres años desde la firmeza de la resolución sancionadora, cuando ya no cabe recurso (**art. 97**).",
    "No. Las faltas muy graves prescriben a los tres años desde que se cometieron."
   ],
   "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
