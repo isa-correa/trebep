@@ -8,7 +8,7 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
 
 - Las **1034 preguntas** del aula virtual están extraídas en `tools/preguntas.json` (con id estable): 16 tests de autoevaluación (275), 10 oficiales (195), 5 de votaciones (162), 17 exámenes (241), 2 ejercicios (27) y 12 supuestos (134).
 - Las respuestas razonadas se van añadiendo en `tools/respuestas/*.json`. Solo entran en la web las preguntas con respuesta, y un supuesto solo sale cuando tiene todas las suyas.
-- Los apuntes del profesor (`TREBEP_apuntes_fuente.html`) llegan a los arts. 1 a 92 y el RD 365/1995. Lo que marca como estrella, clave de examen o poco preguntado está en `tools/marcas.py`, y sus explicaciones y ejemplos de clase van en el campo `ojo` de cada pregunta, empezando por «En clase:». Falta desde el art. 93 (régimen disciplinario).
+- Los apuntes del profesor (`TREBEP_apuntes_fuente.html`) llegan a los arts. 1 a 98 y el RD 365/1995. Lo que marca como estrella, clave de examen o poco preguntado está en `tools/marcas.py`, y sus explicaciones y ejemplos de clase van en el campo `ojo` de cada pregunta, empezando por «En clase:». Faltan el Título VIII (arts. 99 y 100) y el RD 33/1986. En los supuestos, cada pregunta lleva antes de las opciones «Cómo se razona» (pasos numerados) y «Truco para el examen»; son apartados que se escriben a mano en el `ojo` con líneas `# ` (ver `tools/notas.py`). Están hechos los de las clases prácticas 4 y 5.
 
 ## Flujo
 

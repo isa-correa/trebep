@@ -1,7 +1,7 @@
 """Lo que el profesor marca en TREBEP_apuntes_fuente.html como estrella, clave de examen o poco preguntado.
 
-Los apuntes llegan al art. 92 (clases 1 a 4) y al RD 365/1995, que se estudia con el Título VI. Falta desde el
-art. 93 (régimen disciplinario). Cuando se actualice el HTML, se añaden aquí las marcas nuevas y se vuelve a
+Los apuntes llegan al art. 98 (clases 1 a 5) y al RD 365/1995, que se estudia con el Título VI. Falta el
+Título VIII (arts. 99 y 100) y el RD 33/1986, que irá con su nombre. Cuando se actualice el HTML, se añaden aquí las marcas nuevas y se vuelve a
 ejecutar tools/construir.py.
 
 Cada marca se ata a artículos del TREBEP. Una pregunta recibe la marca si su precepto cita ese artículo
@@ -86,9 +86,21 @@ MARCAS = [
     ("clave", "RD365 15", "El profesor la llama «la más difícil» y está entre las tres situaciones no básicas más preguntadas: no confundirla con el servicio en otras AAPP."),
     ("clave", "RD365 22", "Pregunta de examen: el reingreso desde la suspensión firme se pide con un mes de antelación y la Administración tiene seis meses para dar puesto."),
 
+    # ---------- Arts. 93 a 98 (clase 5, régimen disciplinario) ----------
+    # El profesor: «casi seguro que cae al menos una» (más de un 90 %) y «carne de supuesto».
+    ("estrella", "95.2.n", "«La más preguntada»: incumplir las incompatibilidades es muy grave solo si da lugar a una situación de incompatibilidad (no te la habrían concedido). Si te la habrían concedido y no la pediste, es grave."),
+    ("estrella", "97", "IMP y «clarísima, pero clarísima pregunta de examen»: infracciones 3 años, 2 años y 6 meses; sanciones 3, 2 y 1 año. Truco: infracciones inferior, sanciones superior. La falta cuenta desde que se comete (si es continuada, desde que cesa); la sanción, desde la firmeza."),
+    ("clave", "94.2", "IMP y «clara pregunta de examen»: los cinco principios. Ojo si dicen «irretroactividad» a secas: las disposiciones favorables sí son retroactivas."),
+    ("clave", "94.3", "Pregunta de examen: con indicios de criminalidad se suspende el expediente y se avisa al Ministerio Fiscal, y los hechos probados por sentencia firme vinculan a la Administración."),
+    ("clave", "95", "IMP y «pregunta de examen de manual»: saber si una falta es muy grave. El TREBEP solo lista las muy graves; las graves y leves están en el RD 33/1986."),
+    ("clave", "96", "IMP: la separación del servicio solo por falta muy grave (también al interino), máximo de 6 años de suspensión y readmisión obligatoria del laboral fijo con despido improcedente."),
+    ("clave", "98.3, 98.4", "IMP: la suspensión provisional, máximo 6 meses en el expediente (salvo paralización por el interesado) y lo que dure la prisión provisional en el proceso judicial, sin perder el puesto."),
+    ("clave", "93", "Tres posibles preguntas de examen: se aplica también al laboral, el inductor responde igual que el autor y el encubridor solo si la falta consumada es muy grave o grave y causa daño grave."),
+
     # Poco preguntado
     ("poco", "31.6", "El profesor dice que no cree que lo pregunten, aunque viene en la ley: legitimación de los sindicatos más representativos para recurrir contra los órganos de selección."),
     ("poco", "39.6", "El profesor lo considera poco importante: el reglamento de la junta se aprueba con dos tercios de sus miembros."),
+    ("poco", "96.3", "Criterios de graduación «menos preguntados»; y la diferencia entre reiteración y reincidencia, según el profesor, «no te lo van a preguntar»."),
     ("poco", "69.2", "El profesor dice que no es pregunta habitual: el contenido de los planes de ordenación de recursos humanos."),
 ]
 
