@@ -29,7 +29,7 @@ Autoevaluación, Oficiales, Votaciones, Exámenes y Ejercicios salen en Examen. 
 
 ## Apuntes (tools/volumen.py)
 
-La pestaña Apuntes lleva el volumen «TREBEP · Apuntes» (94 hojas A4 apaisadas, arts. 1 a 92 y RD 365/1995): una entrada con el método del supuesto y los señuelos, catorce bloques con su teoría y su práctica (ámbito, clases de empleados, derechos, carrera, retribuciones, negociación colectiva, representación, jornada, permisos y vacaciones, código de conducta, acceso, pérdida de la condición, planificación y estructura, provisión y movilidad, y situaciones administrativas) y un cierre con cifras y plazos, quién decide y el ciclo de vida del funcionario. Se importa con:
+La pestaña Apuntes lleva el volumen «TREBEP · Apuntes» (105 hojas A4 apaisadas, arts. 1 a 98 y RD 365/1995): una entrada con el método del supuesto y los señuelos, quince bloques con su teoría y su práctica (ámbito, clases de empleados, derechos, carrera, retribuciones, negociación colectiva, representación, jornada, permisos y vacaciones, código de conducta, acceso, pérdida de la condición, planificación y estructura, provisión y movilidad, situaciones administrativas y régimen disciplinario) y un cierre con cifras y plazos, quién decide y el ciclo de vida del funcionario. Se importa con:
 
 ```bash
 python3 tools/construir.py                                  # primero, para que data/trebep.js tenga las preguntas
