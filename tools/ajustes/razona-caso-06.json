@@ -1,0 +1,121 @@
+{
+ "su-06-001": {
+  "razona": [
+   "**Datos:** Tomás se muda a otra vivienda **del mismo Madrid**: traslado de domicilio **sin cambio de residencia**.",
+   "El **art. 48.b** da **un día** por traslado de domicilio sin cambio de residencia.",
+   "Descarta «no hay permiso por seguir en la localidad»: esa es precisamente la condición del permiso de un día. Y el plazo no es «el tiempo indispensable»: está fijado."
+  ],
+  "truco": [
+   "Traslado **sin** cambio de residencia: **1 día**. Con cambio de residencia (forzoso), el plazo es otro y lo da la letra siguiente."
+  ]
+ },
+ "su-06-002": {
+  "razona": [
+   "**Datos:** el hijo sigue **hospitalizado desde el parto**. Es el **art. 48.g**: hijos prematuros u hospitalizados tras el parto.",
+   "Dos derechos distintos: **ausentarse hasta 2 horas con retribuciones íntegras**, y **además** reducir la jornada hasta 2 horas con disminución proporcional.",
+   "Descarta las opciones donde la ausencia pierde sueldo o donde la reducción conserva todo el sueldo. Descarta también la que dice que no se puede acumular."
+  ],
+  "truco": [
+   "En el 48.g **se mezclan**: la ausencia de 2 horas **paga íntegro**, la reducción de 2 horas **paga proporcional**."
+  ]
+ },
+ "su-06-003": {
+  "razona": [
+   "**Datos:** dos hermanos reducen jornada para cuidar a su **madre** (familiar de primer grado) con **enfermedad muy grave**. Es el **art. 48.i**, no el 48.h.",
+   "Reducción de **hasta el 50 %**, con **retribución íntegra** y máximo **un mes**.",
+   "Con varios titulares, el mes se **reparte entre ellos**. Descarta «un mes cada uno» y «solo uno de ellos». Descarta también «con disminución de retribuciones»: eso es la letra h."
+  ],
+  "truco": [
+   "**48.i = íntegro, un mes, se prorratea.** **48.h = proporcional, sin límite de un mes.** Retribución íntegra y un mes: letra i."
+  ]
+ },
+ "su-06-004": {
+  "razona": [
+   "**Datos:** la madre pide **dos horas diarias** de lactancia porque el padre no usará su permiso. Hijo de 8 meses: menor de 12 meses (**art. 48.f**).",
+   "El permiso es de **una hora diaria**: descarta las que hablan de dos horas.",
+   "Es un derecho **individual y no transferible**: el padre no puede cederlo, ni siquiera renunciando expresamente. La acumulación en jornadas completas es del tiempo propio, no el de ambos."
+  ],
+  "truco": [
+   "Lactancia: **1 hora**, derecho **individual e intransferible**. Si una opción suma el tiempo del otro progenitor, es falsa."
+  ]
+ },
+ "su-06-005": {
+  "razona": [
+   "**Datos:** Javier cuida directamente a su **abuela**, que no puede valerse por sí misma ni trabaja. Reducción de jornada por cuidado: **art. 48.h**.",
+   "La abuela es de **segundo grado**, y la letra h llega hasta el segundo grado (no solo el primero). Descarta la última.",
+   "No exige guarda legal (descarta la primera). Y la reducción retribuida de un mes es la letra i, para primer grado con enfermedad muy grave: aquí es con la **disminución de retribuciones** que corresponda."
+  ],
+  "truco": [
+   "**Letra h:** reducción **con disminución proporcional**, hasta 2.º grado. **Letra i:** retribuida, un mes, 1.er grado, enfermedad muy grave."
+  ]
+ },
+ "su-06-006": {
+  "razona": [
+   "**Datos:** sesiones obligatorias de **información y preparación para la adopción**, dentro de la jornada. Es el **art. 48.e**.",
+   "El permiso es por **el tiempo indispensable** para asistir, previa justificación. Descarta los «días completos».",
+   "No se descuenta del permiso por adopción ni hay que esperar a la adopción: es una licencia previa y distinta."
+  ],
+  "truco": [
+   "Exámenes prenatales, preparación al parto y sesiones de adopción: **el tiempo indispensable**."
+  ]
+ },
+ "su-06-007": {
+  "razona": [
+   "**Datos:** exámenes finales de un grado universitario, el jueves y el viernes. Es el **art. 48.d**.",
+   "El permiso es **durante los días de su celebración**. Descarta el día anterior, el límite de cuatro horas y la obligación de recuperar horas: ninguna de esas condiciones está en el artículo."
+  ],
+  "truco": [
+   "Exámenes finales y pruebas selectivas: **solo los días de su celebración**. Nada de preparar el día antes."
+  ]
+ },
+ "su-06-008": {
+  "razona": [
+   "**Datos:** Marcos es de **nuevo ingreso** y pregunta por el **régimen general** de asuntos particulares (**art. 48.k**).",
+   "El régimen general son **6 días al año**. Los 8 y los 10 incluirían días por antigüedad, que no son del régimen general.",
+   "Descarta los 4: no es cifra del permiso."
+  ],
+  "truco": [
+   "Asuntos particulares: **6** + los días por antigüedad (D.A. 13.ª). Si el funcionario es de nuevo ingreso, no tiene días extra: 6."
+  ]
+ },
+ "su-06-009": {
+  "razona": [
+   "**Datos:** Sergio se casa y Nuria **inscribe su pareja de hecho**. Es el permiso del **art. 48.l**.",
+   "El permiso es de **15 días naturales** por matrimonio **o** pareja de hecho inscrita: el mismo para ambos.",
+   "Descarta la opción de 10 días y la que deja sin permiso a Nuria."
+  ],
+  "truco": [
+   "Matrimonio o pareja de hecho: **15 días naturales**, los mismos para los dos. No son hábiles."
+  ]
+ },
+ "su-06-010": {
+  "razona": [
+   "**Datos:** Andrés es padre y quiere **acumular la lactancia en jornadas completas** (**art. 48.f**).",
+   "La lactancia es de **todos los funcionarios**, no solo de la madre: descarta la primera. Y puede sustituirse por un permiso retribuido en jornadas completas: descarta la segunda.",
+   "El requisito es haber terminado **el descanso obligatorio y el descanso acumulado o interrumpido** del permiso por nacimiento. No basta con las 6 obligatorias: descarta la tercera."
+  ],
+  "truco": [
+   "Para acumular lactancia hay que haber agotado los **periodos 1.º y 2.º** del permiso por nacimiento. Las semanas de cuidado hasta los 8 años pueden quedar pendientes."
+  ]
+ },
+ "su-06-011": {
+  "razona": [
+   "**Datos:** hospitalización de su **suegro**, en Toledo. Es el **art. 48.a**.",
+   "El suegro es de **primer grado por afinidad**. Primer grado: **5 días hábiles**.",
+   "Descarta los 4 (segundo grado). La localidad no cuenta en la hospitalización."
+  ],
+  "truco": [
+   "Suegros, yernos y nueras son **primer grado por afinidad**: se tratan como padres e hijos."
+  ]
+ },
+ "su-06-012": {
+  "razona": [
+   "**Datos:** fallece el **hermano** de Antonio, en Valencia, **fuera de su localidad** (**art. 48.a bis**).",
+   "El hermano es de **segundo grado**. En otra localidad: **5 días hábiles**.",
+   "Descarta 3 (misma localidad) y 2 y 4 (cifras anteriores a la reforma)."
+  ],
+  "truco": [
+   "Segundo grado: **3 días** en tu localidad, **5 días** fuera. Cuenta primero el grado y después dónde ocurre."
+  ]
+ }
+}

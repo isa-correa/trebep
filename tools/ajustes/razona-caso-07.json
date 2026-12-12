@@ -1,0 +1,84 @@
+{
+ "su-07-001": {
+  "razona": [
+   "**Datos:** María presenta una **renuncia voluntaria**. La renuncia exige aceptación expresa de la Administración (**art. 64.2**), que **no puede aceptarla** en dos casos: expediente disciplinario abierto, o auto de procesamiento o de apertura de juicio oral por delito.",
+   "Descarta las **necesidades del servicio**: no están entre las causas de rechazo. Descarta también un plazo mínimo de cinco años: no existe.",
+   "Descarta «en todo caso aceptar»: hay supuestos en que no se acepta. Queda **expediente disciplinario**."
+  ],
+  "truco": [
+   "La renuncia **no se acepta** si hay **expediente disciplinario** o **procesamiento/juicio oral** en marcha: así se evita librarse de la sanción renunciando."
+  ]
+ },
+ "su-07-002": {
+  "razona": [
+   "**Datos:** María renunció voluntariamente. ¿Puede volver a la Administración? (**art. 64.3**).",
+   "La renuncia **no inhabilita** y no limita a qué Administración: descarta las dos primeras.",
+   "La **rehabilitación** no existe para la renuncia (la regula el art. 68 para otras causas). Descarta la tercera.",
+   "Para volver tendría que **superar un nuevo proceso selectivo**."
+  ],
+  "truco": [
+   "Renuncia: se vuelve **por oposición**, nunca por rehabilitación."
+  ]
+ },
+ "su-07-003": {
+  "razona": [
+   "**Datos:** Juan Pérez fue **separado del servicio** por resolución firme tras un expediente disciplinario.",
+   "No haber sido separado del servicio es **requisito para participar** en cualquier proceso de acceso (**art. 56.1.d**): descarta «superar un nuevo proceso selectivo».",
+   "La rehabilitación excepcional (**art. 68.2**) es para la **inhabilitación por sentencia**, no para la separación disciplinaria. Descarta las dos primeras (y el plazo de seis años no existe).",
+   "Ni rehabilitación ni nuevos procesos: la respuesta es la última."
+  ],
+  "truco": [
+   "**Separado** (disciplinario) = fuera para siempre, el tiempo no lo borra. **Inhabilitado** (sentencia) = solo mientras dure la pena, y cabe rehabilitación excepcional."
+  ]
+ },
+ "su-07-004": {
+  "razona": [
+   "**Datos:** Isabel ha alcanzado la **edad de jubilación forzosa** (**art. 67.3**).",
+   "La jubilación forzosa se declara **de oficio** al cumplir **65 años**.",
+   "Descarta 60 (no es edad forzosa) y 70 (tope de la prolongación voluntaria en activo, que no es un derecho). Descarta 75 (no está en el art. 67)."
+  ],
+  "truco": [
+   "**65** forzosa. **70** máximo si se pide prolongar (y la Administración puede denegar motivadamente)."
+  ]
+ },
+ "su-07-005": {
+  "razona": [
+   "**Datos:** Juan Gil cumplió cinco años de **inhabilitación absoluta** y pide la **rehabilitación** (**art. 68.2**).",
+   "La rehabilitación tras inhabilitación es **excepcional y discrecional**: la concede el órgano de gobierno atendiendo a las **circunstancias y entidad del delito**.",
+   "Descarta «con carácter general» (no hay regla por duración de la pena), «no, en ningún caso» y «salvo ley de las Cortes» (no se exige)."
+  ],
+  "truco": [
+   "Rehabilitación por inhabilitación: **excepcional**, tras cumplir la pena. Por otra causa, como pérdida de nacionalidad: **se concede**."
+  ]
+ },
+ "su-07-006": {
+  "razona": [
+   "**Datos:** se deniega la rehabilitación de Juan Gil, que ya cumplió los cinco años de pena. Se pregunta si puede **presentarse a procesos selectivos**.",
+   "La inhabilitación era temporal: cumplida, ya no está inhabilitado y deja de ser un impedimento. Descarta la primera.",
+   "Se rige por el requisito del **art. 56.1.d**: puede participar **siempre que reúna los requisitos de la convocatoria**. Descarta limitaciones inventadas: solo laborales, o excepción de cuerpos con poder público (esa limitación es para extranjeros, art. 57.1)."
+  ],
+  "truco": [
+   "La rehabilitación y el derecho a presentarse son cosas distintas: sin rehabilitación puede **opositar de nuevo desde cero**."
+  ]
+ },
+ "su-07-007": {
+  "razona": [
+   "**Datos:** Luis renunció a la española para adquirir la tailandesa. Se pregunta si perder la nacionalidad española implica perder la condición de funcionario (**art. 65**).",
+   "Regla general: **sí se pierde**. Descarta «no, en ningún caso» y «no, salvo cuerpos con potestades».",
+   "Salvedad: si **simultáneamente** adquiere la de otro Estado de la UE o con tratado de libre circulación de trabajadores. Tailandia no lo es. Descarta «sí, en todo caso»: la respuesta es la que recoge la salvedad."
+  ],
+  "truco": [
+   "Pierdes la nacionalidad **sin ganar otra que habilite** (UE o libre circulación): pierdes la condición. La excepción no depende del cuerpo."
+  ]
+ },
+ "su-07-008": {
+  "razona": [
+   "**Datos:** Luis perdió la condición por perder la nacionalidad y la **recupera**. Es la rehabilitación del **art. 68.1**.",
+   "Cuando desaparece la causa (se recupera la nacionalidad), la rehabilitación se concede **a solicitud** y **sin examen**: «le será concedida».",
+   "Descarta la discrecional (esa es la del art. 68.2, por inhabilitación), la que exige otro proceso selectivo y la que dice que es definitiva."
+  ],
+  "truco": [
+   "Nacionalidad o incapacidad permanente: **rehabilitación concedida** al desaparecer la causa. Inhabilitación: discrecional. Renuncia o separación: ninguna."
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "su-04-001": {
+  "razona": [
+   "**Datos:** el funcionario toma posesión **por concurso** de un puesto de **nivel superior**. Cambia de puesto, no se dice que cambie de cuerpo.",
+   "Subir en la estructura de puestos por concurso o libre designación es **carrera vertical** (**art. 16.3.b**): Kiko.",
+   "Paco no cambia de puesto (horizontal). Curro y Francisco cambian de **cuerpo**, que aquí no se menciona."
+  ],
+  "truco": [
+   "Dos preguntas lo resuelven: **¿cambia de cuerpo?** y **¿sube de subgrupo?** Si no cambia de cuerpo pero sí de puesto, es carrera vertical."
+  ]
+ },
+ "su-04-002": {
+  "razona": [
+   "**Datos:** pasa del Cuerpo General Administrativo al de Técnicos Auxiliares de Informática, y **los dos son C1**. Cambia de cuerpo, no de subgrupo.",
+   "Cambiar de cuerpo en el mismo subgrupo es **promoción interna horizontal** (**art. 16.3.d**): Curro.",
+   "Francisco también cambia de cuerpo, pero sube de subgrupo. Paco y Kiko no cambian de cuerpo."
+  ],
+  "truco": [
+   "Cambia de cuerpo + **mismo subgrupo** = promoción interna **horizontal**. Cambia de cuerpo + **sube de subgrupo** = promoción interna **vertical**."
+  ]
+ },
+ "su-04-003": {
+  "razona": [
+   "**Datos:** sigue en **el mismo puesto** y asciende «en el sistema de tramos» por una **evaluación del desempeño**.",
+   "Progresar de grado, categoría o escalón sin cambiar de puesto es **carrera horizontal** (**arts. 16.3.a y 17**): Paco.",
+   "Kiko cambia de puesto, y Curro y Francisco cambian de cuerpo."
+  ],
+  "truco": [
+   "**Tramos, grados, escalones, desempeño** = carrera horizontal. La palabra «puesto» que no cambia es la clave."
+  ]
+ },
+ "su-04-004": {
+  "razona": [
+   "**Datos:** pasa del Cuerpo General Administrativo (**C1**) al de Gestión de la Administración Civil del Estado (**A2**).",
+   "Cambia de cuerpo y **sube de subgrupo**: promoción interna vertical (**art. 16.3.c**): Francisco.",
+   "Curro es también promoción interna, pero al mismo subgrupo; no es el caso. Paco y Kiko no cambian de cuerpo."
+  ],
+  "truco": [
+   "C1 a A2 es subir de subgrupo. **Vertical = sube; horizontal = mismo nivel.**"
+  ]
+ },
+ "su-04-005": {
+  "razona": [
+   "**Datos:** pregunta por las **retribuciones básicas**, que son solo **sueldo y trienios** (**arts. 22.2 y 23**).",
+   "El sueldo depende del **subgrupo**. Solo cambia de subgrupo quien asciende a uno superior: Francisco.",
+   "Los trienios dependen de la antigüedad, no de la progresión. Paco, Kiko y Curro siguen en su subgrupo: no cambia nada. Descarta «todos», «Kiko, Curro y Francisco» y «Curro y Francisco»."
+  ],
+  "truco": [
+   "Básicas = sueldo (según **subgrupo**) + trienios (según **antigüedad**). Si el subgrupo no cambia, las básicas no cambian."
+  ]
+ },
+ "su-04-006": {
+  "razona": [
+   "**Datos:** pregunta por el **complemento específico**, que retribuye las **características del puesto** (**art. 24.b**). Hay que ver quién sigue en el mismo puesto con seguridad.",
+   "Paco progresa por tramos sin cambiar de puesto: su específico se mantiene.",
+   "Kiko cambia a un puesto de nivel superior. Curro y Francisco pasan a otro cuerpo, y por tanto a otros puestos. En ninguno es seguro que el específico sea el mismo.",
+   "Solo **Paco**. «Necesariamente» obliga a descartar a quien solo puede que mantenga la cuantía."
+  ],
+  "truco": [
+   "Destino = **carrera**. Específico = **puesto**. Productividad = **rendimiento**. Gratificaciones = **servicios fuera de jornada**. Mismo puesto, mismo específico."
+  ]
+ },
+ "su-04-007": {
+  "razona": [
+   "**Datos:** pregunta si alguno cobrará «**en todo caso**» más productividad. El complemento de productividad retribuye el **rendimiento** (**art. 24.c**).",
+   "Ninguna modalidad de progresión (tramos, concurso o cambio de cuerpo) garantiza un mayor rendimiento.",
+   "Por eso la respuesta es **ninguno**: descarta todas las que dan a alguno una subida segura."
+  ],
+  "truco": [
+   "«En todo caso» o «necesariamente» más una productividad: la respuesta es casi siempre **ninguno**, porque depende del rendimiento y no del puesto."
+  ]
+ },
+ "su-04-008": {
+  "razona": [
+   "**Datos:** Kiko cobra un complemento por la **dificultad técnica** del puesto, que es el específico (art. 24.b). Curro cobra por **servicios extraordinarios fuera de jornada**, que son gratificaciones (art. 24.d).",
+   "Las dos pagas extraordinarias llevan básicas y **complementarias, salvo** la productividad y los servicios extraordinarios (**art. 22.4**).",
+   "Entra lo de Kiko. Queda fuera lo de Curro."
+  ],
+  "truco": [
+   "Pagas extra: **todo menos productividad y gratificaciones**. Se pregunta por el concepto, no por quién lo cobra."
+  ]
+ },
+ "su-04-009": {
+  "razona": [
+   "**Datos:** Paco y Curro están en **cuerpos distintos del mismo subgrupo** y en puestos de **responsabilidad distinta**.",
+   "Lo que depende del puesto (el específico) o del rendimiento (la productividad) o de las horas (las gratificaciones) puede diferir. Descártalas.",
+   "El **sueldo** depende solo del subgrupo (**art. 23.a**), y es igual para los dos."
+  ],
+  "truco": [
+   "Misma letra de subgrupo = mismo sueldo y mismo trienio. Lo que cambia es todo lo complementario."
+  ]
+ },
+ "su-04-010": {
+  "razona": [
+   "**Datos:** Paco tiene 9 años de servicios y Curro 6, todos en C1. Los trienios se devengan **uno por cada tres años** (**art. 23.b**): Paco, 3; Curro, 2.",
+   "Los trienios son iguales para todo el subgrupo, así que Paco cobra **más trienios**.",
+   "El sueldo es el mismo (mismo subgrupo): descarta las opciones que lo incluyen. El específico depende del puesto: no se sabe, descarta la última."
+  ],
+  "truco": [
+   "Trienios = **años de servicio entre 3**. Misma cuantía por trienio dentro del subgrupo, distinto número."
+  ]
+ }
+}

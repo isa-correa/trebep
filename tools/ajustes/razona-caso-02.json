@@ -1,0 +1,87 @@
+{
+ "su-02-001": {
+  "razona": [
+   "**Datos:** buscamos a quien el TREBEP **solo aplica si su legislación específica lo dispone**. Eso es la lista del **art. 4**.",
+   "Bernarda es interina de la Junta de Andalucía: está en el ámbito general (arts. 2.1.b y 10.5). Descartada.",
+   "Casimiro es Policía Local, que tiene régimen propio pero **sí entra** en el TREBEP (art. 3.2). Leonardo, de investigación, también entra (art. 2.2).",
+   "Jacobo es **militar de las Fuerzas Armadas**: está en el **art. 4.d**. Es el único de los cuatro que figura en esa lista."
+  ],
+  "truco": [
+   "El **art. 4** es la lista del «solo si su ley lo dice»: Cortes, órganos constitucionales, Justicia, **militares**, Fuerzas y Cuerpos de Seguridad del Estado... Si el enunciado trae un militar, ya sabes la letra: **4.d**.",
+   "No metas en esa lista a la **Policía Local**: esa va por el art. 3.2 y sí está en el TREBEP."
+  ]
+ },
+ "su-02-002": {
+  "razona": [
+   "**Datos:** buscamos a quien el TREBEP se aplica **directamente**, sin que su legislación específica lo diga.",
+   "Leocadia (Justicia) está en el **art. 4.c** y Hermenegildo (Parlamento de Andalucía) en el **art. 4.a**: los dos, solo si su ley lo dispone. Descartados.",
+   "Anselmo es funcionario de Correos: **art. 5**, normas específicas y TREBEP supletorio. Descartado.",
+   "Eufrasia es personal estatutario de un Servicio de Salud: el **art. 2.3** le aplica el TREBEP directamente, junto con su legislación específica."
+  ],
+  "truco": [
+   "Estatutario de Salud: **su ley específica y el TREBEP**, las dos a la vez. En el art. 4 es «o la ley lo dice o no se aplica»."
+  ]
+ },
+ "su-02-003": {
+  "razona": [
+   "**Datos:** «normas específicas y, **supletoriamente**, el TREBEP». Esa fórmula es del **art. 5**: la Sociedad Estatal Correos y Telégrafos.",
+   "Pero el art. 5 tiene dos párrafos: **funcionarios** (normas específicas y TREBEP supletorio) y **laborales** (legislación laboral y convenios).",
+   "Genoveva es laboral de Correos, así que no: descartada. Anselmo es **funcionario** de Correos: es él.",
+   "Bartolo (laboral de ayuntamiento, art. 7) y Leonardo (investigación, art. 2.2) quedan fuera."
+  ],
+  "truco": [
+   "Correos son dos colectivos con un solo artículo: **funcionario**, TREBEP supletorio. **Laboral**, ni siquiera eso."
+  ]
+ },
+ "su-02-004": {
+  "razona": [
+   "**Datos:** pide quién admite **normas singulares** para adecuar el TREBEP a sus peculiaridades. Es el **art. 2.2**: el personal de investigación.",
+   "Leonardo hace tareas de investigación en un organismo autónomo estatal: es él.",
+   "Bernarda no tiene normas singulares, Casimiro tiene el art. 3.2 y Hermenegildo está en el art. 4.a."
+  ],
+  "truco": [
+   "«Normas singulares» = **investigación** (art. 2.2). Al personal de investigación sí se le aplica el TREBEP: no lo confundas con el art. 4."
+  ]
+ },
+ "su-02-005": {
+  "razona": [
+   "**Datos:** «TREBEP y legislación autonómica, excepto lo de la **Ley Orgánica de Fuerzas y Cuerpos de Seguridad**». Esa fórmula es del **art. 3.2**: la **Policía Local**.",
+   "Casimiro es del Cuerpo de Policía Local de un municipio malagueño: es él.",
+   "Descarta a Jacobo (militar, art. 4.d), a Bartolo (laboral, art. 7) y a Leocadia (Justicia, art. 4.c)."
+  ],
+  "truco": [
+   "Policía Local **sí** entra en el TREBEP (art. 3.2). Las Fuerzas y Cuerpos de Seguridad del **Estado** están en el art. 4.e, solo si su ley lo dice."
+  ]
+ },
+ "su-02-006": {
+  "razona": [
+   "**Datos:** «legislación laboral, normas convencionales y los preceptos del TREBEP **que así lo dispongan**». Esa es la fórmula del **art. 7**: el personal laboral de las Administraciones.",
+   "Hay dos laborales: Genoveva y Bartolo. Genoveva trabaja en **Correos**, que tiene su propio artículo (art. 5, párrafo segundo): legislación laboral y convenios, sin los preceptos del TREBEP.",
+   "Por eso es **Bartolo**, laboral de un ayuntamiento. Anselmo y Bernarda son funcionarios."
+  ],
+  "truco": [
+   "Dos laborales en el enunciado, un solo artículo que encaje: mira **para quién trabaja**. Si es Correos, art. 5. Si es una Administración, art. 7."
+  ]
+ },
+ "su-02-007": {
+  "razona": [
+   "**Datos:** el **art. 2.4** dice que cuando el TREBEP habla de «personal funcionario de carrera» se entiende comprendido **otro colectivo**.",
+   "Ese colectivo es el **personal estatutario de los Servicios de Salud**: Eufrasia.",
+   "Genoveva y Bartolo son laborales, que no se equiparan. Bernarda es interina: tampoco."
+  ],
+  "truco": [
+   "Funcionario de carrera = también **estatutario de Salud**. No incluye laborales, ni interinos, ni docentes."
+  ]
+ },
+ "su-02-008": {
+  "razona": [
+   "**Datos:** permiso por adopción (**art. 49**) y tres candidatos posibles. Hay que ver si cada uno está dentro del TREBEP en esta materia.",
+   "Bernarda es interina: se le aplica el régimen de los funcionarios de carrera (**art. 10.5**). Sí.",
+   "Leonardo es funcionario de carrera: sí. Bartolo es **laboral**, pero en permisos de nacimiento y adopción manda el TREBEP (**art. 7, párrafo segundo**). Sí.",
+   "Los tres lo tienen, así que la respuesta es «a los tres». Cada una de las demás opciones es verdadera pero incompleta."
+  ],
+  "truco": [
+   "Cuando una opción dice «a los tres anteriores» y cada individual es verdadera, comprueba los tres: aquí el laboral se cuela por el art. 7, párrafo segundo."
+  ]
+ }
+}

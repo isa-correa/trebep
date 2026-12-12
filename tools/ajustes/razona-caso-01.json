@@ -1,0 +1,207 @@
+{
+ "su-01-001": {
+  "razona": [
+   "**Datos:** nacimiento de **trillizos**, sin monoparentalidad. Es el permiso por nacimiento del **art. 49.a**, con la regla de partos múltiples del **49.2**.",
+   "**Base:** 20 semanas por progenitor (6 obligatorias, 11 de libre disposición y 3 de cuidado). Las 16 y las 19 son cifras anteriores a la reforma.",
+   "**Ampliación:** una semana más por cada hijo a partir del segundo. Con tres hijos son 2 más: 20 + 2 = **22**. La opción de 20 es la base sin sumar el parto múltiple."
+  ],
+  "truco": [
+   "En parto múltiple no se multiplica: a las 20 semanas se le suma **una por cada hijo desde el segundo**. Trillizos, +2; mellizos, +1.",
+   "Si la cifra del enunciado es la base y el caso dice «múltiple», sospecha de la opción que es justo la base."
+  ]
+ },
+ "su-01-002": {
+  "razona": [
+   "**Datos:** pide lo que debe disfrutar **obligatoriamente** e **inmediatamente después del parto**. Eso es el primer tramo del **art. 49.a**.",
+   "El tramo obligatorio son **6 semanas**: descarta las 8.",
+   "Son **ininterrumpidas y a jornada completa**: descarta «a tiempo parcial» y «acumulada o interrumpida», que son condiciones de las semanas de libre disposición."
+  ],
+  "truco": [
+   "Las 6 semanas obligatorias llevan tres sellos: **inmediatas al parto, ininterrumpidas y a jornada completa**. Si una opción quita uno, es falsa."
+  ]
+ },
+ "su-01-003": {
+  "razona": [
+   "**Datos:** ya pasó el descanso obligatorio y Beatriz quiere disfrutar **de forma interrumpida**. Entramos en las semanas de libre disposición del **art. 49.a**.",
+   "El disfrute interrumpido pide **preaviso de 15 días**: descarta las opciones de 10 días.",
+   "Y se hace **por semanas completas**: descarta «días sueltos». Solo cuadra la primera."
+  ],
+  "truco": [
+   "Interrumpido = **15 días de preaviso + semanas completas**. Dos datos, y los señuelos cambian uno de ellos."
+  ]
+ },
+ "su-01-004": {
+  "razona": [
+   "**Datos:** trillizos y un hijo hospitalizado **17 semanas** tras el parto. Hay que sumar dos ampliaciones al permiso base.",
+   "**Primero el permiso con trillizos:** 20 + 2 por el parto múltiple = 22 semanas (art. 49.2, regla 1.ª). La opción de 22 se queda en este paso y olvida la hospitalización.",
+   "**Después la hospitalización** (art. 49.a): se añaden tantas semanas como dure, **con un máximo de 13**. Dura 17, así que se suma el tope: 13.",
+   "22 + 13 = **35**. Las 32 y las 36 no salen de ninguna suma correcta."
+  ],
+  "truco": [
+   "Cuando el enunciado da una cifra que **supera un tope**, no la uses: usa el tope. Aquí 17 semanas de hospitalización cuentan como **13**.",
+   "Suma por capas y en orden: base, parto múltiple, hospitalización."
+  ]
+ },
+ "su-01-005": {
+  "razona": [
+   "**Datos:** quinta semana posterior al parto. Las seis primeras son el descanso obligatorio, así que Beatriz **sigue dentro** de él (**art. 49.a**).",
+   "La regla es que los cursos de formación solo se permiten **después del descanso obligatorio**. Descarta «sí», sea en línea o fuera de su horario: la modalidad no cambia nada.",
+   "Y descarta también «hasta que haya finalizado todo el permiso»: basta con que acaben las 6 semanas obligatorias."
+  ],
+  "truco": [
+   "Cuenta la semana del enunciado contra las **6 obligatorias**. Si cae dentro, no hay curso. Si cae fuera, ya puede."
+  ]
+ },
+ "su-01-006": {
+  "razona": [
+   "**Datos:** terminado el descanso obligatorio, quiere **tiempo parcial**. Las 6 obligatorias son a jornada completa, pero lo posterior es de otro régimen (**art. 49.a**).",
+   "Descarta «no, íntegramente a jornada completa»: eso solo vale para las 6 semanas obligatorias.",
+   "El tiempo parcial depende de que **lo permitan las necesidades del servicio** y se hace en los términos reglamentarios. Por eso falla «basta con preavisar 15 días» (el preaviso es del disfrute interrumpido).",
+   "Y no se limita al bloque de cuidado hasta los 8 años: descarta la última."
+  ],
+  "truco": [
+   "Parcial = **«si el servicio lo permite»**. Las opciones con «sí, con el único requisito...» o «sí, pero solo...» suelen ser trampas."
+  ]
+ },
+ "su-01-007": {
+  "razona": [
+   "**Datos:** Daniel es el padre de la niña. Pregunta por el **nombre** del permiso en el TREBEP (**art. 49.a**).",
+   "Descarta «paternidad»: el TREBEP no usa esa palabra. Y «parental» es otro permiso distinto, el del **49.c**.",
+   "Descarta «permiso del progenitor diferente de la madre biológica»: era el nombre anterior a la reforma, con letra propia.",
+   "Hoy es **un único permiso** para la madre biológica y para el otro progenitor: permiso por nacimiento y cuidado del menor."
+  ],
+  "truco": [
+   "Nacimiento y cuidado del menor es el mismo permiso para los dos progenitores. **Parental** (49.c) no es lo mismo."
+  ]
+ },
+ "su-01-008": {
+  "razona": [
+   "**Datos:** Daniel es el **único progenitor** (monoparentalidad). Se aplica el permiso por nacimiento del **art. 49.a** en su versión monoparental.",
+   "En monoparentalidad se duplican los bloques de libre disposición y de cuidado, pero **no las 6 obligatorias**: 6 + 22 + 6 = **34**.",
+   "Descarta 20: es lo que corresponde a **cada** progenitor cuando son dos. Las de 26 y 38 no corresponden a ninguna combinación."
+  ],
+  "truco": [
+   "Monoparental: **34** semanas. Ordinario: **20**. Lo que se duplica es la libre disposición (11 a 22) y el cuidado (3 a 6); las obligatorias siguen en 6."
+  ]
+ },
+ "su-01-009": {
+  "razona": [
+   "**Datos:** la hija cumplirá 6 años, así que ya no estamos en el bloque de los 12 meses sino en el de **cuidado hasta los 8 años** (**art. 49.a, 3.º**).",
+   "Ese bloque son **3 semanas**, y **6 en monoparentalidad**. Daniel es único progenitor, por eso 6.",
+   "Descarta las 3 (supuesto con dos progenitores), las 11 (bloque de libre disposición, hasta los 12 meses) y las 13 (tope de ampliación por hospitalización)."
+  ],
+  "truco": [
+   "Cada cifra del permiso tiene su casa: **6** obligatorias, **11/22** hasta los 12 meses, **3/6** hasta los 8 años, **13** tope de hospitalización."
+  ]
+ },
+ "su-01-010": {
+  "razona": [
+   "**Datos:** ya agotó el permiso por nacimiento y quiere el **parental** para su hija de 6 años. Es el **art. 49.c**, distinto del anterior.",
+   "El permiso parental llega **hasta que el menor cumpla 8 años**: la niña tiene 6, así que aún puede. Descarta la opción que dice «ninguno».",
+   "Son **hasta 8 semanas**, no 6, y **no retribuido**: descarta las de 6 semanas y la retribuida."
+  ],
+  "truco": [
+   "Parental: **8 semanas, sin retribución, hasta los 8 años**. Si el enunciado da la edad del hijo, compárala con 8."
+  ]
+ },
+ "su-01-011": {
+  "razona": [
+   "**Datos:** la hija fallece en la cuarta semana, **dentro de las 6 obligatorias**. El **art. 49.a** protege la duración del permiso aunque falte el menor.",
+   "Regla general: el permiso **no se reduce**. Descarta «se reduce a las seis semanas» y «se extingue».",
+   "La única excepción es que el funcionario **pida reincorporarse** al terminar las 6 semanas obligatorias. Descarta reincorporarse «desde la fecha del fallecimiento»: las 6 semanas se cumplen siempre."
+  ],
+  "truco": [
+   "Fallece el menor: el permiso **no se acorta**, salvo que el progenitor pida volver **después de las 6 semanas obligatorias**."
+  ]
+ },
+ "su-01-012": {
+  "razona": [
+   "**Datos:** adopción **internacional** y desplazamiento previo al país de origen. Es el **art. 49.b**.",
+   "Además del permiso por adopción, hay uno **adicional de hasta 2 meses**, y con **solo retribuciones básicas**. Descarta las de «retribuciones íntegras».",
+   "Las 4 semanas son otra cosa: es lo que se puede adelantar el inicio antes de la resolución (pregunta siguiente). Descarta también las dos opciones de cuatro semanas."
+  ],
+  "truco": [
+   "Adopción internacional: **4 semanas** antes de la resolución (inicio anticipado) y **2 meses** más con **solo básicas**. No mezcles las dos cifras."
+  ]
+ },
+ "su-01-013": {
+  "razona": [
+   "**Datos:** Marta quiere empezar el permiso **antes de la resolución judicial** por la adopción internacional (**art. 49.b**).",
+   "La antelación máxima es de **hasta 4 semanas** antes de la resolución. Descarta 2 y 6.",
+   "Los 2 meses son el permiso **adicional** con retribuciones básicas, no el plazo de anticipación."
+  ],
+  "truco": [
+   "**Semanas** para adelantar, **meses** para el permiso adicional. Dos unidades distintas para dos permisos."
+  ]
+ },
+ "su-01-014": {
+  "razona": [
+   "**Datos:** Álvaro quiere ceder 4 semanas a Marta. Son pareja y los dos adoptan (**art. 49.b**).",
+   "Cada adoptante tiene su permiso propio, así que descarta «solo uno puede disfrutarlo».",
+   "Es un **derecho individual** y su ejercicio **no se puede transferir**, ni en parte. Descarta los «sí, siempre que...», por mucho que añadan una condición (las 6 obligatorias o un tope de semanas)."
+  ],
+  "truco": [
+   "Si una opción dice «sí, siempre que...», desconfía: el permiso es **individual e intransferible**, no hay condiciones que lo cambien."
+  ]
+ },
+ "su-01-015": {
+  "razona": [
+   "**Datos:** adopción, y ya han disfrutado las 6 semanas obligatorias. Preguntan hasta cuándo pueden usar **las 11 de libre disposición** (**art. 49.b, 2.º**).",
+   "En adopción el plazo no se cuenta desde el nacimiento ni desde que acaba el descanso, sino **12 meses desde la resolución judicial** por la que se constituye la adopción.",
+   "Descarta «hasta que el menor cumpla doce meses» (el menor ya tiene dos años) y «ocho años», que son las semanas del apartado 3.º."
+  ],
+  "truco": [
+   "En adopción el reloj empieza en la **resolución judicial o administrativa**, no en la edad del menor."
+  ]
+ },
+ "su-01-016": {
+  "razona": [
+   "**Datos:** piden las mismas fechas para las semanas hasta los 8 años y eso **altera seriamente** la unidad (**art. 49.b**).",
+   "La Administración **sí puede aplazar**: descarta «no, sin que pueda modificarlas».",
+   "Pero con garantías: **periodo razonable, por escrito y tras ofrecer una alternativa más flexible**. Descarta «basta comunicarlo por escrito» (falta la alternativa) y «solo si ambos están conformes» (no se exige su consentimiento)."
+  ],
+  "truco": [
+   "Aplazar el disfrute pide **tres cosas**: periodo razonable, justificación escrita y **alternativa más flexible ofrecida antes**."
+  ]
+ },
+ "su-01-017": {
+  "razona": [
+   "**Datos:** hijo de 10 años, hospitalizado por cáncer, con cuidados directos, continuos y permanentes. Es la reducción del **art. 49.e**.",
+   "La reducción es de **al menos la mitad** de la jornada, no «hasta la mitad». Descarta las dos de «hasta».",
+   "Y con **retribuciones íntegras**. Descarta las que hablan de disminución proporcional."
+  ],
+  "truco": [
+   "Hijo con cáncer o enfermedad grave: **al menos la mitad, con retribuciones íntegras**. «Hasta» y «proporcional» son los dos señuelos."
+  ]
+ },
+ "su-01-018": {
+  "razona": [
+   "**Datos:** Eva es víctima de **violencia de género** y quiere reducir su jornada manteniendo las retribuciones (**art. 49.d**).",
+   "Existe un caso en que se mantienen íntegras: reducción de **un tercio o menos**. Descarta la última, que dice que nunca.",
+   "La mitad y los dos tercios son reducciones **mayores** que un tercio y llevan disminución proporcional."
+  ],
+  "truco": [
+   "Violencia de género: retribución íntegra si reduces **un tercio o menos**. Más de un tercio, proporcional."
+  ]
+ },
+ "su-01-019": {
+  "razona": [
+   "**Datos:** permiso por nacimiento que se alarga al año siguiente, vacaciones de **2026** sin disfrutar (**art. 50.2**).",
+   "El límite es de **18 meses desde el final del año en que se originó** la situación. Se cuenta desde el 31 de diciembre de 2026.",
+   "31-12-2026 más 18 meses = **30 de junio de 2028**. Descarta 30-06-2027 (solo 6 meses) y 31-12-2027 (12 meses); 31-12-2028 serían 24."
+  ],
+  "truco": [
+   "Los 18 meses se cuentan desde el **final del año natural** de las vacaciones. Año X: hasta el **30 de junio de X+2**."
+  ]
+ },
+ "su-01-020": {
+  "razona": [
+   "**Datos:** compensación económica por vacaciones devengadas y no disfrutadas (**art. 50.3**). Regla de partida: las vacaciones **no se sustituyen por dinero**. Descarta el caso de Pablo.",
+   "Solo hay compensación si la relación termina **por causas ajenas a la voluntad** del funcionario. Descarta la renuncia voluntaria de Luis.",
+   "El artículo nombra expresamente la **jubilación por incapacidad permanente** (y el fallecimiento). La jubilación forzosa por edad no se cita: descarta a Ana."
+  ],
+  "truco": [
+   "Compensación solo si el funcionario **no decide** el fin de la relación: incapacidad permanente o fallecimiento. Renuncia, nunca."
+  ]
+ }
+}
