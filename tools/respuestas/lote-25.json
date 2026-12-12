@@ -1,0 +1,1410 @@
+{
+ "au-23-001": {
+  "bloque": "rd33",
+  "precepto": "Art. 6.i del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es grave (art. 7.1.g).",
+   "Es esta. Falta muy grave (**art. 6.i**; art. 95.2.k del TREBEP).",
+   "No. Es grave (art. 7.1.b).",
+   "No. Es grave (art. 7.1.e)."
+  ]
+ },
+ "au-23-002": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Seis años es el máximo.",
+   "No. El mínimo son tres años.",
+   "No. El mínimo son tres años.",
+   "Es esta. Ni superior a seis años ni inferior a tres (**art. 16**)."
+  ]
+ },
+ "au-23-003": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se cuenta desde el traslado.",
+   "Es esta. Desde que se efectuó el traslado (**art. 16**).",
+   "No. Se cuenta desde el traslado.",
+   "No. Se cuenta desde el traslado."
+  ]
+ },
+ "au-23-004": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.n del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es grave.",
+   "Es esta. Falta grave (**art. 7.1.n**).",
+   "No. Solo grave.",
+   "No. Solo grave."
+  ]
+ },
+ "au-23-005": {
+  "bloque": "rd33",
+  "precepto": "Art. 19.2 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Salvo que la parte interesada pida que continúe.",
+   "No. Se declara extinguido, salvo que se pida continuar.",
+   "Es esta. Extinguido salvo que la parte interesada inste la continuación (**art. 19.2**).",
+   "No. Se declara extinguido, salvo que se pida continuar."
+  ]
+ },
+ "au-23-006": {
+  "bloque": "rd33",
+  "precepto": "Arts. 6.h y 7.1.k del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Muy grave si da lugar a incompatibilidad (**art. 6.h**) y grave si se incumplen plazos o trámites (**art. 7.1.k**).",
+   "No. No hay falta leve de incompatibilidades.",
+   "No. También puede ser muy grave.",
+   "No. También puede ser grave."
+  ]
+ },
+ "au-23-007": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.d del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí lo es (art. 7.1.p).",
+   "Sí lo es (art. 7.1.i).",
+   "Sí lo es (art. 7.1.f).",
+   "Es esta, la que no es grave. La tolerancia es de faltas muy graves o graves, no de graves o leves (**art. 7.1.d**)."
+  ]
+ },
+ "au-23-008": {
+  "bloque": "rd33",
+  "precepto": "Art. 10 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No prescribe automáticamente.",
+   "No. No se cancela.",
+   "Es esta. Se cumple cuando el cambio de situación lo permita, salvo prescripción (**art. 10**).",
+   "No. Pueden ser sancionados en otras situaciones."
+  ]
+ },
+ "au-23-009": {
+  "bloque": "rd33",
+  "precepto": "Art. 94.3 del TREBEP y art. 23 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Se comunica al Ministerio Fiscal.",
+   "No. No se archiva.",
+   "No. Es lo que dice el art. 23 del RD 33/1986 como regla general, superado por el TREBEP.",
+   "Es esta. Se suspende y se comunica al Ministerio Fiscal (**art. 94.3 del TREBEP**)."
+  ],
+  "ojo": "Ojo: el art. 23 del RD 33/1986 deja seguir el expediente y solo lo suspende con algunos delitos, pero el art. 94.3 del TREBEP, que es básico, manda suspenderlo siempre que haya indicios fundados de criminalidad. En clase: los cinco principios son «clara pregunta de examen». Legalidad y tipicidad: fichar por un compañero está escrito como falta en una norma (tipicidad) y esa norma debería tener rango de ley (legalidad); al laboral se le tipifica por convenio. Irretroactividad: si mientras te tramitan el expediente por fichar a un compañero la falta pasa de grave a muy grave, no se te aplica; si pasa a leve, sí, porque te favorece. Si la opción dice «irretroactividad» a secas o «retroactividad de las no favorables», es falsa. Proporcionalidad: faltar un día es leve, cuatro días es grave y abandonar el servicio un año es muy grave. Culpabilidad: el ejemplo de la grúa en Granada, sin señal ni línea amarilla visible; sin dolo ni negligencia no debería haber sanción. Presunción de inocencia (art. 24 CE): la Administración tiene que probar la responsabilidad."
+ },
+ "au-23-010": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son tres años.",
+   "Es esta. Tres años por falta muy grave (**art. 16**).",
+   "No. Son tres años.",
+   "No. Un año es por falta grave."
+  ]
+ },
+ "au-23-011": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Tres años, sin horquilla.",
+   "No. Por grave es un año.",
+   "No. Por falta leve no cabe traslado.",
+   "Es esta. Un año por falta grave (**art. 16**)."
+  ]
+ },
+ "au-23-012": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son tres años.",
+   "No. Seis es el máximo por muy grave.",
+   "No. Son tres años.",
+   "Es esta. No excederá de tres años (**art. 16**)."
+  ]
+ },
+ "au-23-013": {
+  "bloque": "rd33",
+  "precepto": "Art. 8.c del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es grave (art. 7.1.i).",
+   "No. Es grave (art. 7.1.o).",
+   "Es esta. Falta leve (**art. 8.c**).",
+   "No. Solo la c."
+  ]
+ },
+ "au-23-014": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.b del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave (art. 6.h).",
+   "No. Es leve (art. 8.d).",
+   "Es esta. Falta grave (**art. 7.1.b**).",
+   "No. Es muy grave (art. 6.c)."
+  ]
+ },
+ "au-23-015": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "Es grave (art. 7.1.e), pero también las otras.",
+   "Es grave (art. 7.1.ñ), pero también las otras.",
+   "Es grave (art. 7.1.p), pero también las otras.",
+   "Es esta. Las tres están en el **art. 7.1**."
+  ]
+ },
+ "au-24-001": {
+  "bloque": "rd33",
+  "precepto": "Art. 15 del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La separación solo cabe por falta muy grave (**art. 15**).",
+   "No. Sí cabe por falta grave (art. 16).",
+   "No. Sí cabe por falta grave (art. 16).",
+   "No. La separación no cabe."
+  ]
+ },
+ "au-24-002": {
+  "bloque": "rd33",
+  "precepto": "Art. 30 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El requisito de grupo es solo del Instructor.",
+   "Es esta. Basta con que sea funcionario (**art. 30**).",
+   "No. Tiene que ser funcionario.",
+   "No. La a no es correcta."
+  ]
+ },
+ "au-24-003": {
+  "bloque": "rd33",
+  "precepto": "Art. 19.1 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "Es causa (art. 19.1), pero no la única.",
+   "Son causas (art. 19.1), pero no las únicas.",
+   "Es causa (art. 19.1), pero no la única.",
+   "Es esta. Todas están en el **art. 19.1**."
+  ]
+ },
+ "au-24-004": {
+  "bloque": "rd33",
+  "precepto": "Art. 11.2 del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta. No libera de la responsabilidad civil ni penal (**art. 11.2**).",
+   "Es cierta (art. 11.1).",
+   "Es cierta (art. 98.1 del TREBEP; art. 18.2 del RD 33/1986).",
+   "Es cierta (art. 10)."
+  ]
+ },
+ "au-24-005": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Por falta grave, hasta tres años.",
+   "No. Hasta tres por grave y de tres a seis por muy grave.",
+   "No. De tres a seis por muy grave y hasta tres por grave.",
+   "Es esta. Ninguna recoge los plazos: hasta tres años por grave y de tres a seis por muy grave (**art. 16**)."
+  ]
+ },
+ "au-24-006": {
+  "bloque": "rd33",
+  "precepto": "Art. 19.1 del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La enfermedad no extingue la responsabilidad (**art. 19.1**).",
+   "Sí lo es (art. 19.1).",
+   "Sí lo es (art. 19.1).",
+   "Sí lo es (art. 19.1)."
+  ]
+ },
+ "au-24-007": {
+  "bloque": "rd33",
+  "precepto": "Art. 61.s de la Ley 40/2015 y art. 47.1 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es el Ministro del departamento.",
+   "No. Es lo que dice el art. 47.1 del RD 33/1986, superado por la Ley 40/2015.",
+   "No. Los Secretarios de Estado no; es el Ministro.",
+   "Es esta. La separación la impone el Ministro (**art. 61.s de la Ley 40/2015**)."
+  ],
+  "ojo": "Ojo: el art. 47.1 del RD 33/1986 sigue diciendo que la separación del servicio la impone el Consejo de Ministros, pero hoy la impone el Ministro del departamento (art. 61.s de la Ley 40/2015). Las demás sanciones por faltas graves o muy graves las impone el Subsecretario (art. 63.1.ñ de la Ley 40/2015)."
+ },
+ "au-24-008": {
+  "bloque": "rd33",
+  "precepto": "Art. 14 del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No existe esa sanción (**art. 14**).",
+   "No. Sí es sanción (art. 14.c).",
+   "No. Sí es sanción (art. 14.e).",
+   "No. La a no es una sanción."
+  ]
+ },
+ "au-24-009": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.k del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es grave.",
+   "Es esta. Falta grave (**art. 7.1.k**).",
+   "No. Es grave.",
+   "No. Es falta disciplinaria grave."
+  ]
+ },
+ "au-24-010": {
+  "bloque": "rd33",
+  "precepto": "Art. único del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El 2 de agosto es la fecha de la Ley 30/1984.",
+   "No. Es el Real Decreto 33/1986.",
+   "Es esta. Real Decreto 33/1986, de 10 de enero.",
+   "No. Es el número 33."
+  ]
+ },
+ "au-24-011": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.m del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El requisito es que las dos anteriores se sancionaran como leves.",
+   "No. Es muy grave (art. 6.c).",
+   "No. Es leve (art. 8.b).",
+   "Es esta. Falta grave (**art. 7.1.m**)."
+  ]
+ },
+ "au-24-012": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El mínimo son tres años.",
+   "Es esta. De tres a seis años (**art. 16**).",
+   "No. El mínimo son tres años.",
+   "No. De tres a seis años."
+  ]
+ },
+ "au-24-013": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es un año.",
+   "Es esta. Un año por falta grave (**art. 16**).",
+   "No. Es un año.",
+   "No. Tres años es por falta muy grave."
+  ]
+ },
+ "au-24-014": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Tres años o uno.",
+   "No. Tres años o uno.",
+   "Es esta. Tres años por muy grave y uno por grave (**art. 16**).",
+   "No. Por muy grave son tres años."
+  ]
+ },
+ "au-24-015": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.d del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es grave.",
+   "Es esta. Falta grave (**art. 7.1.d**).",
+   "No. Es grave.",
+   "No. Es grave en los dos casos."
+  ]
+ },
+ "au-24-016": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Se cuenta desde el traslado.",
+   "No. Se cuenta desde el traslado.",
+   "No. Se cuenta desde el traslado.",
+   "Es esta. Desde que se efectuó el traslado (**art. 16**)."
+  ]
+ },
+ "au-24-017": {
+  "bloque": "rd33",
+  "precepto": "Art. 19.2 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "Es cierta (art. 19.2).",
+   "Es esta, la falsa. Se archiva salvo que la parte interesada inste la continuación (**art. 19.2**).",
+   "Es cierta (art. 19.2).",
+   "Es cierta (art. 19.2)."
+  ]
+ },
+ "au-24-018": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.l del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "Sí es leve (art. 8.a).",
+   "Es esta, la que no es leve: es grave (**art. 7.1.l**).",
+   "Sí es leve (art. 8.d).",
+   "Sí es leve (art. 8.c)."
+  ]
+ },
+ "au-24-019": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.g del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es grave.",
+   "Es esta. Falta grave (**art. 7.1.g**).",
+   "No. Es grave.",
+   "No. Siempre es grave."
+  ]
+ },
+ "au-24-020": {
+  "bloque": "rd33",
+  "precepto": "Art. 29.1 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "Sí es competente (art. 29.1).",
+   "Es esta. Los Secretarios de Estado no están en la lista (**art. 29.1**).",
+   "Sí es competente (art. 29.1; los Subdelegados ocupan el lugar de los antiguos Gobernadores Civiles).",
+   "Sí es competente (art. 29.1)."
+  ]
+ },
+ "au-27-001": {
+  "bloque": "d315",
+  "precepto": "Art. 73 del Decreto 315/1964",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son tres meses cada dos años.",
+   "Es esta. Sin retribución alguna (**art. 73**).",
+   "No. Son tres meses cada dos años.",
+   "No. No se cobra nada."
+  ]
+ },
+ "au-27-002": {
+  "bloque": "d315",
+  "precepto": "Art. 73 del Decreto 315/1964",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son tres meses cada dos años.",
+   "Es esta. Tres meses cada dos años (**art. 73**).",
+   "No. Está al revés: tres meses cada dos años.",
+   "No. Son tres meses cada dos años."
+  ]
+ },
+ "au-27-003": {
+  "bloque": "d315",
+  "precepto": "Art. 62.1 del Decreto 315/1964",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es el Subsecretario.",
+   "No. Es el Subsecretario.",
+   "No. Es el Subsecretario.",
+   "Es esta. El Subsecretario, dentro de su departamento (**art. 62.1**)."
+  ]
+ },
+ "au-27-004": {
+  "bloque": "d315",
+  "precepto": "Art. 62.1 del Decreto 315/1964",
+  "correcta": 1,
+  "justificaciones": [
+   "Es requisito (art. 62.1.c).",
+   "Es esta, la incorrecta. No se exigen dos años de servicio activo (**art. 62.1**).",
+   "Es requisito (art. 62.1.a).",
+   "Es requisito (art. 62.1.a)."
+  ]
+ },
+ "au-27-005": {
+  "bloque": "d315",
+  "precepto": "Art. 62.1.b del Decreto 315/1964",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No más de cinco años de diferencia (**art. 62.1.b**).",
+   "No. Son cinco.",
+   "No. Son cinco.",
+   "No. Diez es el plazo para otra permuta."
+  ]
+ },
+ "au-27-006": {
+  "bloque": "d315",
+  "precepto": "Art. 62.2 del Decreto 315/1964",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Diez años (**art. 62.2**).",
+   "No. Son diez años.",
+   "No. Son diez años.",
+   "No. Son diez años."
+  ]
+ },
+ "au-27-007": {
+  "bloque": "d315",
+  "precepto": "Art. 62.3 del Decreto 315/1964",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Menos de diez años (**art. 62.3**).",
+   "No. Es menos de diez.",
+   "No. Es menos de diez.",
+   "No. Es menos de diez."
+  ]
+ },
+ "au-27-008": {
+  "bloque": "d315",
+  "precepto": "Art. 62.4 del Decreto 315/1964",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son dos años.",
+   "No. Son dos años.",
+   "No. Son dos años.",
+   "Es esta. Dos años siguientes (**art. 62.4**)."
+  ]
+ },
+ "au-27-009": {
+  "bloque": "d315",
+  "precepto": "Art. 77.1 del Decreto 315/1964",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es el término municipal.",
+   "Es esta. Término municipal donde prestan servicios (**art. 77.1**).",
+   "No. Es al revés.",
+   "No. Es al revés."
+  ],
+  "ojo": "Ojo: el art. 77 del Decreto 315/1964 está derogado por el TREBEP, pero sigue aplicándose hasta que se dicten las leyes de función pública que lo desarrollen (disposición final cuarta del TREBEP)."
+ },
+ "au-27-010": {
+  "bloque": "d315",
+  "precepto": "Art. 77.2 del Decreto 315/1964",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Se puede autorizar.",
+   "No. Lo autoriza el Subsecretario.",
+   "Es esta. El Subsecretario, por causas justificadas (**art. 77.2**).",
+   "No. Es al revés."
+  ],
+  "ojo": "Ojo: el art. 77 del Decreto 315/1964 está derogado por el TREBEP, pero sigue aplicándose hasta que se dicten las leyes de función pública que lo desarrollen (disposición final cuarta del TREBEP)."
+ },
+ "of-19-001": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es falta grave (art. 7.1.a) y la separación solo cabe por muy grave (art. 15).",
+   "Es esta. Falta grave: suspensión de funciones o traslado con cambio de residencia (**arts. 7.1.a y 16**).",
+   "No. La deducción de haberes no es una sanción.",
+   "No. El despido es del personal laboral."
+  ],
+  "ojo": "Ojo: la deducción proporcional de retribuciones (art. 14.d del RD 33/1986) está derogada desde la Ley 31/1991. Descontar la parte de jornada no hecha no es una sanción."
+ },
+ "of-19-002": {
+  "bloque": "rd33",
+  "precepto": "Art. 19.1 del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cumplimiento, muerte, prescripción, indulto y amnistía (**art. 19.1**).",
+   "No. Se extingue por las causas del art. 19.1.",
+   "No. No hay ese plazo.",
+   "No. No hay ese plazo."
+  ]
+ },
+ "of-19-003": {
+  "bloque": "rd33",
+  "precepto": "Art. 61.s de la Ley 40/2015 y art. 47.1 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es lo que dice el art. 47.1 del RD 33/1986, superado por la Ley 40/2015.",
+   "No. El Subsecretario impone las demás sanciones graves y muy graves, salvo la separación (art. 63.1.ñ de la Ley 40/2015).",
+   "Es esta. La separación la impone el Ministro (**art. 61.s de la Ley 40/2015**).",
+   "No. Es el Ministro del departamento."
+  ],
+  "ojo": "Ojo: el art. 47.1 del RD 33/1986 sigue diciendo que la separación del servicio la impone el Consejo de Ministros, pero hoy la impone el Ministro del departamento (art. 61.s de la Ley 40/2015). Las demás sanciones por faltas graves o muy graves las impone el Subsecretario (art. 63.1.ñ de la Ley 40/2015)."
+ },
+ "of-19-004": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.k del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Falta grave (**art. 7.1.k**).",
+   "No. Es muy grave solo si da lugar a una situación de incompatibilidad (art. 6.h).",
+   "No. El daño no cambia la calificación.",
+   "No. Es grave."
+  ]
+ },
+ "of-19-005": {
+  "bloque": "rd33",
+  "precepto": "Art. 6.f del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la que no es grave: es muy grave (**art. 6.f**).",
+   "Sí lo es (art. 7.1.b).",
+   "Sí lo es (art. 7.1.e).",
+   "Sí lo es (art. 7.1.o)."
+  ]
+ },
+ "of-19-006": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.g del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave (art. 6.a).",
+   "No. Es un mínimo de diez horas, no un máximo (art. 7.1.l).",
+   "Es esta. Falta grave (**art. 7.1.g**).",
+   "No. Es leve (art. 8.c)."
+  ]
+ },
+ "of-19-007": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.j del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Falta grave (**art. 7.1.j**).",
+   "No. Es falta grave.",
+   "No. Es grave.",
+   "No. Es grave."
+  ]
+ },
+ "of-19-008": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.o del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Solo es falta si da lugar a incompatibilidad (muy grave, art. 6.h) o si se incumplen plazos (grave, art. 7.1.k).",
+   "Es esta. Falta grave (**art. 7.1.o**).",
+   "No. Es leve (art. 8.c).",
+   "No. Es la tolerancia de faltas muy graves o graves (art. 7.1.d)."
+  ]
+ },
+ "of-19-009": {
+  "bloque": "rd33",
+  "precepto": "Art. 95.2.g del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es grave (art. 7.1.ñ del RD 33/1986).",
+   "No. Es grave (art. 7.1.c del RD 33/1986).",
+   "Es esta. Falta muy grave (**art. 95.2.g del TREBEP**).",
+   "No. Es grave (art. 7.1.a del RD 33/1986); solo la desobediencia abierta es muy grave (art. 95.2.i del TREBEP)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "of-19-010": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.l del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es muy grave (art. 6.f).",
+   "Es esta. Falta grave (**art. 7.1.l**).",
+   "No. Es muy grave (art. 6.l).",
+   "No. Es muy grave (art. 6.e)."
+  ]
+ },
+ "of-19-011": {
+  "bloque": "rd33",
+  "precepto": "Art. 14 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí lo es (art. 14.a).",
+   "Sí lo es (art. 14.b).",
+   "Sí lo es (art. 14.c).",
+   "Es esta. La deducción proporcional de retribuciones está derogada (**art. 14.d**)."
+  ],
+  "ojo": "Ojo: la deducción proporcional de retribuciones (art. 14.d del RD 33/1986) está derogada desde la Ley 31/1991. Descontar la parte de jornada no hecha no es una sanción."
+ },
+ "of-19-012": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.c del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Falta grave (**art. 7.1.c**).",
+   "No. Es grave (art. 7.1.a).",
+   "No. Es muy grave (art. 6.c).",
+   "No. Es muy grave (art. 6.e)."
+  ]
+ },
+ "of-19-013": {
+  "bloque": "rd33",
+  "precepto": "Art. 30 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta que sea inspector.",
+   "Es esta. Cuerpo o escala de igual o superior grupo al del inculpado (**art. 30**).",
+   "No. Tiene que ser funcionario y el criterio es el grupo.",
+   "No. Tiene que ser funcionario."
+  ]
+ },
+ "of-19-014": {
+  "bloque": "rd33",
+  "precepto": "Art. 11.2 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No libera.",
+   "Es esta. No libera de la responsabilidad civil ni penal (**art. 11.2**).",
+   "No. No libera de ninguna de las dos.",
+   "No. No libera de ninguna de las dos."
+  ]
+ },
+ "of-19-015": {
+  "bloque": "rd33",
+  "precepto": "Art. 20.2 del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La incoación interrumpe la prescripción y debe registrarse (**art. 20.2**).",
+   "No. El RD dice seis años, y hoy el TREBEP dice tres (art. 97).",
+   "No. No afecta a la responsabilidad civil (art. 19.2).",
+   "No. A los dos años (art. 21.1 y art. 97 del TREBEP)."
+  ],
+  "ojo": "Ojo: los plazos de prescripción del RD 33/1986 (seis años, dos años y un mes) los ha cambiado el art. 97 del TREBEP, que es básico: las faltas muy graves prescriben a los tres años, las graves a los dos y las leves a los seis meses; las sanciones, a los tres años, a los dos y al año."
+ },
+ "of-20-001": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. También por falta grave.",
+   "Es esta. Por falta grave o muy grave (**art. 16**).",
+   "No. También por falta muy grave.",
+   "No. Las leves solo admiten apercibimiento (art. 17)."
+  ]
+ },
+ "of-20-002": {
+  "bloque": "rd33",
+  "precepto": "Art. 6.c del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Falta muy grave (**art. 6.c**; art. 95.2.c del TREBEP).",
+   "No. Es muy grave.",
+   "No. Siempre es muy grave.",
+   "No. Es muy grave."
+  ]
+ },
+ "of-20-003": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.p del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Falta grave (**art. 7.1.p**).",
+   "No. Es muy grave (art. 6.i).",
+   "No. Es muy grave (art. 6.h).",
+   "No. Es leve (art. 8.c)."
+  ]
+ },
+ "of-20-004": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.m del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave (art. 6.h).",
+   "No. Es leve (art. 8.c).",
+   "Es esta. Falta grave (**art. 7.1.m**).",
+   "No. Es leve (art. 8.d)."
+  ]
+ },
+ "of-20-005": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.g del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave (art. 6.c).",
+   "No. Es muy grave (art. 6.j).",
+   "Es esta. Falta grave (**art. 7.1.g**).",
+   "No. Es muy grave (art. 6.f)."
+  ]
+ },
+ "of-20-006": {
+  "bloque": "rd33",
+  "precepto": "Art. 19.1 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Hay más causas.",
+   "No. El arrepentimiento no es causa de extinción.",
+   "No. El resarcimiento del daño no es causa de extinción.",
+   "Es esta. Cumplimiento, muerte, prescripción, indulto y amnistía (**art. 19.1**)."
+  ]
+ },
+ "of-20-007": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.d del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es grave.",
+   "Es esta. Falta grave (**art. 7.1.d**).",
+   "No. Es grave.",
+   "No. Es grave en los dos casos."
+  ]
+ },
+ "of-20-008": {
+  "bloque": "rd33",
+  "precepto": "Art. 14 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí puede (art. 14.a).",
+   "Sí puede (art. 14.b).",
+   "Es esta. La deducción proporcional de retribuciones está derogada (**art. 14.d**).",
+   "Sí puede (art. 14.c)."
+  ],
+  "ojo": "Ojo: la deducción proporcional de retribuciones (art. 14.d del RD 33/1986) está derogada desde la Ley 31/1991. Descontar la parte de jornada no hecha no es una sanción."
+ },
+ "of-20-009": {
+  "bloque": "rd33",
+  "precepto": "Arts. 16 y 17 del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Solo por falta grave o muy grave (**art. 16**); las leves, apercibimiento (**art. 17**).",
+   "No. También por falta grave.",
+   "No. La repetición no cambia la sanción de una falta leve.",
+   "No. Por falta leve no cabe."
+  ]
+ },
+ "of-20-010": {
+  "bloque": "rd33",
+  "precepto": "Art. 14 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí es sanción (art. 14.b).",
+   "Sí es sanción (art. 14.e).",
+   "Es esta. Está derogada (**art. 14.d**).",
+   "Sí es sanción (art. 14.c)."
+  ],
+  "ojo": "Ojo: la deducción proporcional de retribuciones (art. 14.d del RD 33/1986) está derogada desde la Ley 31/1991. Descontar la parte de jornada no hecha no es una sanción."
+ },
+ "vo-07-001": {
+  "bloque": "disciplina",
+  "precepto": "Art. 93.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La misma responsabilidad (**art. 93.2**).",
+   "No. Es la misma, no atenuada.",
+   "No. Es la misma, no agravada.",
+   "No. Sí incurren."
+  ],
+  "ojo": "En clase: el Título VII se aplica también al personal laboral: en lo que no diga, se rige por la legislación laboral y los convenios (93.4). El 93.1 patina al decir que todos quedan sujetos «a las normas de función pública», pero eso solo vale para los funcionarios. Inductor y encubridor son dos posibles preguntas de examen. El inductor responde igual que el autor. El encubridor solo responde si la falta está consumada (culminada, no en tentativa), es muy grave o grave y causa daño grave a la Administración o a los ciudadanos; y el artículo no dice que sea la misma responsabilidad. Encubrir una falta leve no es falta."
+ },
+ "vo-07-002": {
+  "bloque": "disciplina",
+  "precepto": "Art. 94.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "Sí lo es (art. 94.2.a).",
+   "Es esta. Lo que hay es irretroactividad de las no favorables y retroactividad de las favorables (**art. 94.2.b**).",
+   "Sí lo es (art. 94.2.d).",
+   "Sí lo es (art. 94.2.e)."
+  ],
+  "ojo": "En clase: los cinco principios son «clara pregunta de examen». Legalidad y tipicidad: fichar por un compañero está escrito como falta en una norma (tipicidad) y esa norma debería tener rango de ley (legalidad); al laboral se le tipifica por convenio. Irretroactividad: si mientras te tramitan el expediente por fichar a un compañero la falta pasa de grave a muy grave, no se te aplica; si pasa a leve, sí, porque te favorece. Si la opción dice «irretroactividad» a secas o «retroactividad de las no favorables», es falsa. Proporcionalidad: faltar un día es leve, cuatro días es grave y abandonar el servicio un año es muy grave. Culpabilidad: el ejemplo de la grúa en Granada, sin señal ni línea amarilla visible; sin dolo ni negligencia no debería haber sanción. Presunción de inocencia (art. 24 CE): la Administración tiene que probar la responsabilidad."
+ },
+ "vo-07-003": {
+  "bloque": "disciplina",
+  "precepto": "Art. 94.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Al Ministerio Fiscal.",
+   "No. Al Ministerio Fiscal.",
+   "Es esta. Ministerio Fiscal (**art. 94.3**).",
+   "No. Al Ministerio Fiscal."
+  ],
+  "ojo": "En clase: los cinco principios son «clara pregunta de examen». Legalidad y tipicidad: fichar por un compañero está escrito como falta en una norma (tipicidad) y esa norma debería tener rango de ley (legalidad); al laboral se le tipifica por convenio. Irretroactividad: si mientras te tramitan el expediente por fichar a un compañero la falta pasa de grave a muy grave, no se te aplica; si pasa a leve, sí, porque te favorece. Si la opción dice «irretroactividad» a secas o «retroactividad de las no favorables», es falsa. Proporcionalidad: faltar un día es leve, cuatro días es grave y abandonar el servicio un año es muy grave. Culpabilidad: el ejemplo de la grúa en Granada, sin señal ni línea amarilla visible; sin dolo ni negligencia no debería haber sanción. Presunción de inocencia (art. 24 CE): la Administración tiene que probar la responsabilidad."
+ },
+ "vo-07-004": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.d del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Falta muy grave (**art. 95.2.d**).",
+   "No. Es grave (art. 7.1.b del RD 33/1986).",
+   "No. Es grave (art. 7.1.c del RD 33/1986).",
+   "No. Es grave (art. 7.1.j del RD 33/1986)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "vo-07-005": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.n del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es grave (art. 7.1.c del RD 33/1986).",
+   "No. Es grave (art. 7.1.b del RD 33/1986).",
+   "No. Es grave (art. 7.1.o del RD 33/1986).",
+   "Es esta. Falta muy grave (**art. 95.2.n**)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "vo-07-006": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.j del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Falta muy grave (**art. 95.2.j**).",
+   "No. Es muy grave.",
+   "No. Siempre es muy grave.",
+   "No. Es muy grave."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "vo-07-007": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.e del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No está en el art. 96.1.",
+   "No. No está en el art. 96.1.",
+   "Es esta. El demérito (**art. 96.1.e**).",
+   "No. No está en el art. 96.1."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "vo-07-008": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Procede la readmisión, sin opción.",
+   "Es esta. Readmisión del personal laboral fijo (**art. 96.2**).",
+   "No. Procede la readmisión.",
+   "No. Sí se contempla."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "vo-07-009": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.c del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Seis meses es el límite para no perder el puesto (art. 90.1).",
+   "No. Tres años es el máximo por falta grave en el RD 33/1986 (art. 16).",
+   "Es esta. Máximo de seis años (**arts. 90.2 y 96.1.c**).",
+   "No. Tiene un máximo de seis años."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "vo-07-010": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Está al revés.",
+   "Es esta. La falta leve a los seis meses y su sanción al año (**art. 97**).",
+   "No. La falta a los seis meses, y la sanción se cuenta desde la firmeza.",
+   "No. La falta se cuenta desde que se cometió."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "vo-07-011": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Prescriben a los dos años, desde que se cometieron.",
+   "No. Al año, desde la firmeza.",
+   "Es esta. Tres años desde la firmeza, cuando ya no cabe recurso (**art. 97**).",
+   "No. A los tres años, desde que se cometieron."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "vo-07-012": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La firmeza de la resolución es el punto de partida de las sanciones, no de las faltas.",
+   "No. Cesar la comisión es dejar de cometer la falta, y es lo que cuenta en las continuadas; la opción no lo dice así.",
+   "No. Da igual cuándo se entere la Administración: el plazo no cuenta desde su conocimiento.",
+   "Es esta. «Comisión» aquí es cometer la falta, no una comisión de servicios. Una falta continuada es la que se repite en el tiempo, con la misma ocasión y el mismo método, y el plazo no empieza a contar hasta que se deja de cometer (**art. 97.2**)."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "vo-07-013": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Basta el procedimiento sumario.",
+   "No. Siempre con audiencia.",
+   "Es esta. Procedimiento sumario con audiencia al interesado (**art. 98.1**).",
+   "No. Sí hay procedimiento sumario."
+  ],
+  "ojo": "En clase: sin procedimiento no hay sanción; una sanción impuesta sin él es nula de pleno derecho. También las leves llevan procedimiento, solo que sumario, más corto, y con un trámite que nunca falta: la audiencia al interesado. Instrucción y resolución van a órganos distintos para que quien resuelve no esté «contaminado» por lo que ha ido viendo el instructor y decida con la mente limpia. Los principios de eficacia, celeridad y economía procesal son «más raro que los pregunten»."
+ },
+ "vo-07-014": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En el judicial dura lo que la prisión provisional u otras medidas.",
+   "No. En el judicial no hay límite de seis meses.",
+   "No. En el expediente el máximo es de seis meses.",
+   "Es esta. Seis meses en el expediente; en el judicial, lo que dure la prisión provisional u otras medidas (**art. 98.3**)."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "vo-07-015": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.4 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta. Sí es de abono para la suspensión firme (**art. 98.4**).",
+   "Es cierta (art. 98.4).",
+   "Es cierta (art. 98.4).",
+   "Es cierta (art. 98.4)."
+  ],
+  "ojo": "En clase: sin procedimiento no hay sanción; una sanción impuesta sin él es nula de pleno derecho. También las leves llevan procedimiento, solo que sumario, más corto, y con un trámite que nunca falta: la audiencia al interesado. Instrucción y resolución van a órganos distintos para que quien resuelve no esté «contaminado» por lo que ha ido viendo el instructor y decida con la mente limpia. Los principios de eficacia, celeridad y economía procesal son «más raro que los pregunten»."
+ },
+ "vo-07-016": {
+  "bloque": "jornada",
+  "precepto": "Disposición adicional decimosexta del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Va por semanas de embarazo.",
+   "No. Va por semanas de embarazo.",
+   "Es esta. Semana 37, o 35 en gestación múltiple, hasta el parto (**DA 16.ª**).",
+   "No. Son las semanas 37 y 35."
+  ]
+ },
+ "vo-07-017": {
+  "bloque": "jornada",
+  "precepto": "Disposición adicional decimocuarta del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Hasta cuatro días (**DA 14.ª**).",
+   "No. Son cuatro.",
+   "No. Son cuatro.",
+   "No. Son cuatro."
+  ]
+ },
+ "vo-07-018": {
+  "bloque": "provision",
+  "precepto": "Disposición adicional novena del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es la plaza inicialmente asignada.",
+   "No. Son mínimos, no máximos.",
+   "No. Es la plaza inicialmente asignada, y son mínimos.",
+   "Es esta. Plaza inicialmente asignada, como mínimos (**DA 9.ª**)."
+  ]
+ },
+ "vo-07-019": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.m del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave (art. 6.h).",
+   "No. Es leve (art. 8.c).",
+   "Es esta. Falta grave (**art. 7.1.m**).",
+   "No. Es leve (art. 8.d)."
+  ]
+ },
+ "vo-07-020": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.g del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave (art. 6.c).",
+   "No. Es muy grave (art. 6.j).",
+   "Es esta. Falta grave (**art. 7.1.g**).",
+   "No. Es muy grave (art. 6.f)."
+  ]
+ },
+ "vo-07-021": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.d del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es grave.",
+   "Es esta. Falta grave (**art. 7.1.d**).",
+   "No. Es grave.",
+   "No. Es grave en los dos casos."
+  ]
+ },
+ "vo-07-022": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. También por falta grave.",
+   "Es esta. Por falta grave o muy grave (**art. 16**).",
+   "No. También por falta muy grave.",
+   "No. Las leves solo admiten apercibimiento (art. 17)."
+  ]
+ },
+ "vo-07-023": {
+  "bloque": "rd33",
+  "precepto": "Art. 19.1 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Hay más causas.",
+   "No. El arrepentimiento no es causa de extinción.",
+   "No. El resarcimiento del daño no es causa de extinción.",
+   "Es esta. Cumplimiento, muerte, prescripción, indulto y amnistía (**art. 19.1**)."
+  ]
+ },
+ "vo-07-024": {
+  "bloque": "rd33",
+  "precepto": "Art. 11.2 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No libera.",
+   "Es esta. No libera de la responsabilidad civil ni penal (**art. 11.2**).",
+   "No. No libera de ninguna de las dos.",
+   "No. No libera de ninguna de las dos."
+  ]
+ },
+ "vo-07-025": {
+  "bloque": "rd33",
+  "precepto": "Art. 61.s de la Ley 40/2015 y art. 47.1 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es lo que dice el art. 47.1 del RD 33/1986, superado por la Ley 40/2015.",
+   "No. El Subsecretario impone las demás sanciones graves y muy graves, salvo la separación.",
+   "Es esta. La separación la impone el Ministro (**art. 61.s de la Ley 40/2015**).",
+   "No. Es el Ministro del departamento, no el de Función Pública."
+  ],
+  "ojo": "Ojo: el art. 47.1 del RD 33/1986 sigue diciendo que la separación del servicio la impone el Consejo de Ministros, pero hoy la impone el Ministro del departamento (art. 61.s de la Ley 40/2015). Las demás sanciones por faltas graves o muy graves las impone el Subsecretario (art. 63.1.ñ de la Ley 40/2015).",
+  "revisar": "La Ley 40/2015 (art. 61.s) da la separación al Ministro, pero no habla de ningún visado del departamento del cuerpo. La c es la única opción que da la competencia al Ministro del departamento; el visado no lo he encontrado en el BOE."
+ },
+ "vo-07-026": {
+  "bloque": "rd33",
+  "precepto": "Art. 30 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta que sea inspector.",
+   "Es esta. Cuerpo o escala de igual o superior grupo al del inculpado (**art. 30**).",
+   "No. Tiene que ser funcionario y el criterio es el grupo.",
+   "No. Tiene que ser funcionario."
+  ]
+ },
+ "vo-07-027": {
+  "bloque": "rd33",
+  "precepto": "Art. 29.1 del RD 33/1986",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los Secretarios de Estado no están en la lista (**art. 29.1**).",
+   "Sí es competente (art. 29.1).",
+   "Sí es competente (art. 29.1).",
+   "Sí es competente (art. 29.1; los Subdelegados ocupan el lugar de los antiguos Gobernadores Civiles)."
+  ]
+ },
+ "vo-07-028": {
+  "bloque": "d315",
+  "precepto": "Art. 62 del Decreto 315/1964",
+  "correcta": 3,
+  "justificaciones": [
+   "Es la respuesta que no marca el aula, aunque tampoco es literal: también en excedencia especial (art. 62.1).",
+   "Es cierta (art. 62.1.b).",
+   "Es cierta (art. 62.3).",
+   "Es esta, la incorrecta. Son diez años, no cinco (**art. 62.2**)."
+  ],
+  "ojo": "Ojo: la a tampoco es literal. El art. 62.1 permite la permuta entre funcionarios en activo o en excedencia especial (situación que hoy no existe). La d es la que falla con claridad: el plazo es de diez años."
+ },
+ "vo-07-029": {
+  "bloque": "d315",
+  "precepto": "Art. 73 del Decreto 315/1964",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Tres meses cada dos años, sin retribución (**art. 73**).",
+   "No. Son tres meses cada dos años.",
+   "No. Sin retribución alguna.",
+   "No. Tres meses cada dos años y sin retribución."
+  ]
+ },
+ "vo-07-030": {
+  "bloque": "d315",
+  "precepto": "Art. 77.2 del Decreto 315/1964",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Lo autoriza el Subsecretario.",
+   "No. Se puede autorizar otra residencia.",
+   "Es esta. El Subsecretario, por causas justificadas (**art. 77.2**).",
+   "No. Tienen que residir en el término municipal."
+  ],
+  "ojo": "Ojo: el art. 77 del Decreto 315/1964 está derogado por el TREBEP, pero sigue aplicándose hasta que se dicten las leyes de función pública que lo desarrollen (disposición final cuarta del TREBEP)."
+ },
+ "vo-11-001": {
+  "bloque": "disciplina",
+  "precepto": "Art. 93.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La ley no añade «según la gravedad».",
+   "No. Esa condición es de los encubridores (art. 93.3).",
+   "No. Sí incurren.",
+   "Es esta. La misma responsabilidad (**art. 93.2**)."
+  ],
+  "ojo": "En clase: el Título VII se aplica también al personal laboral: en lo que no diga, se rige por la legislación laboral y los convenios (93.4). El 93.1 patina al decir que todos quedan sujetos «a las normas de función pública», pero eso solo vale para los funcionarios. Inductor y encubridor son dos posibles preguntas de examen. El inductor responde igual que el autor. El encubridor solo responde si la falta está consumada (culminada, no en tentativa), es muy grave o grave y causa daño grave a la Administración o a los ciudadanos; y el artículo no dice que sea la misma responsabilidad. Encubrir una falta leve no es falta."
+ },
+ "vo-11-002": {
+  "bloque": "rd33",
+  "precepto": "Art. 10 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es por actos posteriores a la pérdida de la condición (art. 11.1).",
+   "Es esta. Por las faltas que puedan cometer en sus peculiares situaciones (**art. 10**).",
+   "No. Se les sanciona y la sanción se cumple cuando lo permita su situación.",
+   "No. Sí pueden incurrir en ella."
+  ]
+ },
+ "vo-11-003": {
+  "bloque": "disciplina",
+  "precepto": "Art. 94.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "Sí lo es (art. 94.2.a).",
+   "Es esta. Lo que hay es irretroactividad de las no favorables y retroactividad de las favorables (**art. 94.2.b**).",
+   "Sí lo es (art. 94.2.c).",
+   "Sí lo es (art. 94.2.d)."
+  ],
+  "ojo": "En clase: los cinco principios son «clara pregunta de examen». Legalidad y tipicidad: fichar por un compañero está escrito como falta en una norma (tipicidad) y esa norma debería tener rango de ley (legalidad); al laboral se le tipifica por convenio. Irretroactividad: si mientras te tramitan el expediente por fichar a un compañero la falta pasa de grave a muy grave, no se te aplica; si pasa a leve, sí, porque te favorece. Si la opción dice «irretroactividad» a secas o «retroactividad de las no favorables», es falsa. Proporcionalidad: faltar un día es leve, cuatro días es grave y abandonar el servicio un año es muy grave. Culpabilidad: el ejemplo de la grúa en Granada, sin señal ni línea amarilla visible; sin dolo ni negligencia no debería haber sanción. Presunción de inocencia (art. 24 CE): la Administración tiene que probar la responsabilidad."
+ },
+ "vo-11-004": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son seis meses.",
+   "Es esta. Seis meses, salvo paralización imputable al interesado (**art. 98.3**).",
+   "No. Son seis meses.",
+   "No. La b es correcta."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "vo-11-005": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. También las prestaciones por hijo a cargo.",
+   "No. Cobra las básicas y las prestaciones.",
+   "Es esta. Básicas y, en su caso, prestaciones familiares por hijo a cargo (**art. 98.3**).",
+   "No. Cobra también las básicas."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "vo-11-006": {
+  "bloque": "rd33",
+  "precepto": "Art. 30 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "Es cierta (art. 27).",
+   "Es cierta (art. 29.1).",
+   "Es esta, la incorrecta. El requisito de grupo es del Instructor; el Secretario solo tiene que ser funcionario, y se nombra cuando la complejidad lo exige (**art. 30**).",
+   "Es cierta (art. 51)."
+  ]
+ },
+ "vo-11-007": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.c del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave.",
+   "No. Es muy grave.",
+   "Es esta. Falta muy grave (**art. 95.2.c**).",
+   "No. Es falta muy grave."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "vo-11-008": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.n del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es (art. 95.2.j).",
+   "Sí lo es (art. 95.2.m).",
+   "Es esta. Solo es muy grave si da lugar a una situación de incompatibilidad (**art. 95.2.n**).",
+   "No. La c es la respuesta."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "vo-11-009": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es (art. 95.2.c).",
+   "Sí lo es (art. 95.2.d).",
+   "Es esta. Es grave (**art. 7.1.e del RD 33/1986**), no está en el art. 95.2.",
+   "Sí lo es (art. 95.2.g)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "vo-11-010": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.k del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es grave.",
+   "Es esta. Falta grave (**art. 7.1.k**).",
+   "No. Es grave.",
+   "No. Sí es falta."
+  ]
+ },
+ "vo-11-011": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.n del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No está en el RD 33/1986.",
+   "No. Es la grave desconsideración, no la consideración (art. 7.1.e).",
+   "Es esta. Falta grave (**art. 7.1.n**).",
+   "No. Con perjuicio grave es la falta muy grave del art. 95.2.d del TREBEP; el art. 7.1.h exige solo perjuicio."
+  ]
+ },
+ "vo-11-012": {
+  "bloque": "rd33",
+  "precepto": "Art. 8.d del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave (art. 6.c).",
+   "No. Es grave (art. 7.1.f).",
+   "Es esta. Falta leve (**art. 8.d**).",
+   "No. Es muy grave (art. 6.h)."
+  ]
+ },
+ "vo-11-013": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.c del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Seis años (**art. 96.1.c**).",
+   "No. Son seis.",
+   "No. Son seis.",
+   "No. Son seis."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "vo-11-014": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí lo es (art. 96.1.a).",
+   "Sí lo es (art. 96.1.f).",
+   "Sí lo es (art. 96.1.d).",
+   "Es esta. La suspensión provisional es una medida cautelar, no una sanción (**art. 98.3**), y no dura ocho años."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "vo-11-015": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.a del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El art. 96.1 no lo limita a las muy graves.",
+   "No. El art. 96.1 no lo limita a las muy graves.",
+   "Es esta. Solo podrá sancionar faltas muy graves (**art. 96.1.a**).",
+   "No. La suspensión firme tiene un máximo de seis años, pero no se limita a las muy graves."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "vo-11-016": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las muy graves a los tres y las graves a los dos.",
+   "Es esta. Tres años, dos años y seis meses (**art. 97.1**).",
+   "No. Las muy graves a los tres.",
+   "No. Las leves a los seis meses."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "vo-11-017": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es por falta muy grave.",
+   "No. Por muy grave, de tres a seis años.",
+   "Es esta. Por falta grave, no excederá de tres años (**art. 16**).",
+   "No. Por muy grave, de tres a seis años."
+  ]
+ },
+ "vo-11-018": {
+  "bloque": "rd33",
+  "precepto": "Art. 63.1.ñ de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "Es cierta (art. 29.1 del RD 33/1986, que dice «destinado»).",
+   "Es cierta (art. 30 del RD 33/1986).",
+   "Es cierta (art. 30 del RD 33/1986).",
+   "Es esta, la incorrecta. Al Subsecretario le corresponde todo salvo la separación del servicio, no salvo la suspensión (**art. 63.1.ñ de la Ley 40/2015**)."
+  ],
+  "ojo": "Ojo: el art. 47.1 del RD 33/1986 sigue diciendo que la separación del servicio la impone el Consejo de Ministros, pero hoy la impone el Ministro del departamento (art. 61.s de la Ley 40/2015). Las demás sanciones por faltas graves o muy graves las impone el Subsecretario (art. 63.1.ñ de la Ley 40/2015)."
+ },
+ "vo-11-019": {
+  "bloque": "disciplina",
+  "precepto": "Art. 100.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Depende de la Conferencia Sectorial de Administración Pública.",
+   "No. Es órgano técnico y de trabajo; la de cooperación es la Conferencia Sectorial.",
+   "Es esta. Órgano técnico y de trabajo dependiente de la Conferencia Sectorial (**art. 100.2**).",
+   "No. Es órgano técnico y de trabajo."
+  ],
+  "ojo": "En clase: el Título VIII (arts. 99 y 100) es muy cortito y, según el profesor, hasta ahora nunca lo han preguntado. Aún no está en los apuntes."
+ },
+ "vo-11-020": {
+  "bloque": "provision",
+  "precepto": "Disposición adicional sexta del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Sin requisito de titulación (**DA 6.ª**).",
+   "No. No se exige ninguna titulación.",
+   "No. No se exige ninguna titulación.",
+   "No. No se exige ninguna titulación."
+  ]
+ },
+ "vo-11-021": {
+  "bloque": "jornada",
+  "precepto": "Disposición adicional decimosexta del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Va por semanas de embarazo.",
+   "No. Llega hasta la fecha del parto.",
+   "Es esta. Semana 37, o 35 en gestación múltiple, hasta el parto (**DA 16.ª**).",
+   "No. Va por semanas de embarazo."
+  ]
+ },
+ "vo-11-022": {
+  "bloque": "d315",
+  "precepto": "Art. 62.1.b del Decreto 315/1964",
+  "correcta": 1,
+  "justificaciones": [
+   "Es cierta (art. 62.2).",
+   "Es esta, la incorrecta. La diferencia no puede pasar de cinco años (**art. 62.1.b**).",
+   "Es cierta (art. 62.1).",
+   "Es cierta (art. 62.3)."
+  ]
+ },
+ "vo-11-023": {
+  "bloque": "d315",
+  "precepto": "Art. 73 del Decreto 315/1964",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sin retribución alguna.",
+   "No. Son tres meses cada dos años.",
+   "Es esta. Sin retribución, tres meses cada dos años (**art. 73**).",
+   "No. Sin retribución alguna."
+  ]
+ },
+ "vo-11-024": {
+  "bloque": "d315",
+  "precepto": "Art. 77.2 del Decreto 315/1964",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es el término municipal.",
+   "Es esta. El Subsecretario, por causas justificadas (**art. 77.2**).",
+   "No. Deben residir allí, no «podrán».",
+   "No. Es el Subsecretario."
+  ],
+  "ojo": "Ojo: el art. 77 del Decreto 315/1964 está derogado por el TREBEP, pero sigue aplicándose hasta que se dicten las leyes de función pública que lo desarrollen (disposición final cuarta del TREBEP)."
+ }
+}

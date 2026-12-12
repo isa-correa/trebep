@@ -1,0 +1,2154 @@
+{
+ "au-17-001": {
+  "bloque": "situaciones",
+  "precepto": "Art. 85.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No existen los «servicios extraordinarios»: la situación es de servicios especiales.",
+   "Es esta. Son las cinco situaciones del **art. 85.1**: servicio activo, servicios especiales, servicio en otras Administraciones Públicas, excedencia y suspensión de funciones.",
+   "No. La quinta situación es la suspensión de funciones, no una «cesación de funciones».",
+   "No. La jubilación no es una situación administrativa: es causa de pérdida de la condición de funcionario (art. 63)."
+  ]
+ },
+ "au-17-002": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.j del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Quien pasa a ser funcionario de una organización internacional deja de prestar servicios como funcionario de su Administración.",
+   "No. Una organización internacional no es una Administración Pública española: no hay servicio en otras Administraciones.",
+   "No. No es una excedencia: el TREBEP le da una situación propia.",
+   "Es esta. Adquirir la condición de funcionario al servicio de organizaciones internacionales lleva a servicios especiales (**art. 87.1.j**)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-17-003": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.a del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Ser miembro de un gobierno autonómico no es obtener destino por transferencia o provisión en otra Administración.",
+   "No. No es excedencia: el art. 87 la incluye en servicios especiales.",
+   "Es esta. Ser designado miembro del Gobierno o de los órganos de gobierno de las comunidades autónomas lleva a servicios especiales (**art. 87.1.a**).",
+   "No. La suspensión de funciones solo nace de sentencia penal o sanción disciplinaria (art. 90)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-17-004": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.i del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Obtener destino en otra Administración por provisión es servicio en otras Administraciones Públicas (art. 88.1).",
+   "No. Estar en activo en otro cuerpo o escala no da servicios especiales en el TREBEP; es un supuesto que se deja a las leyes de desarrollo (art. 85.2.b).",
+   "Es esta. El personal eventual que no opta por seguir en servicio activo pasa a servicios especiales (**art. 87.1.i**).",
+   "No. El diputado autonómico solo pasa a servicios especiales si percibe retribuciones periódicas por la función (art. 87.1.e)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-17-005": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un año no basta: el mínimo son cinco años.",
+   "No. Ni son dos años ni el TREBEP fija una duración máxima de quince años.",
+   "Es esta. Hacen falta cinco años de servicios efectivos inmediatamente anteriores (**art. 89.2**).",
+   "No. Los cinco años tienen que ser inmediatamente anteriores, no repartidos a lo largo de la vida administrativa."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-006": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La agrupación familiar no exige ningún tiempo previo de servicios.",
+   "No. No se exigen dos años.",
+   "No. Los cinco años son de la excedencia por interés particular, no de la agrupación familiar.",
+   "Es esta. Se concede sin el requisito de haber prestado servicios efectivos durante el periodo establecido (**art. 89.3**)."
+  ],
+  "ojo": "En clase: el cónyuge (no la pareja de hecho, según el profesor) ha de residir en otra localidad con un puesto definitivo como funcionario de carrera o laboral fijo. Si es interino, laboral temporal o su puesto es provisional, no sirve. No exige servicios previos (se puede pedir desde el primer día) y no da ningún derecho: ni retribuciones, ni cómputo, ni reserva. Es para reunirse con el cónyuge, no para cuidar a la familia. En la AGE dura entre dos y quince años."
+ },
+ "au-17-007": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.j del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Deja de prestar servicios como funcionario de su Administración: no está en servicio activo.",
+   "No. Una organización internacional no es una Administración Pública española.",
+   "No. No es una excedencia.",
+   "Es esta. Lleva a servicios especiales (**art. 87.1.j**)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-17-008": {
+  "bloque": "situaciones",
+  "precepto": "Art. 85.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No es la mejor. El servicio activo es una de las situaciones, pero también lo son las otras dos.",
+   "No es la mejor. Los servicios especiales lo son, pero no son la única.",
+   "No es la mejor. El servicio en otras Administraciones lo es, pero no es la única.",
+   "Es esta. Las tres son situaciones del **art. 85.1**, junto con la excedencia y la suspensión de funciones."
+  ]
+ },
+ "au-17-009": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.6 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La excedencia del art. 89 es de los funcionarios de carrera, no de los interinos.",
+   "No. La agrupación familiar no exige tiempo de servicios previo (art. 89.3).",
+   "No. Las retribuciones íntegras se cobran durante los dos primeros meses, no tres (art. 89.5).",
+   "Es esta. La excedencia por violencia terrorista se da en las mismas condiciones que la de violencia de género, que reserva el puesto los seis primeros meses (**arts. 89.6 y 89.5**)."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-010": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Es cierta. Son cinco años inmediatamente anteriores (art. 89.2).",
+   "Es cierta. En agrupación familiar no se devengan retribuciones (art. 89.3).",
+   "Es esta, la incorrecta. La reserva del puesto dura los seis primeros meses, prorrogables por tres meses hasta un máximo de dieciocho, no doce (**art. 89.5**).",
+   "Es cierta. Son hasta tres años por cada hijo (art. 89.4)."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "au-17-011": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cinco años inmediatamente anteriores (**art. 89.2**).",
+   "No. Tres años no es el mínimo.",
+   "No. Dos años no es el mínimo.",
+   "No. Un año no es el mínimo."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-012": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El mínimo son cinco años, no tres.",
+   "Es esta. Su concesión queda subordinada a las necesidades del servicio debidamente motivadas (**art. 89.2**).",
+   "No. También se declara de oficio si, acabada la causa de otra situación, no se pide el reingreso a tiempo.",
+   "No. No se devenga ninguna retribución."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-013": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Al revés: computa a efectos de trienios, carrera y Seguridad Social.",
+   "No. Las retribuciones íntegras de los dos primeros meses son de la excedencia por violencia de género (art. 89.5).",
+   "Es esta. El puesto se reserva, al menos, durante dos años (**art. 89.4**).",
+   "No. Al revés: pueden participar en los cursos de formación que convoque la Administración."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "au-17-014": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No puede declararse si se instruye expediente disciplinario.",
+   "No. No se devenga ninguna retribución, tampoco trienios.",
+   "No. El TREBEP no fija un máximo; los periodos mínimos de permanencia los fijan las leyes de desarrollo.",
+   "Es esta. Se concede a petición del funcionario y se declara de oficio si, acabada la causa de otra situación, no pide el reingreso en plazo (**art. 89.2**)."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-015": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se exige tiempo mínimo de servicios previos.",
+   "No. No hay plazo de permanencia exigible; los dieciocho meses son el tope de la reserva del puesto con las prórrogas.",
+   "No. Las retribuciones íntegras se cobran los dos primeros meses; los seis primeros son de reserva del puesto.",
+   "Es esta. Durante los seis primeros meses tienen derecho a la reserva del puesto (**art. 89.5**)."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "au-17-016": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Obtener destino en otra Administración por concurso es servicio en otras Administraciones Públicas (art. 88.1).",
+   "No. La de interés particular exige siempre cinco años; la que no los exige es la de agrupación familiar.",
+   "Es esta. No puede declararse cuando al funcionario se le instruya expediente disciplinario (**art. 89.2**).",
+   "No. En cuidado de familiares la reserva es de, al menos, dos años (art. 89.4)."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-017": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.6 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se mantiene en tanto resulte necesaria para la protección y asistencia social integral de la persona (**art. 89.6**).",
+   "No. El TREBEP no le pone un plazo de dos años.",
+   "No. Los dieciocho meses son el tope de la reserva del puesto en la de violencia de género, no la duración de esta excedencia.",
+   "No. No hay plazo de veinticuatro meses."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-018": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cobran las del puesto o cargo que desempeñan, sin perjuicio de los trienios reconocidos en cada momento (**art. 87.2**).",
+   "No. Los trienios sí los conservan.",
+   "No. No cobran las de funcionario de carrera, sino las del cargo.",
+   "No. No cobran las de funcionario de carrera; solo conservan los trienios."
+  ],
+  "ojo": "En clase: en servicios especiales se cobra lo del puesto o cargo que se desempeña, no lo de funcionario, salvo los trienios, que se siguen devengando. El tiempo cuenta para todo: ascensos, trienios, promoción interna y Seguridad Social. No se reserva el puesto concreto: se reingresa al menos en la misma localidad y con el grado o nivel consolidado, y el RD 365/1995 lo mejora."
+ },
+ "au-17-019": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No puede declararse cuando se instruye expediente disciplinario (**art. 89.2**).",
+   "No. El TREBEP no fija una duración máxima de quince años.",
+   "No. El TREBEP no prohíbe pedir otra durante diez años.",
+   "No. Solo la a) está en el TREBEP."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-020": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.k del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La comisión de servicios es una forma de provisión, no una situación administrativa.",
+   "No. La excedencia forzosa no está entre las modalidades del art. 89.",
+   "No. La suspensión solo nace de sentencia penal o sanción disciplinaria.",
+   "Es esta. Ser designado asesor de los grupos parlamentarios de las Cortes Generales lleva a servicios especiales (**art. 87.1.k**)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-17-021": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Con expediente disciplinario en curso no puede declararse (art. 89.2).",
+   "No. Cobran las del puesto o cargo que desempeñan, más los trienios (art. 87.2).",
+   "Es esta. Hasta tres años por cada hijo (**art. 89.4**).",
+   "No. Se integran en la función pública autonómica y mantienen sus derechos en la de origen como si estuvieran en activo (art. 88.2)."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "au-17-022": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se declara de oficio cuando, acabada la causa de otra situación, no se pide el reingreso en plazo (**art. 89.2**).",
+   "No. La agrupación familiar se concede a petición.",
+   "No. La de cuidado de familiares es un derecho que se pide.",
+   "No. La de violencia terrorista se solicita y se autoriza."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-023": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.g del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Formar parte de los consejos de justicia de las comunidades autónomas lleva a servicios especiales (**art. 87.1.g**).",
+   "No. No sigue en servicio activo en su cuerpo de la AGE.",
+   "No. No obtiene destino por transferencia ni por provisión en la comunidad autónoma.",
+   "No. Esa excedencia no está en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-17-024": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No computa a efectos de trienios.",
+   "No. No computa a efectos de ascensos.",
+   "No. No computa a efectos de Seguridad Social.",
+   "Es esta. No computa a efectos de ascensos, trienios ni derechos en el régimen de Seguridad Social (**art. 89.2**)."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-17-025": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.l del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No sigue en servicio activo.",
+   "No. Las Fuerzas Armadas no son otra Administración a estos efectos.",
+   "Es esta. Ser activado como reservista voluntario lleva a servicios especiales (**art. 87.1.l**).",
+   "No. Esa situación no existe."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-18-001": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Es cierta. La de violencia terrorista va en las mismas condiciones que la de violencia de género: los seis primeros meses computan (art. 89.6).",
+   "Es cierta. La de cuidado de hijos computa a efectos de trienios, carrera y Seguridad Social (art. 89.4).",
+   "Es cierta. Los seis primeros meses computan a efectos de antigüedad, carrera y Seguridad Social (art. 89.5).",
+   "Es esta, la incorrecta. En agrupación familiar no se devengan retribuciones ni computa el tiempo a efectos de ascensos, trienios y Seguridad Social (**art. 89.3**)."
+  ],
+  "ojo": "En clase: el cónyuge (no la pareja de hecho, según el profesor) ha de residir en otra localidad con un puesto definitivo como funcionario de carrera o laboral fijo. Si es interino, laboral temporal o su puesto es provisional, no sirve. No exige servicios previos (se puede pedir desde el primer día) y no da ningún derecho: ni retribuciones, ni cómputo, ni reserva. Es para reunirse con el cónyuge, no para cuidar a la familia. En la AGE dura entre dos y quince años."
+ },
+ "au-18-002": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es (art. 89.1.b).",
+   "Sí lo es (art. 89.1.c).",
+   "Es esta. La enfermedad no es una modalidad de excedencia: el **art. 89.1** recoge interés particular, agrupación familiar, cuidado de familiares, violencia de género o sexual y violencia terrorista.",
+   "Sí lo es (art. 89.1.e)."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-18-003": {
+  "bloque": "situaciones",
+  "precepto": "Art. 85.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es (art. 85.1.e).",
+   "Sí lo es (art. 85.1.d).",
+   "Es esta. La inhabilitación es una pena o una causa de pérdida de la condición de funcionario, no una situación administrativa (**art. 85.1**).",
+   "Sí lo es (art. 85.1.a)."
+  ]
+ },
+ "au-18-004": {
+  "bloque": "situaciones",
+  "precepto": "Art. 85.2.a del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Es una de ellas, pero no la única.",
+   "Es una de ellas, pero no la única.",
+   "Es una de ellas, pero no la única.",
+   "Es esta. Las razones organizativas, de reestructuración interna o de exceso de personal están las tres en el **art. 85.2.a**."
+  ]
+ },
+ "au-18-005": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.a del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Deja de prestar servicios en su puesto de la AGE.",
+   "Es esta. Ser designado miembro de los órganos de gobierno de las comunidades autónomas lleva a servicios especiales (**art. 87.1.a**).",
+   "No. No obtiene destino por transferencia ni por provisión.",
+   "No. Esa situación no existe en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-18-006": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En su Administración de origen no sigue en servicio activo.",
+   "Es esta. Obtener destino en otra Administración por un procedimiento de provisión lleva a servicio en otras Administraciones Públicas (**art. 88.1**).",
+   "No. Esa excedencia no está entre las del art. 89 y no se trata de ese caso.",
+   "No. Esa situación no existe en el TREBEP."
+  ],
+  "ojo": "En clase: ejemplo de Marta, administrativa del Estado que pasa a la Junta de Andalucía sin examen: en la Junta está en servicio activo y en el Estado en servicio en otras Administraciones Públicas, sin perder su condición de funcionaria del Estado. Se llega por transferencia (obligatoria, con integración plena en la CCAA) o por concurso o libre designación (conserva la condición y puede concursar en origen). El tiempo en destino computa como servicio activo en el cuerpo de origen. Ojo con el nombre: el antiguo «servicio en Comunidades Autónomas» no vale como respuesta."
+ },
+ "au-18-007": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "Es cierta. Computa a efectos de trienios, carrera y Seguridad Social (art. 89.4).",
+   "Es esta, la incorrecta. La reserva del puesto es de, al menos, dos años, no uno (**art. 89.4**).",
+   "Es cierta. Pueden participar en los cursos de formación (art. 89.4).",
+   "Es cierta. El periodo es único por cada sujeto causante (art. 89.4)."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "au-18-008": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Ni cobran ni computa el tiempo a efectos de ascensos, trienios y Seguridad Social (**art. 89.2**).",
+   "No. El tiempo tampoco computa.",
+   "No. Las retribuciones íntegras de los dos primeros meses son de la excedencia por violencia de género.",
+   "No. No se cobra nada, tampoco las básicas."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-18-009": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.k del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Una misión de más de seis meses en organismos internacionales lleva a servicios especiales (art. 87.1.b).",
+   "No. Los cargos electivos retribuidos y de dedicación exclusiva en entidades locales llevan a servicios especiales (art. 87.1.f).",
+   "No. No siempre: pueden optar por seguir en servicio activo (art. 87.1.i).",
+   "Es esta. Los asesores de los grupos parlamentarios de las asambleas legislativas autonómicas pasan a servicios especiales (**art. 87.1.k**)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-18-010": {
+  "bloque": "situaciones",
+  "precepto": "Art. 85.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es (art. 85.1.d).",
+   "Sí lo es (art. 85.1.b).",
+   "Es esta, la incorrecta. La expectativa de destino no está en el TREBEP; es de la normativa anterior y cabría como situación de las leyes de desarrollo (**arts. 85.1 y 85.2**).",
+   "Sí lo es (art. 85.1.e)."
+  ]
+ },
+ "au-18-011": {
+  "bloque": "situaciones",
+  "precepto": "Art. 86.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En excedencia no se prestan servicios.",
+   "Es esta. Es la definición de servicio activo (**art. 86.1**).",
+   "No. Los servicios especiales son los supuestos tasados del art. 87.",
+   "No. En suspensión no se ejercen funciones."
+  ],
+  "ojo": "En clase: el servicio activo es la situación normal y además residual: quien no está en ninguna otra está en servicio activo, cualquiera que sea la Administración u organismo en que esté destinado."
+ },
+ "au-18-012": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.b del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "Es cierta (art. 87.1.a).",
+   "Es esta, la incorrecta. La misión tiene que ser por un periodo superior a seis meses, no a tres (**art. 87.1.b**).",
+   "Es cierta (art. 87.1.c).",
+   "Es cierta (art. 87.1.d)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-18-013": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.e del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta. Los miembros de asambleas legislativas autonómicas solo pasan a servicios especiales si perciben retribuciones periódicas por la función (**art. 87.1.e**).",
+   "Es cierta (art. 87.1.f).",
+   "Es cierta (art. 87.1.g).",
+   "Es cierta (art. 87.1.h)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "au-18-014": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. También computa para la promoción interna.",
+   "No. Computa para las tres cosas.",
+   "No. Computa para las tres cosas.",
+   "Es esta. Computa a efectos de ascensos, trienios, promoción interna y Seguridad Social (**art. 87.2**)."
+  ],
+  "ojo": "En clase: en servicios especiales se cobra lo del puesto o cargo que se desempeña, no lo de funcionario, salvo los trienios, que se siguen devengando. El tiempo cuenta para todo: ascensos, trienios, promoción interna y Seguridad Social. No se reserva el puesto concreto: se reingresa al menos en la misma localidad y con el grado o nivel consolidado, y el RD 365/1995 lo mejora."
+ },
+ "au-18-015": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es una excedencia.",
+   "Es esta. Es la situación de servicio en otras Administraciones Públicas (**art. 88.1**).",
+   "No. No es uno de los supuestos del art. 87.",
+   "No. La suspensión solo nace de sentencia penal o sanción disciplinaria."
+  ],
+  "ojo": "En clase: ejemplo de Marta, administrativa del Estado que pasa a la Junta de Andalucía sin examen: en la Junta está en servicio activo y en el Estado en servicio en otras Administraciones Públicas, sin perder su condición de funcionaria del Estado. Se llega por transferencia (obligatoria, con integración plena en la CCAA) o por concurso o libre designación (conserva la condición y puede concursar en origen). El tiempo en destino computa como servicio activo en el cuerpo de origen. Ojo con el nombre: el antiguo «servicio en Comunidades Autónomas» no vale como respuesta."
+ },
+ "au-18-016": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí está (art. 89.1.a).",
+   "Sí está (art. 89.1.b).",
+   "Sí está (art. 89.1.d).",
+   "Es esta, la incorrecta. La excedencia forzosa no está entre las modalidades del **art. 89.1**."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-18-017": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son las retribuciones íntegras, no solo las básicas.",
+   "No. Las íntegras son los dos primeros meses; los seis primeros son de reserva del puesto.",
+   "Es esta. Los dos primeros meses, retribuciones íntegras y, en su caso, prestaciones familiares por hijo a cargo (**art. 89.5**).",
+   "No. Ni son seis meses ni solo las básicas."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "au-18-018": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se cobra ni computa.",
+   "Es esta. No devengan retribuciones ni computa el tiempo a efectos de ascensos (**art. 89.2**).",
+   "No. No se cobra nada.",
+   "No. El tiempo no computa."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "au-18-019": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Tampoco hay plazo mínimo de permanencia.",
+   "No. No se exige tiempo previo de servicios.",
+   "No. No se exige ni tiempo previo ni permanencia mínima.",
+   "Es esta. Ni tiempo mínimo de servicios previos ni plazo de permanencia exigible (**art. 89.5**)."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "au-18-020": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Al menos dos años; después, un puesto en la misma localidad y de igual retribución (**art. 89.4**).",
+   "No. Son dos años y en la misma localidad.",
+   "No. Después de los dos años, la reserva es en la misma localidad.",
+   "No. La reserva del puesto concreto es de dos años; tres es la duración máxima de la excedencia."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "au-19-001": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.b del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave.",
+   "No. Es muy grave.",
+   "Es esta. Toda actuación que suponga discriminación por razón de religión o convicciones es falta muy grave (**art. 95.2.b**).",
+   "No. Sí está, en la letra b)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-19-002": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.e del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El traslado forzoso es otra sanción (art. 96.1.d).",
+   "No. El demérito no habla de productividad.",
+   "Es esta. Penalización a efectos de carrera, promoción o movilidad voluntaria (**art. 96.1.e**).",
+   "No. La evaluación del desempeño es otra cosa (art. 20)."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "au-19-003": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La «menor onerosidad» no está.",
+   "No. La eficiencia no está; es economía procesal.",
+   "Es esta. Eficacia, celeridad y economía procesal (**art. 98.2**).",
+   "No. La proporcionalidad es un principio de la potestad disciplinaria (art. 94.2.c), no de la estructura del procedimiento."
+  ],
+  "ojo": "En clase: sin procedimiento no hay sanción; una sanción impuesta sin él es nula de pleno derecho. También las leves llevan procedimiento, solo que sumario, más corto, y con un trámite que nunca falta: la audiencia al interesado. Instrucción y resolución van a órganos distintos para que quien resuelve no esté «contaminado» por lo que ha ido viendo el instructor y decida con la mente limpia. Los principios de eficacia, celeridad y economía procesal son «más raro que los pregunten»."
+ },
+ "au-19-004": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son seis meses.",
+   "Es esta. Seis meses, salvo paralización imputable al interesado (**art. 98.3**).",
+   "No. Son seis meses.",
+   "No. Son seis meses."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "au-19-005": {
+  "bloque": "disciplina",
+  "precepto": "Art. 93.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. También las graves.",
+   "Es esta. Faltas consumadas muy graves o graves, con daño grave para la Administración o los ciudadanos (**art. 93.3**).",
+   "No. Las leves no entran.",
+   "No. Solo las muy graves o graves."
+  ],
+  "ojo": "En clase: el Título VII se aplica también al personal laboral: en lo que no diga, se rige por la legislación laboral y los convenios (93.4). El 93.1 patina al decir que todos quedan sujetos «a las normas de función pública», pero eso solo vale para los funcionarios. Inductor y encubridor son dos posibles preguntas de examen. El inductor responde igual que el autor. El encubridor solo responde si la falta está consumada (culminada, no en tentativa), es muy grave o grave y causa daño grave a la Administración o a los ciudadanos; y el artículo no dice que sea la misma responsabilidad. Encubrir una falta leve no es falta."
+ },
+ "au-19-006": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso es de las faltas; las sanciones, desde la firmeza de la resolución.",
+   "Es esta. «Comisión» aquí es cometer la falta, no una comisión de servicios. Una falta continuada es la que se repite en el tiempo, con la misma ocasión y el mismo método, y el plazo no empieza a contar hasta que se deja de cometer (**art. 97.2**).",
+   "No. Desde la firmeza, no desde que se dicta.",
+   "No. Desde la firmeza, no desde la notificación."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "au-19-007": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Lo es (art. 95.2.c), pero no es la única.",
+   "Lo es (art. 95.2.g), pero no es la única.",
+   "Lo es (art. 95.2.k), pero no es la única.",
+   "Es esta. Las tres son faltas muy graves del **art. 95.2**."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-19-008": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.f del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El apercibimiento está en el **art. 96.1.f**.",
+   "No. El traslado forzoso es por el periodo que se establezca en cada caso, sin ese máximo.",
+   "No. Seis años es la duración máxima, no la mínima.",
+   "No. La separación solo sanciona faltas muy graves."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "au-19-009": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.3 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Ley de las Cortes Generales o de la asamblea legislativa autonómica, o convenios colectivos para el personal laboral (**art. 95.3**).",
+   "No. El TREBEP solo fija las muy graves y los criterios para las graves.",
+   "No. Hace falta ley, no reglamento.",
+   "No. La Constitución no tipifica faltas."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-19-010": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es (art. 95.2.c).",
+   "Sí lo es (art. 95.2.n).",
+   "Es esta. Las conductas constitutivas de delito doloso no están en la lista del **art. 95.2**.",
+   "Sí lo es (art. 95.2.o)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-19-011": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es de las faltas, no de las sanciones.",
+   "No. Desde la firmeza, no desde la resolución.",
+   "Es esta. Dos años, desde la firmeza de la resolución sancionadora, cuando ya no cabe recurso (**art. 97**).",
+   "No. Al año prescriben las sanciones por faltas leves."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "au-19-012": {
+  "bloque": "disciplina",
+  "precepto": "Art. 93.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La misma responsabilidad que los autores (**art. 93.2**).",
+   "No. No se atenúa.",
+   "No. No se agrava.",
+   "No. Sí incurren."
+  ],
+  "ojo": "En clase: el Título VII se aplica también al personal laboral: en lo que no diga, se rige por la legislación laboral y los convenios (93.4). El 93.1 patina al decir que todos quedan sujetos «a las normas de función pública», pero eso solo vale para los funcionarios. Inductor y encubridor son dos posibles preguntas de examen. El inductor responde igual que el autor. El encubridor solo responde si la falta está consumada (culminada, no en tentativa), es muy grave o grave y causa daño grave a la Administración o a los ciudadanos; y el artículo no dice que sea la misma responsabilidad. Encubrir una falta leve no es falta."
+ },
+ "au-19-013": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En un procedimiento judicial no hay ese límite.",
+   "No. Los seis meses son del expediente disciplinario.",
+   "No. No hay plazo de nueve meses.",
+   "Es esta. En un procedimiento judicial dura lo que la prisión provisional u otras medidas del juez que impidan desempeñar el puesto, y si pasa de seis meses no supone perder el puesto (**art. 98.3**)."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "au-19-014": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Tres años es para las muy graves.",
+   "No. Dos años es para las graves.",
+   "No. Al año prescriben las sanciones por faltas leves, no las faltas.",
+   "Es esta. Seis meses desde que se cometieron (**art. 97**)."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "au-19-015": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Tres años, dos años y un año (**art. 97.1**).",
+   "No. Las sanciones por faltas leves prescriben al año; seis meses es para las faltas leves.",
+   "No. Tres años, dos y uno.",
+   "No. Tres años, dos y uno."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "au-19-016": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.d del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El TREBEP no fija un máximo.",
+   "No. El TREBEP no fija un máximo.",
+   "No. El TREBEP no fija un máximo.",
+   "Es esta. Por el periodo que en cada caso se establezca (**art. 96.1.d**)."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "au-19-017": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las infracciones leves prescriben a los seis meses.",
+   "No. Las sanciones por faltas leves prescriben al año.",
+   "No. Las muy graves prescriben a los tres años.",
+   "Es esta. Las infracciones leves prescriben a los seis meses (**art. 97.1**)."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "au-19-018": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cobra las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo (**art. 98.3**).",
+   "No. Ese efecto es de la suspensión firme de más de seis meses (art. 90.1).",
+   "No. Son seis meses.",
+   "No. Son las retribuciones básicas, no solo el sueldo."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "au-19-019": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La revocación del interino acompaña a la separación, que solo sanciona faltas muy graves.",
+   "No. El máximo son seis años.",
+   "Es esta. Traslado forzoso con o sin cambio de localidad, por el periodo que se establezca (**art. 96.1.d**).",
+   "No. Al personal laboral se le despide; la separación es de los funcionarios."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "au-19-020": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.c del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son seis años.",
+   "No. Seis años es el máximo.",
+   "No. Es un máximo de seis años.",
+   "Es esta. Duración máxima de seis años (**art. 96.1.c**)."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "au-20-001": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son seis meses y la paralización tiene que ser imputable al interesado.",
+   "No. Son seis meses.",
+   "Es esta. Seis meses, salvo paralización imputable al interesado (**art. 98.3**).",
+   "No. La paralización que alarga el plazo es la imputable al interesado, no a la Administración."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "au-20-002": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.j del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es falta muy grave (**art. 95.2.j**).",
+   "No. Es muy grave.",
+   "No. Es muy grave.",
+   "No. El TREBEP la tipifica como falta disciplinaria, sin perjuicio de la responsabilidad penal que pueda haber."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-20-003": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí está (art. 95.3.a).",
+   "Sí está (art. 95.3.b).",
+   "Es esta, la incorrecta. La repetición no es un criterio para fijar las faltas graves; la reiteración o reincidencia sirve para graduar la sanción (**arts. 95.3 y 96.3**).",
+   "Sí está (art. 95.3.c)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-20-004": {
+  "bloque": "disciplina",
+  "precepto": "Art. 90.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Es cierta (art. 90.1).",
+   "Es cierta (art. 90.1).",
+   "Es cierta (art. 90.2).",
+   "Es esta, la incorrecta. El tope de seis años es de la suspensión firme por sanción disciplinaria, no de la impuesta por sentencia penal (**art. 90.2**)."
+  ],
+  "ojo": "En clase: la suspensión firme se impone por sentencia en causa criminal o por sanción disciplinaria. El límite de seis años es solo para la sanción disciplinaria; por sentencia penal rige lo que diga la condena. Priva de las funciones y de todos los derechos, y no se puede trabajar en ninguna Administración. El puesto se pierde cuando la suspensión excede de seis meses: con justo seis, no."
+ },
+ "au-20-005": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En las continuadas no cuenta desde que se cometió, sino desde que se deja de cometer.",
+   "Es esta. Regla general: desde que se cometió la falta. Si es continuada, es decir, si se repite una y otra vez, desde que cesa su comisión: desde que se deja de cometer (**art. 97.2**).",
+   "No. Las continuadas tienen regla propia.",
+   "No. Eso es de las sanciones."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "au-20-006": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El TREBEP solo tipifica las muy graves.",
+   "No. Hace falta ley.",
+   "Es esta. Ley de las Cortes Generales o de la asamblea legislativa autonómica (**art. 95.3**).",
+   "No. Hace falta ley, no basta la autoorganización."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-20-007": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Se encomiendan a órganos distintos.",
+   "No. Sí hay separación.",
+   "No. Hay separación y son órganos distintos.",
+   "Es esta. Separación entre fase instructora y sancionadora, con órganos distintos (**art. 98.2**)."
+  ],
+  "ojo": "En clase: sin procedimiento no hay sanción; una sanción impuesta sin él es nula de pleno derecho. También las leves llevan procedimiento, solo que sumario, más corto, y con un trámite que nunca falta: la audiencia al interesado. Instrucción y resolución van a órganos distintos para que quien resuelve no esté «contaminado» por lo que ha ido viendo el instructor y decida con la mente limpia. Los principios de eficacia, celeridad y economía procesal son «más raro que los pregunten»."
+ },
+ "au-20-008": {
+  "bloque": "disciplina",
+  "precepto": "Art. 90.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son seis meses.",
+   "No. Se pierde el puesto, no la condición de funcionario.",
+   "No. Sí la determina, pasados seis meses.",
+   "Es esta. Pérdida del puesto cuando excede de seis meses (**art. 90.1**)."
+  ],
+  "ojo": "En clase: la suspensión firme se impone por sentencia en causa criminal o por sanción disciplinaria. El límite de seis años es solo para la sanción disciplinaria; por sentencia penal rige lo que diga la condena. Priva de las funciones y de todos los derechos, y no se puede trabajar en ninguna Administración. El puesto se pierde cuando la suspensión excede de seis meses: con justo seis, no."
+ },
+ "au-20-009": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.g del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí está (art. 96.1.f).",
+   "Sí está (art. 96.1.e).",
+   "Sí está (art. 96.1.d).",
+   "Es esta, la incorrecta. Solo cualquier otra que se establezca por ley, no por reglamento (**art. 96.1.g**)."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "au-20-010": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Dos años es para las sanciones por faltas graves.",
+   "Es esta. Al año (**art. 97.1**).",
+   "No. Tres años es para las sanciones por faltas muy graves.",
+   "No. Seis meses es para las faltas leves, no para sus sanciones."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "au-20-011": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Seis meses (**art. 97.1**).",
+   "No. Al año prescriben las sanciones por faltas leves.",
+   "No. Son seis meses.",
+   "No. Son seis meses."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "au-20-012": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.c del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son seis años.",
+   "Es esta. Máximo de seis años (**art. 96.1.c**).",
+   "No. Son seis años.",
+   "No. Son seis años."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "au-20-013": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.a del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las graves no.",
+   "Es esta. Solo faltas muy graves (**art. 96.1.a**).",
+   "No. Las «menos leves» no existen y las leves no llevan separación.",
+   "No. Solo las muy graves."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "au-20-014": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "Es cierta (art. 98.4).",
+   "Es esta, la incorrecta. También cobra las retribuciones básicas, no solo las prestaciones por hijo a cargo (**art. 98.3**).",
+   "Es cierta (art. 98.2).",
+   "Es cierta (art. 98.1)."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "au-20-015": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.k del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No está en el art. 95.2; es falta grave en el reglamento de régimen disciplinario de la AGE (RD 33/1986).",
+   "No. No está en el art. 95.2; es falta grave en el RD 33/1986.",
+   "No. No está en el art. 95.2; es falta grave en el RD 33/1986.",
+   "Es esta. La obstaculización al ejercicio de las libertades públicas y derechos sindicales es falta muy grave (**art. 95.2.k**)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-20-016": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las «menos leves» no existen.",
+   "Es esta. Muy graves, graves y leves (**art. 95.1**).",
+   "No. Las «menos graves» no existen.",
+   "No. También las muy graves."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-20-017": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las leves prescriben a los seis meses.",
+   "Es esta. Tres años, dos años y seis meses (**art. 97.1**).",
+   "No. Al año prescriben las sanciones por faltas leves, no las faltas.",
+   "No. Las graves prescriben a los dos años."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "au-20-018": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.m del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es muy grave, y solo cuando da lugar a una situación de incompatibilidad (art. 95.2.n).",
+   "No. Se aplica también al personal laboral (art. 93.1).",
+   "No. El principio es de irretroactividad de las no favorables y retroactividad de las favorables.",
+   "Es esta. Es falta muy grave (**art. 95.2.m**)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "au-20-019": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.4 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta. Sí es de abono para cumplir la suspensión firme (**art. 98.4**).",
+   "Es cierta (art. 98.4).",
+   "Es cierta (art. 98.4).",
+   "Es cierta (art. 98.3)."
+  ],
+  "ojo": "En clase: sin procedimiento no hay sanción; una sanción impuesta sin él es nula de pleno derecho. También las leves llevan procedimiento, solo que sumario, más corto, y con un trámite que nunca falta: la audiencia al interesado. Instrucción y resolución van a órganos distintos para que quien resuelve no esté «contaminado» por lo que ha ido viendo el instructor y decida con la mente limpia. Los principios de eficacia, celeridad y economía procesal son «más raro que los pregunten»."
+ },
+ "au-20-020": {
+  "bloque": "disciplina",
+  "precepto": "Art. 94.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se suspende, no se continúa.",
+   "Es esta. Se suspende la tramitación y se pone en conocimiento del Ministerio Fiscal (**art. 94.3**).",
+   "No. No se archiva.",
+   "No. Se suspende la tramitación."
+  ],
+  "ojo": "En clase: los cinco principios son «clara pregunta de examen». Legalidad y tipicidad: fichar por un compañero está escrito como falta en una norma (tipicidad) y esa norma debería tener rango de ley (legalidad); al laboral se le tipifica por convenio. Irretroactividad: si mientras te tramitan el expediente por fichar a un compañero la falta pasa de grave a muy grave, no se te aplica; si pasa a leve, sí, porque te favorece. Si la opción dice «irretroactividad» a secas o «retroactividad de las no favorables», es falsa. Proporcionalidad: faltar un día es leve, cuatro días es grave y abandonar el servicio un año es muy grave. Culpabilidad: el ejemplo de la grúa en Granada, sin señal ni línea amarilla visible; sin dolo ni negligencia no debería haber sanción. Presunción de inocencia (art. 24 CE): la Administración tiene que probar la responsabilidad."
+ },
+ "of-11-001": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.a del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Deja de prestar servicios en su puesto de la AGE.",
+   "Es esta. Ser nombrado alto cargo de una comunidad autónoma lleva a servicios especiales (**art. 87.1.a**).",
+   "No. No obtiene destino por transferencia ni por provisión.",
+   "No. Esa excedencia no está en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-11-002": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.d del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Ese caso lo pueden regular las leyes de desarrollo como otra situación (art. 85.2.a).",
+   "Es esta. Ser adscrito a los servicios del Tribunal Constitucional lleva a servicios especiales (**art. 87.1.d**).",
+   "No. Es servicio en otras Administraciones Públicas (art. 88.1).",
+   "No. Se le declara de oficio en excedencia voluntaria por interés particular (art. 89.2)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-11-003": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La agrupación familiar no exige tiempo previo de servicios.",
+   "No. El cónyuge tiene que ocupar un puesto definitivo como funcionario de carrera o laboral fijo, no temporal.",
+   "No. El TREBEP no fija esa permanencia mínima de dos años.",
+   "Es esta. No se devengan retribuciones ni computa el tiempo a efectos de ascensos, trienios y Seguridad Social (**art. 89.3**)."
+  ],
+  "ojo": "En clase: el cónyuge (no la pareja de hecho, según el profesor) ha de residir en otra localidad con un puesto definitivo como funcionario de carrera o laboral fijo. Si es interino, laboral temporal o su puesto es provisional, no sirve. No exige servicios previos (se puede pedir desde el primer día) y no da ningún derecho: ni retribuciones, ni cómputo, ni reserva. Es para reunirse con el cónyuge, no para cuidar a la familia. En la AGE dura entre dos y quince años."
+ },
+ "of-11-004": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.k del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Ser designado asesor de los grupos parlamentarios de las asambleas legislativas autonómicas lleva a servicios especiales (**art. 87.1.k**).",
+   "No. No obtiene destino por transferencia ni por provisión.",
+   "No. Esa situación no existe en el TREBEP.",
+   "No. Esa excedencia no está en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-11-005": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.e del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Esa situación no existe en el TREBEP.",
+   "Es esta. Miembro de asamblea legislativa autonómica con retribuciones periódicas: servicios especiales (**art. 87.1.e**).",
+   "No. La suspensión solo nace de sentencia penal o sanción disciplinaria.",
+   "No. La «excedencia temporal» no existe."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-11-006": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Cobran las del puesto o cargo que desempeñan, más los trienios (art. 87.2).",
+   "Es esta. Los funcionarios transferidos se integran plenamente en la función pública de la comunidad autónoma (**art. 88.2**).",
+   "No. Son cinco años, no cuatro (art. 89.2).",
+   "No. El máximo es de tres años, no cuatro (art. 89.4)."
+  ],
+  "ojo": "En clase: la transferencia es obligatoria, no una opción. El transferido se integra plenamente en la función pública de la CCAA, que respeta su grupo o subgrupo y sus derechos económicos, y en origen mantiene todos sus derechos como si estuviera en servicio activo. Puede volver a concursar al Estado (dato de clase: pasados dos años)."
+ },
+ "of-11-007": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Esa situación no existe en el TREBEP.",
+   "No. El TREBEP no pone esa limitación.",
+   "No. Se integran en la comunidad autónoma, pero mantienen todos sus derechos en la Administración de origen como si estuvieran en activo (art. 88.2).",
+   "Es esta. En su Administración de origen quedan en servicio en otras Administraciones Públicas, porque obtienen destino en otra por transferencia (**art. 88.1**)."
+  ],
+  "ojo": "En clase: ejemplo de Marta, administrativa del Estado que pasa a la Junta de Andalucía sin examen: en la Junta está en servicio activo y en el Estado en servicio en otras Administraciones Públicas, sin perder su condición de funcionaria del Estado. Se llega por transferencia (obligatoria, con integración plena en la CCAA) o por concurso o libre designación (conserva la condición y puede concursar en origen). El tiempo en destino computa como servicio activo en el cuerpo de origen. Ojo con el nombre: el antiguo «servicio en Comunidades Autónomas» no vale como respuesta."
+ },
+ "of-11-008": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cobran las del puesto o cargo, no las de funcionario de carrera, y conservan los trienios (**art. 87.2**).",
+   "No. Eso es de los funcionarios transferidos a las comunidades autónomas (art. 88.2).",
+   "No. Al revés: tienen derecho, al menos, a reingresar en la misma localidad y con las condiciones de la carrera consolidada (art. 87.3).",
+   "No. El TREBEP no fija esa permanencia mínima."
+  ],
+  "ojo": "En clase: en servicios especiales se cobra lo del puesto o cargo que se desempeña, no lo de funcionario, salvo los trienios, que se siguen devengando. El tiempo cuenta para todo: ascensos, trienios, promoción interna y Seguridad Social. No se reserva el puesto concreto: se reingresa al menos en la misma localidad y con el grado o nivel consolidado, y el RD 365/1995 lo mejora."
+ },
+ "of-11-009": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Tres meses es lo que dura cada prórroga.",
+   "Es esta. Seis primeros meses de reserva, prorrogables por tres meses hasta un máximo de dieciocho si lo exigen las actuaciones judiciales (**art. 89.5**).",
+   "No. No son doce.",
+   "No. La reserva tiene un límite: seis meses, con prórrogas hasta dieciocho."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "of-11-010": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es más de un mes.",
+   "Es esta. Los dos primeros meses, retribuciones íntegras (**art. 89.5**).",
+   "No. Los seis primeros meses son de reserva del puesto.",
+   "No. No es un año."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "of-11-011": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.b del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Una misión de más de seis meses en organismos internacionales lleva a servicios especiales (**art. 87.1.b**).",
+   "No. Por más de seis meses no sigue en servicio activo.",
+   "No. No es una excedencia.",
+   "No. La excedencia forzosa no está en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-11-012": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.i del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Puede elegir seguir en servicio activo, pero no queda en él solo por ser funcionaria de carrera.",
+   "Es esta. Quien es designado personal eventual pasa a servicios especiales si no opta por permanecer en servicio activo (**art. 87.1.i**).",
+   "No. La excedencia por incompatibilidad no está en el TREBEP.",
+   "No. La excedencia forzosa no está en el TREBEP."
+  ],
+  "ojo": "Ojo: el 87.1.i deja elegir. Si opta por seguir en servicio activo, no pasa a servicios especiales; la pregunta da por hecho que no lo pide. En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-11-013": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se exige tiempo previo de servicios.",
+   "Es esta. Reserva del puesto los seis primeros meses (**art. 89.5**).",
+   "No. Computa a efectos de antigüedad, carrera y Seguridad Social.",
+   "No. Las retribuciones íntegras son los dos primeros meses."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "of-11-014": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.c del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No sigue en servicio activo.",
+   "Es esta. Ser nombrado para puestos en organismos públicos asimilados a altos cargos lleva a servicios especiales (**art. 87.1.c**).",
+   "No. El organismo depende de la propia AGE.",
+   "No. Esa excedencia no está en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-11-015": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es más.",
+   "No. Dos años es la reserva mínima del puesto, no la duración máxima.",
+   "Es esta. Duración no superior a tres años (**art. 89.4**).",
+   "No. Es menos."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "of-12-001": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.e del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es una excedencia.",
+   "Es esta. Servicios especiales, siempre que perciba retribuciones periódicas por la función (**art. 87.1.e**).",
+   "No. No obtiene destino por transferencia ni por provisión.",
+   "No. Sin retribuciones periódicas no pasa a servicios especiales."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-12-002": {
+  "bloque": "situaciones",
+  "precepto": "Art. 85.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es (art. 85.1.a).",
+   "Sí lo es: es una modalidad de excedencia (arts. 85.1.d y 89.1.c).",
+   "Es esta. La libre designación es un procedimiento de provisión de puestos (art. 80), no una situación administrativa (**art. 85.1**).",
+   "Sí lo es (art. 85.1.e)."
+  ]
+ },
+ "of-12-003": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es uno de los supuestos del art. 87.",
+   "No. Esa situación no existe en el TREBEP.",
+   "No. En su Administración de origen no sigue en servicio activo.",
+   "Es esta. Obtener destino en otra Administración lleva a servicio en otras Administraciones Públicas (**art. 88.1**)."
+  ],
+  "ojo": "En clase: ejemplo de Marta, administrativa del Estado que pasa a la Junta de Andalucía sin examen: en la Junta está en servicio activo y en el Estado en servicio en otras Administraciones Públicas, sin perder su condición de funcionaria del Estado. Se llega por transferencia (obligatoria, con integración plena en la CCAA) o por concurso o libre designación (conserva la condición y puede concursar en origen). El tiempo en destino computa como servicio activo en el cuerpo de origen. Ojo con el nombre: el antiguo «servicio en Comunidades Autónomas» no vale como respuesta."
+ },
+ "of-12-004": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 89.5** la reconoce a «las funcionarias» víctimas de violencia de género o de violencia sexual.",
+   "No. No se exige tiempo mínimo de servicios previos.",
+   "No. No hay duración máxima: los dieciocho meses son el tope de la reserva del puesto con prórrogas.",
+   "No. Las retribuciones íntegras son los dos primeros meses, no tres."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "of-12-005": {
+  "bloque": "situaciones",
+  "precepto": "Art. 90.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La suspensión determina la pérdida del puesto cuando excede de seis meses (**art. 90.1**).",
+   "No. Sí la supone, si pasa de seis meses.",
+   "No. Lo que cuenta es la duración, no el motivo.",
+   "No. El límite es de seis meses, no tres."
+  ],
+  "ojo": "En clase: la suspensión firme se impone por sentencia en causa criminal o por sanción disciplinaria. El límite de seis años es solo para la sanción disciplinaria; por sentencia penal rige lo que diga la condena. Priva de las funciones y de todos los derechos, y no se puede trabajar en ninguna Administración. El puesto se pierde cuando la suspensión excede de seis meses: con justo seis, no."
+ },
+ "of-12-006": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.a del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No obtiene destino por transferencia ni por provisión.",
+   "Es esta. Lleva a servicios especiales (**art. 87.1.a**).",
+   "No. No sigue en servicio activo.",
+   "No. Esa situación no existe en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-12-007": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No computa a efectos de trienios.",
+   "No. No computa a efectos de Seguridad Social.",
+   "No. No computa a efectos de ascensos.",
+   "Es esta. No computa a efectos de ascensos, trienios ni Seguridad Social (**art. 89.2**)."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "of-12-008": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso es de los servicios especiales (art. 87.2).",
+   "Es esta. No computa a efectos de ascensos, trienios ni Seguridad Social (**art. 89.3**).",
+   "No. La agrupación familiar no tiene reserva de puesto.",
+   "No. No hay reserva de puesto; eso es de la de cuidado de familiares pasados dos años."
+  ],
+  "ojo": "En clase: el cónyuge (no la pareja de hecho, según el profesor) ha de residir en otra localidad con un puesto definitivo como funcionario de carrera o laboral fijo. Si es interino, laboral temporal o su puesto es provisional, no sirve. No exige servicios previos (se puede pedir desde el primer día) y no da ningún derecho: ni retribuciones, ni cómputo, ni reserva. Es para reunirse con el cónyuge, no para cuidar a la familia. En la AGE dura entre dos y quince años."
+ },
+ "of-12-009": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.3 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Puesto definitivo como funcionario de carrera o laboral fijo (**art. 89.3**).",
+   "No. El puesto tiene que ser definitivo.",
+   "No. Los servicios especiales no aparecen en el art. 89.3.",
+   "No. Tiene que ser laboral fijo, no temporal."
+  ],
+  "ojo": "En clase: el cónyuge (no la pareja de hecho, según el profesor) ha de residir en otra localidad con un puesto definitivo como funcionario de carrera o laboral fijo. Si es interino, laboral temporal o su puesto es provisional, no sirve. No exige servicios previos (se puede pedir desde el primer día) y no da ningún derecho: ni retribuciones, ni cómputo, ni reserva. Es para reunirse con el cónyuge, no para cuidar a la familia. En la AGE dura entre dos y quince años."
+ },
+ "of-12-010": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.j del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son asesores de los grupos parlamentarios de las Cortes Generales o de las asambleas legislativas autonómicas, no de corporaciones locales (art. 87.1.k).",
+   "No. La misión tiene que superar seis meses.",
+   "Es esta. Adquirir la condición de funcionario al servicio de organizaciones internacionales (**art. 87.1.j**).",
+   "No. Son los servicios del Tribunal Constitucional o del Defensor del Pueblo, no de la Audiencia Nacional (art. 87.1.d)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-12-011": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.g del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No sigue en servicio activo.",
+   "Es esta. Formar parte de los consejos de justicia de las comunidades autónomas lleva a servicios especiales (**art. 87.1.g**).",
+   "No. No obtiene destino por transferencia ni por provisión.",
+   "No. Esa excedencia no está en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-12-012": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son cinco años.",
+   "No. Son cinco años.",
+   "Es esta. Cinco años inmediatamente anteriores (**art. 89.2**).",
+   "No. Son cinco años."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "of-12-013": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.d del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El 87.1.d no manda a servicios especiales a todo el que va al Tribunal de Cuentas, solo a quien se destina en los términos del art. 93.3 de la Ley 7/1988.",
+   "No. Esa excedencia no está en el TREBEP.",
+   "No. El Tribunal de Cuentas no es otra Administración Pública a estos efectos.",
+   "Es esta. Quien obtiene por concurso un puesto en el Tribunal de Cuentas ocupa un destino normal y sigue en servicio activo; solo pasa a servicios especiales en los casos del art. 93.3 de la Ley 7/1988, al que remite el **art. 87.1.d**."
+  ],
+  "ojo": "Ojo: el 87.1.d remite al art. 93.3 de la Ley 7/1988, de Funcionamiento del Tribunal de Cuentas: por concurso se queda en servicio activo; por libre designación, servicios especiales. En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-12-014": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los seis primeros meses son de reserva del puesto.",
+   "No. Ni son seis meses ni las básicas.",
+   "Es esta. Los dos primeros meses, retribuciones íntegras (**art. 89.5**).",
+   "No. Son las íntegras, no las básicas."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "of-12-015": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.k del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No sigue en servicio activo.",
+   "No. La opción de seguir en activo es solo del personal eventual (art. 87.1.i), no de los asesores de grupos parlamentarios.",
+   "No. Esa excedencia no está en el TREBEP.",
+   "Es esta. Ser designado asesor de los grupos parlamentarios de las Cortes Generales lleva a servicios especiales (**art. 87.1.k**)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-13-001": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No computa a efectos de Seguridad Social.",
+   "Es esta. No computa a efectos de ascensos, trienios ni Seguridad Social (**art. 89.3**).",
+   "No. El TREBEP no le fija ni mínimo ni máximo.",
+   "No. Se concede sin tiempo previo de servicios."
+  ],
+  "ojo": "En clase: el cónyuge (no la pareja de hecho, según el profesor) ha de residir en otra localidad con un puesto definitivo como funcionario de carrera o laboral fijo. Si es interino, laboral temporal o su puesto es provisional, no sirve. No exige servicios previos (se puede pedir desde el primer día) y no da ningún derecho: ni retribuciones, ni cómputo, ni reserva. Es para reunirse con el cónyuge, no para cuidar a la familia. En la AGE dura entre dos y quince años."
+ },
+ "of-13-002": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No hay una excedencia «para la conciliación»: la que se le parece es la de cuidado de familiares (**art. 89.1**).",
+   "Sí está (art. 89.1.a).",
+   "Sí está (art. 89.1.b).",
+   "Sí está (art. 89.1.e)."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "of-13-003": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.i del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son organismos o entidades públicos, dependientes o vinculados a las Administraciones, asimilados a altos cargos (art. 87.1.c).",
+   "Es esta. Personal eventual que no opta por seguir en servicio activo (**art. 87.1.i**).",
+   "No. La misión tiene que ser superior a seis meses.",
+   "No. Los grupos parlamentarios son de las Cortes Generales o de las asambleas autonómicas."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-13-004": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El mismo puesto solo se reserva durante los dos primeros años.",
+   "No. El TREBEP habla de igual retribución, no de mismo nivel.",
+   "No. El grado consolidado no aparece en el art. 89.4.",
+   "Es esta. Pasados dos años, la reserva es de un puesto en la misma localidad y de igual retribución (**art. 89.4**)."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "of-13-005": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.a del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Ese caso lo pueden regular las leyes de desarrollo (art. 85.2.b).",
+   "No. Es servicio en otras Administraciones Públicas (art. 88.1).",
+   "No. Trabajar fuera de España no basta; hacen falta los supuestos del art. 87.",
+   "Es esta. Ser designado miembro del Gobierno (**art. 87.1.a**)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-13-006": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cobran las del puesto o cargo, no las de funcionario de carrera (**art. 87.2**).",
+   "No. Eso es de los transferidos a las comunidades autónomas (art. 88.2).",
+   "No. Al revés: tienen derecho, al menos, a reingresar en la misma localidad (art. 87.3).",
+   "No. El TREBEP no fija esa permanencia mínima."
+  ],
+  "ojo": "En clase: en servicios especiales se cobra lo del puesto o cargo que se desempeña, no lo de funcionario, salvo los trienios, que se siguen devengando. El tiempo cuenta para todo: ascensos, trienios, promoción interna y Seguridad Social. No se reserva el puesto concreto: se reingresa al menos en la misma localidad y con el grado o nivel consolidado, y el RD 365/1995 lo mejora."
+ },
+ "of-13-007": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El TREBEP no les reserva el puesto concreto, sino el reingreso en la misma localidad.",
+   "No. Cobran las del puesto o cargo que desempeñan.",
+   "No. También computa para la promoción interna.",
+   "Es esta. Es el derecho mínimo de reingreso del **art. 87.3**."
+  ],
+  "ojo": "En clase: en servicios especiales se cobra lo del puesto o cargo que se desempeña, no lo de funcionario, salvo los trienios, que se siguen devengando. El tiempo cuenta para todo: ascensos, trienios, promoción interna y Seguridad Social. No se reserva el puesto concreto: se reingresa al menos en la misma localidad y con el grado o nivel consolidado, y el RD 365/1995 lo mejora."
+ },
+ "of-13-008": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El máximo es de tres años.",
+   "No. Computa a efectos de trienios, carrera y Seguridad Social.",
+   "Es esta. El periodo es único por cada sujeto causante (**art. 89.4**).",
+   "No. La reserva es de, al menos, dos años."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "of-13-009": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.j del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los cargos sindicales no están en el art. 87.",
+   "No. Los grupos políticos de los plenos locales no están en el art. 87.1.k.",
+   "Es esta. Adquirir la condición de funcionario al servicio de organizaciones internacionales (**art. 87.1.j**).",
+   "No. Solo si perciben retribuciones periódicas por la función."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-13-010": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Computa a efectos de trienios, carrera y Seguridad Social (**art. 89.4**).",
+   "No. Computa durante todo el periodo, no solo dos años.",
+   "No. Sí computa.",
+   "No. Sí computa a efectos de trienios."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "of-13-011": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es uno de los supuestos del art. 87.",
+   "Es esta. Obtener destino en otra Administración por un procedimiento de provisión lleva a servicio en otras Administraciones Públicas (**art. 88.1**).",
+   "No. Conserva la condición de funcionario de origen y el derecho a concursar en ella (art. 88.3), pero no la reserva del puesto.",
+   "No. Sí puede, si la convocatoria está abierta a otras Administraciones (art. 84)."
+  ],
+  "ojo": "En clase: ejemplo de Marta, administrativa del Estado que pasa a la Junta de Andalucía sin examen: en la Junta está en servicio activo y en el Estado en servicio en otras Administraciones Públicas, sin perder su condición de funcionaria del Estado. Se llega por transferencia (obligatoria, con integración plena en la CCAA) o por concurso o libre designación (conserva la condición y puede concursar en origen). El tiempo en destino computa como servicio activo en el cuerpo de origen. Ojo con el nombre: el antiguo «servicio en Comunidades Autónomas» no vale como respuesta."
+ },
+ "of-13-012": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La reserva del puesto es de, al menos, dos años.",
+   "No. Es un derecho de los funcionarios, hombres y mujeres.",
+   "Es esta. Hasta tres años desde el nacimiento o, en su caso, desde la resolución judicial o administrativa (**art. 89.4**).",
+   "No. Se cuenta desde el nacimiento o la resolución de adopción o acogimiento, no desde la concesión."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "of-13-013": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso es de la agrupación familiar y de la de violencia de género.",
+   "No. Son cinco años.",
+   "No. Son cinco años.",
+   "Es esta. Cinco años inmediatamente anteriores (**art. 89.2**)."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "of-13-014": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí lleva a servicios especiales (art. 87.1.j).",
+   "Sí lleva a servicios especiales (art. 87.1.d).",
+   "Sí lleva a servicios especiales (art. 87.1.l).",
+   "Es esta. Los transferidos a las comunidades autónomas quedan en servicio en otras Administraciones Públicas (**art. 88.1**)."
+  ],
+  "ojo": "En clase: ejemplo de Marta, administrativa del Estado que pasa a la Junta de Andalucía sin examen: en la Junta está en servicio activo y en el Estado en servicio en otras Administraciones Públicas, sin perder su condición de funcionaria del Estado. Se llega por transferencia (obligatoria, con integración plena en la CCAA) o por concurso o libre designación (conserva la condición y puede concursar en origen). El tiempo en destino computa como servicio activo en el cuerpo de origen. Ojo con el nombre: el antiguo «servicio en Comunidades Autónomas» no vale como respuesta."
+ },
+ "of-13-015": {
+  "bloque": "situaciones",
+  "precepto": "Art. 90.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se pierde el puesto cuando la suspensión excede de seis meses (**art. 90.1**).",
+   "No. No en todo caso.",
+   "No. Sí la determina, pasados seis meses.",
+   "No. El límite es de seis meses, no doce."
+  ],
+  "ojo": "En clase: la suspensión firme se impone por sentencia en causa criminal o por sanción disciplinaria. El límite de seis años es solo para la sanción disciplinaria; por sentencia penal rige lo que diga la condena. Priva de las funciones y de todos los derechos, y no se puede trabajar en ninguna Administración. El puesto se pierde cuando la suspensión excede de seis meses: con justo seis, no."
+ },
+ "of-14-001": {
+  "bloque": "situaciones",
+  "precepto": "Art. 92 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No exclusivamente: también por los convenios colectivos.",
+   "Es esta. Los convenios colectivos pueden aplicarle este capítulo en lo que sea compatible con el Estatuto de los Trabajadores (**art. 92**).",
+   "No. Se rige por el Estatuto de los Trabajadores y los convenios; el TREBEP solo se aplica si el convenio lo dice.",
+   "No. Es al revés: Estatuto de los Trabajadores y convenios en primer lugar."
+  ]
+ },
+ "of-14-002": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Esa situación no existe en el TREBEP.",
+   "No. Esa excedencia no está en el TREBEP.",
+   "Es esta. Destino en otra Administración por concurso: servicio en otras Administraciones Públicas (**art. 88.1**).",
+   "No. En la Administración de origen no sigue en servicio activo."
+  ],
+  "ojo": "En clase: ejemplo de Marta, administrativa del Estado que pasa a la Junta de Andalucía sin examen: en la Junta está en servicio activo y en el Estado en servicio en otras Administraciones Públicas, sin perder su condición de funcionaria del Estado. Se llega por transferencia (obligatoria, con integración plena en la CCAA) o por concurso o libre designación (conserva la condición y puede concursar en origen). El tiempo en destino computa como servicio activo en el cuerpo de origen. Ojo con el nombre: el antiguo «servicio en Comunidades Autónomas» no vale como respuesta."
+ },
+ "of-14-003": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.3 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No hace falta tiempo previo de servicios y el cónyuge ocupa un puesto definitivo como laboral fijo en una Administración de otra localidad (**art. 89.3**).",
+   "No. El TREBEP no pone esa condición.",
+   "No. La agrupación familiar no exige tiempo previo de servicios.",
+   "No. Vale también que el cónyuge sea laboral fijo."
+  ],
+  "ojo": "En clase: el cónyuge (no la pareja de hecho, según el profesor) ha de residir en otra localidad con un puesto definitivo como funcionario de carrera o laboral fijo. Si es interino, laboral temporal o su puesto es provisional, no sirve. No exige servicios previos (se puede pedir desde el primer día) y no da ningún derecho: ni retribuciones, ni cómputo, ni reserva. Es para reunirse con el cónyuge, no para cuidar a la familia. En la AGE dura entre dos y quince años."
+ },
+ "of-14-004": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.f del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Esa excedencia no está en el TREBEP.",
+   "No. No obtiene destino por transferencia ni por provisión.",
+   "No. La suspensión solo nace de sentencia penal o sanción disciplinaria.",
+   "Es esta. Cargo electivo retribuido y de dedicación exclusiva en las asambleas de Ceuta y Melilla (**art. 87.1.f**)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-14-005": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.j del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Una organización internacional no es una Administración Pública española.",
+   "No. Esa excedencia no está en el TREBEP.",
+   "No. No es una excedencia.",
+   "Es esta. Servicios especiales (**art. 87.1.j**)."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-14-006": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.b del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Por más de seis meses no sigue en servicio activo.",
+   "Es esta. Misión de más de seis meses en programas de cooperación internacional (**art. 87.1.b**).",
+   "No. No es una Administración Pública española.",
+   "No. Esa excedencia no está en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-14-007": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El tiempo no computa.",
+   "No. Ni cobran ni computa.",
+   "No. No cobran.",
+   "Es esta. Ni cobran ni computa el tiempo (**art. 89.2**)."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "of-14-008": {
+  "bloque": "situaciones",
+  "precepto": "Art. 90.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son seis meses.",
+   "Es esta. Más de seis meses (**art. 90.1**).",
+   "No. Son seis meses.",
+   "No. Son seis meses."
+  ],
+  "ojo": "En clase: la suspensión firme se impone por sentencia en causa criminal o por sanción disciplinaria. El límite de seis años es solo para la sanción disciplinaria; por sentencia penal rige lo que diga la condena. Priva de las funciones y de todos los derechos, y no se puede trabajar en ninguna Administración. El puesto se pierde cuando la suspensión excede de seis meses: con justo seis, no."
+ },
+ "of-14-009": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La excedencia forzosa no está en el TREBEP.",
+   "No. Esa excedencia no existe.",
+   "Es esta. Tiene más de cinco años de servicios en cualquier Administración, y cuentan todos (**art. 89.2**).",
+   "No. Trabajar en una empresa privada no es un supuesto del art. 87."
+  ],
+  "ojo": "En clase: IMP. Exige cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración (valen como carrera, interino o laboral; las leyes pueden bajarlo, nunca subirlo). Se concede según las necesidades del servicio, debidamente motivadas, y no cabe si se le está instruyendo expediente disciplinario (ahora, no en el pasado). No da ningún derecho: ni retribuciones, ni cómputo, ni reserva. El TREBEP no fija duración: en la AGE, mínimo dos años continuados y sin máximo (se suprimió en 1996)."
+ },
+ "of-14-010": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Tres años es la duración máxima; la reserva es de al menos dos.",
+   "No. También computa a efectos de carrera.",
+   "No. La regla es la misma para hijos por naturaleza o por adopción.",
+   "Es esta. Reserva del puesto durante, al menos, dos años (**art. 89.4**)."
+  ],
+  "ojo": "En clase: hasta tres años por cada sujeto causante, desde el nacimiento o la resolución judicial o administrativa. Familiares hasta el segundo grado de consanguinidad o afinidad (padres, abuelos, nietos, hermanos, cuñados; no tíos, sobrinos ni primos) que no puedan valerse por sí mismos y no tengan actividad retribuida (cobrar una pensión no lo impide). Un nuevo sujeto causante abre un periodo nuevo y corta el anterior. No se puede denegar por necesidades del servicio: solo limitar el ejercicio simultáneo de dos funcionarios por el mismo sujeto. Computa para trienios, carrera y Seguridad Social. Reserva del mismo puesto al menos dos años; después, un puesto en la misma localidad y de igual retribución."
+ },
+ "of-14-011": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El cónyuge tiene que trabajar en el sector público.",
+   "Es esta. El cónyuge tiene que ocupar un puesto definitivo como funcionario de carrera o laboral fijo en el sector público, la UE u organizaciones internacionales; la empresa privada no vale (**art. 89.3**).",
+   "No. No procede, y además el TREBEP no fija ese plazo.",
+   "No. No procede."
+  ],
+  "ojo": "En clase: el cónyuge (no la pareja de hecho, según el profesor) ha de residir en otra localidad con un puesto definitivo como funcionario de carrera o laboral fijo. Si es interino, laboral temporal o su puesto es provisional, no sirve. No exige servicios previos (se puede pedir desde el primer día) y no da ningún derecho: ni retribuciones, ni cómputo, ni reserva. Es para reunirse con el cónyuge, no para cuidar a la familia. En la AGE dura entre dos y quince años."
+ },
+ "of-14-012": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hay permanencia mínima.",
+   "Es esta. Ni tiempo de servicios previos ni plazo de permanencia (**art. 89.5**).",
+   "No. Ni tiempo previo ni permanencia mínima.",
+   "No. No se exige tiempo previo."
+  ],
+  "ojo": "En clase: IMP. La funcionaria víctima no necesita servicios previos ni plazo mínimo de permanencia: dura lo necesario para su protección. Los dos primeros meses cobra las retribuciones íntegras (y, en su caso, las prestaciones familiares por hijo a cargo). Seis meses de reserva del puesto y cómputo, prorrogables por periodos de tres meses si las actuaciones judiciales lo exigen, hasta dieciocho meses con las prórrogas incluidas. Pasados los dieciocho, puede seguir, pero sin reserva ni cómputo."
+ },
+ "of-14-013": {
+  "bloque": "situaciones",
+  "precepto": "Art. 85.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las situaciones del art. 85 son de los funcionarios de carrera.",
+   "No. Los servicios especiales son de los funcionarios de carrera.",
+   "No. La suspensión es una sanción o una pena, no consecuencia de ser reservista.",
+   "Es esta. Las situaciones administrativas del **art. 85.1** son de los funcionarios de carrera; el interino no pasa a ninguna."
+  ]
+ },
+ "of-14-014": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.g del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La misión tiene que superar seis meses.",
+   "Es esta. Consejo General del Poder Judicial o consejos de justicia autonómicos (**art. 87.1.g**).",
+   "No. La opción de seguir en activo es del personal eventual, no de la libre designación.",
+   "No. Un subdirector general es un puesto de libre designación de funcionarios, no un alto cargo."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-14-015": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.j del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es un supuesto del TREBEP; el Tribunal de Cuentas solo en los términos de su ley (art. 87.1.d).",
+   "No. Un subdirector general sigue en servicio activo.",
+   "Es esta. Funcionarios al servicio de organizaciones internacionales (**art. 87.1.j**).",
+   "No. Ese supuesto no está en el TREBEP."
+  ],
+  "ojo": "En clase: IMP y «pregunta clarísima», de las más repetidas y cada vez más rebuscada. Los «solo si» que se preguntan: misión superior a seis meses (justo seis es servicio activo); Tribunal de Cuentas por libre designación (por concurso, servicio activo); asambleas autonómicas solo con retribuciones periódicas; alcalde o concejal solo retribuido y con dedicación exclusiva; eventual que no opte por el servicio activo; asesor solo de grupos de las Cortes o de asambleas autonómicas. El subdirector general no es alto cargo: sigue en servicio activo."
+ },
+ "of-15-001": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las complementarias no.",
+   "No. El TREBEP no habla de porcentajes.",
+   "No. El TREBEP no habla de porcentajes.",
+   "Es esta. Retribuciones básicas y, en su caso, prestaciones familiares por hijo a cargo (**art. 98.3**)."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "of-15-002": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.g del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No está en el art. 95.2; es falta grave en el RD 33/1986.",
+   "No. No está en la lista actual del art. 95.2.",
+   "Es esta. El notorio incumplimiento de las funciones esenciales del puesto o de las encomendadas (**art. 95.2.g**).",
+   "No. Lo muy grave es la desobediencia abierta (art. 95.2.i); la falta de obediencia es grave en el RD 33/1986."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "of-15-003": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las sanciones por faltas muy graves prescriben a los tres años, desde la firmeza.",
+   "No. Las de faltas graves, a los dos años y desde la firmeza.",
+   "Es esta. Al año, desde la firmeza de la resolución sancionadora, cuando ya no cabe recurso (**art. 97**).",
+   "No. Desde la firmeza, no desde el fin de la vía administrativa."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-15-004": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es un máximo de seis meses, no una horquilla.",
+   "No. Es un máximo de seis meses.",
+   "Es esta. No puede exceder de seis meses (**art. 98.3**).",
+   "No. Son seis meses."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "of-15-005": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.e del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No está en el art. 96.",
+   "No. No está en el art. 96.",
+   "Es esta. El demérito (**art. 96.1.e**).",
+   "No. Las multas no están en el art. 96."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "of-15-006": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son dos años.",
+   "Es esta. Dos años (**art. 97.1**).",
+   "No. Tres años es para las muy graves.",
+   "No. Seis meses es para las leves."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-15-007": {
+  "bloque": "disciplina",
+  "precepto": "Art. 94.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Se comunica al Ministerio Fiscal.",
+   "No. Se comunica al Ministerio Fiscal.",
+   "Es esta. Al Ministerio Fiscal (**art. 94.3**).",
+   "No. Se comunica al Ministerio Fiscal, no directamente a los jueces."
+  ],
+  "ojo": "En clase: los cinco principios son «clara pregunta de examen». Legalidad y tipicidad: fichar por un compañero está escrito como falta en una norma (tipicidad) y esa norma debería tener rango de ley (legalidad); al laboral se le tipifica por convenio. Irretroactividad: si mientras te tramitan el expediente por fichar a un compañero la falta pasa de grave a muy grave, no se te aplica; si pasa a leve, sí, porque te favorece. Si la opción dice «irretroactividad» a secas o «retroactividad de las no favorables», es falsa. Proporcionalidad: faltar un día es leve, cuatro días es grave y abandonar el servicio un año es muy grave. Culpabilidad: el ejemplo de la grúa en Granada, sin señal ni línea amarilla visible; sin dolo ni negligencia no debería haber sanción. Presunción de inocencia (art. 24 CE): la Administración tiene que probar la responsabilidad."
+ },
+ "of-15-008": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.d del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Acuerdos manifiestamente ilegales con perjuicio grave (**art. 95.2.d**).",
+   "No. No está en el art. 95.2; es falta grave en el RD 33/1986.",
+   "No. No está en la lista actual del art. 95.2.",
+   "No. No está en el art. 95.2; es falta grave en el RD 33/1986."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "of-15-009": {
+  "bloque": "disciplina",
+  "precepto": "Art. 93.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Funcionarios y personal laboral (**art. 93.1**).",
+   "No. Las favorables son retroactivas; la irretroactividad es de las no favorables.",
+   "No. Es falta muy grave (art. 95.2.n).",
+   "No. Es falta muy grave (art. 95.2.m)."
+  ],
+  "ojo": "En clase: el Título VII se aplica también al personal laboral: en lo que no diga, se rige por la legislación laboral y los convenios (93.4). El 93.1 patina al decir que todos quedan sujetos «a las normas de función pública», pero eso solo vale para los funcionarios. Inductor y encubridor son dos posibles preguntas de examen. El inductor responde igual que el autor. El encubridor solo responde si la falta está consumada (culminada, no en tentativa), es muy grave o grave y causa daño grave a la Administración o a los ciudadanos; y el artículo no dice que sea la misma responsabilidad. Encubrir una falta leve no es falta."
+ },
+ "of-15-010": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Procedimiento sumario con audiencia al interesado (**art. 98.1**).",
+   "No. El TREBEP no dice eso de las leves.",
+   "No. Hay audiencia al interesado.",
+   "No. Sí hay un procedimiento sumario."
+  ],
+  "ojo": "En clase: sin procedimiento no hay sanción; una sanción impuesta sin él es nula de pleno derecho. También las leves llevan procedimiento, solo que sumario, más corto, y con un trámite que nunca falta: la audiencia al interesado. Instrucción y resolución van a órganos distintos para que quien resuelve no esté «contaminado» por lo que ha ido viendo el instructor y decida con la mente limpia. Los principios de eficacia, celeridad y economía procesal son «más raro que los pregunten»."
+ },
+ "of-15-011": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es muy grave, no grave.",
+   "No. Es muy grave, y las graves prescriben a los dos años.",
+   "Es esta. La utilización indebida de información conocida por el cargo es muy grave (art. 95.2.e) y prescribe a los tres años; del 1-12-2018 al 1-11-2021 no han pasado (**art. 97**).",
+   "No. Las muy graves prescriben a los tres años."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-15-012": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.n del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es falta grave en el RD 33/1986.",
+   "No. Es falta grave en el RD 33/1986.",
+   "No. No está en el art. 95.2.",
+   "Es esta. Incumplir las normas de incompatibilidades cuando dé lugar a una situación de incompatibilidad (**art. 95.2.n**)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "of-15-013": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El demérito (**art. 96.1.e**).",
+   "No. Es suspensión de funciones, no del servicio.",
+   "No. Es separación del servicio, no de funciones.",
+   "No. Es traslado forzoso, no voluntario."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "of-15-014": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí lo es (art. 96.1.a).",
+   "Sí lo es (art. 96.1.c).",
+   "Es esta. La deducción proporcional de retribuciones no es una sanción del **art. 96.1**; es lo que se descuenta por la parte de jornada no hecha (art. 30).",
+   "Sí lo es (art. 96.1.d)."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "of-15-015": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son dos años y desde la firmeza.",
+   "No. Desde la firmeza, no desde la comisión.",
+   "No. Eso es de las faltas, no de las sanciones.",
+   "Es esta. Dos años desde la firmeza de la resolución sancionadora, cuando ya no cabe recurso (**art. 97**)."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-15-016": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.j del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Muy grave (**art. 95.2.j**).",
+   "No. Es muy grave.",
+   "No. Es muy grave siempre.",
+   "No. Es muy grave."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "of-15-017": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El TREBEP solo tipifica las muy graves.",
+   "Es esta. Ley de las Cortes Generales o de la asamblea legislativa autonómica (**art. 95.3**).",
+   "No. Hace falta ley.",
+   "No. Hace falta ley, no real decreto."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "of-15-018": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las sanciones por faltas leves prescriben al año.",
+   "No. Tres años, dos y uno.",
+   "Es esta. Tres años, dos años y un año (**art. 97**).",
+   "No. Tres años, dos y uno."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-15-019": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son seis meses, no seis años.",
+   "No. Sí puede exceder si la paralización es imputable al interesado.",
+   "No. En el procedimiento judicial no hay ese límite.",
+   "Es esta. Se mantiene el tiempo de la prisión provisional u otras medidas del juez que impidan desempeñar el puesto (**art. 98.3**)."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "of-15-020": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las muy graves prescriben a los tres años.",
+   "No. Las graves prescriben a los dos años.",
+   "Es esta. Seis meses (**art. 97.1**).",
+   "No. Las sanciones por faltas leves prescriben al año."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-16-001": {
+  "bloque": "disciplina",
+  "precepto": "Art. 93.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La misma responsabilidad que los autores (**art. 93.2**).",
+   "No. No se atenúa.",
+   "No. No se agrava.",
+   "No. Sí incurren."
+  ],
+  "ojo": "En clase: el Título VII se aplica también al personal laboral: en lo que no diga, se rige por la legislación laboral y los convenios (93.4). El 93.1 patina al decir que todos quedan sujetos «a las normas de función pública», pero eso solo vale para los funcionarios. Inductor y encubridor son dos posibles preguntas de examen. El inductor responde igual que el autor. El encubridor solo responde si la falta está consumada (culminada, no en tentativa), es muy grave o grave y causa daño grave a la Administración o a los ciudadanos; y el artículo no dice que sea la misma responsabilidad. Encubrir una falta leve no es falta."
+ },
+ "of-16-002": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es un año.",
+   "No. Seis meses es para las faltas leves, no para sus sanciones.",
+   "Es esta. Un año (**art. 97.1**).",
+   "No. Dos años es para las sanciones por faltas graves."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-16-003": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La firmeza de la resolución es el punto de partida de las sanciones, no de las faltas.",
+   "No. Esa es la regla general (desde que se comete) y no sirve si la falta se repite: las continuadas cuentan desde que cesan.",
+   "Es esta. «Comisión» aquí es cometer la falta, no una comisión de servicios. Una falta continuada es la que se repite en el tiempo, con la misma ocasión y el mismo método, y el plazo no empieza a contar hasta que se deja de cometer (**art. 97.2**).",
+   "No. Da igual cuándo se entere la Administración: el plazo no cuenta desde su conocimiento."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-16-004": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.n del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No está en la lista actual del art. 95.2.",
+   "No. Es falta grave en el RD 33/1986.",
+   "No. Es falta grave en el RD 33/1986.",
+   "Es esta. Incumplir las normas de incompatibilidades cuando dé lugar a una situación de incompatibilidad (**art. 95.2.n**)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "of-16-005": {
+  "bloque": "disciplina",
+  "precepto": "Art. 93.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las leves no.",
+   "Es esta. Faltas consumadas muy graves o graves (**art. 93.3**).",
+   "No. Tienen que estar consumadas, y también entran las graves.",
+   "No. Tienen que estar consumadas."
+  ],
+  "ojo": "En clase: el Título VII se aplica también al personal laboral: en lo que no diga, se rige por la legislación laboral y los convenios (93.4). El 93.1 patina al decir que todos quedan sujetos «a las normas de función pública», pero eso solo vale para los funcionarios. Inductor y encubridor son dos posibles preguntas de examen. El inductor responde igual que el autor. El encubridor solo responde si la falta está consumada (culminada, no en tentativa), es muy grave o grave y causa daño grave a la Administración o a los ciudadanos; y el artículo no dice que sea la misma responsabilidad. Encubrir una falta leve no es falta."
+ },
+ "of-16-006": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.1.a del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si da lugar a una situación de incompatibilidad es falta muy grave (art. 95.2.n), que puede llevar a la separación, y en el interino la separación comporta la revocación del nombramiento (**art. 96.1.a**).",
+   "No. Sí puede, si la falta es muy grave.",
+   "No. Hace falta una falta muy grave sancionada, no basta abrir el expediente.",
+   "No. El art. 96.1.a la prevé para los interinos."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "of-16-007": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las infracciones leves prescriben a los seis meses.",
+   "No. Las sanciones por faltas leves prescriben al año.",
+   "No. Las sanciones por faltas graves prescriben a los dos años.",
+   "Es esta. Tres años las infracciones muy graves y un año las sanciones por faltas leves (**art. 97.1**)."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-16-008": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las graves prescriben a los dos años.",
+   "No. Las leves prescriben a los seis meses.",
+   "Es esta. Tres años, dos años y seis meses (**art. 97.1**).",
+   "No. Las leves prescriben a los seis meses."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-16-009": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son las retribuciones básicas enteras.",
+   "No. Las complementarias no.",
+   "No. Sí cobra las básicas.",
+   "Es esta. Las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo (**art. 98.3**)."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "of-16-010": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.n del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es muy grave.",
+   "No. Es muy grave.",
+   "No. Es muy grave en todo caso.",
+   "Es esta. Muy grave (**art. 95.2.n**)."
+  ],
+  "ojo": "En clase: el TREBEP solo trae la lista de faltas muy graves (art. 95.2); las graves y las leves están en el RD 33/1986 (arts. 7 y 8). Si preguntan «según el TREBEP» por una conducta del 95.2, es muy grave. El profesor agrupa las 17 muy graves en tres colores: todo lo que roza la Constitución y los derechos es muy grave (si aparece la palabra huelga, muy grave); la actitud en el trabajo solo es muy grave si es rotunda (abandono, notorio incumplimiento de funciones esenciales, desobediencia abierta); y cinco que hay que saberse a fondo (acuerdos manifiestamente ilegales con perjuicio grave, publicar información del cargo, negligencia con secretos oficiales, prevalerse de la condición y la incompatibilidad). La palabra «grave» dentro de una falta indica falta grave, salvo una: los acuerdos manifiestamente ilegales con perjuicio grave, que son muy graves. Ejemplo del profesor para la prevalencia: el inspector de turismo que, de vacaciones, enseña su acreditación en el hotel para que le traten mejor."
+ },
+ "of-16-011": {
+  "bloque": "disciplina",
+  "precepto": "Art. 96.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El TREBEP no deja elegir.",
+   "Es esta. Procede la readmisión del personal laboral fijo (**art. 96.2**).",
+   "No. Es readmisión.",
+   "No. Sí se contempla."
+  ],
+  "ojo": "En clase: la separación del servicio (o el despido disciplinario del laboral) es la sanción más dura y solo cabe por falta muy grave. No significa que toda falta muy grave acabe en separación: significa que una grave o una leve nunca puede. Al interino también se le puede separar, y se le revoca el nombramiento; por eso, si quiere irse, que renuncie por escrito y no deje de ir, o le abrirán expediente por abandono del servicio. La separación no admite rehabilitación e inhabilita para todo acceso; el despido del laboral solo impide un contrato con funciones similares (el jardinero puede volver como fontanero o hacerse funcionario), una incoherencia que critica toda la doctrina. El demérito no está desarrollado en el Estado y no se impone. Pregunta de examen: la duración máxima de la suspensión firme es de 6 años; el TREBEP no dice más (las horquillas de 3 a 6 años y hasta 3 son del RD 33/1986)."
+ },
+ "of-16-012": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las faltas graves prescriben a los dos años desde que se cometieron.",
+   "No. Las sanciones por faltas leves prescriben al año desde la firmeza.",
+   "Es esta. Tres años desde la firmeza de la resolución sancionadora, cuando ya no cabe recurso (**art. 97**).",
+   "No. Las faltas muy graves prescriben a los tres años desde que se cometieron."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-16-013": {
+  "bloque": "disciplina",
+  "precepto": "Art. 98.3 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son seis meses.",
+   "Es esta. Seis meses (**art. 98.3**).",
+   "No. Son seis meses.",
+   "No. Son seis meses."
+  ],
+  "ojo": "En clase: la suspensión provisional es la medida provisional por excelencia (ejemplo del policía portuario que deja pasar droga a cambio de dinero: no debe seguir en su puesto mientras se le investiga). En el expediente disciplinario, máximo 6 meses, salvo que el procedimiento se pare por culpa del interesado (por ejemplo, porque no presenta lo que se le pide). En un proceso judicial, lo que dure la prisión provisional u otra medida que impida trabajar, y aunque pase de 6 meses no se pierde el puesto. Mientras tanto cobra solo las básicas y, en su caso, la prestación por hijo a cargo. Si la suspensión se eleva a firme, devuelve lo cobrado pero ese tiempo cuenta para cumplirla (con 12 meses de sanción y 6 de provisional, le quedan 6). Si no se eleva a firme, vuelve en el acto con todos los derechos y le pagan lo que dejó de cobrar, como si hubiera estado en activo. Los tres «seis meses» son distintos: la suspensión firme de más de 6 meses hace perder el puesto (art. 90), la provisional en expediente no puede pasar de 6 meses y la provisional judicial puede pasarlos sin perder el puesto."
+ },
+ "of-16-014": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es al revés.",
+   "Es esta. La falta, seis meses desde que se cometió; la sanción, un año desde la firmeza (**art. 97**).",
+   "No. Ni el mismo plazo ni el mismo inicio.",
+   "No. Ni el mismo plazo ni el mismo inicio."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ },
+ "of-16-015": {
+  "bloque": "disciplina",
+  "precepto": "Art. 97.1 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es un año.",
+   "No. Es un año.",
+   "No. Seis meses es para la falta leve, no para la sanción.",
+   "Es esta. Al año (**art. 97.1**)."
+  ],
+  "ojo": "En clase: «clarísima, pero clarísima pregunta de examen». Truco: infracciones inferior, sanciones superior: en las leves la infracción prescribe a los 6 meses y la sanción al año; en muy graves y graves coinciden (3 y 2 años). La falta cuenta desde que se comete; si es continuada (fichar a un compañero todos los días, con la misma ocasión y el mismo método), desde que se deja de hacer. La sanción cuenta desde la firmeza, cuando ya no caben recursos. Sanción firme no es sanción ejecutada: si no te notifican la ejecución dentro del plazo desde la firmeza, prescribe."
+ }
+}
