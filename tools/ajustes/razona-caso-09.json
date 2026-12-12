@@ -1,0 +1,102 @@
+{
+ "su-09-001": {
+  "razona": [
+   "**Datos:** funcionario de carrera designado **asesor de un grupo parlamentario del Congreso**. Tiene que ir a una situación del **art. 85**.",
+   "Los asesores de grupos parlamentarios de las Cortes Generales o de las asambleas autonómicas pasan a **servicios especiales** (**art. 87.1.k**).",
+   "Descarta las excedencias (no las ha pedido) y el servicio en otras Administraciones (no hay transferencia ni provisión)."
+  ],
+  "truco": [
+   "Asesor de grupo **parlamentario** (Cortes o asamblea autonómica): servicios especiales. Asesor de grupo **municipal**: sigue en servicio activo."
+  ]
+ },
+ "su-09-002": {
+  "razona": [
+   "**Datos:** sigue en **servicios especiales** como asesor. Retribuciones: **art. 87.2**.",
+   "En servicios especiales se cobra **lo del cargo que se desempeña**, no lo de funcionario. Descarta la primera.",
+   "La excepción son los **trienios**, que se siguen devengando **en cada momento**. Descarta la que dice que no cobra nada como funcionario y la que los congela al acceder al cargo."
+  ],
+  "truco": [
+   "Servicios especiales: cobras **el cargo + trienios**, y los trienios se **siguen contando**, no se congelan."
+  ]
+ },
+ "su-09-003": {
+  "razona": [
+   "**Datos:** transferencia de competencias a **Galicia** y el funcionario **pasa con ellas**. Es el **art. 88.1**.",
+   "En la **Comunidad Autónoma** está en servicio activo. Respecto de la **AGE**, de donde viene, queda en **servicio en otras Administraciones Públicas**.",
+   "Descarta servicio activo (lo está en Galicia, no en la AGE), servicios especiales y excedencia."
+  ],
+  "truco": [
+   "Siempre pregunta **«respecto de qué Administración»**: activo en la de destino, servicio en otras AAPP en la de origen."
+  ]
+ },
+ "su-09-004": {
+  "razona": [
+   "**Datos:** Alberto ya está transferido a Galicia y se busca la **respuesta incorrecta** (**art. 88.2**).",
+   "Es cierto que está en activo en la comunidad, que se integra plenamente y que mantiene sus derechos económicos de carrera.",
+   "La que **no** es cierta es la **reserva del puesto anterior**: la transferencia no la prevé. Es la incorrecta."
+  ],
+  "truco": [
+   "Transferido: **integración plena y derechos económicos respetados, pero sin reserva del puesto**."
+  ]
+ },
+ "su-09-005": {
+  "razona": [
+   "**Datos:** Espinosa pide excedencia por **agrupación familiar**. Su cónyuge es **laboral fijo con puesto definitivo** en Alcorcón (**art. 89.3**).",
+   "El requisito es que el cónyuge **resida en otra localidad** por obtener un puesto definitivo como funcionario de carrera **o laboral fijo**. Descarta las dos opciones que exigen que sea funcionario o de la misma Administración.",
+   "No se exigen servicios previos: descarta los cinco años."
+  ],
+  "truco": [
+   "Agrupación familiar: **cónyuge en otra localidad, puesto definitivo, funcionario o laboral fijo**. Sin servicios previos y sin derecho a retribuciones ni reserva."
+  ]
+ },
+ "su-09-006": {
+  "razona": [
+   "**Datos:** García pide **excedencia por interés particular** tras **diez años** de servicios en Administraciones (nueve en un ayuntamiento y uno en otra) (**art. 89.2**).",
+   "Se exigen **cinco años inmediatamente anteriores de servicios efectivos en cualquier Administración**. Los cumple, aunque no sean todos en la AGE. Descarta las dos opciones que exigen servicios en la AGE.",
+   "La concesión queda **subordinada a las necesidades del servicio**: descarta «sin que sea exigible plazo». Es la última."
+  ],
+  "truco": [
+   "Interés particular: **5 años en cualquier Administración + necesidades del servicio**. Y no si hay expediente disciplinario en curso."
+  ]
+ },
+ "su-09-007": {
+  "razona": [
+   "**Datos:** excedencia por **cuidado de hijo** cuya **adopción acaba de formalizarse** (**art. 89.4**).",
+   "La duración máxima es de **tres años**. Descarta los dos años.",
+   "En adopción se cuenta desde la **resolución judicial o administrativa**, no desde el nacimiento."
+  ],
+  "truco": [
+   "Cuidado de hijo: **3 años**. Reloj en el **nacimiento** o en la **resolución** de adopción o acogimiento."
+  ]
+ },
+ "su-09-008": {
+  "razona": [
+   "**Datos:** Marín agota los **tres años** de excedencia por cuidado de hijo (**art. 89.4**).",
+   "El puesto propio se reserva solo **los dos primeros años**. Al agotar tres ya no está garantizado: descarta la primera.",
+   "Pasados los dos años, la reserva es de un puesto **en la misma localidad y de igual retribución**. Descarta el «igual nivel» (el Estatuto dice retribución) y la «misma provincia»."
+  ],
+  "truco": [
+   "Excedencia de cuidado: **2 años mismo puesto**, después **misma localidad e igual retribución**."
+  ]
+ },
+ "su-09-009": {
+  "razona": [
+   "**Datos:** excedencia por **violencia de género**. Se busca la **incorrecta** (**art. 89.5**).",
+   "Es cierto: reserva del puesto los seis primeros meses, sin servicios previos y sin plazo mínimo de permanencia.",
+   "La falsa es la de las retribuciones íntegras **tres** meses: son los **dos primeros meses**."
+  ],
+  "truco": [
+   "Violencia de género: **2 meses íntegros, 6 de reserva** (prorrogables de tres en tres). Sin servicios previos."
+  ]
+ },
+ "su-09-010": {
+  "razona": [
+   "**Datos:** suspensión **firme por sentencia en causa criminal** (**art. 90.2**).",
+   "El tope de **seis años** es solo para la **sanción disciplinaria**. Descarta los seis años.",
+   "Por sentencia penal el Estatuto **no fija máximo**: lo marca la condena. Los seis meses son el umbral para perder el puesto, no un tope. Y los tres años no aparecen."
+  ],
+  "truco": [
+   "Suspensión firme: **disciplinaria, máximo 6 años; penal, lo que diga la sentencia**."
+  ]
+ }
+}

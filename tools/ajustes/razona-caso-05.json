@@ -1,0 +1,102 @@
+{
+ "su-05-001": {
+  "razona": [
+   "**Datos:** se hospitaliza a un **hermano** en Salamanca. Es el permiso por enfermedad grave u hospitalización del **art. 48.a**.",
+   "Un hermano es familiar de **segundo grado**. Para segundo grado son **4 días hábiles**.",
+   "Descarta los 5 días: son para cónyuge, pareja de hecho, primer grado o convivientes. La localidad no importa en la hospitalización (solo en el fallecimiento)."
+  ],
+  "truco": [
+   "Hospitalización: **5 días** (cónyuge, pareja, 1.er grado, convivientes) y **4 días** (2.º grado). Primer paso siempre: ponle grado al familiar."
+  ]
+ },
+ "su-05-002": {
+  "razona": [
+   "**Datos:** fallece el **suegro** y ocurre en **Madrid**, donde reside Ana. Es el permiso por fallecimiento (**art. 48.a bis**).",
+   "El suegro es familiar de **primer grado por afinidad**. En la **misma localidad**: **3 días hábiles**.",
+   "Los 5 días serían si el suceso fuera en **otra localidad**. Si fuera el padre de Ana, que es consanguinidad, serían 10."
+  ],
+  "truco": [
+   "Fallecimiento de afinidad 1.º o de cualquier 2.º grado: **3 días** si es en tu localidad, **5 días** si es en otra."
+  ]
+ },
+ "su-05-003": {
+  "razona": [
+   "**Datos:** la **pareja de hecho** de Elena es operada **sin hospitalización**, con **reposo domiciliario**.",
+   "El **art. 48.a** equipara la intervención sin hospitalización con reposo a la hospitalización. La pareja de hecho está en el primer párrafo: **5 días hábiles**.",
+   "Descarta los 3 (que son del fallecimiento) y los 4 (segundo grado)."
+  ],
+  "truco": [
+   "Intervención sin hospitalizar **con reposo domiciliario** = lo mismo que hospitalización. Cónyuge y pareja de hecho, siempre 5."
+  ]
+ },
+ "su-05-004": {
+  "razona": [
+   "**Datos:** fallece un **primo hermano** en Valladolid. Hay que ponerle grado: es pariente de **cuarto grado**.",
+   "El permiso por fallecimiento solo llega hasta el **segundo grado** de consanguinidad o afinidad (**art. 48.a bis**).",
+   "Como el primo queda fuera, **no hay permiso**. Descarta todos los plazos de días."
+  ],
+  "truco": [
+   "Hijos, padres, abuelos, nietos y hermanos llegan hasta el 2.º grado. **Tíos y primos ya no.**"
+  ]
+ },
+ "su-05-005": {
+  "razona": [
+   "**Datos:** accidente grave de una **hermana**, que **convive** con Nuria y **requiere su cuidado efectivo**.",
+   "Como hermana sería segundo grado (4 días). Pero el primer párrafo del **art. 48.a** incluye a **cualquier otra persona que conviva con el funcionario y requiera su cuidado efectivo**.",
+   "Por eso se aplica el plazo de ese párrafo, **5 días hábiles**, y no los 4 de segundo grado."
+  ],
+  "truco": [
+   "**Convive + cuidado efectivo** = 5 días, sea cual sea el parentesco. Sube el plazo de los de segundo grado."
+  ]
+ },
+ "su-05-006": {
+  "razona": [
+   "**Datos:** fallece la **abuela**, en **Madrid**. Convivían y Andrés la cuidaba, pero se trata de un fallecimiento (**art. 48.a bis**).",
+   "La abuela es de **segundo grado**, y el suceso es en la **misma localidad**: **3 días hábiles**.",
+   "La convivencia mejora el plazo de la enfermedad grave, no el del fallecimiento. Descarta los 5 y los 4."
+  ],
+  "truco": [
+   "La **convivencia** solo sube el plazo en **enfermedad grave**. En fallecimiento cuenta el grado y la localidad."
+  ]
+ },
+ "su-05-007": {
+  "razona": [
+   "**Datos:** fallece el **hermano del marido** de Eva, en **Ávila**, y ella se desplaza.",
+   "El hermano del cónyuge es familiar de **segundo grado por afinidad**. Como el suceso es en **otra localidad**: **5 días hábiles** (**art. 48.a bis**).",
+   "Descarta los 3 (misma localidad) y los 4 y 2 (cifras anteriores a la reforma)."
+  ],
+  "truco": [
+   "Segundo grado en fallecimiento: **3 días** misma localidad, **5 días** otra localidad."
+  ]
+ },
+ "su-05-008": {
+  "razona": [
+   "**Datos:** la **tía** de Teresa es hospitalizada en Madrid. Teresa la cuida, pero **vive en otro domicilio**.",
+   "La tía es de **tercer grado**, fuera del segundo, y no convive con Teresa: no entra en ninguno de los dos párrafos del **art. 48.a**.",
+   "Por eso **no hay permiso** por este artículo. Cuidar habitualmente no basta si no se convive."
+  ],
+  "truco": [
+   "Tías y sobrinos son **tercer grado**. Sin convivencia, quedan fuera del 48.a, por mucho que los cuides."
+  ]
+ },
+ "su-05-009": {
+  "razona": [
+   "**Datos:** una **amiga** que comparte domicilio con Raquel, enfermedad grave sin hospitalización, y requiere su cuidado efectivo.",
+   "No hay parentesco, pero el primer párrafo del **art. 48.a** incluye a **cualquier otra persona que conviva** y requiera cuidado efectivo.",
+   "El plazo es **5 días hábiles**. Descarta los naturales (son hábiles) y los 3 (no figuran) y descarta «no hay permiso»."
+  ],
+  "truco": [
+   "En el 48.a la **convivencia** pesa más que el parentesco: un amigo que vive contigo y te necesita da 5 días."
+  ]
+ },
+ "su-05-010": {
+  "razona": [
+   "**Datos:** fallece la **pareja de hecho** de Sergio, en Soria, donde se desplaza.",
+   "Cónyuge y pareja de hecho tienen el plazo más largo del fallecimiento: **10 días hábiles** (**art. 48.a bis**), **sin importar la localidad**.",
+   "Descarta los 5 días: serían para afinidad de primer grado o segundo grado en otra localidad."
+  ],
+  "truco": [
+   "Fallecimiento de cónyuge, pareja de hecho o familiar de **primer grado de consanguinidad**: **10 días**, estén donde estén."
+  ]
+ }
+}

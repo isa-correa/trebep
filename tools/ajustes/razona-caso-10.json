@@ -1,0 +1,102 @@
+{
+ "su-10-001": {
+  "razona": [
+   "**Dato clave:** reingresa **al menos en la misma localidad**, con las retribuciones de la categoría, nivel o escalón **consolidados**, y **con independencia del tiempo** que permanezca. Es una garantía de reingreso, no una reserva de puesto.",
+   "Esa fórmula es la de **servicios especiales** (**art. 87.3**).",
+   "Descarta la agrupación familiar (no da esa garantía), el servicio en otras Administraciones (no existe esa garantía) y la violencia terrorista (reserva de puesto durante un tiempo limitado)."
+  ],
+  "truco": [
+   "**«Con independencia del tiempo que permanezca»** = servicios especiales. En las demás, el derecho depende de la duración."
+  ]
+ },
+ "su-10-002": {
+  "razona": [
+   "**Dato clave:** está **obligada a permanecer seis años** en su situación. Una obligación así solo la impone una sanción o una sentencia, no la voluntad de la funcionaria.",
+   "La **suspensión firme** por sanción disciplinaria puede llegar a **seis años** (**art. 90.2**).",
+   "Descarta la excedencia por interés particular, el servicio en otras Administraciones y servicios especiales: ninguna tiene un plazo obligado de seis años."
+  ],
+  "truco": [
+   "**Obligada** a quedarse N años = suspensión. Las excedencias y los servicios son de plazo libre o que depende del cargo."
+  ]
+ },
+ "su-10-003": {
+  "razona": [
+   "**Dato clave:** retribuciones **íntegras durante los dos primeros meses**. Es un rasgo muy concreto del **art. 89.5**.",
+   "Lo tiene la excedencia por **violencia de género** (y la terrorista, que se rige igual).",
+   "Descarta servicio activo (se cobra siempre, no solo dos meses) y las excedencias por agrupación familiar y por cuidado de familiares: **no son retribuidas**."
+  ],
+  "truco": [
+   "**Dos meses de retribución íntegra** = violencia de género, sexual o terrorista. Las demás excedencias, nada."
+  ]
+ },
+ "su-10-004": {
+  "razona": [
+   "**Dato clave:** **todo el tiempo** que pasa en esa situación **cuenta para trienios**. No es lo habitual: en las excedencias voluntarias no computa.",
+   "El **servicio en otras Administraciones Públicas** computa todo el tiempo como si fuera servicio activo (**art. 88.3**).",
+   "Descarta la agrupación familiar y el interés particular (no computan) y la violencia de género (solo computan los meses con reserva)."
+  ],
+  "truco": [
+   "**«Todo el tiempo» cuenta** = servicios especiales o servicio en otras AAPP. Las excedencias voluntarias, no."
+  ]
+ },
+ "su-10-005": {
+  "razona": [
+   "**Dato clave:** el pase **exigió haber prestado un tiempo mínimo de servicios**. Pocas situaciones lo piden.",
+   "Cuidado de familiares (art. 89.4), agrupación familiar (89.3) y violencia (89.5) **no exigen servicios previos**.",
+   "Solo la **excedencia voluntaria por interés particular** pide cinco años inmediatamente anteriores (**art. 89.2**)."
+  ],
+  "truco": [
+   "**Servicios previos** exigidos: solo **interés particular** (5 años). Todas las demás excedencias se piden desde el primer día."
+  ]
+ },
+ "su-10-006": {
+  "razona": [
+   "**Dato clave:** se **reserva el puesto durante dos años**.",
+   "Esa reserva es la de la excedencia por **cuidado de familiares** (**art. 89.4**): dos años de reserva del puesto, hasta tres de excedencia.",
+   "Descarta la violencia terrorista (seis meses prorrogables), servicios especiales (no hay reserva de puesto concreto) y la agrupación familiar (no reserva)."
+  ],
+  "truco": [
+   "**Reserva de 2 años** = cuidado de hijos o familiares. **Reserva de 6 meses** = violencia."
+  ]
+ },
+ "su-10-007": {
+  "razona": [
+   "**Datos:** no exige servicios previos y el tiempo **no computa nunca** para ascensos, trienios ni Seguridad Social.",
+   "Sin servicios previos, queda fuera el interés particular (exige cinco años).",
+   "De las que no los exigen, la violencia sexual computa los primeros meses y servicios especiales computa todo. Queda la **agrupación familiar** (**art. 89.3**), que no da ningún derecho."
+  ],
+  "truco": [
+   "**Agrupación familiar:** sin servicios previos y **sin ningún derecho** (ni retribución, ni reserva, ni cómputo)."
+  ]
+ },
+ "su-10-008": {
+  "razona": [
+   "**Datos:** reserva de **seis meses**, prorrogables por decisión judicial hasta un máximo de **18 meses**. Y quien lo cuenta es un **hombre** (Juan Carlos).",
+   "Ese esquema es el de la violencia de género o sexual (**art. 89.5**), reconocido a **funcionarias**, y el de la **violencia terrorista** (**art. 89.6**), con idénticos derechos pero abierto a cualquier funcionario.",
+   "Como es un varón, descarta la de violencia de género. Descarta también cuidado de familiares (reserva de dos años) y la suspensión."
+  ],
+  "truco": [
+   "Violencia **terrorista**: mismo régimen que la de género (2 meses íntegros, 6 de reserva hasta 18), **sin el requisito de ser mujer**."
+  ]
+ },
+ "su-10-009": {
+  "razona": [
+   "**Dato clave:** cambia de situación en la AGE porque **obtuvo un puesto por concurso de provisión** en otra Administración.",
+   "Destino en otra Administración por un procedimiento de provisión es **servicio en otras Administraciones Públicas** (**art. 88.1**).",
+   "Descarta servicios especiales (no se llega por concurso), suspensión (es una sanción) y la excedencia por servicios en el sector público (no es el resultado de un concurso en otra Administración)."
+  ],
+  "truco": [
+   "**Concurso o transferencia a otra Administración** = servicio en otras AAPP. Ahí no se pierde la condición de funcionario de origen."
+  ]
+ },
+ "su-10-010": {
+  "razona": [
+   "**Dato clave:** no pudo ser declarado en su situación **hasta que terminó la instrucción de un expediente disciplinario**.",
+   "La **excedencia voluntaria por interés particular** no puede concederse mientras se instruye un expediente disciplinario (**art. 89.2**).",
+   "Descarta la agrupación familiar y servicios especiales, que no tienen ese límite. Descarta la suspensión provisional: se acuerda precisamente **durante** el expediente."
+  ],
+  "truco": [
+   "Interés particular: **ni con expediente disciplinario en curso**. Es una excedencia que puede denegarse."
+  ]
+ }
+}
