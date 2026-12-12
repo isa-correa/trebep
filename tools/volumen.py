@@ -143,6 +143,22 @@ HOJAS = {
     "93": ("t15-prescripcion", "Los dos relojes de la prescripción", "97", "teoria"),
     "94": ("t15-procedimiento", "Procedimiento y suspensión provisional", "98", "teoria"),
     "22e": ("cifras-5", "Cifras y plazos: arts. 93 a 98", "", "cierre"),
+    # Bloque 16. Cooperación y disposiciones adicionales (arts. 99 y 100, DA 8, 9, 16 y 17).
+    "95": ("t16-cooperacion", "Quién coopera y dónde", "99,100", "teoria"),
+    "96": ("t16-da-carrera", "El suelo de la carrera", "DA 8,DA 9", "teoria"),
+    "97": ("t16-da-gestacion", "La gestación y las siete disposiciones", "DA 16", "teoria"),
+    "98": ("t16-da-temporalidad", "Control de la temporalidad", "DA 17", "teoria"),
+    # Bloque 17. RD 33/1986 (el prefijo "RD33 " es el artículo del reglamento, no el del TREBEP).
+    "99": ("t17-descarte", "El reparto por descarte", "95.1,RD33 7,RD33 8", "teoria"),
+    "100": ("t17-leves-graves", "Las leves y las graves que se preguntan", "RD33 7,RD33 8", "teoria"),
+    "101": ("t17-suspension-traslado", "Suspensión y traslado: cuántos años", "96.1,RD33 14,RD33 15,RD33 16", "teoria"),
+    "102": ("t17-extincion", "Cómo se extingue la responsabilidad", "RD33 19", "teoria"),
+    "103": ("t17-procedimiento", "Procedimiento y quién decide", "RD33 29", "teoria"),
+    # Bloque 18. Decreto 315/1964 ("DEC315 ").
+    "104": ("t18-permuta", "La permuta", "DEC315 62", "teoria"),
+    "105": ("t18-vigente", "Qué sigue vigente del Decreto", "DEC315 62,DEC315 66,DEC315 72,DEC315 73,DEC315 77", "teoria"),
+    "22f": ("cifras-6", "Cifras y plazos: arts. 99 y 100, RD 33/1986 y Decreto 315/1964", "", "cierre"),
+    "23e": ("decide-5", "Quién decide: arts. 99 y 100, RD 33/1986 y Decreto 315/1964", "", "cierre"),
 }
 
 # bloques de la pestaña Apuntes: (id, etiqueta, nombre, descripción, hojas)
@@ -163,18 +179,26 @@ BLOQUES = [
     ("13", "13", "Provisión y movilidad", "Arts. 78 a 84. Provisión de puestos, concurso y libre designación, movilidad y movilidad entre administraciones.", ["65", "66", "67", "68", "69"]),
     ("14", "14", "Situaciones administrativas", "Arts. 85 a 92 y RD 365/1995. Las situaciones, servicios especiales, otras administraciones, excedencias, suspensión, reasignación y el embudo del funcionario que sobra.", ["71", "72", "73", "74", "75", "76", "77", "78", "79", "80", "81", "82", "83", "84"]),
     ("15", "15", "Régimen disciplinario", "Arts. 93 a 98. Quién responde, los principios, las faltas muy graves, las sanciones, la prescripción, el procedimiento y la suspensión provisional.", ["85", "86", "87", "88", "89", "90", "91", "92", "93", "94"]),
-    ("16", "16", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 98. Para repasar.", ["22", "22b", "22c", "22d", "22e", "23", "23b", "23c", "23d", "70"]),
+    ("16", "16", "Cooperación y disposiciones adicionales", "Arts. 99 y 100 y las DA 8.ª, 9.ª, 16.ª y 17.ª. Los órganos de cooperación, el suelo de la carrera, el permiso en gestación y el control de la temporalidad.", ["95", "96", "97", "98"]),
+    ("17", "17", "RD 33/1986 · Régimen disciplinario", "Cómo se reparten las faltas, las leves y las graves, cuántos años de suspensión y traslado, la extinción de la responsabilidad y el procedimiento.", ["99", "100", "101", "102", "103"]),
+    ("18", "18", "Decreto 315/1964", "La permuta y lo que sigue vigente de la Ley articulada de Funcionarios Civiles del Estado: recompensas, licencias y deber de residencia.", ["104", "105"]),
+    ("19", "19", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100. Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "23", "23b", "23c", "23d", "23e", "70"]),
 ]
 
 
 def articulos(spec):
     """'8-9,12-13' -> {8, 9, 12, 13}: los artículos del TREBEP, sin apartados ni los del RD."""
-    return {int(a) for a, _ in _specs(spec) if not a.startswith("RD")}
+    return {int(a) for a, _ in _specs(spec) if ":" not in a}
 
 
 def rd(spec):
     """'87.1,RD365 4,RD365 12' -> [4, 12]"""
     return sorted({int(a[6:]) for a, _ in _specs(spec) if a.startswith("RD365:")})
+
+
+def con_prefijo(spec, pre):
+    """'RD33 7,RD33 8,DA 8' con pre 'RD33:' -> [7, 8]"""
+    return sorted({int(a[len(pre):]) for a, _ in _specs(spec) if a.startswith(pre)})
 
 
 def compactar(nums):
@@ -230,9 +254,12 @@ def main():
         if len(pdfs) != 1:
             sys.exit("Falta la hoja %s (o hay más de una) en %s" % (n, carpeta))
         w, h = convertir(pdfs[0], os.path.join(salida, eid + "-1.webp"))
-        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=13" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
+        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=14" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
         if rd(arts):
             catalogo[eid]["rd"] = compactar(rd(arts))
+        for clave, pre in (("rd33", "RD33:"), ("d315", "DEC315:"), ("da", "DA:")):
+            if con_prefijo(arts, pre):
+                catalogo[eid][clave] = compactar(con_prefijo(arts, pre))
 
     # quita las imágenes de hojas que ya no existen (por ejemplo, si cambia un id)
     for f in os.listdir(salida):
@@ -252,12 +279,19 @@ def main():
 
     # pregunta -> hojas que cubren los artículos de su precepto (primero las más concretas)
     s = open(os.path.join(RAIZ, "data", "trebep.js"), encoding="utf-8").read()
-    preguntas = json.loads(s[s.index('{"id"'):s.rindex("}") + 1])["preguntas"]
+    # el banco tiene un bloque por norma (TREBEP, RD 365/1995, RD 33/1986...): se leen todos
+    preguntas, dec, pos = [], json.JSONDecoder(), 0
+    while True:
+        i = s.find("window.BANCO.push(", pos)
+        if i < 0:
+            break
+        bloque, pos = dec.raw_decode(s, i + len("window.BANCO.push("))
+        preguntas += bloque["preguntas"]
     candidatas = [(len(_specs(a)), n, eid, a) for n, (eid, t, a, tipo) in HOJAS.items() if tipo == "teoria" and a]
     por_pregunta = {}
     for p in preguntas:
         cs = citas(p.get("precepto", ""))
-        trebep = [int(a) for a, _ in cs if not a.startswith("RD")]
+        trebep = [int(a) for a, _ in cs if ":" not in a]
         if not cs or (trebep and max(trebep) - min(trebep) > RANGO_MAX):
             continue
         ok = []
