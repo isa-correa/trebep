@@ -1,0 +1,104 @@
+{
+ "su-03-001": {
+  "razona": [
+   "**Datos:** cuatro empleados. Javier es funcionario de carrera, Zenaida es eventual, Baltasar es laboral fijo y Bernarda es funcionaria interina.",
+   "Las funciones que implican **participación directa o indirecta en potestades públicas** son exclusivas de los **funcionarios públicos** (**art. 9.2**).",
+   "«Funcionarios públicos» son los de carrera **y los interinos**: entran Javier y Bernarda. Descarta la opción que deja fuera a la interina.",
+   "El laboral, aunque sea fijo, no puede (la permanencia no cambia su naturaleza), y el eventual tampoco. Descartan las de Baltasar y la de «todos»."
+  ],
+  "truco": [
+   "Potestades públicas: **funcionarios de carrera e interinos**. Nunca laborales ni eventuales. La trampa es cambiar «funcionarios públicos» por «de carrera»."
+  ]
+ },
+ "su-03-002": {
+  "razona": [
+   "**Datos:** se pregunta por quién tiene un **contrato de trabajo** (**art. 11.1**). Solo puede ser el personal laboral.",
+   "De los cuatro, el único laboral es **Baltasar**. Zenaida es eventual: se la nombra, no se la contrata. Descarta las opciones con Zenaida.",
+   "Quedan dos opciones con solo Baltasar. El contrato de los laborales debe formalizarse **por escrito**: descarta «verbalmente o por escrito»."
+  ],
+  "truco": [
+   "Contrato laboral en el TREBEP: **siempre por escrito**, y su clase se define por la duración (fijo, indefinido o temporal)."
+  ]
+ },
+ "su-03-003": {
+  "razona": [
+   "**Datos:** buscamos quién admite **cese libre**. Eso lo dice el **art. 12.3** para el personal eventual.",
+   "Zenaida es eventual: su nombramiento y cese son libres.",
+   "Bernarda es interina y cesa por las causas del **art. 10.3** (cobertura de la plaza, fin del programa, etc.), no a voluntad. Descarta las opciones que la incluyen o que dicen «nadie»."
+  ],
+  "truco": [
+   "**Libre nombramiento y cese = eventual.** El interino cesa solo por causa tasada."
+  ]
+ },
+ "su-03-004": {
+  "razona": [
+   "**Datos:** Zenaida López es **personal eventual**. Hay que aplicarle el **art. 12**.",
+   "No hace falta que sea funcionaria de carrera (descarta la primera). Sus funciones son solo **de confianza o asesoramiento especial** (**art. 12.1**): descarta la que añade las administrativas.",
+   "Su nombramiento es **libre** (**art. 12.3**): no hay mérito ni capacidad, descarta la tercera.",
+   "Queda la que dice que se le aplica, **en lo adecuado a su naturaleza**, el régimen general de los funcionarios de carrera (**art. 12.5**)."
+  ],
+  "truco": [
+   "Eventual: **confianza o asesoramiento especial**, nombramiento libre, y régimen de funcionario de carrera **en lo que encaje**. Nada de mérito ni de funciones administrativas."
+  ]
+ },
+ "su-03-005": {
+  "razona": [
+   "**Datos:** la **inamovilidad** es un derecho de los funcionarios de carrera (**art. 14.a**), y se tiene en la condición de funcionario, no en el puesto.",
+   "Javier es el único funcionario de carrera.",
+   "Bernarda es interina (cesa por causa tasada), Baltasar es laboral y Zenaida es eventual de libre cese. Descartan las otras tres."
+  ],
+  "truco": [
+   "Inamovilidad: **solo carrera**. Ni interinos, ni laborales, ni eventuales."
+  ]
+ },
+ "su-03-006": {
+  "razona": [
+   "**Datos:** Bernarda es interina por **plaza vacante**. Los principios de su selección son los del **art. 10.2**.",
+   "La selección es por procedimientos ágiles y públicos, con **igualdad, mérito, capacidad, publicidad y celeridad**.",
+   "Celeridad, capacidad y publicidad están en esa lista. **Discrecionalidad** no: es la que NO ha regido."
+  ],
+  "truco": [
+   "En las preguntas «NO», cuenta los principios que sí están (igualdad, mérito, capacidad, publicidad, celeridad) y busca el intruso."
+  ]
+ },
+ "su-03-007": {
+  "razona": [
+   "**Datos:** la plaza que ocupa Bernarda es una **vacante** (**art. 10.4**). Pregunta cómo se cubre.",
+   "El artículo dice que se cubre por **cualquiera de los mecanismos de provisión o movilidad** que prevea cada Administración.",
+   "Descarta las dos opciones sobre la oferta de empleo del año del nombramiento o del siguiente: el TREBEP no fija ese año. Y descarta la libre designación **sin convocatoria pública**."
+  ],
+  "truco": [
+   "Vacante con interino: se cubre por los mecanismos de provisión **de cada Administración**. Las opciones con año concreto de oferta son invención."
+  ]
+ },
+ "su-03-008": {
+  "razona": [
+   "**Datos:** Bernarda es interina por vacante y la plaza no la cubre un funcionario de carrera. Se aplica el **art. 10.4, párrafo segundo**.",
+   "El plazo general es de **tres años** desde el nombramiento. Descarta uno y cinco.",
+   "La ampliación hasta **12 meses** más es de los programas temporales (**art. 10.1.c**), no de las vacantes. Descarta la opción de «tres años ampliables»."
+  ],
+  "truco": [
+   "Interino por **vacante**: 3 años. Interino por **programa temporal**: 3 años ampliables 12 meses. No mezcles."
+  ]
+ },
+ "su-03-009": {
+  "razona": [
+   "**Datos:** ya cesó Bernarda por el plazo de tres años. Se pregunta si cabe otro interino en la plaza (**art. 10.4, párrafo segundo**).",
+   "Tras el cese, la vacante solo puede ocuparla un funcionario de carrera. Descarta los «sí» sin condición.",
+   "Hay una única excepción: que se hubiera convocado el proceso selectivo **y hubiera quedado desierto**. Descarta «en ningún caso» y también la de «mientras se resuelve»: ese supuesto es otro (el siguiente)."
+  ],
+  "truco": [
+   "Tras los 3 años, nuevo interino **solo si el proceso quedó desierto**. «Convocado» no basta."
+  ]
+ },
+ "su-03-010": {
+  "razona": [
+   "**Datos:** la convocatoria se publicó **antes** de cumplirse los tres años. Es el supuesto del **art. 10.4, párrafo tercero**.",
+   "En ese caso la interina puede **permanecer hasta la resolución de la convocatoria**. Descarta «doce meses más»: son los programas temporales.",
+   "Y el cese **no da compensación económica**. Descarta la que dice que sí."
+  ],
+  "truco": [
+   "Convocatoria publicada dentro de los 3 años: permanece **hasta que se resuelva**, y sin indemnización."
+  ]
+ }
+}

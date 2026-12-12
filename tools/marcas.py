@@ -1,8 +1,8 @@
 """Lo que el profesor marca en TREBEP_apuntes_fuente.html como estrella, clave de examen o poco preguntado.
 
-Los apuntes llegan al art. 98 (clases 1 a 5) y al RD 365/1995, que se estudia con el Título VI. Falta el
-Título VIII (arts. 99 y 100) y el RD 33/1986, que irá con su nombre. Cuando se actualice el HTML, se añaden aquí las marcas nuevas y se vuelve a
-ejecutar tools/construir.py.
+Los apuntes llegan al TREBEP completo (arts. 1 a 100, con las disposiciones adicionales de interés), al RD 365/1995,
+al RD 33/1986 y al Decreto 315/1964, cada norma con su nombre. Cuando se actualice el HTML, se añaden aquí las marcas
+nuevas y se vuelve a ejecutar tools/construir.py.
 
 Cada marca se ata a artículos del TREBEP. Una pregunta recibe la marca si su precepto cita ese artículo
 (o ese apartado: "10.4" atrapa "art. 10.4" y "art. 10.4.a)", pero no "art. 10.5").
@@ -12,7 +12,8 @@ Entre dos del mismo nivel gana la que va antes en la lista: por eso las concreta
 Para añadir una marca: una línea más en MARCAS con (nivel, artículos, lo que dice el profesor).
 Los artículos van separados por comas; "75-83" es un rango de artículos enteros.
 Los del RD 365/1995 llevan delante "RD365 " ("RD365 12, RD365 13"): así el art. 13 del RD no se confunde con
-el art. 13 del TREBEP. Un precepto que cita otra norma (Ley 30/1984, RD 33/1986...) no recibe marcas del TREBEP.
+el art. 13 del TREBEP. Igual el RD 33/1986 ("RD33 19"), el Decreto 315/1964 ("DEC315 62") y las disposiciones
+adicionales del TREBEP ("DA 17"). Un precepto que cita otra norma (Ley 30/1984...) no recibe marcas del TREBEP.
 Después, volver a ejecutar python3 tools/construir.py.
 """
 import re
@@ -97,6 +98,25 @@ MARCAS = [
     ("clave", "98.3, 98.4", "IMP: la suspensión provisional, máximo 6 meses en el expediente (salvo paralización por el interesado) y lo que dure la prisión provisional en el proceso judicial, sin perder el puesto."),
     ("clave", "93", "Tres posibles preguntas de examen: se aplica también al laboral, el inductor responde igual que el autor y el encubridor solo si la falta consumada es muy grave o grave y causa daño grave."),
 
+    # ---------- RD 33/1986 (reglamento disciplinario de la AGE, anexo del régimen disciplinario) ----------
+    # Es normativa específica de los funcionarios del Estado: desarrolla el Título VII y el profesor lo da con su nombre.
+    ("estrella", "RD33 19", "«Clarísima pregunta de examen»: la responsabilidad disciplinaria se extingue por cinco causas (cumplimiento de la sanción, muerte, prescripción de la falta, prescripción de la sanción e indulto o amnistía). Perder la condición de funcionario extingue el procedimiento, pero no la responsabilidad civil ni la penal."),
+    ("clave", "RD33 7.g", "Marcada como «muy preguntada»: intervenir en un procedimiento cuando concurre una causa de abstención. En el RD 33/1986 es falta grave; el TREBEP no la lista entre las muy graves."),
+    ("clave", "RD33 7.l, RD33 8.a", "El número que decide es 10 horas: el incumplimiento injustificado de la jornada, acumulado en un mes natural (del día 1 al último), es falta grave si llega a 10 horas y leve si no llega."),
+    ("clave", "RD33 7.p", "Ejemplo que el profesor repite en clase: fichar por otro compañero o evadir el control horario es falta grave. Cree que está en el catálogo por el descrédito que supone para la imagen pública de la Administración."),
+    ("clave", "RD33 7", "El TREBEP solo lista las muy graves; las graves están en el art. 7 del RD 33/1986 (hasta la letra q) y las leves en el art. 8 (cinco). Truco del profesor: la que no es ni muy grave ni leve, es grave. Los adjetivos deciden: grave desconsideración es grave, simple incorrección es leve."),
+    ("clave", "RD33 8", "Las faltas leves son solo cinco: horario injustificado sin llegar a grave, un día de falta de asistencia, incorrección, descuido o negligencia y cualquier otro incumplimiento de deberes que no sea grave ni muy grave."),
+    ("clave", "RD33 16", "Lo único que el profesor destaca de las sanciones son las duraciones que el TREBEP no da. Suspensión de funciones: de 3 a 6 años por falta muy grave y hasta 3 años por falta grave. Traslado con cambio de residencia: 3 años (muy grave) o 1 año (grave) sin poder obtener destino en esa localidad, contados desde que se hace efectivo el traslado."),
+    ("clave", "RD33 15", "La separación del servicio solo se impone por faltas muy graves. La suspensión y el traslado, por graves o muy graves, nunca por leves."),
+    ("clave", "RD33 29", "Posible pregunta de examen: quién ordena la incoación. Regla general, el subsecretario (jefe de personal del departamento); también el director general en su ámbito y los delegados del Gobierno en los servicios periféricos. Siempre de oficio y con instructor."),
+
+    # ---------- Título VIII y disposiciones adicionales ----------
+    ("poco", "99, 100", "El Título VIII es el último del TREBEP y el profesor dice que hasta ahora no se ha preguntado: basta con entender la idea y recordar el nombre de los dos órganos, la Conferencia Sectorial de Administración Pública y, dependiente de ella, la Comisión de Coordinación del Empleo Público (esta, «bastante menos importante»)."),
+    ("poco", "DA 17", "De la compensación del laboral temporal el profesor dice que no la van a preguntar. Del interino destaca que son 20 días de retribuciones fijas por año de servicio, con tope de 12 mensualidades, solo por la última interinidad y sin derecho si el cese es disciplinario o por renuncia voluntaria."),
+
+    # ---------- Decreto 315/1964 (derogado casi del todo; ninguna pregunta del aula lo cita todavía) ----------
+    ("poco", "DEC315 62, DEC315 66, DEC315 72, DEC315 73, DEC315 77", "El profesor duda mucho que se pregunte: el Decreto está derogado casi del todo. Sigue vigente la permuta, las recompensas, la licencia para estudios, la licencia por asuntos propios no retribuida (la más importante: hasta 3 meses cada 2 años) y, en teoría, el deber de residencia."),
+
     # Poco preguntado
     ("poco", "31.6", "El profesor dice que no cree que lo pregunten, aunque viene en la ley: legitimación de los sindicatos más representativos para recurrir contra los órganos de selección."),
     ("poco", "39.6", "El profesor lo considera poco importante: el reglamento de la junta se aprueba con dos tercios de sus miembros."),
@@ -111,8 +131,10 @@ def _specs(texto):
     for parte in texto.split(","):
         parte = parte.strip()
         pre = ""
-        if parte.startswith("RD365 "):
-            pre, parte = "RD365:", parte[6:].strip()
+        for corto, largo in (("RD365 ", "RD365:"), ("RD33 ", "RD33:"), ("DEC315 ", "DEC315:"), ("DA ", "DA:")):
+            if parte.startswith(corto):
+                pre, parte = largo, parte[len(corto):].strip()
+                break
         m = re.fullmatch(r"(\d+)-(\d+)", parte)
         if m:
             res += [(pre + str(a), "") for a in range(int(m.group(1)), int(m.group(2)) + 1)]
@@ -123,17 +145,39 @@ def _specs(texto):
     return res
 
 
+ORDINALES_DA = {"primera": 1, "segunda": 2, "tercera": 3, "cuarta": 4, "quinta": 5, "sexta": 6, "séptima": 7,
+                "octava": 8, "novena": 9, "décima": 10, "undécima": 11, "duodécima": 12, "decimotercera": 13,
+                "decimocuarta": 14, "decimoquinta": 15, "decimosexta": 16, "decimoséptima": 17}
+
+
+def _disposiciones(trozo):
+    """Disposiciones adicionales que cita un trozo: 'DA 13.ª y 14.ª' o 'Disposición adicional decimotercera' -> {13, 14}."""
+    res = set()
+    for m in re.finditer(r"\bDAs?\s+((?:\d+\s*\.?\s*[ªº]\.?(?:\s*(?:y|,)\s*)?)+)", trozo):
+        res.update(int(n) for n in re.findall(r"\d+", m.group(1)))
+    for m in re.finditer(r"[Dd]isposici[oó]n adicional\s+(\w+)", trozo):
+        if m.group(1).lower() in ORDINALES_DA:
+            res.add(ORDINALES_DA[m.group(1).lower()])
+    return res
+
+
 def citas(precepto):
-    """Artículos que cita un precepto: 'Art. 10.4 del TREBEP' -> {('10', '4')}; 'Art. 12.1 del RD 365/1995' -> {('RD365:12', '1')}."""
+    """Artículos que cita un precepto: 'Art. 10.4 del TREBEP' -> {('10', '4')}; 'Art. 12.1 del RD 365/1995' -> {('RD365:12', '1')}.
+    El RD 33/1986 lleva 'RD33:', el Decreto 315/1964 'DEC315:' y las disposiciones adicionales ('DA 13.ª') 'DA:'."""
     res = set()
     for trozo in re.split(r";|\s+y\s+(?=arts?\b)|,\s*(?=arts?\b)", precepto, flags=re.I):
+        res.update(("DA:" + str(n), "") for n in _disposiciones(trozo))
         m = re.search(r"\barts?\b\.?\s*(.*)", trozo, re.I)
         if not m:
             continue
-        # De qué norma es el trozo: el RD 365/1995 lleva prefijo; otra ley o reglamento no cuenta como TREBEP.
+        # De qué norma es el trozo: las que tienen marcas propias llevan prefijo; otra ley o reglamento no cuenta como TREBEP.
         if "365/1995" in trozo:
             pre = "RD365:"
-        elif "TREBEP" not in trozo and re.search(r"\b(?:Ley|LO|RD|Real Decreto|Orden|CE|Constituci)", trozo):
+        elif "33/1986" in trozo:
+            pre = "RD33:"
+        elif "315/1964" in trozo:
+            pre = "DEC315:"
+        elif "TREBEP" not in trozo and re.search(r"\b(?:Ley|LO|RD|Real Decreto|Decreto|Orden|CE|Constituci)", trozo):
             continue
         else:
             pre = ""
