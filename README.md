@@ -8,7 +8,7 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
 
 - Las **1034 preguntas** del aula virtual están extraídas en `tools/preguntas.json` (con id estable): 16 tests de autoevaluación (275), 10 oficiales (195), 5 de votaciones (162), 17 exámenes (241), 2 ejercicios (27) y 12 supuestos (134).
 - Las respuestas razonadas se van añadiendo en `tools/respuestas/*.json`. Solo entran en la web las preguntas con respuesta, y un supuesto solo sale cuando tiene todas las suyas.
-- Los apuntes del profesor (`TREBEP_apuntes_fuente.html`) llegan a los arts. 1 a 98 y el RD 365/1995. Lo que marca como estrella, clave de examen o poco preguntado está en `tools/marcas.py`, y sus explicaciones y ejemplos de clase van en el campo `ojo` de cada pregunta, empezando por «En clase:». Faltan el Título VIII (arts. 99 y 100) y el RD 33/1986. En los supuestos, cada pregunta lleva antes de las opciones «Cómo se razona» (pasos numerados) y «Truco para el examen»; son apartados que se escriben a mano en el `ojo` con líneas `# ` (ver `tools/notas.py`). Están hechos los de las clases prácticas 4 y 5.
+- Los apuntes del profesor (`TREBEP_apuntes_fuente.html`) llegan al TREBEP completo (arts. 1 a 100 y las disposiciones adicionales de interés), el RD 365/1995, el RD 33/1986 y el Decreto 315/1964. Lo que marca como estrella, clave de examen o poco preguntado está en `tools/marcas.py`, y sus explicaciones y ejemplos de clase van en el campo `ojo` de cada pregunta, empezando por «En clase:». Las marcas reconocen también el RD 33/1986 (`RD33 19`), el Decreto 315/1964 (`DEC315 62`) y las disposiciones adicionales (`DA 17`), cada una con su prefijo. En los supuestos, cada pregunta lleva antes de las opciones «Cómo se razona» (pasos numerados) y «Truco para el examen»; son apartados que se escriben a mano en el `ojo` con líneas `# ` (ver `tools/notas.py`). Están hechos los de las clases prácticas 4 y 5.
 
 ## Flujo
 
@@ -19,9 +19,10 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
                   "justificaciones": ["No. ...", "Es esta. ...", "No. ...", "No. ..."]}}
    ```
    `correcta` es el índice desde 0; `justificaciones` lleva una por opción. Opcionales: `ojo`, `revisar` y `correctas` (respuesta múltiple, solo en supuestos). También `enunciado` y `opciones`, que sustituyen a los del aula cuando una reforma los deja desfasados (como el RDL 42/2026). Una pregunta repetida en otro test hereda la respuesta de la primera.
-3. `python3 tools/construir.py` valida y genera `data/trebep.js`. Si algo no cuadra, avisa y para. Sube el número `?v=` en `index.html` cuando cambien los datos.
+3. Los cambios sueltos sobre una respuesta ya escrita van en `tools/ajustes/*.json`, por id, sin tocar su lote: `en_clase`, `truco` y `razona` (listas de textos) se añaden a los apartados «En clase», «Truco para el examen» y «Cómo se razona» de la nota; cualquier otro campo (`bloque`, `precepto`, `ojo`...) sustituye al del lote. El id tiene que ser el de la primera pregunta de las repetidas.
+4. `python3 tools/construir.py` valida y genera `data/trebep.js`. Si algo no cuadra, avisa y para. Sube el número `?v=` en `index.html` cuando cambien los datos.
 
-Bloques: `ambito`, `clases`, `derechos`, `retribuciones`, `negociacion`, `deberes`, `acceso`, `adquisicion`, `provision`, `situaciones`, `disciplina`, `otros` (nombres en `tools/construir.py`).
+Bloques: `ambito`, `clases`, `derechos`, `retribuciones`, `negociacion`, `representacion`, `jornada`, `deberes`, `acceso`, `adquisicion`, `provision`, `situaciones`, `disciplina`, `otros`, `rd365` y `rd33`, que reúnen las preguntas que solo citan el RD 365/1995 o el RD 33/1986 (nombres en `tools/construir.py`).
 
 ## Orígenes
 

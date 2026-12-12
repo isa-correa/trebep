@@ -4,12 +4,23 @@ Si algo no cuadra, avisa y para. Uso (desde la raíz): python3 tools/construir.p
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from marcas import marca  # lo que el profesor marca como muy preguntado o poco preguntado
-from notas import estructurar  # la nota «Ojo» en apartados y viñetas
+from notas import estructurar, añadir  # la nota «Ojo» en apartados y viñetas, y lo que le añaden los ajustes
 
 D = json.load(open("tools/preguntas.json", encoding="utf8"))
 R = {}
 for f in sorted(glob.glob("tools/respuestas/*.json")):
     R.update(json.load(open(f, encoding="utf8")))
+# Ajustes: cambios sueltos sobre respuestas ya escritas, sin tocar su lote (tools/ajustes/*.json, por id).
+# Los campos «razona», «truco» y «en_clase» añaden pasos o viñetas a la nota «Ojo»; cualquier otro campo
+# (precepto, bloque, ojo...) sustituye al del lote.
+EXTRAS = ("razona", "truco", "en_clase")
+AJUSTES = {}
+for f in sorted(glob.glob("tools/ajustes/*.json")):
+    for k, v in json.load(open(f, encoding="utf8")).items():
+        if k not in R:
+            sys.exit(f"{f}: el id {k} no tiene respuesta (los ajustes van sobre el primer id de una pregunta repetida)")
+        AJUSTES.setdefault(k, {}).update(v)
+        R[k] = {**R[k], **{c: x for c, x in v.items() if c not in EXTRAS}}
 
 BLOQUES = [("ambito", "Ámbito de aplicación (arts. 1 a 7)"), ("clases", "Clases de personal (arts. 8 a 13)"),
            ("derechos", "Derechos y deberes (arts. 14 a 20)"), ("retribuciones", "Retribuciones (arts. 21 a 30)"),
@@ -24,7 +35,8 @@ BLOQUES = [("ambito", "Ámbito de aplicación (arts. 1 a 7)"), ("clases", "Clase
            ("disciplina", "Régimen disciplinario (arts. 93 a 98)"),
            ("otros", "Otras normas relacionadas"),
            # Normas que se estudian junto al TREBEP, cada una en su bloque y con su nombre, como salen en el test.
-           ("rd365", "RD 365/1995 · Situaciones administrativas de los funcionarios de la AGE")]
+           ("rd365", "RD 365/1995 · Situaciones administrativas de los funcionarios de la AGE"),
+           ("rd33", "RD 33/1986 · Régimen disciplinario de los funcionarios de la AGE")]
 validos = {b for b, _ in BLOQUES}
 norm = lambda x: re.sub(r"\W+", "", x.lower())
 clave = lambda p: norm(p["enunciado"]) + "|" + "|".join(sorted(map(norm, p["opciones"])))
@@ -69,8 +81,10 @@ for p in D["preguntas"]:
     if re.search("[—–]", json.dumps(r, ensure_ascii=False)):
         err.append(f"{p['id']}: lleva raya o semirraya")
     q = {**p, **r}
-    if q.get("ojo"):
-        q["ojo"] = estructurar(q["ojo"])
+    if q.get("ojo") or any(AJUSTES.get(p["id"], {}).get(c) for c in EXTRAS):
+        q["ojo"] = estructurar(q.get("ojo") or "")
+        if p["id"] in AJUSTES:
+            q["ojo"] = añadir(q["ojo"], AJUSTES[p["id"]])
     m = marca(q)
     if m:
         q["marca"] = m

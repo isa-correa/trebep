@@ -118,6 +118,47 @@ def estructurar(ojo):
     return "\n".join(out)
 
 
+def añadir(ojo, extra):
+    """Añade a una nota ya estructurada (líneas «# », «- » y «N. ») lo que pide un ajuste de tools/ajustes/.
+
+    `extra` puede llevar: «razona» (pasos que siguen a «Cómo se razona»), «truco» (viñetas para «Truco para
+    el examen») y «en_clase» (viñetas para «En clase»). Si el apartado no existe se crea: «Cómo se razona»
+    al principio, «Truco» antes de «En clase» y «En clase» al final."""
+    orden = [("razona", "Cómo se razona"), ("truco", "Truco para el examen"), ("en_clase", "En clase")]
+    secc, cur = [], None  # [(titulo, [lineas])]
+    for l in (ojo or "").split("\n"):
+        if l.startswith("# "):
+            cur = (l[2:].strip(), [])
+            secc.append(cur)
+        elif cur is not None:
+            cur[1].append(l)
+    for clave, titulo in orden:
+        if not extra.get(clave):
+            continue
+        sec = next((x for x in secc if x[0] == titulo), None)
+        if sec is None:
+            sec = (titulo, [])
+            if titulo == "Cómo se razona":
+                secc.insert(0, sec)
+            elif titulo == "Truco para el examen":
+                i = next((k for k, x in enumerate(secc) if x[0] == "En clase"), len(secc))
+                secc.insert(i, sec)
+            else:
+                secc.append(sec)
+        if clave == "razona":
+            n = sum(1 for l in sec[1] if re.match(r"\d+\. ", l))
+            for t in extra[clave]:
+                n += 1
+                sec[1].append(f"{n}. {t}")
+        else:
+            sec[1].extend("- " + t for t in extra[clave])
+    out = []
+    for titulo, lineas in secc:
+        out.append("# " + titulo)
+        out += [l for l in lineas if l.strip()]
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
     import glob, json, sys
     R = {}
