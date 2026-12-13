@@ -369,6 +369,23 @@
   }
   function plural(n, uno, varios) { return n + " " + (n === 1 ? uno : varios); }
   function textoConteo(c) { return plural(c.a, "dominada", "dominadas") + " · " + plural(c.f, "fallada", "falladas") + " · " + plural(c.p, "pendiente", "pendientes"); }
+  /* Nota sobre lo hecho, como en el examen C1: cada fallo resta un tercio de acierto y las pendientes no cuentan. */
+  var PENALIZACION = 1 / 3;
+  function notaConteo(c) {
+    var hechas = c.a + c.f;
+    if (!hechas) return null;
+    return Math.max(0, (c.a - c.f * PENALIZACION) / hechas) * 10;
+  }
+  function numNota(n) { return n.toFixed(1).replace(".", ","); }
+  function prefijoNota(c, mayuscula) {
+    var n = notaConteo(c);
+    return n === null ? "" : (mayuscula ? "Nota " : "nota ") + numNota(n) + " · ";
+  }
+  function htmlNota(c) {
+    var n = notaConteo(c);
+    if (n === null) return '<b class="nota-n sin">Sin nota</b>';
+    return '<b class="nota-n"><span class="solo-lector">Nota </span>' + numNota(n) + "<small>sobre 10</small></b>";
+  }
   function barraConteo(c) {
     if (!c.n) return "";
     var pa = Math.round(c.a / c.n * 100), pf = Math.round(c.f / c.n * 100), pp = 100 - pa - pf;
@@ -407,21 +424,21 @@
       var marcados = propios.filter(function (b) { return ajustes.bloques.indexOf(b) >= 0; }).length;
       var abierto = temasAbiertos[t.id];
       var delTema = todas.filter(function (p) { return p.tema === t.id && ajustes.origenes.indexOf(p.origen) >= 0; });
-      var total = delTema.length;
+      var total = delTema.length, cT = contar(delTema, cx);
       /* Un tema de un solo bloque (las normas anexas) no se despliega: se marca entero desde la cabecera. */
       if (propios.length === 1) {
         h += '<div class="tema"><div class="tema-cab"><input type="checkbox" id="tm-' + t.id + '" data-a="tema" value="' + t.id + '"' + (marcados ? " checked" : "") + ">";
-        h += '<label class="tema-abrir" for="tm-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + total + " preguntas</small><small>" + textoConteo(contar(delTema, cx)) + "</small>" + barraConteo(contar(delTema, cx)) + "</span></label></div></div>";
+        h += '<label class="tema-abrir" for="tm-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + total + " preguntas · " + (cT.a + cT.f) + " hechas</small>" + barraConteo(cT) + "</span>" + htmlNota(cT) + "</label></div></div>";
         return;
       }
       h += '<div class="tema"><div class="tema-cab"><input type="checkbox" data-a="tema" value="' + t.id + '" aria-label="Marcar todo: ' + esc(t.nombre) + '"' + (marcados && marcados === propios.length ? " checked" : "") + (marcados && marcados < propios.length ? " data-parcial" : "") + ">";
-      h += '<button type="button" class="tema-abrir" data-a="tema-abrir" data-v="' + t.id + '" aria-expanded="' + !!abierto + '" aria-controls="t-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + marcados + " de " + propios.length + " marcados · " + total + " preguntas</small><small>" + textoConteo(contar(delTema, cx)) + "</small>" + barraConteo(contar(delTema, cx)) + "</span>" + ICONOS.flecha + "</button></div>";
+      h += '<button type="button" class="tema-abrir" data-a="tema-abrir" data-v="' + t.id + '" aria-expanded="' + !!abierto + '" aria-controls="t-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + marcados + " de " + propios.length + " marcados · " + total + " preguntas · " + (cT.a + cT.f) + " hechas</small>" + barraConteo(cT) + "</span>" + htmlNota(cT) + ICONOS.flecha + "</button></div>";
       h += '<div class="tema-dentro" id="t-' + t.id + '"' + (abierto ? "" : " hidden") + ">";
       t.bloques.forEach(function (b) {
         if (propios.indexOf(b.id) < 0) return;
         var delBloque = todas.filter(function (p) { return p.bloque === b.id && ajustes.origenes.indexOf(p.origen) >= 0; });
         var cuantas = delBloque.length;
-        h += '<label class="check' + (ajustes.bloques.indexOf(b.id) >= 0 ? " marcado" : "") + '"><input type="checkbox" data-a="bloque" value="' + b.id + '"' + (ajustes.bloques.indexOf(b.id) >= 0 ? " checked" : "") + "><span>" + esc(b.nombre) + "<small>" + textoConteo(contar(delBloque, cx)) + "</small></span><b>" + cuantas + "</b></label>";
+        h += '<label class="check' + (ajustes.bloques.indexOf(b.id) >= 0 ? " marcado" : "") + '"><input type="checkbox" data-a="bloque" value="' + b.id + '"' + (ajustes.bloques.indexOf(b.id) >= 0 ? " checked" : "") + "><span>" + esc(b.nombre) + "<small>" + prefijoNota(contar(delBloque, cx), true) + textoConteo(contar(delBloque, cx)) + "</small></span><b>" + cuantas + "</b></label>";
       });
       h += "</div></div>";
     });
@@ -451,7 +468,7 @@
     var falladas = poolFalladas().length;
     h += '<button class="btn btn-secundario" data-a="empezar-falladas"' + (falladas ? "" : " disabled") + ">Repasar solo las falladas (" + falladas + ")</button>";
     if (!puede) h += '<p class="pagina-sub">' + (!ajustes.bloques.length ? "Abre un tema y marca lo que quieres incluir." : filtrado.length ? "Ya has hecho todas las preguntas de estos filtros. Repasa las falladas, marca otros temas o reinicia las estadísticas para que vuelvan a salir todas." : "Con estos filtros no hay preguntas. Marca más temas o procedencias.") + "</p>";
-    if (filtrado.length) h += '<p class="pagina-sub">Con estos filtros: ' + textoConteo(contar(filtrado, cx)) + ".</p>";
+    if (filtrado.length) h += '<p class="pagina-sub">Con estos filtros: ' + prefijoNota(contar(filtrado, cx)) + textoConteo(contar(filtrado, cx)) + ".</p>";
     h += botonReinicio() + "</div>";
     return h;
   }
