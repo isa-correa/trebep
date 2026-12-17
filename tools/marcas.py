@@ -1,7 +1,7 @@
 """Lo que el profesor marca en TREBEP_apuntes_fuente.html como estrella, clave de examen o poco preguntado.
 
 Los apuntes llegan al TREBEP completo (arts. 1 a 100, con las disposiciones adicionales de interés), al RD 365/1995,
-al RD 33/1986 y al Decreto 315/1964, cada norma con su nombre. Cuando se actualice el HTML, se añaden aquí las marcas
+al RD 364/1995 (arts. 1 a 27), al RD 33/1986 y al Decreto 315/1964, cada norma con su nombre. Cuando se actualice el HTML, se añaden aquí las marcas
 nuevas y se vuelve a ejecutar tools/construir.py.
 
 Cada marca se ata a artículos del TREBEP. Una pregunta recibe la marca si su precepto cita ese artículo
@@ -12,7 +12,7 @@ Entre dos del mismo nivel gana la que va antes en la lista: por eso las concreta
 Para añadir una marca: una línea más en MARCAS con (nivel, artículos, lo que dice el profesor).
 Los artículos van separados por comas; "75-83" es un rango de artículos enteros.
 Los del RD 365/1995 llevan delante "RD365 " ("RD365 12, RD365 13"): así el art. 13 del RD no se confunde con
-el art. 13 del TREBEP. Igual el RD 33/1986 ("RD33 19"), el Decreto 315/1964 ("DEC315 62") y las disposiciones
+el art. 13 del TREBEP. Igual el RD 364/1995 ("RD364 25"). Igual el RD 33/1986 ("RD33 19"), el Decreto 315/1964 ("DEC315 62") y las disposiciones
 adicionales del TREBEP ("DA 17"). Un precepto que cita otra norma (Ley 30/1984...) no recibe marcas del TREBEP.
 Después, volver a ejecutar python3 tools/construir.py.
 """
@@ -122,6 +122,29 @@ MARCAS = [
     ("poco", "39.6", "El profesor lo considera poco importante: el reglamento de la junta se aprueba con dos tercios de sus miembros."),
     ("poco", "96.3", "Criterios de graduación «menos preguntados»; y la diferencia entre reiteración y reincidencia, según el profesor, «no te lo van a preguntar»."),
     ("poco", "69.2", "El profesor dice que no es pregunta habitual: el contenido de los planes de ordenación de recursos humanos."),
+
+    # ---------- RD 364/1995, arts. 1 a 27 (clase del anexo IV) ----------
+    # Estrella
+    ("estrella", "RD364 9", "Esto es fundamental y «no podemos fallar»: convoca el Subsecretario del departamento al que esté adscrito el cuerpo (Inspectores de Trabajo: el de Trabajo; Instituciones Penitenciarias: el de Interior). Con Auxiliar, Administrativo y Gestión, que son interdepartamentales y están adscritos a la Secretaría de Estado de Función Pública: su Secretario de Estado."),
+    ("estrella", "RD364 24", "«Clarísima pregunta de examen»: a los funcionarios en prácticas de la AGE se les da de alta en MUFACE, igual que a los de carrera. Si no superan el curso o las prácticas, pierden el derecho al nombramiento."),
+    ("estrella", "RD364 25", "«Clarísima pregunta»: al funcionario de carrera lo nombra siempre el Secretario de Estado de Función Pública, sea por acceso libre o por promoción interna y sea cual sea el cuerpo. Se publica en el BOE y no se puede nombrar a más que plazas."),
+    ("estrella", "RD364 26", "«Clarísima pregunta»: el primer puesto se adjudica por las peticiones de los interesados según el orden obtenido, con carácter definitivo; y por eso hay que esperar dos años para volver a concursar."),
+    ("estrella", "RD364 27", "«Clarísima pregunta de examen»: interino lo nombra el Director General de la Función Pública en nuestros cuerpos y el Subsecretario del departamento en los demás. Funcionario de carrera, siempre el Secretario de Estado. El profesor dedicó una votación entera a esto."),
+    # Clave de examen
+    ("clave", "RD364 7", "El profesor avisa de que se repite mucho: la oferta de empleo se pregunta con la redacción del TREBEP o con la del reglamento («las que no se puedan cubrir con los efectivos existentes»), que son lo mismo. Con crédito presupuestario y de necesaria cobertura."),
+    ("clave", "RD364 8", "Aprueba el Gobierno mediante real decreto del Consejo de Ministros, en el primer trimestre de cada año, a propuesta del ministro de función pública y con informe favorable de Hacienda. Por urgencia puede haber ofertas por sectores, como la de policía."),
+    ("clave", "RD364 4", "El profesor lo repasa rápido pero con un matiz importante: el TREBEP no elige sistema ordinario y el RD 364/1995 sí, la oposición. El concurso es excepcional y solo por ley."),
+    ("clave", "RD364 11", "Pregunta de examen: el tribunal es de número impar no inferior a cinco, con el mismo número de suplentes, y todos con titulación igual o superior a la del cuerpo (Administrativo, C1: bachiller o técnico)."),
+    ("clave", "RD364 12", "El profesor dice que en la práctica solo existe una CPS en el Estado, la de nuestra oposición, que es una posibilidad y no una obligación, y que se aprueba por Orden del ministerio de función pública."),
+    ("clave", "RD364 13", "Marcado como importante: no pueden ser mayoría los del mismo cuerpo, no pueden ser miembros los preparadores de los cinco años anteriores («te lo van a poner literal») y los asesores especialistas no forman parte del órgano."),
+    ("clave", "RD364 14", "Prevalece la Ley 39/2015 sobre el reglamento: la alzada va ante el órgano al que esté adscrito el tribunal o la CPS (el INAP) y, solo si no tiene adscripción, ante quien nombró al presidente."),
+    ("clave", "RD364 16", "Datos que pregunta: no más aprobados que plazas (el TREBEP lo matiza) y entre ejercicios 72 horas como mínimo y 45 días naturales como máximo. En nuestra oposición solo hay un ejercicio."),
+    ("clave", "RD364 18", "El plazo es de 20 días hábiles (orden de bases comunes de 2017), no los 20 naturales del reglamento. Basta la declaración responsable y los requisitos se cumplen el último día del plazo."),
+    ("clave", "RD364 20, RD364 21, RD364 23", "Cifras de este tramo: lista de admitidos en un mes y 10 días hábiles para subsanar; anuncios con 12 y 24 horas; documentación en 20 días hábiles, no naturales."),
+    # Poco preguntado
+    ("poco", "RD364 2", "El profesor dice que los planes de empleo no los han preguntado nunca. Por si acaso: los aprueba el Secretario de Estado de Función Pública."),
+    ("poco", "RD364 17", "A nosotros no nos afecta porque todos actuamos a la vez: solo hay que saber que el sorteo, único al año, lo hace la Secretaría de Estado de Función Pública."),
+    ("poco", "RD364 19", "Está derogado por el RD 2271/2004, sobre acceso al empleo público de personas con discapacidad."),
 ]
 
 
@@ -131,7 +154,7 @@ def _specs(texto):
     for parte in texto.split(","):
         parte = parte.strip()
         pre = ""
-        for corto, largo in (("RD365 ", "RD365:"), ("RD33 ", "RD33:"), ("DEC315 ", "DEC315:"), ("DA ", "DA:")):
+        for corto, largo in (("RD365 ", "RD365:"), ("RD364 ", "RD364:"), ("RD33 ", "RD33:"), ("DEC315 ", "DEC315:"), ("DA ", "DA:")):
             if parte.startswith(corto):
                 pre, parte = largo, parte[len(corto):].strip()
                 break
@@ -173,6 +196,8 @@ def citas(precepto):
         # De qué norma es el trozo: las que tienen marcas propias llevan prefijo; otra ley o reglamento no cuenta como TREBEP.
         if "365/1995" in trozo:
             pre = "RD365:"
+        elif "364/1995" in trozo:
+            pre = "RD364:"
         elif "33/1986" in trozo:
             pre = "RD33:"
         elif "315/1964" in trozo:

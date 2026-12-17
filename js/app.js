@@ -545,6 +545,7 @@
     var e = ESQUEMAS[id], m = [];
     if (textoArts(e.a)) m.push(textoArts(e.a));
     if (e.rd) m.push("RD 365/1995, " + textoArts(e.rd));
+    if (e.rd364) m.push("RD 364/1995, " + textoArts(e.rd364));
     if (e.rd33) m.push("RD 33/1986, " + textoArts(e.rd33));
     if (e.d315) m.push("Decreto 315/1964, " + textoArts(e.d315));
     if (e.da) m.push("DA " + e.da.replace(/,/g, ", ").replace("-", " a "));
@@ -553,7 +554,7 @@
   }
   function encaja(id, bloque) {
     if (!busqueda.trim()) return true;
-    var e = ESQUEMAS[id], texto = sinTildes(e.titulo + " " + bloque.nombre + (e.rd ? " rd 365/1995" : "") + (e.rd33 ? " rd 33/1986" : "") + (e.d315 ? " decreto 315/1964" : "") + (e.da ? " disposicion adicional da" : "")), nums = numerosDe(e.a).concat(numerosDe(e.mas), numerosDe(e.rd), numerosDe(e.rd33), numerosDe(e.d315), numerosDe(e.da));
+    var e = ESQUEMAS[id], texto = sinTildes(e.titulo + " " + bloque.nombre + (e.rd ? " rd 365/1995" : "") + (e.rd364 ? " rd 364/1995" : "") + (e.rd33 ? " rd 33/1986" : "") + (e.d315 ? " decreto 315/1964" : "") + (e.da ? " disposicion adicional da" : "")), nums = numerosDe(e.a).concat(numerosDe(e.mas), numerosDe(e.rd), numerosDe(e.rd364), numerosDe(e.rd33), numerosDe(e.d315), numerosDe(e.da));
     return sinTildes(busqueda).split(/\s+/).filter(Boolean).every(function (t) {
       return /^\d+$/.test(t) ? nums.indexOf(+t) >= 0 || new RegExp("\\b" + t + "\\b").test(texto) : texto.indexOf(t) >= 0;
     });
