@@ -161,6 +161,7 @@ HOJAS = {
     "106": ("t19-mapa", "Mapa del RD 364/1995 y planificación", "RD364 1,RD364 2", "teoria"),
     "107": ("t19-sistemas", "Sistemas selectivos y pruebas", "RD364 3,RD364 4,RD364 5,RD364 6", "teoria"),
     "108": ("t19-oferta", "Oferta y convocatoria, quién convoca", "RD364 7,RD364 8,RD364 9,RD364 15,RD364 16", "teoria"),
+    "108b": ("t19-verbos", "Oferta, convocar y nombrar: quién hace cada cosa", "RD364 8,RD364 9,RD364 25,RD364 27", "teoria"),
     "109": ("t19-organos", "Órganos de selección, tribunal y CPS", "RD364 10,RD364 11,RD364 12,RD364 13,RD364 14", "teoria"),
     "110": ("t19-plazos", "Plazos del procedimiento selectivo", "RD364 16.j,RD364 17,RD364 18,RD364 19,RD364 20,RD364 21,RD364 22,RD364 23,RD364 24", "teoria"),
     "111": ("t19-nombra", "Quién nombra: carrera e interinos", "RD364 24,RD364 25,RD364 26,RD364 27", "teoria"),
@@ -190,7 +191,7 @@ BLOQUES = [
     ("16", "16", "Cooperación y disposiciones adicionales", "Arts. 99 y 100 y las DA 8.ª, 9.ª, 16.ª y 17.ª. Los órganos de cooperación, el suelo de la carrera, el permiso en gestación y el control de la temporalidad.", ["95", "96", "97", "98"]),
     ("17", "17", "RD 33/1986 · Régimen disciplinario", "Cómo se reparten las faltas, las leves y las graves, cuántos años de suspensión y traslado, la extinción de la responsabilidad y el procedimiento.", ["99", "100", "101", "102", "103"]),
     ("18", "18", "Decreto 315/1964", "La permuta y lo que sigue vigente de la Ley articulada de Funcionarios Civiles del Estado: recompensas, licencias y deber de residencia.", ["104", "105"]),
-    ("19", "19", "RD 364/1995 · Ingreso (arts. 1 a 27)", "Qué regula el reglamento, los sistemas selectivos, la oferta y quién convoca, el tribunal y la CPS, los plazos del procedimiento y quién nombra a funcionarios de carrera e interinos.", ["106", "107", "108", "109", "110", "111", "111b"]),
+    ("19", "19", "RD 364/1995 · Ingreso (arts. 1 a 27)", "Qué regula el reglamento, los sistemas selectivos, la oferta y quién convoca, el tribunal y la CPS, los plazos del procedimiento y quién nombra a funcionarios de carrera e interinos.", ["106", "107", "108", "108b", "109", "110", "111", "111b"]),
     ("20", "20", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100. Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "23", "23b", "23c", "23d", "23e", "70"]),
 ]
 
