@@ -37,6 +37,13 @@ BLOQUES = [("ambito", "Ámbito de aplicación (arts. 1 a 7)"), ("clases", "Clase
            # Normas que se estudian junto al TREBEP, cada una en su bloque y con su nombre, como salen en el test.
            ("rd365", "RD 365/1995 · Situaciones administrativas de los funcionarios de la AGE"),
            ("rd364", "RD 364/1995 · Reglamento de ingreso, provisión de puestos y promoción profesional en la AGE"),
+           # El RD 364/1995 se divide como en las clases 6 a 8 del aula virtual. Las respuestas siguen llevando "rd364":
+           # el bloque concreto se saca del primer artículo de su precepto (ver RD364_TRAMOS más abajo).
+           ("rd364-1", "RD 364/1995 · Arts. 1 a 35"),
+           ("rd364-2", "RD 364/1995 · Arts. 36 a 58"),
+           ("rd364-3", "RD 364/1995 · Arts. 59 a 69"),
+           ("rd364-4", "RD 364/1995 · Arts. 70 a 72"),
+           ("rd364-5", "RD 364/1995 · Arts. 73 a 80 y disposiciones"),
            ("rd33", "RD 33/1986 · Régimen disciplinario de los funcionarios de la AGE"),
            ("d315", "Decreto 315/1964 · Ley de Funcionarios Civiles del Estado")]
 validos = {b for b, _ in BLOQUES}
@@ -66,6 +73,21 @@ for p in D["preguntas"]:
                 r["correcta"] = r["correctas"][0]
         R[p["id"]] = r
 err, salida = [], []
+RD364_TRAMOS = [(35, "rd364-1"), (58, "rd364-2"), (69, "rd364-3"), (72, "rd364-4"), (80, "rd364-5")]
+def tramo_rd364(precepto, id_, err):
+    """Bloque del RD 364/1995 según el primer artículo del precepto; las disposiciones van con el último."""
+    m = re.search(r"Arts?\.\s*(\d+)", precepto)
+    if not m:
+        if re.search(r"[Dd]isposici", precepto):
+            return "rd364-5"
+        err.append(f"{id_}: no se saca el artículo de «{precepto}»")
+        return "rd364-1"
+    n = int(m.group(1))
+    for tope, b in RD364_TRAMOS:
+        if n <= tope:
+            return b
+    err.append(f"{id_}: art. {n} fuera del RD 364/1995")
+    return "rd364-5"
 for p in D["preguntas"]:
     r = R.get(p["id"])
     if not r:
@@ -83,6 +105,8 @@ for p in D["preguntas"]:
     if re.search("[—–]", json.dumps(r, ensure_ascii=False)):
         err.append(f"{p['id']}: lleva raya o semirraya")
     q = {**p, **r}
+    if q["bloque"] == "rd364":
+        q["bloque"] = tramo_rd364(q["precepto"], p["id"], err)
     if q.get("ojo") or any(AJUSTES.get(p["id"], {}).get(c) for c in EXTRAS):
         q["ojo"] = estructurar(q.get("ojo") or "")
         if p["id"] in AJUSTES:
@@ -183,14 +207,16 @@ for i, (_, items) in enumerate(CLASES):
             casos.append({"id": "cl-" + src, "titulo": nombre, "texto": "", "corto": True, "ids": ids, "clase": i, "orden": j})
 # Cada norma anexa es un tema aparte en la app, con su único bloque; el TREBEP se queda con sus bloques y los supuestos.
 ANEXOS = ["rd365", "rd364", "rd33", "d315"]
+TRAMOS364 = [b for b, _ in BLOQUES if b.startswith("rd364-")]
 nombres = dict(BLOQUES)
 temas = [{"id": "trebep", "nombre": "TREBEP, Estatuto Básico del Empleado Público",
-          "bloques": [{"id": a, "nombre": b} for a, b in BLOQUES if a not in ANEXOS],
+          "bloques": [{"id": a, "nombre": b} for a, b in BLOQUES if a not in ANEXOS and a not in TRAMOS364],
           "calendarios": {}, "clases": [n for n, _ in CLASES], "casos": casos,
-          "preguntas": [p for p in salida if p["bloque"] not in ANEXOS]}]
+          "preguntas": [p for p in salida if p["bloque"] not in ANEXOS and p["bloque"] not in TRAMOS364]}]
 for a in ANEXOS:
-    temas.append({"id": a, "nombre": nombres[a], "bloques": [{"id": a, "nombre": nombres[a]}],
-                  "calendarios": {}, "clases": [], "casos": [], "preguntas": [p for p in salida if p["bloque"] == a]})
+    ids = TRAMOS364 if a == "rd364" else [a]
+    temas.append({"id": a, "nombre": nombres[a], "bloques": [{"id": b, "nombre": nombres[b]} for b in ids],
+                  "calendarios": {}, "clases": [], "casos": [], "preguntas": [p for p in salida if p["bloque"] in ids]})
 with open("data/trebep.js", "w", encoding="utf8") as f:
     f.write("window.BANCO = window.BANCO || [];\n")
     for t in temas:
