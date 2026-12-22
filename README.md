@@ -22,7 +22,7 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
 3. Los cambios sueltos sobre una respuesta ya escrita van en `tools/ajustes/*.json`, por id, sin tocar su lote: `en_clase`, `truco` y `razona` (listas de textos) se añaden a los apartados «En clase», «Truco para el examen» y «Cómo se razona» de la nota; cualquier otro campo (`bloque`, `precepto`, `ojo`...) sustituye al del lote. El id tiene que ser el de la primera pregunta de las repetidas.
 4. `python3 tools/construir.py` valida y genera `data/trebep.js`. Si algo no cuadra, avisa y para. Sube el número `?v=` en `index.html` cuando cambien los datos.
 
-Bloques: `ambito`, `clases`, `derechos`, `retribuciones`, `negociacion`, `representacion`, `jornada`, `deberes`, `acceso`, `adquisicion`, `provision`, `situaciones`, `disciplina`, `otros`, `rd365` y `rd33`, que reúnen las preguntas que solo citan el RD 365/1995 o el RD 33/1986 (nombres en `tools/construir.py`).
+Bloques: `ambito`, `clases`, `derechos`, `retribuciones`, `negociacion`, `representacion`, `jornada`, `deberes`, `acceso`, `adquisicion`, `provision`, `situaciones`, `disciplina`, `otros`, `rd365`, `rd33`, `ley30` y `rd2271`, que reúnen las preguntas que solo citan el RD 365/1995, el RD 33/1986, la Ley 30/1984 o el RD 2271/2004 (nombres en `tools/construir.py`).
 
 ## Orígenes
 
