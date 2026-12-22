@@ -1,0 +1,1387 @@
+{
+ "au-26-001": {
+  "en_clase": [
+   "Para concursar hay que llevar dos años en el destino definitivo. La primera plaza tras la oposición ya es definitiva, así que una funcionaria recién nombrada tampoco puede concursar antes, salvo dentro de su Secretaría de Estado."
+  ],
+  "justificaciones": [
+   "No. Un año no aparece en ninguna parte del **art. 41.2**: el mínimo general es de dos.",
+   "Es esta. La regla general del **art. 41.2** es permanecer **dos años** en cada puesto de destino definitivo para poder concursar. Tiene excepciones (misma Secretaría de Estado, supresión, remoción), pero la cifra es dos.",
+   "No. Seis meses no es plazo de este artículo. El mínimo es de dos años.",
+   "No. Sí hay mínimo: dos años. Lo que no hay es mínimo en las excepciones (misma Secretaría de Estado, supresión o remoción del puesto)."
+  ],
+  "truco": [
+   "**Dos años, salvo en tu Secretaría de Estado.** Fuera de ella, a esperar. Si no hay Secretaría de Estado, vale todo el Ministerio."
+  ]
+ },
+ "au-26-002": {
+  "en_clase": [
+   "Plazo posesorio: tres días hábiles si no cambias de residencia (de un ministerio de Madrid a otro de Madrid), un mes si cambias de residencia o reingresas al servicio activo."
+  ],
+  "justificaciones": [
+   "Es esta. Sin cambio de residencia son **tres días hábiles** (**art. 48.1**). Ejemplo del profesor: estás en Madrid, concursas a otro ministerio también en Madrid y tienes tres días para tomar posesión.",
+   "No. Tres, sí, pero **hábiles**, no naturales: no cuentan sábados, domingos ni festivos.",
+   "No. Diez días no es plazo posesorio de este artículo. Son tres hábiles, o un mes con cambio de residencia.",
+   "No. Ni son diez ni son naturales. Tres días **hábiles**."
+  ],
+  "truco": [
+   "**Tres hábiles o un mes.** Mismo municipio, tres; otra ciudad o reingreso, un mes."
+  ]
+ },
+ "au-26-003": {
+  "en_clase": [
+   "Solo una situación impide concursar: la suspensión firme, mientras dure. Con la supresión del puesto no hay que esperar los dos años (tampoco con remoción)."
+  ],
+  "justificaciones": [
+   "No. Desde cualquier situación **menos** una: el suspenso en firme no puede concursar mientras dure la suspensión (**art. 41.1**). Un excedente voluntario sí puede (cuando lleve el tiempo mínimo de su excedencia).",
+   "Es esta. Si te suprimen el puesto no tienes culpa de nada y estás provisional: no tienes que esperar los **dos años** para concursar (**art. 41.2**). Lo mismo si te remueven.",
+   "No. Los miembros de la comisión de valoración son de un grupo **igual o superior** al exigido para los puestos, no necesariamente superior (**art. 46.1**). Lo de «en todo caso... superior» es la trampa.",
+   "No. Es justo la situación que lo impide. El suspenso en firme **no puede participar** mientras dure la suspensión (**art. 41.1**)."
+  ],
+  "truco": [
+   "En las opciones largas, busca **«en todo caso»**: casi siempre es la trampa. Aquí la correcta es la que habla de una excepción."
+  ],
+  "razona": [
+   "**Dato clave:** hay que encontrar la única afirmación **cierta** sobre concursos.",
+   "Descarta «todos desde cualquier situación» y «suspensos en firme pueden participar»: el suspenso en firme **no puede** (**art. 41.1**).",
+   "Descarta «grupo superior en todo caso»: la comisión es de grupo **igual o superior** (**art. 46.1**). El «en todo caso» delata la trampa.",
+   "Queda la supresión del puesto: quien lo pierde no tiene que esperar los **dos años** (**art. 41.2**)."
+  ]
+ },
+ "au-26-004": {
+  "en_clase": [
+   "Grado personal consolidado: se valora siempre en sentido positivo, nunca resta. Cuanto más cerca esté tu grado del nivel del puesto que pides, más puntos."
+  ],
+  "justificaciones": [
+   "No. El grado se compara con el nivel del puesto **solo si lo dice la convocatoria**; el «en todo caso» de esta opción es lo que falla (**art. 44.1.b**).",
+   "Es esta. El grado consolidado se valora **en todo caso y en sentido positivo**, según tu posición en el intervalo de niveles de tu Cuerpo o Escala (**art. 44.1.b**). Ejemplo del profesor: con grado 17 pidiendo un nivel 17 tienes más puntos que con grado 16, pero nadie te da puntos negativos.",
+   "No. No es una garantía del puesto que dependa de la convocatoria: se valora siempre, no «salvo que lo determine la convocatoria».",
+   "No. También se valora en los **concursos específicos**, en su primera fase (**art. 45.1**)."
+  ],
+  "truco": [
+   "Grado consolidado: **siempre y en positivo**. Si una opción dice que no se valora o que puede restar, es falsa."
+  ]
+ },
+ "au-26-005": {
+  "en_clase": [
+   "Clarísima pregunta de examen: el concurso se resuelve en dos meses desde que acaba el plazo de solicitudes. En un supuesto aparecerán los 15 días hábiles de solicitudes y los dos meses de resolución juntos."
+  ],
+  "justificaciones": [
+   "No. Un mes es el plazo de nombramiento en la **libre designación** (**art. 56.1**), no el de resolver un concurso.",
+   "No. Los dos meses son los correctos, pero se cuentan desde el día siguiente al **fin del plazo de solicitudes**, no desde la publicación de la convocatoria.",
+   "No. Falla el plazo (un mes) y falla el inicio (la publicación). Mezcla dos errores.",
+   "Es esta. **Dos meses desde el día siguiente al fin del plazo de presentación de solicitudes**, salvo que la convocatoria fije otro (**art. 47.1**)."
+  ],
+  "truco": [
+   "**Concurso: dos meses desde que cierran las solicitudes.** Libre designación: un mes, prorrogable otro."
+  ]
+ },
+ "au-26-006": {
+  "en_clase": [
+   "Cada cese y cada toma de posesión es un hecho relevante que se anota en el Registro Central de Personal. Lo comunica el órgano de personal de tu ministerio, no tú, en tres días hábiles. La inscripción es solo el acto inicial (el nombramiento); lo demás son anotaciones."
+  ],
+  "justificaciones": [
+   "No. Cinco naturales no es el plazo. Son **tres días hábiles**.",
+   "No. Tres es el número, pero cinco no. Y de nuevo, son tres.",
+   "No. Tres, sí, pero **hábiles**, no naturales.",
+   "Es esta. Las diligencias de cese y toma de posesión se comunican al Registro Central de Personal en **tres días hábiles** desde su formalización (**art. 37**). Lo hace el órgano de personal, no el funcionario."
+  ],
+  "truco": [
+   "**Tres días hábiles** aparecen tres veces en estos artículos: cese, posesión sin cambio de residencia y comunicación al Registro."
+  ]
+ },
+ "au-26-007": {
+  "en_clase": [
+   "Plazos posesorios: tres días hábiles sin cambio de residencia, un mes con cambio de residencia o reingreso al servicio activo."
+  ],
+  "justificaciones": [
+   "No. Sin cambio de residencia son tres días, pero **hábiles**.",
+   "No. Si hay **reingreso al servicio activo** el plazo es de **un mes**, no de tres días.",
+   "Es esta. Con cambio de residencia, **un mes** (**art. 48.1**). Ejemplo del profesor: de Madrid a Barcelona, un mes.",
+   "No. «Treinta días hábiles» no existe en el artículo. Es **un mes**."
+  ],
+  "truco": [
+   "Tres hábiles: mismo sitio. **Un mes**: cambio de residencia o reingreso."
+  ]
+ },
+ "au-26-008": {
+  "en_clase": [
+   "Ojo con el verbo: la Secretaría de Estado de Función Pública **autoriza** las convocatorias, no las convoca. Convoca y resuelve el Subsecretario de cada ministerio."
+  ],
+  "justificaciones": [
+   "No. Las Comisiones Permanentes de Selección son órganos de **ingreso**, no de concursos de provisión.",
+   "No. No es el Gobierno, es la Secretaría de Estado de Función Pública.",
+   "Es esta. **Autoriza** la Secretaría de Estado de Función Pública, a iniciativa de los Departamentos ministeriales (**art. 39**). La convocatoria la hace el Subsecretario del ministerio.",
+   "No. El Ministro de Función Pública no autoriza los concursos y no necesita autorización del Gobierno."
+  ],
+  "truco": [
+   "**Autoriza** la Secretaría de Estado de Función Pública; **convoca** el Subsecretario. Dos verbos, dos órganos."
+  ]
+ },
+ "au-26-009": {
+  "en_clase": [
+   "Clarísima pregunta de examen: dos meses desde el fin de solicitudes."
+  ],
+  "justificaciones": [
+   "No. Un mes es el plazo de la libre designación.",
+   "No. Dos meses, sí, pero desde el fin del plazo de solicitudes, no desde la publicación.",
+   "Es esta. **Dos meses desde el día siguiente al fin del plazo de solicitudes**, salvo otro plazo en la convocatoria (**art. 47.1**).",
+   "No. Sí fija plazo: dos meses."
+  ],
+  "truco": [
+   "Concurso: **dos meses**. Libre designación: **un mes** (más otro de prórroga)."
+  ]
+ },
+ "au-26-010": {
+  "en_clase": [
+   "Desempate: se siguen los méritos por el mismo orden de la lista del art. 44.1. Los dos primeros son los que hay que recordar: méritos específicos y grado personal. Después trabajo desarrollado, cursos y antigüedad, y si aún empatan, el número en el proceso selectivo."
+  ],
+  "justificaciones": [
+   "No. La valoración del trabajo desarrollado es el **tercero** de la lista.",
+   "Es esta. El desempate sigue el orden del **art. 44.1**: primero **méritos específicos adecuados al puesto**, luego grado personal, trabajo desarrollado, cursos y antigüedad (**art. 44.4**).",
+   "No. El grado personal es el **segundo**, no el primero.",
+   "No. La antigüedad es el **último** mérito de la lista, no el primero."
+  ],
+  "truco": [
+   "Orden de los cinco méritos y del desempate: **E**specíficos, **G**rado, **T**rabajo, **C**ursos, **A**ntigüedad. Los dos primeros son los que caen."
+  ]
+ },
+ "au-26-011": {
+  "en_clase": [
+   "El plazo de instancias es de 15 días hábiles, tanto en concurso general como en específico, y se cuenta desde el día siguiente a la publicación en el BOE. En el supuesto práctico aparece junto a los dos meses de resolución."
+  ],
+  "justificaciones": [
+   "No. Son **quince** días, no veinte.",
+   "No. Quince, sí, pero **hábiles** y desde el día **siguiente** a la publicación.",
+   "Es esta. **Quince días hábiles** desde el día siguiente al de la publicación de la convocatoria en el BOE (**art. 42.2**).",
+   "No. Ni veinte ni naturales: quince hábiles."
+  ],
+  "truco": [
+   "**15 días hábiles** para pedir un concurso. El mismo número y la misma unidad para la libre designación."
+  ]
+ },
+ "au-26-012": {
+  "en_clase": [
+   "Los destinos de concurso son irrenunciables, con una sola excepción: otro destino obtenido por convocatoria pública antes de que acabe el plazo posesorio. Como son voluntarios, no dan derecho a indemnización por traslado (tú has querido concursar)."
+  ],
+  "justificaciones": [
+   "Es cierta (y no es la que se pide). Con carácter general el destino es **irrenunciable** (**art. 49.1**). Renunciar sin más sería abandono del servicio.",
+   "Es cierta. Los destinos de concurso son **voluntarios** (**art. 49.2**), porque nadie te obliga a concursar.",
+   "Es esta, la incorrecta. Precisamente por ser voluntarios, **no generan derecho a indemnización**, salvo las excepciones de las indemnizaciones por razón del servicio (**art. 49.2**). Tú elegiste trasladarte.",
+   "Es cierta. Es la única excepción a la irrenunciabilidad: otro destino por convocatoria pública obtenido **antes de acabar** el plazo posesorio (**art. 49.1**)."
+  ],
+  "truco": [
+   "Pregunta de «incorrecta»: busca la que **da dinero**. Voluntario = sin indemnización."
+  ]
+ },
+ "au-26-013": {
+  "en_clase": [
+   "Convivencia familiar: puedes condicionar tu petición a que tu cónyuge obtenga destino en el mismo municipio. O los dos o ninguno: si uno no lo consigue, las peticiones de los dos quedan anuladas."
+  ],
+  "justificaciones": [
+   "Es esta. **Convivencia familiar** y que ambos obtengan destino en **el mismo municipio** (**art. 41.3**). Ejemplo del profesor: condiciono mi petición a que mi pareja obtenga destino en el mismo municipio; si no, se anulan las dos.",
+   "No. «El mismo concurso» no es el requisito. Es **el mismo municipio**.",
+   "No. Eso es un **mérito** (destino previo del cónyuge funcionario, **art. 44.2.a**), no la petición condicionada del **art. 41.3**.",
+   "No. Provincia es demasiado amplio: el artículo dice **municipio**."
+  ],
+  "truco": [
+   "Petición condicionada: **mismo municipio**. Mérito del cónyuge: cónyuge **funcionario** con destino previo."
+  ]
+ },
+ "au-26-014": {
+  "en_clase": [
+   "El destino adjudicado es irrenunciable. Si no te incorporas, abandonas el servicio. Única excepción: que antes de acabar el plazo posesorio te den otro destino por convocatoria pública (por ejemplo, concursaste a Cultura y a Educación)."
+  ],
+  "justificaciones": [
+   "No. Concursar desde excedencia voluntaria por interés particular no es excepción: se puede concursar, pero lo que te adjudican es irrenunciable igual.",
+   "No. No basta con renunciar dentro del plazo posesorio. Hace falta haber obtenido **otro destino**.",
+   "No. La fuerza mayor no figura en el art. 49.1 como excepción.",
+   "Es esta. Solo si antes de acabar el plazo de toma de posesión has obtenido **otro destino mediante convocatoria pública** (**art. 49.1**), y entonces eliges entre los dos."
+  ],
+  "truco": [
+   "Irrenunciable. La única puerta de salida: **otro destino ganado por convocatoria**."
+  ]
+ },
+ "au-26-015": {
+  "en_clase": [
+   "Los cinco méritos del art. 44.1: específicos del puesto, grado personal, trabajo desarrollado, cursos y antigüedad. Las titulaciones académicas no se valoran en los concursos de traslado."
+  ],
+  "justificaciones": [
+   "No. Los méritos específicos adecuados al puesto sí son un mérito (**art. 44.1.a**), y de los más importantes.",
+   "Es esta. Las **titulaciones universitarias no son mérito** de concurso. El profesor lo dijo claro: licenciaturas y títulos no valen aquí; se valoran cursos concretos (**art. 44.1**).",
+   "No. El grado personal consolidado sí es mérito, y se valora siempre en positivo (**art. 44.1.b**).",
+   "No. La valoración del trabajo desarrollado sí es mérito (**art. 44.1.c**)."
+  ],
+  "truco": [
+   "Cinco méritos. Si aparece **titulación** entre las opciones, es el intruso."
+  ]
+ },
+ "au-26-016": {
+  "en_clase": [
+   "Dentro de tu Secretaría de Estado puedes concursar sin esperar dos años. Ejemplo del profesor: de la Dirección General de la Carne a la del Pescado sí (misma Secretaría de Estado); a la de espirituosos, que cuelga de otra, no."
+  ],
+  "justificaciones": [
+   "Es esta. La excepción de los dos años es el ámbito de **una Secretaría de Estado** (**art. 41.2**).",
+   "No. El Departamento ministerial solo cuenta **en defecto** de Secretaría de Estado. Si la hay, manda ella.",
+   "No. La Administración territorial no figura como excepción.",
+   "No. La Administración en el exterior tampoco es excepción."
+  ],
+  "truco": [
+   "**Dos años, salvo en tu Secretaría de Estado.** Fuera de ella, a esperar. Si no hay Secretaría de Estado, vale todo el Ministerio."
+  ]
+ },
+ "au-26-017": {
+  "en_clase": [
+   "Antigüedad: años completos de servicios (siete años y medio valen como siete). Cuentan los prestados antes de ser funcionario de carrera (interino, laboral, eventual), pero no los simultáneos."
+  ],
+  "justificaciones": [
+   "Es cierta. Se valora **por años** de servicios.",
+   "Es cierta. Se computan los servicios **reconocidos** anteriores a ser funcionario de carrera (como interino o laboral).",
+   "Es esta, la incorrecta. Los servicios **simultáneos con otros ya alegados no se computan**. Ejemplo del profesor: si trabajas dos años en dos puestos compatibles a la vez, cuentan como dos años, no como cuatro.",
+   "Es cierta. El baremo puede dar distinta puntuación según el Cuerpo o Escala en que se prestaron."
+  ],
+  "truco": [
+   "Antigüedad: por **años**, cuentan los **anteriores reconocidos**, **no** los simultáneos."
+  ]
+ },
+ "au-26-018": {
+  "en_clase": [
+   "Conciliación (art. 44.2): destino previo del cónyuge funcionario, cuidado de hijos hasta 12 años y cuidado de familiar hasta el segundo grado. Entre los tres suman como máximo lo que valga la antigüedad."
+  ],
+  "justificaciones": [
+   "Es esta. **Destino previo del cónyuge funcionario**, obtenido por convocatoria pública (**art. 44.2.a**). Ejemplo del profesor: tu cónyuge funcionario está en Sevilla y tú pides un puesto en Sevilla.",
+   "No. Los hijos, hasta los **doce** años, no catorce (**art. 44.2.b**).",
+   "No. Familiar hasta el **segundo** grado de consanguinidad o afinidad, no el cuarto (**art. 44.2.c**).",
+   "No. El reglamento habla de **cónyuge**; la pareja de hecho no figura en este artículo."
+  ],
+  "truco": [
+   "**12** años de hijos, **2.º** grado de familiar, cónyuge **funcionario**."
+  ]
+ },
+ "au-26-019": {
+  "en_clase": [
+   "La puntuación de cada mérito no puede pasar del 40 % ni bajar del 10 % del total. En clase sonó 15 % pero los apuntes del profe dicen 10 %."
+  ],
+  "justificaciones": [
+   "No. El máximo es el 40 %, no el 50 %, y el mínimo el 10 %, no el 15 %.",
+   "No. El 50 % de máximo y el 5 % de mínimo no son las cifras del **art. 44.3**.",
+   "No. El máximo es correcto (40 %), pero el mínimo es el **10 %**, no el 5 %.",
+   "Es esta. Ningún mérito **más del 40 % ni menos del 10 %** de la puntuación máxima total (**art. 44.3**). Así ningún mérito decide por sí solo ni queda simbólico."
+  ],
+  "truco": [
+   "**40 y 10.** Ningún mérito manda solo (tope 40) ni es testimonial (mínimo 10)."
+  ]
+ },
+ "au-26-020": {
+  "en_clase": [
+   "Concurso específico: dos fases. En la primera, los méritos generales (grado, trabajo, cursos y antigüedad). En la segunda, solo los méritos específicos, con memoria o entrevista. Hay mínimo en cada fase y gana quien suma más entre las dos."
+  ],
+  "justificaciones": [
+   "Es cierta. Los específicos **pueden constar de dos fases** (**art. 45.1**).",
+   "Es esta, la incorrecta. La propuesta recae en quien obtiene **más puntos sumando las dos fases**, no en quien gana la segunda (**art. 45.6**). Ejemplo del profesor: con 80 en la primera y un mínimo de 13 sobre 20 en la segunda; sin el mínimo en la segunda no hay puesto aunque tengas 80.",
+   "Es cierta. La convocatoria fija las puntuaciones máximas y **mínimas** de cada fase (**art. 45.3**).",
+   "Es cierta. La segunda fase valora **solo** los méritos específicos adecuados al puesto (**art. 45.1**)."
+  ],
+  "truco": [
+   "Específico: **dos mínimos** para pasar, **una suma** para ganar."
+  ]
+ },
+ "au-26-021": {
+  "en_clase": [
+   "Tres figuras del cese: ordinario (tres días hábiles), diferido (hasta 20 días hábiles, lo decide el Subsecretario del ministerio de origen) y aplazado (hasta 3 meses en total, lo decide la Secretaría de Estado de Función Pública). Clarísima pregunta de examen."
+  ],
+  "justificaciones": [
+   "Es esta. El **Subsecretario de origen** puede diferir el cese **hasta veinte días hábiles** por necesidades del servicio (**art. 48.2**). Ejemplo del profesor: dejas un proyecto a medias o tienes que formar a un compañero.",
+   "No. Son **hábiles**, no naturales.",
+   "No. Quince no es la cifra. Son veinte.",
+   "No. Ni quince ni naturales."
+  ],
+  "truco": [
+   "**Diferido = 20** (Subsecretario). **Aplazado = 3 meses** (Secretaría de Estado). La «A» de aplazado va con la «A» de tres meses."
+  ]
+ },
+ "au-26-022": {
+  "en_clase": [
+   "Cese aplazado: hasta tres meses, decisión excepcional de la Secretaría de Estado de Función Pública a propuesta del Departamento. El profe lo recordó así: aplazado tiene tres «a», tres meses."
+  ],
+  "justificaciones": [
+   "Es esta. **Tres meses** como máximo (incluidos los veinte días hábiles del diferido), decide la Secretaría de Estado de Función Pública (**art. 48.2**).",
+   "No. Son tres meses, no dos.",
+   "No. Treinta días naturales no es una cifra de este artículo.",
+   "No. Veinte días hábiles es lo que difiere el Subsecretario, no el aplazamiento."
+  ],
+  "truco": [
+   "**Aplazado: tres a, tres meses.** Y quien decide es más alto: la Secretaría de Estado."
+  ]
+ },
+ "au-26-023": {
+  "en_clase": [
+   "El plazo posesorio es servicio activo a todos los efectos (cobras, cuenta antigüedad, consolidas grado), con dos excepciones: reingreso desde excedencia voluntaria y desde excedencia por cuidado de hijos pasado el primer año. El profe dijo que no le busques la lógica, solo apréndelo."
+  ],
+  "justificaciones": [
+   "No. «En todo caso» es falso: hay dos excepciones.",
+   "Es cierta, pero incompleta. La excedencia voluntaria es una de las dos excepciones (**art. 48.4**), y la otra está en la c.",
+   "Es cierta, pero incompleta. La excedencia por cuidado de hijos pasado el primer año es la otra excepción, y falta la b.",
+   "Es esta. **b y c son correctas**: las dos son excepciones del **art. 48.4**."
+  ],
+  "truco": [
+   "Plazo posesorio = servicio activo, **salvo** excedencia voluntaria y excedencia de hijos **pasado el primer año**."
+  ]
+ },
+ "au-26-024": {
+  "en_clase": [
+   "Prórroga de incorporación: solo con cambio de residencia, por razones justificadas, hasta veinte días hábiles más, a petición del interesado, y la concede el Subsecretario del ministerio de destino."
+  ],
+  "justificaciones": [
+   "Es cierta. Hasta **veinte días hábiles** (**art. 48.2**).",
+   "Es cierta. Solo cuando el destino **implica cambio de residencia**.",
+   "Es esta, la incorrecta. Solo se concede **a solicitud del interesado**, nunca de oficio (**art. 48.2**). Nadie te alarga el plazo sin que lo pidas.",
+   "Es cierta. Se exigen **razones justificadas**, concepto que valora el Subsecretario."
+  ],
+  "truco": [
+   "Prórroga: **a petición**, con **cambio de residencia**, por **razones justificadas**, 20 hábiles, la da el Subsecretario del **destino**."
+  ]
+ },
+ "au-26-025": {
+  "en_clase": [
+   "Si te remueven de un puesto de concurso te dan un puesto provisional en tu mismo municipio, de tu Cuerpo o Escala, no inferior en más de dos niveles a tu grado personal (no al del puesto que ocupabas), con efectos desde el día siguiente al cese."
+  ],
+  "justificaciones": [
+   "Es esta. Puesto **provisional**, de tu Cuerpo o Escala, en el mismo municipio y **no inferior en más de dos niveles a tu grado personal** (**art. 50.5**). Ejemplo del profesor: grado 18, el provisional tiene que ser como mínimo de nivel 16.",
+   "No. No tiene que ser equivalente: puede ser hasta dos niveles inferior.",
+   "No. La referencia no es el puesto que desempeñabas, sino tu **grado personal**. Por eso importa tanto consolidar grado.",
+   "No. Falla las dos cosas: ni equivalente ni referido al puesto."
+  ],
+  "truco": [
+   "**Dos niveles por debajo de tu GRADO**, no del puesto. El grado es lo tuyo; el puesto es prestado."
+  ]
+ },
+ "au-26-026": {
+  "en_clase": [
+   "Cesado en libre designación: lo mismo que el removido de concurso. Puesto provisional, de tu Cuerpo o Escala, mismo municipio y no inferior en más de dos niveles a tu grado personal, con efectos desde el día siguiente al cese."
+  ],
+  "justificaciones": [
+   "No. No es definitivo, es **provisional**: hasta que consigas otro por concurso o libre designación.",
+   "No. Es provisional, no definitivo.",
+   "No. Son **dos** niveles, no uno.",
+   "Es esta. **Provisionalmente, en el mismo municipio, no inferior en más de dos niveles a su grado personal** (**art. 58.2**)."
+  ],
+  "truco": [
+   "Cesado de libre designación = removido de concurso: **dos niveles bajo tu grado, provisional**."
+  ]
+ },
+ "au-26-027": {
+  "en_clase": [
+   "En la libre designación el plazo de solicitudes es igual que en el concurso: 15 días hábiles. Y el plazo de toma de posesión también es el mismo (tres días hábiles o un mes)."
+  ],
+  "justificaciones": [
+   "No. Son hábiles, no naturales.",
+   "Es esta. **Quince días hábiles** desde la publicación, igual que en los concursos (**art. 53**).",
+   "No. Ni veinte ni naturales.",
+   "No. Veinte no. Son quince."
+  ],
+  "truco": [
+   "Libre designación: **15 hábiles** de solicitud. Lo que cambia respecto al concurso es el plazo de **nombramiento** (un mes)."
+  ]
+ },
+ "au-26-028": {
+  "en_clase": [
+   "Libre designación: subdirector general, delegados y directores territoriales o provinciales, secretarías de altos cargos y lo que fije la RPT. Un jefe de negociado va siempre por concurso."
+  ],
+  "justificaciones": [
+   "Sí se provee así. El **Subdirector General** va por libre designación (**art. 51.2**). Es el techo del funcionario de carrera.",
+   "Sí se provee así. Las secretarías de **alto cargo** van por libre designación (**art. 51.2**).",
+   "Es esta. Un Jefe de Negociado **no está en la lista del art. 51.2** y se provee por concurso, el sistema normal.",
+   "Sí se provee así. Delegados y directores **territoriales o provinciales** van por libre designación (**art. 51.2**)."
+  ],
+  "truco": [
+   "Lista del 51.2: **Subdirector, secretarías de altos cargos, directores territoriales**. Todo lo demás, concurso."
+  ]
+ },
+ "au-26-029": {
+  "en_clase": [
+   "Nombramiento en libre designación: un mes desde el fin de solicitudes, prorrogable un mes más. Si solo te dicen «un mes» a secas, ojo con la coletilla de la prórroga."
+  ],
+  "justificaciones": [
+   "Es esta. **Un mes, prorrogable hasta otro mes más** (**art. 56.1**).",
+   "No. La prórroga es de **un mes**, no de quince días.",
+   "No. El plazo ordinario es de un mes, no dos. Dos meses es el del concurso.",
+   "No. Es un mes más, no dos."
+  ],
+  "truco": [
+   "**Libre designación: 1 + 1.** Concurso: 2 a secas."
+  ]
+ },
+ "au-26-030": {
+  "en_clase": [
+   "Cesado de libre designación: puesto provisional, mismo municipio, no inferior en más de dos niveles a tu grado personal. El mismo municipio no se aplica a quien está destinado en el exterior: si cesan a alguien en Chengdu, no le buscan otro puesto allí."
+  ],
+  "justificaciones": [
+   "No. Son dos niveles, no tres.",
+   "No. Dos niveles es correcto, pero el municipio no puede ser «mismo o distinto»: es el **mismo municipio**, salvo en el exterior.",
+   "No. Falla el nivel (son dos, no uno) y el municipio (el mismo).",
+   "Es esta. **No inferior en más de dos niveles a su grado personal, en el mismo municipio** (**art. 58.2**)."
+  ],
+  "truco": [
+   "Dos niveles bajo tu grado, **mismo municipio**. Excepción: el exterior."
+  ]
+ },
+ "of-22-001": {
+  "en_clase": [
+   "Comisión de valoración: la sustituye al tribunal en los concursos. Los sindicatos tienen derecho a designar miembros, pero no obligación; con voz y voto, siempre en minoría respecto a la Administración. Los asesores sí van con voz y sin voto."
+  ],
+  "justificaciones": [
+   "No. Sí pueden: es un **derecho** de los sindicatos suficientemente representativos.",
+   "No. No depende de que haya solicitantes afiliados.",
+   "No. Los sindicatos son miembros **con voz y voto**. Voz sin voto es la condición de los **asesores**.",
+   "Es esta. Participan **como un miembro más** de la comisión, en los términos de las normas (**art. 46.1**): con voz y voto, aunque sin igualar ni superar el número de miembros de la Administración."
+  ],
+  "truco": [
+   "Sindicato = **miembro** (voz y voto, minoría). Asesor = **voz sin voto**."
+  ]
+ },
+ "of-22-002": {
+  "en_clase": [
+   "Concurso: autoriza la Secretaría de Estado de Función Pública, convoca el Subsecretario y se publica en el BOE. En los específicos, un miembro de la comisión se propone por el centro directivo al que están adscritos los puestos, así que no se abstienen."
+  ],
+  "justificaciones": [
+   "Es cierta. Las convocatorias las **autoriza** la Secretaría de Estado de Función Pública (**art. 39**).",
+   "Es esta, la incorrecta. En los concursos específicos, **al menos un miembro** de la comisión se designa **a propuesta del centro directivo** al que están adscritos los puestos (**art. 46.1**). No se abstienen: están dentro.",
+   "Es cierta. Las convocatorias se publican en el **BOE** (**art. 38.2**).",
+   "Es cierta. En los concursos específicos caben **memorias y entrevistas** en la segunda fase (**art. 45.1**)."
+  ],
+  "truco": [
+   "Concurso específico: el centro directivo del puesto **sí** pone un miembro."
+  ]
+ },
+ "of-22-003": {
+  "en_clase": [
+   "Antigüedad: años de servicios, incluidos los anteriores a ser funcionario de carrera (interino, laboral). No cuentan los simultáneos."
+  ],
+  "justificaciones": [
+   "No. Cada Ministerio convoca y resuelve **sus** concursos, a través de su Subsecretario (**art. 40.1**). Solo los concursos unitarios (auxiliares y administrativos de varios ministerios) los lleva el Ministerio de Función Pública.",
+   "No. Cualquier situación **menos** la suspensión firme (**art. 41.1**).",
+   "No. Solo se valoran los cursos **incluidos en la convocatoria**, de organismos oficiales y relacionados con el puesto (**art. 44.1.d**). Ejemplo del profesor: para un cajero pagador valen los cursos de Sorolla, no uno de Word.",
+   "Es esta. La antigüedad se valora **por años de servicios**, y cuentan los reconocidos **antes** de ser funcionario de carrera (**art. 44.1.e**)."
+  ],
+  "truco": [
+   "Cursos: **solo los de la convocatoria**. Si dice «todos los cursos», es falso."
+  ]
+ },
+ "of-22-004": {
+  "en_clase": [
+   "15 días hábiles para solicitudes, tanto en concurso general como específico."
+  ],
+  "justificaciones": [
+   "Es esta. **Quince días hábiles** (**art. 42.2**).",
+   "No. Quince, sí, pero **hábiles**.",
+   "No. Son quince, no veinte.",
+   "No. Ni veinte ni naturales."
+  ],
+  "truco": [
+   "**15 hábiles.**"
+  ]
+ },
+ "of-22-005": {
+  "en_clase": [
+   "Comisión de valoración: mínimo cuatro miembros designados por la autoridad convocante (el Subsecretario), uno al menos a propuesta del centro directivo de personal. Se puede añadir uno de la Secretaría de Estado de Función Pública. Sindicatos: los que tengan más del 10 % de representantes en las Administraciones públicas. Los miembros, de grupo igual o superior al de los puestos."
+  ],
+  "justificaciones": [
+   "No. Son **cuatro**, no cinco, el mínimo. Sí se puede añadir un miembro de la Secretaría de Estado, pero el número está mal.",
+   "Es esta. **Mínimo cuatro**, uno al menos a propuesta del **centro directivo de personal** (**art. 46.1**).",
+   "No. El umbral sindical es **más del 10 %**, no del 5 %.",
+   "No. Pertenecer a un grupo **igual o superior**, no superior. Ejemplo del profesor: si el puesto es de C1, vale un C1 o un A."
+  ],
+  "truco": [
+   "**4** miembros de la Administración, **10 %** de sindicatos, grupo **igual o superior**."
+  ]
+ },
+ "of-22-006": {
+  "en_clase": [
+   "Cese y toma de posesión se anotan en el Registro Central de Personal, que los recibe del órgano de personal en tres días hábiles."
+  ],
+  "justificaciones": [
+   "No. Son **tres** días, no cuatro.",
+   "Es esta. **Tres días hábiles** desde su formalización (**art. 37**).",
+   "No. Son tres días hábiles, no cinco naturales.",
+   "No. Son tres días hábiles, no cinco."
+  ],
+  "truco": [
+   "Registro Central de Personal: **3 hábiles**."
+  ]
+ },
+ "of-22-007": {
+  "en_clase": [
+   "Plazos posesorios: tres días hábiles sin cambio de residencia; un mes con cambio de residencia o reingreso."
+  ],
+  "justificaciones": [
+   "No. Ocho días no. Son **tres** hábiles.",
+   "Es esta. **Tres días hábiles o un mes** si hay cambio de residencia o reingreso (**art. 48.1**).",
+   "No. Lo fija el reglamento, no la resolución del concurso.",
+   "No. Son **hábiles**, no naturales."
+  ],
+  "truco": [
+   "**3 hábiles o 1 mes.**"
+  ]
+ },
+ "of-22-008": {
+  "en_clase": [
+   "Concurso general: una sola fase, con los cinco méritos. Concurso específico: dos fases; los específicos se dejan para la segunda."
+  ],
+  "justificaciones": [
+   "No. En el general también se valoran los méritos específicos del puesto (**art. 44.1.a**), junto con los otros cuatro.",
+   "Es esta. En el específico, los **méritos específicos** se valoran en una **segunda fase** (**art. 45.1**), con mínimo propio.",
+   "No. El reglamento no limita el específico a un nivel concreto.",
+   "No. En el específico la **primera fase** valora grado, trabajo, cursos y antigüedad. Solo la **segunda** es exclusiva de los específicos."
+  ],
+  "truco": [
+   "Específico = **dos fases**. En la segunda solo cuentan los **méritos específicos** y no se compensan con antigüedad."
+  ]
+ },
+ "of-22-009": {
+  "en_clase": [
+   "Destino de concurso irrenunciable salvo otro destino por convocatoria pública antes de tomar posesión."
+  ],
+  "justificaciones": [
+   "No. La fuerza mayor no es excepción.",
+   "Es esta. Otro destino obtenido por **convocatoria pública** antes de que acabe el plazo de posesión (**art. 49.1**).",
+   "No. Concursar desde excedencia particular no cambia la regla.",
+   "No. Renunciar dentro del plazo no basta."
+  ],
+  "truco": [
+   "Una sola excepción: **otro destino ganado**."
+  ]
+ },
+ "of-22-010": {
+  "en_clase": [
+   "Comisión de valoración: mínimo cuatro miembros de la Administración."
+  ],
+  "justificaciones": [
+   "Es esta. **Cuatro miembros** como mínimo (**art. 46.1**).",
+   "No. Cinco es el número de los tribunales de ingreso (impar, mínimo cinco).",
+   "No. Son cuatro.",
+   "No. Son cuatro."
+  ],
+  "truco": [
+   "Tribunal: **5**, impar. Comisión de valoración: **4**."
+  ]
+ },
+ "of-22-011": {
+  "en_clase": [
+   "Supuesto de nuevo ingreso con seis meses de destino: puede concursar dentro de su Secretaría de Estado sin esperar los dos años."
+  ],
+  "justificaciones": [
+   "No. Hay excepciones: la Secretaría de Estado, la supresión y la remoción.",
+   "No. El mínimo es de **dos** años, no uno, y además hay excepciones.",
+   "No. Fuera de las excepciones necesita dos años.",
+   "Es esta. Puede, **si el puesto está en el ámbito de su misma Secretaría de Estado** (**art. 41.2**): la primera plaza tras el proceso selectivo ya es definitiva, pero dentro de la Secretaría de Estado no se exigen los dos años."
+  ],
+  "truco": [
+   "**Dos años, salvo en tu Secretaría de Estado.** Fuera de ella, a esperar. Si no hay Secretaría de Estado, vale todo el Ministerio."
+  ],
+  "razona": [
+   "**Dato clave:** tomó posesión hace **seis meses** en su primer destino, que ya es definitivo (la primera plaza tras la oposición se equipara a una de concurso).",
+   "Regla general: **dos años** en destino definitivo (**art. 41.2**). Aún no los tiene.",
+   "Mira **dónde** está el puesto que pide: si está en su **misma Secretaría de Estado**, no se exige el plazo.",
+   "Por eso la única respuesta válida es la que condiciona a la misma Secretaría de Estado. «Sí en cualquier caso» y «no en ningún caso» sobran."
+  ]
+ },
+ "of-22-012": {
+  "en_clase": [
+   "Diferir el cese: Subsecretario de origen, hasta veinte días hábiles, comunicándolo a la unidad de destino."
+  ],
+  "justificaciones": [
+   "No. Tres meses es el **aplazamiento** excepcional de la Secretaría de Estado.",
+   "Es esta. **Hasta veinte días hábiles** (**art. 48.2**), comunicándolo a la unidad de destino.",
+   "No. Son veinte, no diez.",
+   "No. Sí se puede, por necesidades del servicio."
+  ],
+  "truco": [
+   "Subsecretario origen: **20 hábiles**. Secretaría de Estado: **3 meses**."
+  ],
+  "razona": [
+   "**Dato clave:** el ministerio de origen necesita que el funcionario siga allí «por necesidades del servicio».",
+   "¿Quién decide en el origen? El **Subsecretario**. ¿Cuánto? Hasta **veinte días hábiles** (cese diferido, **art. 48.2**).",
+   "Descarta tres meses (eso es el aplazamiento de la Secretaría de Estado) y diez días (no existe)."
+  ]
+ },
+ "of-22-013": {
+  "en_clase": [
+   "Quién no puede concursar: el suspenso en firme mientras dure la suspensión. Un excedente por interés particular puede una vez cumplidos sus dos años de excedencia."
+  ],
+  "justificaciones": [
+   "Es esta. **Suspensos en firme** mientras dure la suspensión (**art. 41.1**). Es la única situación desde la que no se puede concursar.",
+   "No. Pueden concursar. Si llevan menos de dos años, no, pero porque la excedencia les obliga a esperar, no por el art. 41.",
+   "No. Lo que se exige son dos años en el **puesto**, no de antigüedad, y con excepciones.",
+   "No. Pueden participar: la comisión de servicios no impide concursar."
+  ],
+  "truco": [
+   "Una sola situación prohibida: **suspensión firme**."
+  ]
+ },
+ "of-22-014": {
+  "en_clase": [
+   "Plazos posesorios, igual que antes: tres hábiles o un mes."
+  ],
+  "justificaciones": [
+   "No. Son **tres** días, no dos.",
+   "Es esta. **Tres días hábiles o un mes** (**art. 48.1**).",
+   "No. Dos naturales no es la cifra.",
+   "No. Son **hábiles**."
+  ],
+  "truco": [
+   "**3 hábiles o 1 mes.**"
+  ]
+ },
+ "of-22-015": {
+  "en_clase": [
+   "Pregunta con maldad: nueva funcionaria en una Secretaría de Estado que quiere concursar a la Subsecretaría del mismo departamento. La Subsecretaría está fuera de la Secretaría de Estado, así que hay que esperar dos años."
+  ],
+  "justificaciones": [
+   "No. Su destino inicial **sí** es definitivo: la primera plaza tras el proceso selectivo se equipara a una de concurso (**art. 26.1**).",
+   "No. La excepción no se aplica: la **Subsecretaría no está dentro** de la Secretaría de Estado.",
+   "Es esta. No ha cumplido **dos años** en el destino definitivo y el puesto pedido está **fuera** de su Secretaría de Estado (**art. 41.2**). El profesor insistió: la Subsecretaría cuelga directamente del Ministro, no de ninguna Secretaría de Estado.",
+   "No. No se exige que sea un puesto de las mismas características."
+  ],
+  "truco": [
+   "Mira **dónde** está el puesto pedido: si cuelga de otra rama (Subsecretaría), a esperar dos años."
+  ],
+  "razona": [
+   "**Dato clave:** lleva **tres meses** en una **Secretaría de Estado** y quiere ir a la **Subsecretaría** del mismo ministerio.",
+   "¿Su destino es definitivo? Sí, el inicial lo es (**art. 26.1**). Descarta la A.",
+   "¿Tiene dos años? No. Entonces solo podría concursar sin esperar si el puesto estuviera en **su Secretaría de Estado**.",
+   "La Subsecretaría cuelga directamente del Ministro, no de ninguna Secretaría de Estado. La excepción no vale (descarta la B).",
+   "Hay que esperar **dos años** (**art. 41.2**): respuesta C."
+  ]
+ },
+ "of-22-016": {
+  "en_clase": [
+   "Prórroga de incorporación: la concede el Subsecretario del ministerio donde te destinan, no el de origen. Hasta 20 días hábiles, solo con cambio de residencia, a petición y por razones justificadas."
+  ],
+  "justificaciones": [
+   "No. El Subsecretario de **origen** puede diferir el cese, no conceder la prórroga.",
+   "No. La Secretaría de Estado de Función Pública aplaza el cese hasta tres meses.",
+   "No. El de Función Pública no interviene: es el del **nuevo destino**.",
+   "Es esta. El **Subsecretario del Departamento de destino** (**art. 48.2**). Al de origen ya le da igual: «tú estabas en Cultura, Cultura se desentiende»."
+  ],
+  "truco": [
+   "Prórroga: la da el **destino**. Diferido: lo da el **origen**."
+  ],
+  "razona": [
+   "**Dato clave:** pide una **prórroga de incorporación** por causas justificadas y el destino implica **cambio de residencia**.",
+   "Esa prórroga no es del origen, es de **incorporación**: la concede quien te recibe, el **Subsecretario del Departamento de destino** (**art. 48.2**).",
+   "Descarta el de origen (difiere el cese), la Secretaría de Estado (aplaza el cese tres meses) y el de Función Pública (no interviene)."
+  ]
+ },
+ "of-22-017": {
+  "en_clase": [
+   "Aplazamiento del cese hasta tres meses: Secretaría de Estado de Función Pública, a propuesta del Departamento, por exigencias del normal funcionamiento de los servicios."
+  ],
+  "justificaciones": [
+   "No. El Subsecretario de origen difiere solo hasta veinte días hábiles.",
+   "No. El de destino concede la **prórroga de incorporación**, otra figura.",
+   "Es esta. **Secretaría de Estado de Función Pública** (**art. 48.2**).",
+   "No. No es el Ministro, es la Secretaría de Estado."
+  ],
+  "truco": [
+   "Tres meses = **Secretaría de Estado** (decisión excepcional)."
+  ]
+ },
+ "of-22-018": {
+  "en_clase": [
+   "Específico: 15 días hábiles igual que el general."
+  ],
+  "justificaciones": [
+   "Es esta. **Quince días hábiles**, también en los específicos (**art. 42.2**).",
+   "No. Son hábiles.",
+   "No. Son quince hábiles.",
+   "No. El plazo es el mismo en general y en específico."
+  ],
+  "truco": [
+   "**15 hábiles** en los dos tipos."
+  ],
+  "razona": [
+   "**Dato clave:** concurso **específico** publicado en el BOE.",
+   "El plazo de solicitudes es el mismo que en el general: **quince días hábiles** (**art. 42.2**). La última opción inventa un plazo distinto para cada tipo."
+  ]
+ },
+ "of-22-019": {
+  "en_clase": [
+   "Plazo posesorio: servicio activo a todos los efectos salvo reingreso desde excedencia voluntaria o por cuidado de hijos pasado el primer año."
+  ],
+  "justificaciones": [
+   "No. Es el **primer año**, no dos, y además falta la excedencia voluntaria.",
+   "No. «A todos los efectos» sin excepciones es falso.",
+   "No. Sí es servicio activo.",
+   "Es esta. Servicio activo **excepto** reingreso desde excedencia voluntaria o por cuidado de hijos pasado el primer año (**art. 48.4**)."
+  ],
+  "truco": [
+   "Dos excepciones: **voluntaria** y **hijos tras el 1.er año**."
+  ]
+ },
+ "of-22-020": {
+  "en_clase": [
+   "Conciliación: cónyuge funcionario, hijos hasta 12 años, familiar hasta el segundo grado. El cuidado de hijos y el de familiar no se suman entre sí."
+  ],
+  "justificaciones": [
+   "Sí puede valorarse: hijos hasta **doce** años, por naturaleza o adopción (**art. 44.2.b**).",
+   "Sí puede: familiar hasta el segundo grado por **discapacidad** (**art. 44.2.c**).",
+   "Sí puede: familiar hasta el segundo grado por **edad** (**art. 44.2.c**).",
+   "Es esta. Solo se valora el destino previo del **cónyuge funcionario** (**art. 44.2.a**). Ejemplo del profesor: tiene que ser funcionario con puesto obtenido por convocatoria pública."
+  ],
+  "truco": [
+   "Cónyuge **funcionario**, hijos **12**, familiar **2.º grado**."
+  ]
+ },
+ "of-22-021": {
+  "en_clase": [
+   "La libre designación es excepcional: puestos de especial responsabilidad o confianza, y lo dice la RPT (L en vez de C). No es el personal eventual, que asesora a políticos y no tiene por qué ser funcionario."
+  ],
+  "justificaciones": [
+   "No. La urgencia se cubre con **comisión de servicios**, que es temporal (**art. 64**).",
+   "Es esta. Cuando la **RPT** lo establece, atendiendo a la **naturaleza de las funciones** del puesto (**art. 36.1**).",
+   "No. Hay más puestos (**art. 51.2**): directores territoriales, secretarías de altos cargos y los que fije la RPT.",
+   "No. El personal de confianza y asesoramiento político es **personal eventual**, otra clase de empleado público."
+  ],
+  "truco": [
+   "Libre designación: la **RPT** lo marca con una **L**."
+  ]
+ },
+ "of-22-022": {
+  "en_clase": [
+   "Concurso: dos meses desde el fin de las solicitudes."
+  ],
+  "justificaciones": [
+   "No. Un mes es de la libre designación, y además se cuenta desde otro momento.",
+   "No. Son dos.",
+   "Es esta. **Dos meses** desde el día siguiente al fin de solicitudes (**art. 47.1**).",
+   "No. No hay prórroga hasta seis meses."
+  ],
+  "truco": [
+   "**2 meses.**"
+  ],
+  "razona": [
+   "**Dato clave:** concurso convocado en un ministerio, plazo para resolver.",
+   "Regla del **art. 47.1**: dos meses desde el día siguiente al fin de solicitudes, salvo otro plazo en la convocatoria.",
+   "Descarta «un mes» (libre designación), «tres meses» y «tres prorrogables a seis» (no existen)."
+  ]
+ },
+ "of-22-023": {
+  "en_clase": [
+   "Convocatoria de concurso: autoriza la Secretaría de Estado, comisión de mínimo cuatro, quince días hábiles de solicitudes, y los suspensos en firme no pueden participar."
+  ],
+  "justificaciones": [
+   "No. La autoriza la **Secretaría de Estado** de Función Pública, no la Ministra (**art. 39**).",
+   "No. Mínimo **cuatro**, no cinco (**art. 46.1**).",
+   "Es esta. **Quince días hábiles** desde la publicación en el BOE (**art. 42.2**).",
+   "No. No pueden participar mientras dure la suspensión (**art. 41.1**)."
+  ],
+  "truco": [
+   "En respuestas largas, comprueba **cada cifra**: aquí falla el 5 y falla el que autoriza."
+  ]
+ },
+ "of-22-024": {
+  "en_clase": [
+   "Concurso: dos meses."
+  ],
+  "justificaciones": [
+   "No. Seis meses no.",
+   "No. Tres meses no.",
+   "Es esta. **Dos meses** (**art. 47.1**).",
+   "No. Un mes es de la libre designación."
+  ],
+  "truco": [
+   "**2 meses.**"
+  ]
+ },
+ "of-22-025": {
+  "en_clase": [
+   "Secretarías de altos cargos: libre designación. Las secretarías de subdirectores generales (que no son altos cargos): concurso. Los altos cargos van de director general para arriba."
+  ],
+  "justificaciones": [
+   "No. La comisión de servicios es una forma **temporal**, no la cobertura definitiva (**art. 36.3**).",
+   "No. La reasignación de efectivos es para quien pierde el puesto por un Plan de Empleo (**art. 60**).",
+   "Es esta. El Secretario General Técnico es **alto cargo** y su secretaría se provee por **libre designación** (**art. 51.2**). Ejemplo del profesor: el que le gestiona la agenda al Director General, al Subsecretario o al Secretario de Estado.",
+   "No. El concurso sería para la secretaría de un **subdirector general**, que no es alto cargo."
+  ],
+  "truco": [
+   "Mira el jefe: **alto cargo** (de Director General para arriba) = libre designación. **Subdirector General** = concurso."
+  ],
+  "razona": [
+   "**Dato clave:** el puesto es **secretaría del titular de la Secretaría General Técnica**.",
+   "El SGT tiene rango de **Director General**, que es **alto cargo**. Su secretaría es de **alto cargo**.",
+   "Secretaría de alto cargo = **libre designación** (**art. 51.2**).",
+   "Descarta comisión de servicios (temporal), reasignación (plan de empleo) y concurso (secretaría de un subdirector)."
+  ]
+ },
+ "of-22-026": {
+  "en_clase": [
+   "Subdirector General: libre designación. Nombramiento en un mes, prorrogable un mes más."
+  ],
+  "justificaciones": [
+   "No. La prórroga es de un mes, no de dos.",
+   "Es esta. **Hasta un mes más** (**art. 56.1**).",
+   "No. Un mes, no tres.",
+   "No. La prórroga se mide en meses, no en quince días."
+  ],
+  "truco": [
+   "**1 + 1.**"
+  ],
+  "razona": [
+   "**Dato clave:** puesto de **Subdirector General** por libre designación, y no se llega al nombramiento en el mes.",
+   "Plazo de nombramiento: **un mes** desde el fin de solicitudes, prorrogable **un mes más** (**art. 56.1**).",
+   "Descarta dos y tres meses y los quince días."
+  ]
+ },
+ "of-22-027": {
+  "en_clase": [
+   "Subdirector General cesado: puesto provisional no inferior en más de dos niveles a su grado personal consolidado. Con grado 28, mínimo nivel 26. Podrían darle un 27, un 28 o incluso un 29."
+  ],
+  "justificaciones": [
+   "Es esta. **Grado 28, menos dos niveles, nivel 26** (**art. 58.2**). Cómo se razona: 1) mira el grado personal (28), no el nivel del puesto que tenía (30) ni el anterior (29). 2) resta dos niveles: 26. 3) ese es el suelo del puesto provisional.",
+   "No. Puede ser hasta dos niveles inferior al grado, no tiene que ser igual.",
+   "No. No tiene reserva de puesto: la libre designación implica libre cese.",
+   "No. Hay un **límite de nivel**: no más de dos por debajo del grado personal."
+  ],
+  "truco": [
+   "**Grado menos dos.** Ignora los números del puesto (30, 29): son señuelos."
+  ],
+  "razona": [
+   "**Dato clave:** cesado de libre designación; puesto nivel 30, anterior 29, **grado personal consolidado 28**.",
+   "¿Qué cuenta? El **grado personal** (28), no el nivel del puesto que ocupaba (30) ni el del anterior (29): son señuelos.",
+   "Regla del **art. 58.2**: puesto provisional del Cuerpo o Escala, mismo municipio, **no inferior en más de dos niveles** a su grado.",
+   "28 menos 2 = **26**. Podrían darle un 26, 27, 28 o más, pero no menos de 26.",
+   "Descarta la reserva de puesto (libre designación implica libre cese) y la «cualquier vacante» (hay límite de nivel)."
+  ]
+ },
+ "of-22-028": {
+  "en_clase": [
+   "Secretaría de un Subdirector General: concurso. El Subdirector no es alto cargo."
+  ],
+  "justificaciones": [
+   "No. Libre designación sería para secretarías de **alto cargo**; el Subdirector General no lo es.",
+   "No. Es temporal (**art. 36.3**).",
+   "Es esta. Concurso, el sistema normal (**art. 36.1**). Es una secretaría, pero no de un alto cargo.",
+   "No. Es para quien pierde el puesto por un Plan de Empleo (**art. 60**)."
+  ],
+  "truco": [
+   "**Subdirector General no es alto cargo.** Su secretaría, concurso."
+  ],
+  "razona": [
+   "**Dato clave:** el puesto es secretaría de una **Subdirección General**.",
+   "¿El Subdirector General es alto cargo? **No**. Los altos cargos van de Director General para arriba.",
+   "Secretaría de quien no es alto cargo = **concurso**, el sistema normal (**art. 36.1**).",
+   "Descarta libre designación (altos cargos), comisión de servicios (temporal) y reasignación (plan de empleo)."
+  ]
+ },
+ "of-22-029": {
+  "en_clase": [
+   "La libre designación solo se usa donde la RPT lo dice."
+  ],
+  "justificaciones": [
+   "No. No lo decide la Dirección General, lo determina la **RPT**.",
+   "No. Si el concurso queda desierto cabe comisión de servicios, no libre designación (**art. 64.2**).",
+   "Es esta. Cuando la **relación de puestos de trabajo** determine la libre designación como forma de provisión (**art. 36.1**).",
+   "No. Tampoco una resolución de la Subdirección General de Personal: lo fija la RPT."
+  ],
+  "truco": [
+   "**RPT = quien manda** sobre C o L."
+  ]
+ },
+ "of-22-030": {
+  "en_clase": [
+   "Alto cargo: de Director General para arriba. El Subdirector General no es alto cargo, y su secretaría es de concurso."
+  ],
+  "justificaciones": [
+   "Sí es libre designación: secretaría de alto cargo (el SGT lo es).",
+   "Sí es libre designación: secretaría del Director General (alto cargo).",
+   "Es esta. El Subdirector General **no es alto cargo**, así que su secretaría **no** va por libre designación (**art. 51.2**).",
+   "Sí es libre designación: secretaría de un alto cargo (Consejero del Consejo de Seguridad Nuclear)."
+  ],
+  "truco": [
+   "Pregunta de «NO»: el único que **no** es alto cargo es el **Subdirector General**."
+  ]
+ },
+ "vo-08-016": {
+  "en_clase": [
+   "Para concursar hay que llevar dos años en el destino definitivo. La primera plaza tras la oposición ya es definitiva, así que una funcionaria recién nombrada tampoco puede concursar antes, salvo dentro de su Secretaría de Estado."
+  ],
+  "justificaciones": [
+   "No. Hay excepciones: la misma Secretaría de Estado, o el Departamento si no la hay.",
+   "No. El mínimo es de dos años, no uno, y con excepciones.",
+   "No. Fuera de las excepciones hace falta esperar dos años.",
+   "Es esta. Dentro de su **Secretaría de Estado** o, en su defecto, de su **Ministerio**, no se exigen los dos años (**art. 41.2**)."
+  ],
+  "truco": [
+   "**Dos años, salvo en tu Secretaría de Estado.** Fuera de ella, a esperar. Si no hay Secretaría de Estado, vale todo el Ministerio."
+  ],
+  "razona": [
+   "**Dato clave:** seis meses en su primer destino. Primer paso: ¿es destino definitivo? Sí.",
+   "Segundo paso: ¿tiene los dos años de **art. 41.2**? No.",
+   "Tercer paso: ¿hay excepción? Sí, la misma **Secretaría de Estado** o, si no hay, el mismo Ministerio.",
+   "Descarta «en ningún caso» (hay excepción) y «en cualquier caso» (sin excepción no puede)."
+  ]
+ },
+ "vo-08-017": {
+  "en_clase": [
+   "Quién no puede concursar: el suspenso en firme mientras dure la suspensión."
+  ],
+  "justificaciones": [
+   "Es esta. **Suspensos en firme** mientras dure la suspensión (**art. 41.1**).",
+   "No. Pueden participar.",
+   "No. Se exigen dos años en el puesto, no de antigüedad, y con excepciones.",
+   "No. Pueden participar."
+  ],
+  "truco": [
+   "Una sola situación prohibida: **suspensión firme**."
+  ]
+ },
+ "vo-08-018": {
+  "en_clase": [
+   "15 días hábiles, general y específico."
+  ],
+  "justificaciones": [
+   "Es esta. **Quince días hábiles**, también en los específicos (**art. 42.2**).",
+   "No. Son hábiles.",
+   "No. Son quince hábiles.",
+   "No. El plazo es el mismo en los dos tipos."
+  ],
+  "truco": [
+   "**15 hábiles** en los dos."
+  ]
+ },
+ "vo-08-019": {
+  "en_clase": [
+   "Conciliación: cónyuge funcionario, hijos hasta 12 años, familiar hasta el segundo grado."
+  ],
+  "justificaciones": [
+   "Sí puede valorarse: hijos hasta **doce** años (**art. 44.2.b**).",
+   "Sí puede: familiar por **discapacidad** hasta el segundo grado (**art. 44.2.c**).",
+   "Sí puede: familiar por **edad** hasta el segundo grado (**art. 44.2.c**).",
+   "Es esta. Solo se valora el cónyuge **funcionario**, no cualquier cónyuge (**art. 44.2.a**)."
+  ],
+  "truco": [
+   "Cónyuge **funcionario**, hijos **12**, familiar **2.º grado**."
+  ]
+ },
+ "vo-08-020": {
+  "en_clase": [
+   "Antigüedad por años, con servicios previos reconocidos; cursos solo los de la convocatoria."
+  ],
+  "justificaciones": [
+   "No. Cada ministerio convoca y resuelve los suyos (**art. 40.1**). Solo los concursos unitarios van por Función Pública.",
+   "No. Cualquier situación menos la suspensión firme (**art. 41.1**).",
+   "No. Solo los cursos **incluidos en la convocatoria** (**art. 44.1.d**).",
+   "Es esta. **Por años** de servicios y cuentan los reconocidos **anteriores** a ser funcionario de carrera (**art. 44.1.e**)."
+  ],
+  "truco": [
+   "Cursos: **solo los de la convocatoria**."
+  ]
+ },
+ "vo-08-021": {
+  "en_clase": [
+   "Desempate: primero méritos específicos, luego grado personal."
+  ],
+  "justificaciones": [
+   "No. El trabajo desarrollado va en tercer lugar.",
+   "Es esta. **Específicos y después grado personal**, por el orden del **art. 44.1** (**art. 44.4**).",
+   "No. Primero los específicos, luego el grado.",
+   "No. El segundo es el grado, no el trabajo."
+  ],
+  "truco": [
+   "Desempate: **Específicos, Grado**, y sigue Trabajo, Cursos, Antigüedad."
+  ]
+ },
+ "vo-08-022": {
+  "en_clase": [
+   "Concurso: dos meses desde el fin de solicitudes, salvo que la convocatoria diga otro."
+  ],
+  "justificaciones": [
+   "No. Son dos meses desde el fin del plazo de solicitudes, no un mes desde la valoración.",
+   "No. Son dos meses, salvo que la convocatoria diga otra cosa.",
+   "Es esta. **Dos meses desde el día siguiente al fin del plazo de solicitudes**, salvo plazo distinto en la convocatoria (**art. 47.1**).",
+   "No. No son tres prorrogables a seis."
+  ],
+  "truco": [
+   "**2 meses**, desde que cierra el plazo."
+  ]
+ },
+ "vo-08-023": {
+  "en_clase": [
+   "Comisión de valoración: mínimo cuatro."
+  ],
+  "justificaciones": [
+   "Es esta. **Cuatro miembros** como mínimo (**art. 46.1**).",
+   "No. Cinco es el mínimo del tribunal, no de la comisión.",
+   "No. Son cuatro.",
+   "No. Son cuatro."
+  ],
+  "truco": [
+   "Tribunal **5**, comisión de valoración **4**."
+  ]
+ },
+ "vo-08-024": {
+  "en_clase": [
+   "Plazo posesorio sin cambio de residencia ni reingreso: tres días hábiles."
+  ],
+  "justificaciones": [
+   "No. Son tres.",
+   "Es esta. **Tres días hábiles** (**art. 48.1**).",
+   "No. Son tres hábiles.",
+   "No. Son hábiles."
+  ],
+  "truco": [
+   "**3 hábiles o 1 mes.**"
+  ]
+ },
+ "vo-08-025": {
+  "en_clase": [
+   "Diferir el cese: Subsecretario de origen, veinte días hábiles."
+  ],
+  "justificaciones": [
+   "No. Tres meses es el aplazamiento de la Secretaría de Estado.",
+   "Es esta. **Hasta veinte días hábiles** (**art. 48.2**).",
+   "No. Son veinte.",
+   "No. Sí se puede diferir."
+  ],
+  "truco": [
+   "Origen: **20**. Secretaría de Estado: **3 meses**."
+  ],
+  "razona": [
+   "**Dato clave:** el ministerio de origen retiene al funcionario «por necesidades del servicio».",
+   "El **Subsecretario** puede **diferir** el cese hasta **veinte días hábiles** (**art. 48.2**).",
+   "Tres meses es el **aplazamiento**, que decide la Secretaría de Estado, no el Subsecretario."
+  ]
+ },
+ "vo-08-026": {
+  "en_clase": [
+   "Aplazamiento hasta tres meses: Secretaría de Estado de Función Pública."
+  ],
+  "justificaciones": [
+   "No. El Subsecretario difiere hasta veinte días.",
+   "No. El de destino concede la prórroga de incorporación.",
+   "Es esta. **Secretaría de Estado de Función Pública** (**art. 48.2**).",
+   "No. No es el Ministro."
+  ],
+  "truco": [
+   "Tres meses = **Secretaría de Estado**."
+  ]
+ },
+ "vo-08-027": {
+  "en_clase": [
+   "Prórroga de incorporación: Subsecretario del destino."
+  ],
+  "justificaciones": [
+   "No. El de origen puede diferir el cese.",
+   "No. La Secretaría de Estado aplaza el cese hasta tres meses.",
+   "No. Es el Subsecretario del **nuevo** destino, no del Ministerio de Función Pública.",
+   "Es esta. El **Subsecretario del Departamento de destino** (**art. 48.2**)."
+  ],
+  "truco": [
+   "Prórroga: la da el **destino**."
+  ],
+  "razona": [
+   "**Dato clave:** pide una **prórroga de incorporación** por causas justificadas.",
+   "Prórroga de incorporación = lo que concede el Subsecretario del **nuevo destino** (**art. 48.2**).",
+   "Descarta el origen (diferir el cese) y la Secretaría de Estado (aplazar el cese)."
+  ]
+ },
+ "vo-08-028": {
+  "en_clase": [
+   "Irrenunciable, salvo otro destino por convocatoria pública."
+  ],
+  "justificaciones": [
+   "No. La fuerza mayor no es excepción.",
+   "Es esta. Otro destino por **convocatoria pública** antes de acabar la posesión (**art. 49.1**).",
+   "No. Concursar desde excedencia particular no es excepción.",
+   "No. Renunciar dentro del plazo no basta."
+  ],
+  "truco": [
+   "Única excepción: **otro destino ganado**."
+  ]
+ },
+ "vo-08-029": {
+  "en_clase": [
+   "Plazo posesorio, excepciones: voluntaria y hijos tras el primer año."
+  ],
+  "justificaciones": [
+   "No. Es el primer año, no dos.",
+   "Es esta. **Excedencia voluntaria o por cuidado de hijos pasado el primer año** (**art. 48.4**).",
+   "No. La suspensión firme no es excepción (además no puede concursar).",
+   "No. Servicios especiales no es excepción."
+  ],
+  "truco": [
+   "Dos excepciones: **voluntaria** y **hijos tras el 1.er año**."
+  ]
+ },
+ "vo-08-030": {
+  "en_clase": [
+   "La libre designación es excepcional y lo marca la RPT por la naturaleza de las funciones."
+  ],
+  "justificaciones": [
+   "No. La urgencia se cubre con comisión de servicios.",
+   "Es esta. Cuando la **RPT** lo determina por la **naturaleza de las funciones** (**art. 36.1**).",
+   "No. Hay más puestos (**art. 51.2**).",
+   "No. Eso es el personal eventual."
+  ],
+  "truco": [
+   "**RPT: C o L.**"
+  ]
+ },
+ "vo-08-031": {
+  "en_clase": [
+   "Secretaría de un Subdirector General: concurso."
+  ],
+  "justificaciones": [
+   "No. Es secretaría de un cargo que no es alto cargo.",
+   "No. Es temporal.",
+   "Es esta. **Concurso** (**art. 36.1**).",
+   "No. Es para planes de empleo (**art. 60**)."
+  ],
+  "truco": [
+   "**Subdirector General no es alto cargo.**"
+  ],
+  "razona": [
+   "**Dato clave:** secretaría de un **Subdirector General**.",
+   "El Subdirector General **no** es alto cargo, así que su secretaría no va por libre designación.",
+   "Cobertura definitiva y no alto cargo = **concurso** (**art. 36.1**)."
+  ]
+ },
+ "vo-08-032": {
+  "en_clase": [
+   "Secretaría de alto cargo: libre designación."
+  ],
+  "justificaciones": [
+   "No. Comisión de servicios es temporal.",
+   "No. Reasignación de efectivos es otra cosa (**art. 60**).",
+   "Es esta. **Libre designación**: secretaría de alto cargo (**art. 51.2**).",
+   "No. El concurso sería para un subdirector."
+  ],
+  "truco": [
+   "Alto cargo = **libre designación**."
+  ],
+  "razona": [
+   "**Dato clave:** secretaría del titular de la **Secretaría General Técnica**.",
+   "Rango de Director General, **alto cargo**.",
+   "Secretaría de alto cargo = **libre designación** (**art. 51.2**)."
+  ]
+ },
+ "vo-08-033": {
+  "en_clase": [
+   "Libre designación: un mes de nombramiento, prorrogable otro."
+  ],
+  "justificaciones": [
+   "No. La prórroga es de un mes, no quince días.",
+   "No. Quince días no es el plazo.",
+   "Es esta. **Un mes, prorrogable hasta un mes más** (**art. 56.1**).",
+   "No. Dos meses es el plazo del concurso."
+  ],
+  "truco": [
+   "**1 + 1.**"
+  ],
+  "razona": [
+   "**Dato clave:** libre designación de Subdirector General, plazo de nombramiento.",
+   "**Un mes**, prorrogable **un mes más** (**art. 56.1**). Dos meses a secas es el plazo del concurso."
+  ]
+ },
+ "vo-08-034": {
+  "en_clase": [
+   "Libre designación: 15 días hábiles de solicitudes."
+  ],
+  "justificaciones": [
+   "Es esta. **15 días hábiles** (**art. 53**).",
+   "No. Son quince.",
+   "No. Son quince.",
+   "No. «Hábiles naturales» no existe: son quince hábiles."
+  ],
+  "truco": [
+   "**15 hábiles.**"
+  ]
+ },
+ "vo-08-035": {
+  "en_clase": [
+   "Subdirector General cesado, grado 26: mínimo provisional nivel 24. Dos niveles bajo su grado personal."
+  ],
+  "justificaciones": [
+   "No. Puede ser hasta dos niveles **inferior** al grado.",
+   "No. El límite está por **debajo** del grado, no por encima.",
+   "No. No tiene por qué ser su mismo nivel.",
+   "Es esta. **Grado 26, menos dos, nivel 24** (**art. 58.2**). Cómo se razona: 1) un Subdirector General se nombra por libre designación. 2) al cesar, el punto de referencia es su grado personal (26). 3) puede ser hasta dos niveles inferior: 24."
+  ],
+  "truco": [
+   "**Grado menos dos.**"
+  ],
+  "razona": [
+   "**Dato clave:** Subdirector General cesado, **grado personal 26**.",
+   "El suelo del puesto provisional depende del **grado**: 26 menos dos niveles = **24** (**art. 58.2**).",
+   "Descarta 26 (no hace falta igualarlo) y 28 (por encima del grado, no es el límite)."
+  ]
+ },
+ "vo-12-014": {
+  "en_clase": [
+   "Art. 36: concurso es el sistema normal, libre designación el excepcional, y temporalmente comisión de servicios o adscripción provisional. La reasignación de efectivos viene de un Plan de Empleo."
+  ],
+  "justificaciones": [
+   "Es cierta. El concurso es el sistema **normal** (**art. 36.1**).",
+   "Es cierta. La libre designación depende de lo que diga la RPT por la naturaleza de las funciones.",
+   "Es esta, la incorrecta. Está **al revés**: la reasignación viene del Plan de Empleo y la redistribución es otra figura (**art. 36.2**).",
+   "Es cierta. Temporalmente: comisión de servicios y adscripción provisional (**art. 36.3**)."
+  ],
+  "truco": [
+   "Concurso **normal**, libre designación **excepcional**, comisión **temporal**."
+  ]
+ },
+ "vo-12-015": {
+  "en_clase": [
+   "Registro Central de Personal: tres días hábiles."
+  ],
+  "justificaciones": [
+   "No. Son hábiles.",
+   "Es esta. **Tres días hábiles** (**art. 37**).",
+   "No. Son tres.",
+   "No. Son tres."
+  ],
+  "truco": [
+   "**3 hábiles.**"
+  ]
+ },
+ "vo-12-016": {
+  "en_clase": [
+   "Dos años, salvo en tu Secretaría de Estado o, en su defecto, tu Departamento. El orden importa."
+  ],
+  "justificaciones": [
+   "No. Son dos años, no uno.",
+   "Es esta. **Dos años, salvo en el ámbito de una Secretaría de Estado o de un Departamento ministerial en defecto de aquella** (**art. 41.2**).",
+   "No. El orden está invertido: primero la **Secretaría de Estado**, en su defecto el Departamento.",
+   "No. Son dos años y los suspensos en firme no pueden concursar."
+  ],
+  "truco": [
+   "Orden: **Secretaría de Estado primero**, Departamento después."
+  ]
+ },
+ "vo-12-017": {
+  "en_clase": [
+   "Quince días hábiles, plazo fijo."
+  ],
+  "justificaciones": [
+   "Es esta. **Quince días hábiles** (**art. 42.2**).",
+   "No. Son hábiles.",
+   "No. El plazo es fijo, no «al menos».",
+   "No. Quince hábiles, fijos."
+  ],
+  "truco": [
+   "**15 hábiles**, sin «al menos»."
+  ]
+ },
+ "vo-12-018": {
+  "en_clase": [
+   "Antigüedad: por años, con servicios anteriores reconocidos. Específicos: los fija la convocatoria. Cursos: solo los de la convocatoria."
+  ],
+  "justificaciones": [
+   "Es cierta. Los méritos específicos se fijan en la convocatoria (**art. 44.1.a**).",
+   "Es cierta. El grado se valora siempre en positivo (**art. 44.1.b**).",
+   "Es cierta. Solo los cursos incluidos en las convocatorias (**art. 44.1.d**).",
+   "Es esta, la incorrecta. Se valora **por años**, no por meses, y **sí** se computan los servicios anteriores reconocidos (**art. 44.1.e**)."
+  ],
+  "truco": [
+   "Antigüedad: **años** y **sí** servicios previos."
+  ]
+ },
+ "vo-12-019": {
+  "en_clase": [
+   "Comisión de valoración: mínimo cuatro, uno a propuesta del centro directivo de personal."
+  ],
+  "justificaciones": [
+   "No. Es un mínimo, no un máximo, y de cuatro.",
+   "Es esta. **Mínimo cuatro**, uno al menos a propuesta del **centro directivo de personal** (**art. 46.1**).",
+   "No. Es un **mínimo**, no un máximo.",
+   "No. Mínimo cuatro y uno al menos, no cinco y dos."
+  ],
+  "truco": [
+   "**Mínimo 4**, uno a propuesta de personal."
+  ]
+ },
+ "vo-12-020": {
+  "en_clase": [
+   "Concurso: dos meses desde el fin de solicitudes, salvo otro plazo en la convocatoria."
+  ],
+  "justificaciones": [
+   "No. Eso se parece a la libre designación (**art. 56.1**).",
+   "No. Se cuenta desde el fin de las solicitudes, no desde la publicación.",
+   "Es esta. **Dos meses desde el día siguiente al fin de solicitudes**, salvo otro plazo (**art. 47.1**).",
+   "No. No hay prórroga de un mes: eso es de la libre designación."
+  ],
+  "truco": [
+   "Concurso **2**, libre designación **1 + 1**."
+  ]
+ },
+ "vo-12-021": {
+  "en_clase": [
+   "Art. 48: tres días hábiles o un mes (no ocho), diferido 20 días hábiles (no tres meses), aplazado tres meses (no 20 días)."
+  ],
+  "justificaciones": [
+   "No. Son tres días hábiles, no ocho.",
+   "No. El Subsecretario difiere hasta veinte días hábiles; tres meses es el aplazamiento.",
+   "No. La Secretaría de Estado aplaza hasta **tres meses**; los veinte días son del diferido.",
+   "Es esta. Servicio activo a todos los efectos, salvo reingreso desde excedencia voluntaria o por cuidado de hijos pasado el primer año (**art. 48.4**)."
+  ],
+  "truco": [
+   "Aquí **cruzan** las cifras: ocho, tres meses y veinte días puestos en el sitio equivocado."
+  ]
+ },
+ "vo-12-022": {
+  "en_clase": [
+   "Irrenunciable salvo otro destino. Voluntario y sin indemnización."
+  ],
+  "justificaciones": [
+   "No. Son **irrenunciables**, salvo otro destino.",
+   "Es esta. **Irrenunciables salvo otro destino por convocatoria pública** antes de acabar la toma de posesión (**art. 49.1**).",
+   "No. Dice que generan derecho a indemnización, y es al revés: **no** generan.",
+   "No. Son **voluntarios**, no forzosos."
+  ],
+  "truco": [
+   "Voluntarios, irrenunciables, sin indemnización."
+  ]
+ },
+ "vo-12-023": {
+  "en_clase": [
+   "Libre designación: Subdirector General, delegados y directores territoriales, secretarías de altos cargos. No la secretaría de un Subdirector General."
+  ],
+  "justificaciones": [
+   "Sí lo es. El Subdirector General va por libre designación.",
+   "Sí lo es. Delegados y directores territoriales, provinciales o comisionados.",
+   "Es esta. La secretaría del Subdirector General es de concurso: el Subdirector **no es alto cargo** (**art. 51.2**).",
+   "Sí lo es. Secretaría del Director General (alto cargo)."
+  ],
+  "truco": [
+   "El «no» siempre es el Subdirector General **por debajo**: su secretaría."
+  ]
+ },
+ "vo-12-024": {
+  "en_clase": [
+   "Libre designación: un mes prorrogable un mes."
+  ],
+  "justificaciones": [
+   "Es esta. **Un mes, prorrogable un mes más** (**art. 56.1**).",
+   "No. Es un mes y desde el fin de solicitudes.",
+   "No. Ese es el plazo del concurso (**art. 47.1**).",
+   "No. Es un mes prorrogable otro."
+  ],
+  "truco": [
+   "**1 + 1.**"
+  ]
+ },
+ "vo-12-025": {
+  "en_clase": [
+   "Cesado: provisional, mismo municipio, dos niveles bajo el grado, con efectos desde el día siguiente al cese."
+  ],
+  "justificaciones": [
+   "Es esta. Texto del **art. 58.2**: mismo municipio, dos niveles bajo su grado personal, con efectos del día siguiente al cese.",
+   "No. Mismo municipio (salvo exterior).",
+   "No. La referencia es el **grado personal**, no el complemento de destino.",
+   "No. Con efectos desde el día siguiente al **cese**, no a la toma de posesión."
+  ],
+  "truco": [
+   "Mismo municipio, dos niveles bajo el **grado**, desde el día siguiente al **cese**."
+  ]
+ }
+}

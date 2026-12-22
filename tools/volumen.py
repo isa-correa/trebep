@@ -165,6 +165,22 @@ HOJAS = {
     "110": ("t19-plazos", "Plazos del procedimiento selectivo", "RD364 16.j,RD364 17,RD364 18,RD364 19,RD364 20,RD364 21,RD364 22,RD364 23,RD364 24", "teoria"),
     "111": ("t19-nombra", "Quién nombra: carrera e interinos", "RD364 24,RD364 25,RD364 26,RD364 27", "teoria"),
     "22f": ("cifras-6", "Cifras y plazos: arts. 99 y 100, RD 33/1986 y Decreto 315/1964", "", "cierre"),
+    "112": ("t19-laboral", "Personal laboral: ingreso y contratación", "RD364 28,RD364 29,RD364 30,RD364 31,RD364 32,RD364 33,RD364 34,RD364 35", "teoria"),
+    "113": ("t20-mapa", "Mapa de la provisión de puestos", "RD364 36,RD364 37,RD364 38", "teoria"),
+    "114": ("t20-organigrama", "Organigrama del ministerio: quién es quién", "RD364 39,RD364 40,RD364 51", "teoria"),
+    "115": ("t20-convoca", "Quién convoca y quién concursa", "RD364 39,RD364 40,RD364 41", "teoria"),
+    "116": ("t20-meritos", "Los cinco méritos y sus límites", "RD364 42,RD364 43,RD364 44", "teoria"),
+    "117": ("t20-conciliacion", "Conciliación y convivencia familiar", "RD364 41.3,RD364 44.2", "teoria"),
+    "118": ("t20-general-especifico", "Concurso general y específico", "RD364 45", "teoria"),
+    "119": ("t20-comision", "Comisión de valoración", "RD364 46", "teoria"),
+    "120": ("t20-boe-posesion", "Del BOE a la toma de posesión", "RD364 47,RD364 48", "teoria"),
+    "121": ("t20-cese", "Cese diferido, aplazado y prórroga", "RD364 48", "teoria"),
+    "122": ("t20-remocion", "Destinos y remoción", "RD364 49,RD364 50", "teoria"),
+    "123": ("t20-libre-designacion", "Libre designación: qué puestos", "RD364 51", "teoria"),
+    "124": ("t20-procedimiento-ld", "Procedimiento de libre designación", "RD364 52,RD364 53,RD364 54,RD364 55,RD364 56,RD364 57", "teoria"),
+    "125": ("t20-cese-ld", "El cese y los dos sistemas", "RD364 58", "teoria"),
+    "22g": ("cifras-7", "Cifras y plazos: arts. 28 a 58, RD 364/1995", "", "cierre"),
+    "23f": ("decide-6", "Quién decide: arts. 28 a 58, RD 364/1995", "", "cierre"),
     "23e": ("decide-5", "Quién decide: arts. 99 y 100, RD 33/1986 y Decreto 315/1964", "", "cierre"),
 }
 
@@ -189,8 +205,9 @@ BLOQUES = [
     ("16", "16", "Cooperación y disposiciones adicionales", "Arts. 99 y 100 y las DA 8.ª, 9.ª, 16.ª y 17.ª. Los órganos de cooperación, el suelo de la carrera, el permiso en gestación y el control de la temporalidad.", ["95", "96", "97", "98"]),
     ("17", "17", "RD 33/1986 · Régimen disciplinario", "Cómo se reparten las faltas, las leves y las graves, cuántos años de suspensión y traslado, la extinción de la responsabilidad y el procedimiento.", ["99", "100", "101", "102", "103"]),
     ("18", "18", "Decreto 315/1964", "La permuta y lo que sigue vigente de la Ley articulada de Funcionarios Civiles del Estado: recompensas, licencias y deber de residencia.", ["104", "105"]),
-    ("19", "19", "RD 364/1995 · Ingreso (arts. 1 a 27)", "Qué regula el reglamento, los sistemas selectivos, la oferta y quién convoca, el tribunal y la CPS, los plazos del procedimiento y quién nombra a funcionarios de carrera e interinos.", ["106", "107", "108b", "109", "110", "111"]),
-    ("20", "20", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100. Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "23", "23b", "23c", "23d", "23e", "70"]),
+    ("19", "19", "RD 364/1995 · Ingreso (arts. 1 a 35)", "Qué regula el reglamento, los sistemas selectivos, la oferta y quién convoca, el tribunal y la CPS, los plazos del procedimiento, quién nombra a funcionarios de carrera e interinos y el ingreso del personal laboral.", ["106", "107", "108b", "109", "110", "111", "112"]),
+    ("20", "20", "RD 364/1995 · Provisión de puestos (arts. 36 a 58)", "Concurso y libre designación: quién es quién en el ministerio, quién convoca y quién puede concursar, los méritos, la comisión de valoración, los plazos del cese y la toma de posesión, la remoción y la libre designación.", ["113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "124", "125"]),
+    ("21", "21", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100 y del RD 364/1995 hasta el art. 58. Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "22g", "23", "23b", "23c", "23d", "23e", "23f", "70"]),
 ]
 
 
@@ -262,7 +279,7 @@ def main():
         if len(pdfs) != 1:
             sys.exit("Falta la hoja %s (o hay más de una) en %s" % (n, carpeta))
         w, h = convertir(pdfs[0], os.path.join(salida, eid + "-1.webp"))
-        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=15" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
+        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=16" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
         if rd(arts):
             catalogo[eid]["rd"] = compactar(rd(arts))
         for clave, pre in (("rd33", "RD33:"), ("rd364", "RD364:"), ("d315", "DEC315:"), ("da", "DA:")):
