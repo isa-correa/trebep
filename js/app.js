@@ -143,8 +143,7 @@
   var casoPlegado = false, casoGrande = false, casoMovilAbierto = null; /* null: abierto solo en la primera pregunta */
   var scrollCaso = { lista: 0, texto: 0 };
   var temasAbiertos = {};
-  /* El primer tema (el TREBEP) sale abierto; las normas anexas, que van detrás, cerradas. */
-  if (BANCO.length) { temasAbiertos[BANCO[0].id] = true; temasAbiertos["s-" + BANCO[0].id] = true; }
+  /* Todos los temas salen cerrados al cargar; se abren a mano. */
   var intervalo = null;
   var saliendo = false; // el reloj se para mientras está abierto el aviso de salir
   var observador = null;
