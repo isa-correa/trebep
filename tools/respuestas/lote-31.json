@@ -1135,14 +1135,13 @@
  "su-19-009": {
   "bloque": "rd364",
   "precepto": "Arts. 11 y 12 del RD 364/1995",
-  "correcta": 1,
+  "correcta": 3,
   "justificaciones": [
-   "No. Chencho se equivoca: el tribunal no puede tener menos de cinco miembros, pero el mínimo no es siete (**art. 11**).",
-   "Es esta. Los tribunales tienen un número impar de miembros, no inferior a cinco. La Comisión Permanente la forman un número impar de miembros fijado por su Orden de creación, y 49 es impar (**arts. 11 y 12.3**).",
-   "No. Chencho se equivoca: el mínimo es cinco, no siete (**art. 11**).",
-   "No. Carlitos puede tener razón: el reglamento solo exige número impar, y 49 lo es (**art. 12.3**)."
-  ],
-  "revisar": "El art. 11 exige a los tribunales un número impar, no inferior a cinco (Chencho se equivoca con los siete). Para la Comisión Permanente el art. 12.3 solo exige número impar, y 49 lo es; la cifra concreta la fija su Orden de creación. Se responde «únicamente Carlitos», pero «ninguno» sería defendible si el profe entiende que 49 no consta."
+   "No. Chencho se equivoca: el tribunal tiene un número impar de miembros, no inferior a cinco, no a siete (**art. 11**).",
+   "No. Carlitos también se equivoca: el reglamento solo exige que la Comisión Permanente tenga número impar de miembros (**art. 12.3**). La cifra concreta la fija la Orden que la crea, no el reglamento, así que no puede afirmarse que sean 49.",
+   "No. Ninguno acierta (**arts. 11 y 12.3**).",
+   "Es esta. Chencho se equivoca con el mínimo de siete (son cinco, **art. 11**) y Carlitos afirma una cifra que el reglamento no fija (**art. 12.3**)."
+  ]
  },
  "su-19-010": {
   "bloque": "rd364",
@@ -1201,13 +1200,13 @@
  },
  "su-19-015": {
   "bloque": "rd364",
-  "precepto": "Art. 18.1 del RD 364/1995",
-  "correcta": 0,
+  "precepto": "Art. 18.1 del RD 364/1995 y bases de la convocatoria",
+  "correcta": 2,
   "justificaciones": [
-   "Es esta. El plazo es de veinte días naturales y han pasado 26. Ya no está a tiempo (**art. 18.1**).",
-   "No. El plazo es de veinte días naturales, no quince hábiles (**art. 18.1**).",
-   "No. El plazo es de veinte días naturales, no hábiles (**art. 18.1**).",
-   "No. El plazo es de veinte días naturales, no treinta (**art. 18.1**)."
+   "No. Si el plazo fuera de veinte días naturales (**art. 18.1**) ya habría pasado, pero la pregunta pide aplicar las bases de la convocatoria, que dan veinte días hábiles.",
+   "No. El plazo de las bases es de veinte días hábiles, no quince.",
+   "Es esta. Las bases de la convocatoria dan veinte días hábiles, y a Carlitos solo le han pasado 16 hábiles. Todavía está a tiempo. (El art. 18.1 del reglamento habla de veinte días naturales, pero manda lo que digan las bases).",
+   "No. Ni treinta ni naturales: son veinte días hábiles según las bases."
   ]
  },
  "su-19-016": {
@@ -1267,15 +1266,14 @@
  },
  "su-19-021": {
   "bloque": "rd364",
-  "precepto": "Art. 23.1 del RD 364/1995",
+  "precepto": "Art. 23.1 del RD 364/1995 y bases de la convocatoria",
   "correcta": 2,
   "justificaciones": [
    "No. El plazo se cuenta desde la publicación en el BOE, no desde la sede electrónica del INAP (**art. 23.1**).",
    "No. Falla el origen del plazo (cuenta desde el BOE) y la cifra (son veinte días, no quince) (**art. 23.1**).",
-   "Es esta, con duda: cuenta desde el BOE y son veinte días (**art. 23.1**). El reglamento dice «naturales», no «hábiles».",
+   "Es esta. Cuenta desde el día siguiente a la publicación en el BOE y son veinte días hábiles según las bases de la convocatoria. (El art. 23.1 del reglamento dice veinte días naturales, pero manda lo que digan las bases).",
    "No. Cuenta desde el BOE, pero son veinte días, no quince (**art. 23.1**)."
-  ],
-  "revisar": "El art. 23.1 dice veinte días NATURALES desde la publicación en el BOE. Ninguna opción dice eso exacto: se marca «veinte días hábiles desde el BOE» porque acierta el origen del cómputo y la cifra. Pregunta redactada con «bases de la convocatoria»: confirmar la clave del aula."
+  ]
  },
  "su-19-022": {
   "bloque": "rd364",
