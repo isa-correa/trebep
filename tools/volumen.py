@@ -181,6 +181,19 @@ HOJAS = {
     "125": ("t20-cese-ld", "El cese y los dos sistemas", "RD364 58", "teoria"),
     "22g": ("cifras-7", "Cifras y plazos: arts. 28 a 58, RD 364/1995", "", "cierre"),
     "23f": ("decide-6", "Quién decide: arts. 28 a 58, RD 364/1995", "", "cierre"),
+    # Bloque 21. RD 364/1995, arts. 59 a 69 ("66" incluye el 66 bis y el 66 ter: el lector los trata como el art. 66).
+    "126": ("t21-mapa", "Mapa de las otras formas de provisión", "RD364 59,RD364 60,RD364 61,RD364 62,RD364 63,RD364 64,RD364 65,RD364 66", "teoria"),
+    "127": ("t21-redistribucion", "Redistribución de efectivos", "RD364 59", "teoria"),
+    "128": ("t21-quien-decide", "Quién decide según dónde te mueven", "RD364 59,RD364 64,RD364 66", "teoria"),
+    "129": ("t21-reasignacion", "Reasignación de efectivos", "RD364 60", "teoria"),
+    "130": ("t21-tres-figuras", "Las tres que se confunden: redistribución, reasignación y adscripción", "RD364 59,RD364 60,RD364 61", "teoria"),
+    "131": ("t21-reingreso", "Reingreso y adscripción provisional", "RD364 62,RD364 63", "teoria"),
+    "132": ("t21-comision", "Comisión de servicios", "RD364 64", "teoria"),
+    "133": ("t21-cooperacion", "Cooperación internacional y atribución temporal", "RD364 65,RD364 66", "teoria"),
+    "134": ("t21-salud-violencia", "Movilidad por salud y por violencia de género", "RD364 66", "teoria"),
+    "135": ("t21-comunidades", "Provisión en Comunidades Autónomas", "RD364 67,RD364 68,RD364 69", "teoria"),
+    "22h": ("cifras-8", "Cifras y plazos: arts. 59 a 69, RD 364/1995", "", "cierre"),
+    "23g": ("decide-7", "Quién decide: arts. 59 a 69, RD 364/1995", "", "cierre"),
     "23e": ("decide-5", "Quién decide: arts. 99 y 100, RD 33/1986 y Decreto 315/1964", "", "cierre"),
 }
 
@@ -207,7 +220,8 @@ BLOQUES = [
     ("18", "18", "Decreto 315/1964", "La permuta y lo que sigue vigente de la Ley articulada de Funcionarios Civiles del Estado: recompensas, licencias y deber de residencia.", ["104", "105"]),
     ("19", "19", "RD 364/1995 · Ingreso (arts. 1 a 35)", "Qué regula el reglamento, los sistemas selectivos, la oferta y quién convoca, el tribunal y la CPS, los plazos del procedimiento, quién nombra a funcionarios de carrera e interinos y el ingreso del personal laboral.", ["106", "107", "108b", "109", "110", "111", "112"]),
     ("20", "20", "RD 364/1995 · Provisión de puestos (arts. 36 a 58)", "Concurso y libre designación: quién es quién en el ministerio, quién convoca y quién puede concursar, los méritos, la comisión de valoración, los plazos del cese y la toma de posesión, la remoción y la libre designación.", ["113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "124", "125"]),
-    ("21", "21", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100 y del RD 364/1995 hasta el art. 58. Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "22g", "23", "23b", "23c", "23d", "23e", "23f", "70"]),
+    ("21", "21", "RD 364/1995 · Otras formas de provisión (arts. 59 a 69)", "Redistribución, reasignación y cambio de adscripción, reingreso y adscripción provisional, comisión de servicios, cooperación internacional, atribución temporal, salud y violencia de género, y la provisión en Comunidades Autónomas, con quién decide en cada caso.", ["126", "127", "128", "129", "130", "131", "132", "133", "134", "135"]),
+    ("22", "22", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100 y del RD 364/1995 hasta el art. 69. Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "22g", "22h", "23", "23b", "23c", "23d", "23e", "23f", "23g", "70"]),
 ]
 
 
