@@ -16,7 +16,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Las modalidades son otras, pero además no los aprueba el Ministro de Hacienda (**art. 2**).",
-   "Es esta. Es esta. Planes Integrales y Planes Operativos de Recursos Humanos. Los aprueba el Secretario de Estado para la Administración Pública, con informe favorable de Hacienda (**art. 2.1 y 2.3**).",
+   "Es esta. Planes Integrales y Planes Operativos de Recursos Humanos. Los aprueba el Secretario de Estado para la Administración Pública, con informe favorable de Hacienda (**art. 2.1 y 2.3**).",
    "No. Estructurales y funcionales no existen en el reglamento (**art. 2.1**).",
    "No. Estructurales y funcionales no existen en el reglamento (**art. 2.1**)."
   ]
@@ -38,7 +38,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El concurso-oposición solo se usa cuando la naturaleza de las funciones lo haga más adecuado (**art. 4.1**).",
-   "Es esta. Es esta. La oposición es el sistema ordinario de ingreso (**art. 4.1**).",
+   "Es esta. La oposición es el sistema ordinario de ingreso (**art. 4.1**).",
    "No. El concurso es excepcional (**art. 4.1**).",
    "No. El sistema ordinario es solo uno, la oposición. El concurso-oposición es una excepción (**art. 4.1**)."
   ]
@@ -48,7 +48,7 @@
   "precepto": "Art. 7 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Hay oferta de empleo público siempre que exista crédito presupuestario y se considere conveniente cubrirlo en el ejercicio (**art. 7**).",
+   "Es esta. Hay oferta de empleo público siempre que exista crédito presupuestario y se considere conveniente cubrirlo en el ejercicio (**art. 7**).",
    "No. Sin crédito presupuestario no hay oferta (**art. 7**).",
    "No. Las necesidades de personal que no se cubren con los efectivos existentes van a la oferta de empleo público, no a un concurso (**art. 7**).",
    "No. Las necesidades de personal que no se cubren con los efectivos existentes van a la oferta de empleo público, no a un concurso (**art. 7**)."
@@ -62,7 +62,7 @@
    "No. Es el Gobierno quien la aprueba, no el ministro, y es el primer trimestre (**art. 8.1**).",
    "No. Es el Gobierno, pero en el primer trimestre, no en el semestre (**art. 8.1**).",
    "No. Es el Gobierno quien la aprueba, no el ministro, y es el primer trimestre (**art. 8.1**).",
-   "Es esta. Es esta. La aprueba el Gobierno, a propuesta del ministro de función pública, en el primer trimestre de cada año (**art. 8.1**)."
+   "Es esta. La aprueba el Gobierno, a propuesta del ministro de función pública, en el primer trimestre de cada año (**art. 8.1**)."
   ]
  },
  "ex-19-007": {
@@ -72,10 +72,9 @@
   "justificaciones": [
    "No. La convocatoria la hace el Departamento al que está adscrito el Cuerpo. La Dirección General de la Función Pública solo informa favorablemente (**art. 9**).",
    "No. Para Instituciones Penitenciarias no convoca la Secretaría General, sino la Subsecretaría del ministerio (**art. 9**).",
-   "Es esta. Es esta. Convoca el Departamento al que está adscrito cada Cuerpo: la Subsecretaría de Interior para Ayudantes de Instituciones Penitenciarias y la Secretaría de Estado de Función Pública para los Cuerpos generales que dependen de ella (**art. 9**).",
+   "Es esta. Convoca el Departamento al que está adscrito cada Cuerpo: la Subsecretaría de Interior para Ayudantes de Instituciones Penitenciarias y la Secretaría de Estado de Función Pública para los Cuerpos generales que dependen de ella (**art. 9**).",
    "No. Ni Instituciones Penitenciarias ni la Dirección General de la Función Pública son quienes convocan (**art. 9**)."
-  ],
-  "revisar": "El art. 9 dice que convoca el Departamento al que está adscrito el Cuerpo. Que en los Cuerpos generales sea la Secretaría de Estado de Función Pública viene de la delegación de competencias, no del texto del artículo."
+  ]
  },
  "ex-19-008": {
   "bloque": "rd364",
@@ -85,7 +84,7 @@
    "No. Las comisiones de valoración son de los concursos de provisión, no del ingreso (**art. 10**).",
    "No. Las unidades de evaluación no existen como órgano de selección (**art. 10**).",
    "No. Ni las unidades de evaluación ni las comisiones de valoración son órganos de selección del ingreso (**art. 10**).",
-   "Es esta. Es esta. Los órganos de selección son los Tribunales y las Comisiones Permanentes de Selección (**art. 10**)."
+   "Es esta. Los órganos de selección son los Tribunales y las Comisiones Permanentes de Selección (**art. 10**)."
   ]
  },
  "ex-19-009": {
@@ -95,7 +94,7 @@
   "justificaciones": [
    "No. El número es impar y no inferior a cinco, no a siete (**art. 11**).",
    "No. Todos sus miembros deben tener una titulación igual o superior a la del Cuerpo, no solo la mitad ni superior en exclusiva (**art. 11**).",
-   "Es esta. Es esta. Todos los miembros son funcionarios de carrera (**art. 11**).",
+   "Es esta. Todos los miembros son funcionarios de carrera (**art. 11**).",
    "No. Se designa el mismo número de suplentes que de titulares (**art. 11**)."
   ]
  },
@@ -104,7 +103,7 @@
   "precepto": "Art. 12.2 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Se establecen por Orden del ministerio competente en función pública (**art. 12.2**).",
+   "Es esta. Se establecen por Orden del ministerio competente en función pública (**art. 12.2**).",
    "No. No es un real decreto, es una Orden ministerial (**art. 12.2**).",
    "No. No las crea el órgano convocante (**art. 12.2**).",
    "No. No es una resolución de la Secretaría de Estado, es una Orden ministerial (**art. 12.2**)."
@@ -116,7 +115,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Alguno puede ser del cuerpo, lo prohibido es que sean mayoría (**art. 13.1**).",
-   "Es esta. Es esta. No pueden ser mayoría. En un tribunal de 7, mayoría son 4, así que como máximo 3 (**art. 13.1**).",
+   "Es esta. No pueden ser mayoría. En un tribunal de 7, mayoría son 4, así que como máximo 3 (**art. 13.1**).",
    "No. Cuatro sería mayoría de 7 (**art. 13.1**).",
    "No. Siete sería la totalidad, y no pueden ser mayoría (**art. 13.1**)."
   ]
@@ -127,7 +126,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El presidente no resuelve, es quien emite el acto (**art. 14.2**).",
-   "Es esta. Es esta. Se interpone recurso ordinario ante la autoridad que nombró al presidente. Aquí es el subsecretario del Interior, que nombró al tribunal en la convocatoria (**art. 14.2**).",
+   "Es esta. Se interpone recurso ordinario ante la autoridad que nombró al presidente. Aquí es el subsecretario del Interior, que nombró al tribunal en la convocatoria (**art. 14.2**).",
    "No. No es el ministro, sino la autoridad que nombró al presidente (**art. 14.2**).",
    "No. Sí cabe recurso ordinario contra los actos que impidan continuar el procedimiento (**art. 14.2**)."
   ]
@@ -140,7 +139,7 @@
    "No. Es verdad: se publican en el BOE junto con sus bases (**art. 15.1**).",
    "No. Es verdad: pueden ser unitarias o para Cuerpos o Escalas determinados (**art. 15.2**).",
    "No. Es verdad: hace falta el informe favorable de la Dirección General de la Función Pública (**art. 9**).",
-   "Es esta. Es esta (la INCORRECTA). Las bases vinculan a la Administración, a los tribunales y a los participantes (**art. 15.4**)."
+   "Es esta (la INCORRECTA). Las bases vinculan a la Administración, a los tribunales y a los participantes (**art. 15.4**)."
   ]
  },
  "ex-19-014": {
@@ -150,7 +149,7 @@
   "justificaciones": [
    "No. 72 horas es el mínimo, pero el máximo no es de 72 horas (**art. 16.j**).",
    "No. Es de días naturales, no hábiles, y el máximo es de 45 (**art. 16.j**).",
-   "Es esta. Es esta. Mínimo de 72 horas y máximo de 45 días naturales (**art. 16.j**).",
+   "Es esta. Mínimo de 72 horas y máximo de 45 días naturales (**art. 16.j**).",
    "No. El mínimo es de 72 horas, no de 48 (**art. 16.j**)."
   ]
  },
@@ -162,7 +161,7 @@
    "No. No lo hace la Dirección General (**art. 17**).",
    "No. No lo hace el Consejo de Ministros (**art. 17**).",
    "No. No lo hace el INAP (**art. 17**).",
-   "Es esta. Es esta. La Secretaría de Estado de Función Pública (antes para la Administración Pública), con un único sorteo público al año (**art. 17**)."
+   "Es esta. La Secretaría de Estado de Función Pública (antes para la Administración Pública), con un único sorteo público al año (**art. 17**)."
   ]
  },
  "ex-19-016": {
@@ -170,7 +169,7 @@
   "precepto": "Art. 18.2 del RD 364/1995 y art. 56.1 del TREBEP",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Hay que tener 16 años cumplidos (**art. 56.1 TREBEP**), y los requisitos se miran en la fecha en que termina el plazo de presentación de solicitudes (**art. 18.2**).",
+   "Es esta. Hay que tener 16 años cumplidos (**art. 56.1 TREBEP**), y los requisitos se miran en la fecha en que termina el plazo de presentación de solicitudes (**art. 18.2**).",
    "No. La edad es esa (16), pero la fecha no es la de publicación de la convocatoria: es la de fin del plazo de solicitudes (**art. 18.2**).",
    "No. La fecha es correcta, pero la edad mínima es 16, no 18 (**art. 56.1 TREBEP**).",
    "No. Falla en las dos cosas: la edad mínima es 16 y la fecha es la de fin del plazo de solicitudes (**arts. 56.1 TREBEP y 18.2**)."
@@ -184,7 +183,7 @@
    "No. Es un mes, no diez días (**art. 20.1**). Los diez días hábiles son para subsanar.",
    "No. Es un mes, no quince días (**art. 20.1**).",
    "No. Es un mes, no veinte días naturales (**art. 20.1**).",
-   "Es esta. Es esta. La resolución se dicta en el plazo máximo de un mes (**art. 20.1**)."
+   "Es esta. La resolución se dicta en el plazo máximo de un mes (**art. 20.1**)."
   ]
  },
  "ex-19-018": {
@@ -194,7 +193,7 @@
   "justificaciones": [
    "No. Esas antelaciones son demasiado largas (**art. 21**).",
    "No. 24 horas y 72 horas no son las del artículo (**art. 21**).",
-   "Es esta. Es esta. Doce horas si es el mismo ejercicio y veinticuatro si es uno nuevo (**art. 21**).",
+   "Es esta. Doce horas si es el mismo ejercicio y veinticuatro si es uno nuevo (**art. 21**).",
    "No. Es de doce horas para el mismo ejercicio, pero veinticuatro para uno nuevo, no setenta y dos (**art. 21**)."
   ]
  },
@@ -203,7 +202,7 @@
   "precepto": "Art. 23.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Veinte días naturales desde la publicación en el BOE de las relaciones definitivas de aprobados (**art. 23.1**).",
+   "Es esta. Veinte días naturales desde la publicación en el BOE de las relaciones definitivas de aprobados (**art. 23.1**).",
    "No. Son naturales, no hábiles, y son veinte (**art. 23.1**).",
    "No. Son veinte, no diez (**art. 23.1**).",
    "No. Los documentos se aportan después de aprobar, en veinte días naturales, no con la solicitud (**art. 18.2 y 23.1**)."
@@ -214,7 +213,7 @@
   "precepto": "Art. 24.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. La autoridad que efectuó la convocatoria nombra funcionarios en prácticas (**art. 24.1**).",
+   "Es esta. La autoridad que efectuó la convocatoria nombra funcionarios en prácticas (**art. 24.1**).",
    "No. No lo nombra el Secretario de Estado, sino quien convocó (**art. 24.1**).",
    "No. No lo nombra el director general (**art. 24.1**).",
    "No. No lo nombra el INAP (**art. 24.1**)."
@@ -228,7 +227,7 @@
    "No. No nombra el ministro (**art. 25.1**).",
    "No. No nombra el subsecretario (**art. 25.1**).",
    "No. El ministro no nombra a los funcionarios de carrera (**art. 25.1**).",
-   "Es esta. Es esta. Los funcionarios de carrera los nombra el Secretario de Estado de Función Pública, para cualquier Cuerpo (**art. 25.1**)."
+   "Es esta. Los funcionarios de carrera los nombra el Secretario de Estado de Función Pública, para cualquier Cuerpo (**art. 25.1**)."
   ]
  },
  "ex-19-022": {
@@ -239,7 +238,7 @@
    "No. El titular del Departamento no nombra a los funcionarios de carrera (**art. 25.1**).",
    "No. El ministro no los nombra (**art. 25.1**).",
    "No. El subsecretario nombra a los interinos, no a los de carrera (**art. 25.1 y 27.1**).",
-   "Es esta. Es esta. Los funcionarios de carrera los nombra el Secretario de Estado de Función Pública (**art. 25.1**)."
+   "Es esta. Los funcionarios de carrera los nombra el Secretario de Estado de Función Pública (**art. 25.1**)."
   ]
  },
  "ex-19-023": {
@@ -248,7 +247,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El destino no es provisional (**art. 26.1**).",
-   "Es esta. Es esta. El destino inicial es definitivo y equivale a todos los efectos a uno obtenido por concurso (**art. 26.1**).",
+   "Es esta. El destino inicial es definitivo y equivale a todos los efectos a uno obtenido por concurso (**art. 26.1**).",
    "No. No es provisional ni obliga a concursar (**art. 26.1**).",
    "No. No obliga a concursar en dos años (**art. 26.1**)."
   ]
@@ -259,7 +258,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El Secretario de Estado de Función Pública nombra a los interinos de los Cuerpos dependientes de su Secretaría, no a los de Defensa (**art. 27.1**).",
-   "Es esta. Es esta. Los interinos los nombra el subsecretario del Departamento al que está adscrito el Cuerpo, aquí Defensa (**art. 27.1**).",
+   "Es esta. Los interinos los nombra el subsecretario del Departamento al que está adscrito el Cuerpo, aquí Defensa (**art. 27.1**).",
    "No. El director general de la Función Pública nombra solo cuando el Cuerpo depende de la Secretaría de Estado de Función Pública (**art. 27.1**).",
    "No. El INAP no nombra interinos (**art. 27.1**)."
   ]
@@ -271,7 +270,7 @@
   "justificaciones": [
    "No. No lo nombra el Secretario de Estado (**art. 27.1**).",
    "No. El subsecretario de Defensa nombraría si el Cuerpo estuviera adscrito a Defensa, pero el Cuerpo General Administrativo depende de Función Pública (**art. 27.1**).",
-   "Es esta. Es esta. El Cuerpo General Administrativo depende de la Secretaría de Estado de Función Pública, así que nombra a sus interinos el director general de la Función Pública (**art. 27.1**).",
+   "Es esta. El Cuerpo General Administrativo depende de la Secretaría de Estado de Función Pública, así que nombra a sus interinos el director general de la Función Pública (**art. 27.1**).",
    "No. El INAP no nombra interinos (**art. 27.1**)."
   ]
  },
@@ -281,7 +280,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. La oposición es el sistema de ingreso, no de provisión de puestos (**art. 36.1**).",
-   "Es esta. Es esta. El concurso es el sistema normal de provisión (**art. 36.1**).",
+   "Es esta. El concurso es el sistema normal de provisión (**art. 36.1**).",
    "No. El concurso-oposición es un sistema de ingreso, no de provisión (**art. 36.1**).",
    "No. La libre designación existe, pero es la excepción. El normal es el concurso (**art. 36.1**)."
   ]
@@ -294,7 +293,7 @@
    "No. La reasignación es un procedimiento definitivo por Plan de Empleo, no temporal (**art. 36.2**).",
    "No. La libre designación no es una forma temporal (**art. 36.1**).",
    "No. Redistribución y reasignación son formas definitivas, por necesidades del servicio (**art. 36.2**).",
-   "Es esta. Es esta. Temporalmente se cubren por comisión de servicios y adscripción provisional (**art. 36.3**)."
+   "Es esta. Temporalmente se cubren por comisión de servicios y adscripción provisional (**art. 36.3**)."
   ]
  },
  "ex-20-003": {
@@ -303,7 +302,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Son tres días, pero hábiles, no naturales (**art. 37**).",
-   "Es esta. Es esta. Tres días hábiles siguientes a su formalización (**art. 37**).",
+   "Es esta. Tres días hábiles siguientes a su formalización (**art. 37**).",
    "No. Son tres días, no cinco (**art. 37**).",
    "No. Son tres días, no cinco (**art. 37**)."
   ]
@@ -316,7 +315,7 @@
    "No. También se publica la libre designación y las resoluciones (**art. 38.2**).",
    "No. También se publica la resolución de la libre designación (**art. 38.2**).",
    "No. También se publica la convocatoria de la libre designación (**art. 38.2**).",
-   "Es esta. Es esta. Se publican en el BOE las convocatorias de concurso y de libre designación, y sus resoluciones (**art. 38.2**)."
+   "Es esta. Se publican en el BOE las convocatorias de concurso y de libre designación, y sus resoluciones (**art. 38.2**)."
   ]
  },
  "ex-20-005": {
@@ -324,7 +323,7 @@
   "precepto": "Art. 39 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. La Secretaría de Estado de Función Pública (antes para la Administración Pública) autoriza las convocatorias de concursos, a iniciativa del Departamento (**art. 39**).",
+   "Es esta. La Secretaría de Estado de Función Pública (antes para la Administración Pública) autoriza las convocatorias de concursos, a iniciativa del Departamento (**art. 39**).",
    "No. No es el subsecretario del Departamento, que solo promueve la convocatoria (**art. 39**).",
    "No. No es el ministro del Departamento (**art. 39**).",
    "No. No es la Dirección General (**art. 39**)."
@@ -332,15 +331,14 @@
  },
  "ex-20-006": {
   "bloque": "rd364",
-  "precepto": "Art. 40.1 del RD 364/1995 y art. 63 de la Ley 40/2015",
-  "correcta": 2,
+  "precepto": "Art. 40.1 del RD 364/1995 y art. 63.1.n de la Ley 40/2015",
+  "correcta": 0,
   "justificaciones": [
-   "No. El subsecretario no es quien tiene la competencia propia (**art. 40.1**).",
-   "No. La Secretaría de Estado de Función Pública autoriza el concurso, pero no lo convoca ni lo resuelve (**arts. 39 y 40.1**).",
-   "Es esta. Es esta. Cada Ministerio convoca y resuelve los concursos de sus puestos, y la competencia propia la ejerce quien la tiene atribuida, el ministro (**art. 40.1 y art. 63 Ley 40/2015**).",
-   "No. No se reparte: cada Ministerio convoca y resuelve (**art. 40.1**)."
-  ],
-  "revisar": "El art. 40.1 dice «cada Ministerio». Se entiende ministro por competencia propia (art. 63 Ley 40/2015), pero en la práctica suele estar delegado en el subsecretario."
+   "Es esta. El subsecretario convoca y resuelve los concursos de personal funcionario del Departamento (**art. 63.1.n Ley 40/2015**, que desarrolla el art. 40.1).",
+   "No. La Secretaría de Estado de Función Pública autoriza la convocatoria, pero no la convoca ni la resuelve (**arts. 39 y 40.1**).",
+   "No. El ministro es el titular del Departamento, pero esta competencia la atribuye la ley al subsecretario (**art. 63.1.n Ley 40/2015**).",
+   "No. No se reparte: el subsecretario convoca y también resuelve (**art. 63.1.n Ley 40/2015**)."
+  ]
  },
  "ex-20-007": {
   "bloque": "rd364",
@@ -349,7 +347,7 @@
   "justificaciones": [
    "No. No es el ministerio con más puestos (**art. 40.2**).",
    "No. No hay convocatoria conjunta de los ministerios (**art. 40.2**).",
-   "Es esta. Es esta. El ministerio competente en función pública coordina los concursos de los grupos C y D y puede convocar concursos unitarios (**art. 40.2**).",
+   "Es esta. El ministerio competente en función pública coordina los concursos de los grupos C y D y puede convocar concursos unitarios (**art. 40.2**).",
    "No. Hacienda no convoca estos concursos (**art. 40.2**)."
   ]
  },
@@ -360,7 +358,7 @@
   "justificaciones": [
    "No. Pueden participar desde cualquier situación, no solo desde activo (**art. 41.1**).",
    "No. Hay una excepción: los suspensos en firme (**art. 41.1**).",
-   "Es esta. Es esta. Desde cualquier situación, menos los suspensos en firme mientras dure la suspensión (**art. 41.1**).",
+   "Es esta. Desde cualquier situación, menos los suspensos en firme mientras dure la suspensión (**art. 41.1**).",
    "No. No existe esa excepción para excedentes voluntarios (**art. 41.1**)."
   ]
  },
@@ -370,7 +368,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Los dos años no se exigen dentro de la misma Secretaría de Estado, pero la Subsecretaría no es de esa Secretaría de Estado (**art. 41.2**).",
-   "Es esta. Es esta. Dentro de su misma Secretaría de Estado no se exige permanencia mínima, y Catastro depende de la misma (**art. 41.2**).",
+   "Es esta. Dentro de su misma Secretaría de Estado no se exige permanencia mínima, y Catastro depende de la misma (**art. 41.2**).",
    "No. La Subsecretaría no es de la misma Secretaría de Estado. Para ese puesto necesitaría dos años (**art. 41.2**).",
    "No. Sí puede pedir el de Catastro, porque está dentro de su Secretaría de Estado (**art. 41.2**)."
   ]
@@ -382,7 +380,7 @@
   "justificaciones": [
    "No. No hay esa limitación (**art. 41.2**).",
    "No. No hay esa limitación (**art. 41.2**).",
-   "Es esta. Es esta. Los dos años se exigen en cada puesto de destino definitivo. Quien está adscrito provisionalmente no los necesita y puede pedir puestos de otro ministerio (**art. 41.2**).",
+   "Es esta. Los dos años se exigen en cada puesto de destino definitivo. Quien está adscrito provisionalmente no los necesita y puede pedir puestos de otro ministerio (**art. 41.2**).",
    "No. Los dos años cuentan en puestos de destino definitivo. Un puesto provisional no los genera (**art. 41.2**)."
   ]
  },
@@ -394,7 +392,7 @@
    "No. La promoción interna no exime del plazo, solo permite sumar el tiempo anterior (**art. 41.2**).",
    "No. No empieza de nuevo: se suma el tiempo servido en el puesto (**art. 41.2**).",
    "No. El tiempo no se computa por mitad (**art. 41.2**).",
-   "Es esta. Es esta. Si permanece en el mismo puesto, se le computa íntegro el tiempo servido en el Cuerpo de procedencia. Lleva uno y le falta uno (**art. 41.2**)."
+   "Es esta. Si permanece en el mismo puesto, se le computa íntegro el tiempo servido en el Cuerpo de procedencia. Lleva uno y le falta uno (**art. 41.2**)."
   ]
  },
  "ex-20-012": {
@@ -402,7 +400,7 @@
   "precepto": "Art. 41.3 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Si no obtienen ambos el destino en ese municipio, se anulan las peticiones de los dos (**art. 41.3**).",
+   "Es esta. Si no obtienen ambos el destino en ese municipio, se anulan las peticiones de los dos (**art. 41.3**).",
    "No. Se anulan las dos peticiones, no solo la de ella (**art. 41.3**).",
    "No. No hay esa opción (**art. 41.3**).",
    "No. No pueden elegir: se anulan las dos peticiones (**art. 41.3**)."
@@ -414,7 +412,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Es de días hábiles y son quince (**art. 42.2**), no naturales.",
-   "Es esta. Es esta. Quince días hábiles desde el siguiente a la publicación en el BOE (**art. 42.2**).",
+   "Es esta. Quince días hábiles desde el siguiente a la publicación en el BOE (**art. 42.2**).",
    "No. Son quince, no veinte, y son hábiles (**art. 42.2**).",
    "No. Son quince, no veinte (**art. 42.2**). Veinte naturales es el plazo de las solicitudes de ingreso (**art. 18**)."
   ]
@@ -424,7 +422,7 @@
   "precepto": "Art. 44.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. La nota del proceso selectivo solo sirve, al final, para dirimir un empate (**art. 44.4**). No es un mérito (**art. 44.1**).",
+   "Es esta. La nota del proceso selectivo solo sirve, al final, para dirimir un empate (**art. 44.4**). No es un mérito (**art. 44.1**).",
    "No. Sí se valora el grado personal consolidado (**art. 44.1.b**).",
    "No. Sí se valora el trabajo desarrollado (**art. 44.1.c**).",
    "No. Sí se valora la antigüedad (**art. 44.1.e**)."
@@ -437,7 +435,7 @@
   "justificaciones": [
    "No. Solo hasta que el hijo cumpla doce años (**art. 44.2.b**).",
    "No. Habla del cónyuge funcionario, no de la pareja de hecho (**art. 44.2.a**).",
-   "Es esta. Es esta. Cuidado de un familiar hasta el segundo grado (un hermano lo es) que no se valga por sí mismo y no trabaje (**art. 44.2.c**).",
+   "Es esta. Cuidado de un familiar hasta el segundo grado (un hermano lo es) que no se valga por sí mismo y no trabaje (**art. 44.2.c**).",
    "No. El destino del cónyuge cuenta si se obtuvo por convocatoria pública (**art. 44.2.a**)."
   ]
  },
@@ -449,7 +447,7 @@
    "No. Es verdad: la convocatoria fija una puntuación mínima (**art. 44.6**).",
    "No. Es verdad: cada concepto, entre el 10 % y el 40 % (**art. 44.3**).",
    "No. Es verdad: méritos con referencia a la fecha de cierre del plazo (**art. 44.5**).",
-   "Es esta. Es esta (la INCORRECTA). En un empate se acude a los méritos por el orden del apartado 1, y la antigüedad va la última (**art. 44.4**)."
+   "Es esta (la INCORRECTA). En un empate se acude a los méritos por el orden del apartado 1, y la antigüedad va la última (**art. 44.4**)."
   ]
  },
  "ex-20-017": {
@@ -460,7 +458,7 @@
    "No. Es verdad: en la primera fase se valoran grado, trabajo, cursos y antigüedad (**art. 45.1**).",
    "No. Es verdad: la segunda fase comprueba los méritos específicos (**art. 45.1**).",
    "No. Es verdad: las convocatorias fijan puntuaciones máximas y mínimas de las dos fases (**art. 45.3**).",
-   "Es esta. Es esta (la INCORRECTA). Se propone al que tenga más puntuación sumados los resultados de las dos fases, no solo de la segunda (**art. 45.6**)."
+   "Es esta (la INCORRECTA). Se propone al que tenga más puntuación sumados los resultados de las dos fases, no solo de la segunda (**art. 45.6**)."
   ]
  },
  "ex-20-018": {
@@ -469,7 +467,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El mínimo es cuatro, no tres (**art. 46.1**).",
-   "Es esta. Es esta. Un mínimo de cuatro miembros (**art. 46.1**).",
+   "Es esta. Un mínimo de cuatro miembros (**art. 46.1**).",
    "No. No hay máximo de siete (**art. 46.1**).",
    "No. El mínimo es cuatro, no siete (**art. 46.1**)."
   ]
@@ -479,7 +477,7 @@
   "precepto": "Art. 47.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Dos meses desde el día siguiente al fin del plazo de presentación de solicitudes (**art. 47.1**).",
+   "Es esta. Dos meses desde el día siguiente al fin del plazo de presentación de solicitudes (**art. 47.1**).",
    "No. Se cuenta desde el fin del plazo de solicitudes, no desde la publicación (**art. 47.1**).",
    "No. Son dos meses, no tres (**art. 47.1**).",
    "No. Son dos meses y se cuentan desde el fin del plazo de solicitudes (**art. 47.1**)."
@@ -492,7 +490,7 @@
   "justificaciones": [
    "No. El reingreso desde excedencia voluntaria da un mes, no tres días (**art. 48.1**).",
    "No. Es un mes, no tres días (**art. 48.1**).",
-   "Es esta. Es esta. Si reingresa tiene un mes y ese plazo no cuenta como servicio activo cuando viene de excedencia voluntaria (**art. 48.1 y 48.4**).",
+   "Es esta. Si reingresa tiene un mes y ese plazo no cuenta como servicio activo cuando viene de excedencia voluntaria (**art. 48.1 y 48.4**).",
    "No. Es un mes, pero sí cuenta como servicio activo salvo reingreso desde excedencia voluntaria. Ella viene de excedencia voluntaria, así que no cuenta (**art. 48.4**)."
   ]
  },
@@ -504,7 +502,7 @@
    "No. Solo puede diferir hasta veinte días hábiles, no tres meses (**art. 48.2**).",
    "No. La Secretaría de Estado aplaza hasta tres meses, pero de forma excepcional y a propuesta del Departamento (**art. 48.2**).",
    "No. No es el del nuevo destino. Quien difiere el cese es el del departamento donde presta servicios (**art. 48.2**).",
-   "Es esta. Es esta. El subsecretario del departamento donde presta servicios puede diferir el cese hasta veinte días hábiles (**art. 48.2**)."
+   "Es esta. El subsecretario del departamento donde presta servicios puede diferir el cese hasta veinte días hábiles (**art. 48.2**)."
   ]
  },
  "ex-20-022": {
@@ -514,7 +512,7 @@
   "justificaciones": [
    "No. Sí se puede aplazar más, de forma excepcional (**art. 48.2**).",
    "No. El subsecretario de origen solo llega a veinte días hábiles (**art. 48.2**).",
-   "Es esta. Es esta. La Secretaría de Estado puede aplazarlo hasta tres meses en total, contando ya los veinte días hábiles (**art. 48.2**).",
+   "Es esta. La Secretaría de Estado puede aplazarlo hasta tres meses en total, contando ya los veinte días hábiles (**art. 48.2**).",
    "No. Son tres meses en total, no adicionales a los veinte días (**art. 48.2**)."
   ]
  },
@@ -524,7 +522,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Es verdad: la concede el subsecretario del departamento del nuevo destino (**art. 48.2**).",
-   "Es esta. Es esta (la INCORRECTA). La prórroga de incorporación es independiente del aplazamiento del cese y puede concederse aunque este se haya diferido (**art. 48.2**).",
+   "Es esta (la INCORRECTA). La prórroga de incorporación es independiente del aplazamiento del cese y puede concederse aunque este se haya diferido (**art. 48.2**).",
    "No. Es verdad: exige cambio de residencia y solicitud justificada (**art. 48.2**).",
    "No. Es verdad: máximo veinte días hábiles (**art. 48.2**)."
   ]
@@ -534,7 +532,7 @@
   "precepto": "Art. 49.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Solo se puede renunciar si antes de acabar el plazo posesorio se obtuvo otro destino por convocatoria pública (**art. 49.1**).",
+   "Es esta. Solo se puede renunciar si antes de acabar el plazo posesorio se obtuvo otro destino por convocatoria pública (**art. 49.1**).",
    "No. Haber participado en otro concurso no basta, hay que haber obtenido el destino (**art. 49.1**).",
    "No. Condicionar la petición no da derecho a renunciar (**art. 49.1**).",
    "No. Sí hay un supuesto: haber obtenido otro destino por convocatoria pública (**art. 49.1**)."
@@ -546,7 +544,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. La alteración del contenido debe hacerse por la RPT y modificar los supuestos de la convocatoria (**art. 50.1**).",
-   "Es esta. Es esta. Rendimiento insuficiente que impide realizar con eficacia las funciones y no comporte inhibición (**art. 50.1**).",
+   "Es esta. Rendimiento insuficiente que impide realizar con eficacia las funciones y no comporte inhibición (**art. 50.1**).",
    "No. La pérdida de confianza es propia de la libre designación (**art. 58.1**).",
    "No. La supresión del puesto no es remoción, se resuelve con otros procedimientos (**art. 59 y ss.**)."
   ]
@@ -557,7 +555,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Es respecto al grado personal, no al puesto anterior (**art. 50.5**).",
-   "Es esta. Es esta. En el mismo municipio y no inferior en más de dos niveles al de su grado personal (**art. 50.5**).",
+   "Es esta. En el mismo municipio y no inferior en más de dos niveles al de su grado personal (**art. 50.5**).",
    "No. Es en el mismo municipio, no en la provincia, y respecto al grado personal (**art. 50.5**).",
    "No. Es en el mismo municipio, no en la provincia (**art. 50.5**)."
   ]
@@ -568,7 +566,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. No retrotrae al día del cese (**art. 50.5**).",
-   "Es esta. Es esta. La adscripción provisional tiene efectos del día siguiente al del cese, el 11 de octubre (**art. 50.5**).",
+   "Es esta. La adscripción provisional tiene efectos del día siguiente al del cese, el 11 de octubre (**art. 50.5**).",
    "No. No cuenta desde que se atribuye el puesto (**art. 50.5**).",
    "No. No cuenta desde el día siguiente a la atribución (**art. 50.5**)."
   ]
@@ -581,7 +579,7 @@
    "No. No hay libre designación por urgencia, solo para los puestos que el artículo enumera (**art. 51.2**).",
    "No. Los de personal eventual no se proveen por este procedimiento (**art. 51.2**).",
    "No. El de especial confianza política corresponde al personal eventual, no es libre designación de funcionarios (**art. 51.2**).",
-   "Es esta. Es esta. Los puestos de Subdirector general se cubren por libre designación (**art. 51.2**)."
+   "Es esta. Los puestos de Subdirector general se cubren por libre designación (**art. 51.2**)."
   ]
  },
  "ex-20-029": {
@@ -592,7 +590,7 @@
    "No. Sí está: secretarías de altos cargos (el secretario general lo es) (**art. 51.2**).",
    "No. Sí está: el subsecretario es alto cargo (**art. 51.2**).",
    "No. Sí está: el secretario de Estado es alto cargo (**art. 51.2**).",
-   "Es esta. Es esta. El subdirector general no es alto cargo, así que su secretario no está entre los de libre designación (**art. 51.2**)."
+   "Es esta. El subdirector general no es alto cargo, así que su secretario no está entre los de libre designación (**art. 51.2**)."
   ]
  },
  "ex-20-030": {
@@ -603,7 +601,7 @@
    "No. Son quince, no diez (**art. 53**).",
    "No. Son quince, hábiles (**art. 53**).",
    "No. Son quince, no veinte (**art. 53**).",
-   "Es esta. Es esta. Quince días hábiles siguientes al de la publicación de la convocatoria (**art. 53**)."
+   "Es esta. Quince días hábiles siguientes al de la publicación de la convocatoria (**art. 53**)."
   ]
  },
  "ex-20-031": {
@@ -612,7 +610,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Un mes más de prórroga son dos en total, no uno (**art. 56.1**).",
-   "Es esta. Es esta. Un mes desde el fin del plazo (15 febrero) más un mes de prórroga: 15 de marzo de 2027 (**art. 56.1**).",
+   "Es esta. Un mes desde el fin del plazo (15 febrero) más un mes de prórroga: 15 de marzo de 2027 (**art. 56.1**).",
    "No. Serían tres meses (**art. 56.1**).",
    "No. Serían tres meses (**art. 56.1**)."
   ]
@@ -623,7 +621,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El plazo es de quince días naturales, no hábiles, y si no se emite se considera favorable, no desfavorable (**art. 54.1**).",
-   "Es esta. Es esta. Quince días naturales, y si no se emite en plazo se considera favorable (**art. 54.1**).",
+   "Es esta. Quince días naturales, y si no se emite en plazo se considera favorable (**art. 54.1**).",
    "No. El plazo es de quince días naturales, pero la falta de informe se considera favorable, no desfavorable (**art. 54.1**).",
    "No. El efecto es el correcto (favorable), pero el plazo es de quince días naturales, no hábiles (**art. 54.1**)."
   ]
@@ -636,7 +634,7 @@
    "No. Sí puede hacerse el nombramiento con autorización (**art. 54.1**).",
    "No. No lo autoriza el titular del centro (**art. 54.1**).",
    "No. No lo autoriza el subsecretario (**art. 54.1**).",
-   "Es esta. Es esta. Con informe desfavorable puede nombrarse previa autorización de la Secretaría de Estado de Función Pública (**art. 54.1**)."
+   "Es esta. Con informe desfavorable puede nombrarse previa autorización de la Secretaría de Estado de Función Pública (**art. 54.1**)."
   ]
  },
  "ex-20-034": {
@@ -646,7 +644,7 @@
   "justificaciones": [
    "No. Se cuenta desde el día siguiente al cese, y son tres días hábiles (**art. 48.1**).",
    "No. Se cuenta desde el día siguiente al cese, y son tres días hábiles (**art. 48.1**).",
-   "Es esta. Es esta. Cese el miércoles 10: los tres días hábiles son jueves 11, viernes 12 y lunes 15 de febrero (**art. 48.1**).",
+   "Es esta. Cese el miércoles 10: los tres días hábiles son jueves 11, viernes 12 y lunes 15 de febrero (**art. 48.1**).",
    "No. Es el lunes 15, no el martes 16 (**art. 48.1**)."
   ]
  },
@@ -658,7 +656,7 @@
    "No. Nivel 29 es el de su puesto anterior, pero el límite se mide por el grado personal (**art. 58.2**).",
    "No. Nivel 28 es su grado personal, pero se admite bajar dos niveles (**art. 58.2**).",
    "No. Nivel 27 es solo un nivel menos (**art. 58.2**).",
-   "Es esta. Es esta. El nuevo puesto no puede ser inferior en más de dos niveles a su grado personal (28), así que el mínimo es el 26 (**art. 58.2**)."
+   "Es esta. El nuevo puesto no puede ser inferior en más de dos niveles a su grado personal (28), así que el mínimo es el 26 (**art. 58.2**)."
   ]
  },
  "ex-21-001": {
@@ -667,7 +665,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. La reasignación exige un Plan de Empleo que suprima el puesto, y aquí no se suprime nada (**art. 60.1**).",
-   "Es esta. Es esta. Pasa a otro puesto de la misma naturaleza, nivel y complemento, en el mismo municipio y por necesidades del servicio, con carácter definitivo (**art. 59.1**).",
+   "Es esta. Pasa a otro puesto de la misma naturaleza, nivel y complemento, en el mismo municipio y por necesidades del servicio, con carácter definitivo (**art. 59.1**).",
    "No. La comisión de servicios es temporal y no deja vacante el puesto de forma definitiva (**art. 64**).",
    "No. La movilidad por cambio de adscripción mueve el puesto y a su titular juntos a otro centro. Aquí él pasa a otro puesto vacante, y el suyo queda vacío (**art. 61.1**)."
   ]
@@ -679,7 +677,7 @@
   "justificaciones": [
    "No. La conformidad no basta: la redistribución no puede suponer cambio de municipio (**art. 59.1**).",
    "No. Cambiar de municipio sí es cambio de residencia, aunque ya viva allí. Lo que cuenta es el municipio del puesto (**art. 59.1**).",
-   "Es esta. Es esta. Málaga y Torremolinos son municipios distintos, y la redistribución no puede suponer cambio de municipio (**art. 59.1**).",
+   "Es esta. Málaga y Torremolinos son municipios distintos, y la redistribución no puede suponer cambio de municipio (**art. 59.1**).",
    "No. La provincia no importa: el límite es el municipio (**art. 59.1**)."
   ]
  },
@@ -688,7 +686,7 @@
   "precepto": "Art. 59.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. El puesto es definitivo, y los dos años del art. 41.2 cuentan desde que accedió al puesto anterior. Lleva uno, le queda uno (**art. 59.1**).",
+   "Es esta. El puesto es definitivo, y los dos años del art. 41.2 cuentan desde que accedió al puesto anterior. Lleva uno, le queda uno (**art. 59.1**).",
    "No. El nuevo destino es definitivo, y el cómputo no se reinicia (**art. 59.1**).",
    "No. El nuevo puesto no es provisional (**art. 59.1**).",
    "No. El nuevo puesto no es provisional y aún no ha cumplido los dos años (**art. 59.1 y 41.2**)."
@@ -701,7 +699,7 @@
   "justificaciones": [
    "No. El subsecretario actúa en el ámbito de su Departamento y sus organismos, pero respecto a los funcionarios destinados en el organismo decide su director (**art. 59.2**).",
    "No. La Secretaría de Estado actúa solo entre servicios centrales de distintos Departamentos (**art. 59.2.a**).",
-   "Es esta. Es esta. Los directores de los organismos autónomos acuerdan la redistribución de sus funcionarios (**art. 59.2.c**).",
+   "Es esta. Los directores de los organismos autónomos acuerdan la redistribución de sus funcionarios (**art. 59.2.c**).",
    "No. El subdelegado no es competente (**art. 59.2.d**: delegados y gobernadores, y solo entre servicios de distintos Departamentos)."
   ]
  },
@@ -713,7 +711,7 @@
    "No. Es correcta: el subsecretario actúa dentro de su Departamento (**art. 59.2.b**).",
    "No. Es correcta: entre servicios centrales de distintos Departamentos decide la Secretaría de Estado de Función Pública (**art. 59.2.a**).",
    "No. Es correcta: dentro de su Departamento decide el subsecretario (**art. 59.2.b**).",
-   "Es esta. Es esta (la INCORRECTA). El funcionario está en la Subsecretaría del ministerio. Entre el Departamento y sus organismos autónomos decide el subsecretario, no el director del SEPE (**art. 59.2.b**)."
+   "Es esta (la INCORRECTA). El funcionario está en la Subsecretaría del ministerio. Entre el Departamento y sus organismos autónomos decide el subsecretario, no el director del SEPE (**art. 59.2.b**)."
   ]
  },
  "ex-21-006": {
@@ -723,7 +721,7 @@
   "justificaciones": [
    "No. Eso describe la redistribución de efectivos (**art. 59.1**).",
    "No. Aquí el titular se va con el puesto, no se queda (**art. 61.1**).",
-   "Es esta. Es esta. Se adscribe el puesto no singularizado y a su titular a otra unidad o centro (**art. 61.1**).",
+   "Es esta. Se adscribe el puesto no singularizado y a su titular a otra unidad o centro (**art. 61.1**).",
    "No. Eso describe la reasignación por supresión del puesto (**art. 60**)."
   ]
  },
@@ -733,7 +731,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Cambiar de municipio sí exige conformidad, aunque sea la misma provincia (**art. 61.1**).",
-   "Es esta. Es esta. Si la adscripción supone cambio de municipio solo puede hacerse con la conformidad del titular (**art. 61.1**).",
+   "Es esta. Si la adscripción supone cambio de municipio solo puede hacerse con la conformidad del titular (**art. 61.1**).",
    "No. El departamento no es el criterio: el criterio es el municipio (**art. 61.1**).",
    "No. Sí es posible, con la conformidad del titular (**art. 61.1**)."
   ]
@@ -746,7 +744,7 @@
    "No. El Interior no puede hacerlo solo: cambia de Departamento (**art. 61.1**).",
    "No. Trabajo no puede hacerlo solo: cambia de Departamento (**art. 61.1**).",
    "No. No es de común acuerdo, lo lleva a efecto el ministerio de función pública (**art. 61.1**).",
-   "Es esta. Es esta. Si la adscripción supone cambio de Departamento ministerial, la lleva a efecto el ministerio competente en función pública (**art. 61.1**)."
+   "Es esta. Si la adscripción supone cambio de Departamento ministerial, la lleva a efecto el ministerio competente en función pública (**art. 61.1**)."
   ]
  },
  "ex-21-009": {
@@ -756,7 +754,7 @@
   "justificaciones": [
    "No. Queda suprimido, no vacante (**art. 61.2**).",
    "No. No basta con suprimir el de origen: puede ser otro del mismo nivel y complemento específico (**art. 61.2**).",
-   "Es esta. Es esta. Se suprime el puesto de origen u otro del mismo nivel de complemento de destino y complemento específico (**art. 61.2**).",
+   "Es esta. Se suprime el puesto de origen u otro del mismo nivel de complemento de destino y complemento específico (**art. 61.2**).",
    "No. Ha de coincidir también el complemento específico (**art. 61.2**)."
   ]
  },
@@ -768,7 +766,7 @@
    "No. La reasignación solo se da por supresión derivada de un Plan de Empleo, y el puesto de David se suprimió fuera de él (**art. 60.1**).",
    "No. Hipólito sí, pero el carácter es definitivo (**art. 60.1**).",
    "No. David no, y además el carácter es definitivo (**art. 60.1**).",
-   "Es esta. Es esta. Solo Hipólito (supresión por Plan de Empleo), con carácter definitivo (**art. 60.1**)."
+   "Es esta. Solo Hipólito (supresión por Plan de Empleo), con carácter definitivo (**art. 60.1**)."
   ]
  },
  "ex-21-011": {
@@ -778,7 +776,7 @@
   "justificaciones": [
    "No. Es verdad: seis meses desde la supresión (**art. 60.3, 1.ª fase**).",
    "No. Es verdad: lo reasigna el subsecretario del departamento, en el propio Departamento y organismos adscritos (**art. 60.3, 1.ª fase**).",
-   "Es esta. Es esta (la INCORRECTA). Es obligatoria solo en el mismo municipio. En otro municipio es voluntaria, aunque sea de la misma provincia (**art. 60.3**).",
+   "Es esta (la INCORRECTA). Es obligatoria solo en el mismo municipio. En otro municipio es voluntaria, aunque sea de la misma provincia (**art. 60.3**).",
    "No. Es verdad: continúa en servicio activo con sus retribuciones (**art. 60.3**)."
   ]
  },
@@ -788,7 +786,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El plazo máximo de la segunda fase es de tres meses (**art. 60.3, 2.ª fase**).",
-   "Es esta. Es esta. En la segunda fase la Secretaría de Estado de Función Pública puede reasignarlo a un puesto de otro Departamento (**art. 60.3, 2.ª fase**).",
+   "Es esta. En la segunda fase la Secretaría de Estado de Función Pública puede reasignarlo a un puesto de otro Departamento (**art. 60.3, 2.ª fase**).",
    "No. Coín es otro municipio: en las dos primeras fases es voluntaria (**art. 60.3**).",
    "No. La expectativa de destino llega en la tercera fase, no al iniciar la segunda (**art. 60.3, 3.ª fase**)."
   ]
@@ -801,7 +799,7 @@
    "No. La tercera fase no tiene ese plazo. Los seis meses son de la primera (**art. 60.3**).",
    "No. Reasigna la Secretaría de Estado de Función Pública, no el subsecretario de destino (**art. 60.3, 3.ª fase**).",
    "No. Marbella está en la misma provincia, así que en esta fase es obligatoria (**art. 60.3, 3.ª fase**).",
-   "Es esta. Es esta. Al iniciarse la tercera fase pasa a expectativa de destino (**art. 60.3, 3.ª fase**)."
+   "Es esta. Al iniciarse la tercera fase pasa a expectativa de destino (**art. 60.3, 3.ª fase**)."
   ]
  },
  "ex-21-014": {
@@ -809,7 +807,7 @@
   "precepto": "Art. 60.3 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Sigue cobrando las retribuciones del puesto suprimido que desempeñaba (**art. 60.3**).",
+   "Es esta. Sigue cobrando las retribuciones del puesto suprimido que desempeñaba (**art. 60.3**).",
    "No. No cobra por el puesto que obtenga después (**art. 60.3**).",
    "No. No cobra solo las básicas. Cobra el puesto suprimido completo (**art. 60.3**).",
    "No. Sí cobra: las del puesto suprimido (**art. 60.3**)."
@@ -822,7 +820,7 @@
   "justificaciones": [
    "No. Sí puede, participando en convocatorias de concurso (**art. 62.1**).",
    "No. Sí puede, participando en convocatorias de libre designación (**art. 62.1**).",
-   "Es esta. Es esta. La reasignación de efectivos solo vale para quien está en expectativa de destino o en excedencia forzosa, no para una excedencia voluntaria (**art. 62.1**).",
+   "Es esta. La reasignación de efectivos solo vale para quien está en expectativa de destino o en excedencia forzosa, no para una excedencia voluntaria (**art. 62.1**).",
    "No. Sí puede, por adscripción provisional (**art. 62.2**)."
   ]
  },
@@ -834,7 +832,7 @@
    "No. Es verdad: depende de las necesidades del servicio (**art. 62.2**).",
    "No. Es verdad: debe reunir los requisitos del puesto (**art. 62.2**).",
    "No. Es verdad: el puesto se convoca en el plazo máximo de un año (**art. 62.2**).",
-   "Es esta. Es esta (la INCORRECTA). El que tiene el plazo de un año es la convocatoria del puesto, no la adscripción. La adscripción dura hasta que se obtenga un destino definitivo (**art. 62.2**)."
+   "Es esta (la INCORRECTA). El que tiene el plazo de un año es la convocatoria del puesto, no la adscripción. La adscripción dura hasta que se obtenga un destino definitivo (**art. 62.2**)."
   ]
  },
  "ex-21-017": {
@@ -843,7 +841,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Debe pedir el puesto que ocupa, no cualquiera (**art. 62.2**).",
-   "Es esta. Es esta. Debe participar solicitando el puesto que ocupa provisionalmente (**art. 62.2**).",
+   "Es esta. Debe participar solicitando el puesto que ocupa provisionalmente (**art. 62.2**).",
    "No. El artículo no exige pedirlo «en primer lugar», solo que lo solicite (**art. 62.2**).",
    "No. No está obligada a pedir todos los puestos (**art. 62.2**)."
   ]
@@ -853,7 +851,7 @@
   "precepto": "Art. 63 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta (la que NO está prevista). La urgente e inaplazable necesidad de cubrir una vacante se resuelve con una comisión de servicios, no con adscripción provisional (**art. 64.1**).",
+   "Es esta (la que NO está prevista). La urgente e inaplazable necesidad de cubrir una vacante se resuelve con una comisión de servicios, no con adscripción provisional (**art. 64.1**).",
    "No. Sí está prevista: supresión del puesto (**art. 63.b**).",
    "No. Sí está prevista: remoción o cese (**art. 63.a**).",
    "No. Sí está prevista: reingreso sin reserva de puesto (**art. 63.c**)."
@@ -867,7 +865,7 @@
    "No. Sí lo exige: que el puesto esté vacante (**art. 64.1**).",
    "No. Sí lo exige: urgente e inaplazable necesidad (**art. 64.1**).",
    "No. Sí lo exige: reunir los requisitos de la RPT (**art. 64.1**).",
-   "Es esta. Es esta (la que NO está). Que el concurso quede desierto es el supuesto de la comisión de servicios forzosa (**art. 64.2**)."
+   "Es esta (la que NO está). Que el concurso quede desierto es el supuesto de la comisión de servicios forzosa (**art. 64.2**)."
   ]
  },
  "ex-21-020": {
@@ -878,7 +876,7 @@
    "No. Son un año y un año, no seis meses (**art. 64.3**).",
    "No. Es un año y se prorroga por otro año, no seis meses (**art. 64.3**).",
    "No. Son un año prorrogable por otro, no dos años (**art. 64.3**).",
-   "Es esta. Es esta. Un año prorrogable por otro, si el puesto no se cubre con carácter definitivo (**art. 64.3**)."
+   "Es esta. Un año prorrogable por otro, si el puesto no se cubre con carácter definitivo (**art. 64.3**)."
   ]
  },
  "ex-21-021": {
@@ -887,7 +885,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El Secretario de Estado de Cultura no está entre los órganos competentes (**art. 64.3**).",
-   "Es esta. Es esta. Los subsecretarios acuerdan comisiones en su Departamento y entre el Departamento y sus organismos autónomos (**art. 64.3.b**).",
+   "Es esta. Los subsecretarios acuerdan comisiones en su Departamento y entre el Departamento y sus organismos autónomos (**art. 64.3.b**).",
    "No. El director del ICAA acordaría las de funcionarios destinados en el ICAA. Ana está en servicios centrales (**art. 64.3.c**).",
    "No. La Secretaría de Estado de Función Pública solo actúa si cambia de Departamento (**art. 64.3.a**)."
   ]
@@ -897,7 +895,7 @@
   "precepto": "Art. 64.2 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. La comisión forzosa procede cuando un concurso queda desierto y es urgente cubrir la vacante (**art. 64.2**).",
+   "Es esta. La comisión forzosa procede cuando un concurso queda desierto y es urgente cubrir la vacante (**art. 64.2**).",
    "No. Para la forzosa hace falta que el concurso haya quedado desierto, no basta la urgencia (**art. 64.2**).",
    "No. Para quien es removido se usa la adscripción provisional (**art. 63.a**).",
    "No. Para quien pierde su puesto por supresión se usa la adscripción provisional o la reasignación (**art. 63.b**)."
@@ -909,7 +907,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Lucía es de otro Departamento. La forzosa recae en quien presta servicios en el mismo Departamento (**art. 64.2**).",
-   "Es esta. Es esta. Entre quienes son del Departamento y no tienen cargas familiares, destinan al de menor antigüedad: Jesús (4 años) frente a Carlos (8) (**art. 64.2**).",
+   "Es esta. Entre quienes son del Departamento y no tienen cargas familiares, destinan al de menor antigüedad: Jesús (4 años) frente a Carlos (8) (**art. 64.2**).",
    "No. Carmen tiene cargas familiares, y se prefiere a quien tiene menos (**art. 64.2**).",
    "No. Carlos y Jesús no tienen cargas, pero Carlos tiene más antigüedad, y se elige al de menor antigüedad (**art. 64.2**)."
   ]
@@ -920,11 +918,10 @@
   "correcta": 1,
   "justificaciones": [
    "No. El miércoles 10 es el día del cese, pero el plazo aún no ha terminado (**art. 64.4**).",
-   "Es esta. Es esta. Tres días contados desde la notificación del lunes 8: martes 9, miércoles 10 y jueves 11 (**art. 64.4**).",
+   "Es esta. Tres días contados desde la notificación del lunes 8: martes 9, miércoles 10 y jueves 11 (**art. 64.4**).",
    "No. El viernes 12 sería contar desde el cese (**art. 64.4**).",
    "No. El lunes 15 sería contar tres días hábiles desde el cese. El artículo cuenta desde la notificación (**art. 64.4**)."
-  ],
-  "revisar": "El art. 64.4 cuenta los tres días desde la notificación (jueves 11). Si el profe los cuenta desde el cese, saldría el lunes 15."
+  ]
  },
  "ex-21-025": {
   "bloque": "rd364",
@@ -933,7 +930,7 @@
   "justificaciones": [
    "No. Treinta días es el de la forzosa, pero el de la voluntaria es de ocho días, no de tres (**art. 64.4**).",
    "No. Ocho días es el de la voluntaria, pero el de la forzosa es de treinta días (el artículo dice «treinta», no «un mes») (**art. 64.4**).",
-   "Es esta. Es esta. Con cambio de residencia: ocho días en la voluntaria (Eva) y treinta en la forzosa (Juan) (**art. 64.4**).",
+   "Es esta. Con cambio de residencia: ocho días en la voluntaria (Eva) y treinta en la forzosa (Juan) (**art. 64.4**).",
    "No. Tres días es el plazo sin cambio de residencia, y el de Juan es de treinta días, no de ocho (**art. 64.4**)."
   ]
  },
@@ -942,7 +939,7 @@
   "precepto": "Art. 64.6 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Se le reserva su puesto y cobra con cargo al puesto que realmente desempeña (nivel 22) (**art. 64.6**).",
+   "Es esta. Se le reserva su puesto y cobra con cargo al puesto que realmente desempeña (nivel 22) (**art. 64.6**).",
    "No. Cobra con cargo al puesto que realmente desempeña, no al de origen (**art. 64.6**).",
    "No. El puesto de origen sí se reserva (**art. 64.6**).",
    "No. Sí se reserva el puesto, y las retribuciones son las del puesto que desempeña (**art. 64.6**)."
@@ -956,7 +953,7 @@
    "No. No hay plazo de un año en el art. 64.5 ni obligación de solicitarlo (**art. 64.5**).",
    "No. El puesto se incluye en la siguiente convocatoria, pero el artículo no obliga a quien lo ocupa a solicitarlo (**art. 64.5**).",
    "No. No hay plazo de un año para convocarlo en este supuesto (**art. 64.5**). Ese plazo es del reingreso por adscripción provisional (**art. 62.2**).",
-   "Es esta. Es esta. El puesto se incluye, en su caso, en la siguiente convocatoria, y Carmen no está obligada a solicitarlo (**art. 64.5**)."
+   "Es esta. El puesto se incluye, en su caso, en la siguiente convocatoria, y Carmen no está obligada a solicitarlo (**art. 64.5**)."
   ]
  },
  "ex-21-028": {
@@ -966,7 +963,7 @@
   "justificaciones": [
    "No. Es correcta: los acuerdan los subsecretarios (**art. 65.1**).",
    "No. Es correcta: debe constar el interés de la Administración según criterios de Asuntos Exteriores (**art. 65.1**).",
-   "Es esta. Es esta (la INCORRECTA). Servicios especiales solo si la misión dura más de seis meses. Aquí son seis meses justos, así que sigue en comisión de servicios (**art. 87 TREBEP y art. 65.1**).",
+   "Es esta (la INCORRECTA). Servicios especiales solo si la misión dura más de seis meses. Aquí son seis meses justos, así que sigue en comisión de servicios (**art. 87 TREBEP y art. 65.1**).",
    "No. Es correcta: la resolución fija si cobra del puesto de origen o del nuevo (**art. 65.2**)."
   ]
  },
@@ -976,7 +973,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Es correcta: lo acuerdan los subsecretarios (**art. 66.1**).",
-   "Es esta. Es esta (la INCORRECTA). No pasa a un puesto vacante: sigue en el suyo y se le atribuyen temporalmente funciones especiales o tareas extra (**art. 66.1**).",
+   "Es esta (la INCORRECTA). No pasa a un puesto vacante: sigue en el suyo y se le atribuyen temporalmente funciones especiales o tareas extra (**art. 66.1**).",
    "No. Es correcta: sigue cobrando las retribuciones de su puesto (**art. 66.2**).",
    "No. Es correcta: puede cobrar indemnizaciones por razón del servicio (**art. 66.2**)."
   ]
@@ -988,17 +985,16 @@
   "justificaciones": [
    "No. Sí está: salud o rehabilitación del cónyuge (**art. 66 bis.1**).",
    "No. Sí está: salud de un hijo a su cargo, aunque sea mayor de edad (**art. 66 bis.1**).",
-   "Es esta. Es esta (la que NO está). El artículo dice cónyuge, no pareja de hecho (**art. 66 bis.1**).",
+   "Es esta (la que NO está). El artículo dice cónyuge, no pareja de hecho (**art. 66 bis.1**).",
    "No. Sí está: motivos de salud del propio funcionario (**art. 66 bis.1**)."
-  ],
-  "revisar": "El art. 66 bis.1 habla de «cónyuge». La pareja de hecho no se nombra, pero conviene confirmar con el profe si la equipara."
+  ]
  },
  "ex-21-031": {
   "bloque": "rd364",
   "precepto": "Art. 66 bis.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Siempre informe del servicio médico oficial, y además del Servicio de Prevención si la causa es la salud del propio funcionario (Leo) (**art. 66 bis.1**).",
+   "Es esta. Siempre informe del servicio médico oficial, y además del Servicio de Prevención si la causa es la salud del propio funcionario (Leo) (**art. 66 bis.1**).",
    "No. El de Prevención solo se pide cuando la causa es del propio funcionario, es decir, Leo, no Ana (**art. 66 bis.1**).",
    "No. El de Prevención no se pide en el caso de Ana, que alega la salud de su cónyuge (**art. 66 bis.1**).",
    "No. En el caso de Leo hace falta además el de Prevención (**art. 66 bis.1**)."
@@ -1011,7 +1007,7 @@
   "justificaciones": [
    "No. No puede ser de nivel superior (**art. 66 bis.2**).",
    "No. Su complemento específico es superior (**art. 66 bis.2**).",
-   "Es esta. Es esta. Ni el nivel ni el complemento específico pueden ser superiores a los del puesto de origen (17 y 5.000 euros) (**art. 66 bis.2**).",
+   "Es esta. Ni el nivel ni el complemento específico pueden ser superiores a los del puesto de origen (17 y 5.000 euros) (**art. 66 bis.2**).",
    "No. Su complemento específico es superior (**art. 66 bis.2**)."
   ]
  },
@@ -1022,7 +1018,7 @@
   "justificaciones": [
    "No. Resuelve el subsecretario de su Departamento, no el delegado del Gobierno, que solo actúa entre servicios de distintos Departamentos (**arts. 66 bis.3 y 64.3**).",
    "No. El plazo con cambio de residencia es de un mes. Resuelve el subsecretario, pero el artículo dice «un mes», no «treinta días» (**art. 66 bis.2**).",
-   "Es esta. Es esta. Resuelve el subsecretario, y el plazo para cese y toma de posesión es de un mes si hay cambio de residencia (**art. 66 bis.2 y 3**).",
+   "Es esta. Resuelve el subsecretario, y el plazo para cese y toma de posesión es de un mes si hay cambio de residencia (**art. 66 bis.2 y 3**).",
    "No. Resuelve el subsecretario, no el delegado del Gobierno (**art. 66 bis.3**)."
   ]
  },
@@ -1034,7 +1030,7 @@
    "No. Su puesto anterior era provisional, y el traslado con cambio de residencia es forzoso (**art. 66 ter.2**).",
    "No. Su puesto de origen era provisional, no definitivo, así que la adscripción también lo es. Y es forzoso, no voluntario (**art. 66 ter.2**).",
    "No. El traslado es forzoso, pero la adscripción es definitiva solo si ocupaba el puesto de origen con ese carácter. Ella lo tenía provisional (**art. 66 ter.2**).",
-   "Es esta. Es esta. El puesto de origen era provisional, así que la adscripción lo es. Y los traslados con cambio de residencia son forzosos (**art. 66 ter.2**)."
+   "Es esta. El puesto de origen era provisional, así que la adscripción lo es. Y los traslados con cambio de residencia son forzosos (**art. 66 ter.2**)."
   ]
  },
  "ex-21-035": {
@@ -1045,7 +1041,7 @@
    "No. Hasta dos años, no seis meses (**art. 69**).",
    "No. Hasta dos años, no un año (**art. 69**).",
    "No. Hasta dos años, no dieciocho meses (**art. 69**).",
-   "Es esta. Es esta. Comisiones de servicios voluntarias de hasta dos años a petición de las Comunidades Autónomas (**art. 69**)."
+   "Es esta. Comisiones de servicios voluntarias de hasta dos años a petición de las Comunidades Autónomas (**art. 69**)."
   ]
  },
  "su-19-001": {
@@ -1056,7 +1052,7 @@
    "No. Son las vacantes totales, pero solo se oferta lo que conviene cubrir en el ejercicio, tiene crédito y no se cubre con personal propio (**art. 7**).",
    "No. Son las que conviene cubrir, pero no todas tienen crédito ni se quedan sin cubrir con personal propio (**art. 7**).",
    "No. Son las que tienen crédito, pero el Ministerio puede cubrir la mitad con su propio personal (**art. 7**).",
-   "Es esta. Es esta. Hay 15 que conviene cubrir, 10 con crédito, y el Ministerio cubre 5 con su personal. Quedan 5 plazas para la oferta (**art. 7**)."
+   "Es esta. Hay 15 que conviene cubrir, 10 con crédito, y el Ministerio cubre 5 con su personal. Quedan 5 plazas para la oferta (**art. 7**)."
   ]
  },
  "su-19-002": {
@@ -1066,7 +1062,7 @@
   "justificaciones": [
    "No. No la aprueba cada ministro (**art. 8.1**).",
    "No. El Gobierno la aprueba, pero a propuesta del ministro de función pública, no de Hacienda. Hacienda solo informa (**art. 8.1**).",
-   "Es esta. Es esta. La aprueba el Gobierno, a propuesta del ministro competente en función pública (**art. 8.1**).",
+   "Es esta. La aprueba el Gobierno, a propuesta del ministro competente en función pública (**art. 8.1**).",
    "No. No la aprueba un ministro, sino el Gobierno (**art. 8.1**)."
   ]
  },
@@ -1075,7 +1071,7 @@
   "precepto": "Art. 8.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Hace falta informe favorable del ministerio competente en Hacienda (**art. 8.1**).",
+   "Es esta. Hace falta informe favorable del ministerio competente en Hacienda (**art. 8.1**).",
    "No. El de función pública es quien propone, no quien informa (**art. 8.1**).",
    "No. Solo hace falta el de Hacienda (**art. 8.1**).",
    "No. Sí se requiere informe, siempre (**art. 8.1**)."
@@ -1087,7 +1083,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El sistema ordinario es la oposición, no el concurso (**art. 4.1**).",
-   "Es esta. Es esta. El sistema ordinario es la oposición, que no valora méritos como la experiencia (**art. 4.1 y 4.2**).",
+   "Es esta. El sistema ordinario es la oposición, que no valora méritos como la experiencia (**art. 4.1 y 4.2**).",
    "No. No es cierto que en ingreso libre no quepan méritos: en el concurso y el concurso-oposición sí se valoran (**art. 4.2**).",
    "No. El sistema ordinario es la oposición, no el concurso-oposición (**art. 4.1**)."
   ]
@@ -1100,9 +1096,8 @@
    "No. No hay un único órgano para todos: depende del Departamento al que esté adscrito cada Cuerpo (**art. 9**).",
    "No. No convoca el subsecretario de función pública para ambos (**art. 9**).",
    "No. Los dos Cuerpos no dependen del mismo ministerio, así que no los convocan los mismos subsecretarios (**art. 9**).",
-   "Es esta. Es esta. Convoca el Departamento al que está adscrito el Cuerpo: Función Pública para el Cuerpo General Administrativo, y el subsecretario de Agricultura para los Inspectores de Pesca (**art. 9**)."
-  ],
-  "revisar": "El art. 9 dice que convoca el Departamento al que está adscrito el Cuerpo. Que en los Cuerpos generales sea la Secretaría de Estado de Función Pública viene de la delegación de competencias, no del texto del artículo."
+   "Es esta. Convoca el Departamento al que está adscrito el Cuerpo: Función Pública para el Cuerpo General Administrativo, y el subsecretario de Agricultura para los Inspectores de Pesca (**art. 9**)."
+  ]
  },
  "su-19-006": {
   "bloque": "rd364",
@@ -1110,7 +1105,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Cuenta el número de aspirantes, no de plazas (**art. 12.1**).",
-   "Es esta. Es esta. Elevado número de aspirantes y nivel de titulación o especialización exigidos (**art. 12.1**).",
+   "Es esta. Elevado número de aspirantes y nivel de titulación o especialización exigidos (**art. 12.1**).",
    "No. La periodicidad y la ausencia de concurso no son motivos del reglamento (**art. 12.1**).",
    "No. Cuenta el número de aspirantes, no de plazas, y la periodicidad no es motivo (**art. 12.1**)."
   ]
@@ -1122,7 +1117,7 @@
   "justificaciones": [
    "No. No se crean por resolución de la Secretaría de Estado (**art. 12.2**).",
    "No. No hace falta real decreto (**art. 12.2**).",
-   "Es esta. Es esta. Se establecen por Orden del ministerio competente en función pública (**art. 12.2**).",
+   "Es esta. Se establecen por Orden del ministerio competente en función pública (**art. 12.2**).",
    "No. No se crean por ley (**art. 12.2**)."
   ]
  },
@@ -1131,7 +1126,7 @@
   "precepto": "Art. 10 y 11 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. El órgano nombrado en la convocatoria es el Tribunal (**art. 11**).",
+   "Es esta. El órgano nombrado en la convocatoria es el Tribunal (**art. 11**).",
    "No. La comisión de valoración es de los concursos de provisión (**art. 46**).",
    "No. Ese nombre no existe en el reglamento (**art. 10**).",
    "No. No existe el «tribunal permanente». Lo permanente es la Comisión Permanente de Selección (**art. 12**)."
@@ -1140,14 +1135,13 @@
  "su-19-009": {
   "bloque": "rd364",
   "precepto": "Arts. 11 y 12 del RD 364/1995",
-  "correcta": 1,
+  "correcta": 3,
   "justificaciones": [
-   "No. Chencho se equivoca: el tribunal no puede tener menos de cinco miembros, pero el mínimo no es siete (**art. 11**).",
-   "Es esta. Es esta. Los tribunales tienen un número impar de miembros, no inferior a cinco. La Comisión Permanente la forman un número impar de miembros fijado por su Orden de creación, y 49 es impar (**arts. 11 y 12.3**).",
-   "No. Chencho se equivoca: el mínimo es cinco, no siete (**art. 11**).",
-   "No. Carlitos puede tener razón: el reglamento solo exige número impar, y 49 lo es (**art. 12.3**)."
-  ],
-  "revisar": "El reglamento solo exige que la Comisión Permanente tenga número impar de miembros. Dar por buena la cifra de 49 depende de lo que diga la Orden que la crea. Esa es la lectura que parece buscar la pregunta."
+   "No. Chencho se equivoca: el tribunal tiene un número impar de miembros, no inferior a cinco, no a siete (**art. 11**).",
+   "No. Carlitos también se equivoca: el reglamento solo exige que la Comisión Permanente tenga número impar de miembros (**art. 12.3**). La cifra concreta la fija la Orden que la crea, no el reglamento, así que no puede afirmarse que sean 49.",
+   "No. Ninguno acierta (**arts. 11 y 12.3**).",
+   "Es esta. Chencho se equivoca con el mínimo de siete (son cinco, **art. 11**) y Carlitos afirma una cifra que el reglamento no fija (**art. 12.3**)."
+  ]
  },
  "su-19-010": {
   "bloque": "rd364",
@@ -1155,7 +1149,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Es el plazo de cinco años lo que cuenta, no que el aspirante participe (**art. 13.2**).",
-   "Es esta. Es esta. Solo se excluye a quien preparó aspirantes en los cinco años anteriores a la publicación de la convocatoria. Hace décadas no cuenta (**art. 13.2**).",
+   "Es esta. Solo se excluye a quien preparó aspirantes en los cinco años anteriores a la publicación de la convocatoria. Hace décadas no cuenta (**art. 13.2**).",
    "No. El plazo es de cinco años, no diez (**art. 13.2**).",
    "No. Se cuenta hacia atrás desde la publicación de la convocatoria, no desde las pruebas (**art. 13.2**)."
   ]
@@ -1167,7 +1161,7 @@
   "justificaciones": [
    "No. Sí es contenido mínimo: número y características de las plazas (**art. 16.a**).",
    "No. Sí es contenido mínimo: duración máxima del proceso (**art. 16.j**).",
-   "Es esta. Es esta (la que NO). El artículo pide el orden de actuación y el programa, no el día y la hora de cada ejercicio. Lugar y fecha de comienzo se fijan después, con la lista de admitidos (**art. 20.1**).",
+   "Es esta (la que NO). El artículo pide el orden de actuación y el programa, no el día y la hora de cada ejercicio. Lugar y fecha de comienzo se fijan después, con la lista de admitidos (**art. 20.1**).",
    "No. Sí es contenido mínimo: sistema de calificación (**art. 16.h**)."
   ]
  },
@@ -1176,7 +1170,7 @@
   "precepto": "Art. 15.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Las convocatorias y sus bases se publican en el BOE (**art. 15.1**).",
+   "Es esta. Las convocatorias y sus bases se publican en el BOE (**art. 15.1**).",
    "No. No hace falta el Diario Oficial de la UE (**art. 15.1**).",
    "No. No se publican en los boletines provinciales (**art. 15.1**).",
    "No. No basta con la sede electrónica, hay que publicarlas en el BOE (**art. 15.1**)."
@@ -1188,7 +1182,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. 72 horas es el mínimo, no el máximo (**art. 16.j**).",
-   "Es esta. Es esta. Si se agota el máximo son cuarenta y cinco días naturales (**art. 16.j**).",
+   "Es esta. Si se agota el máximo son cuarenta y cinco días naturales (**art. 16.j**).",
    "No. Son naturales, no hábiles (**art. 16.j**).",
    "No. Sesenta días naturales superan el máximo (**art. 16.j**)."
   ]
@@ -1200,19 +1194,19 @@
   "justificaciones": [
    "No. Doce horas es la antelación para el mismo ejercicio. Para uno nuevo, veinticuatro (**art. 21**).",
    "No. No basta con publicarlo el día anterior sin respetar las horas (**art. 21**).",
-   "Es esta. Es esta. Es un ejercicio nuevo, así que hacen falta 24 horas. Entre las 10:00 del jueves y las 9:00 del viernes hay 23 (**art. 21**).",
+   "Es esta. Es un ejercicio nuevo, así que hacen falta 24 horas. Entre las 10:00 del jueves y las 9:00 del viernes hay 23 (**art. 21**).",
    "No. La antelación es de veinticuatro horas, no de setenta y dos (**art. 21**)."
   ]
  },
  "su-19-015": {
   "bloque": "rd364",
-  "precepto": "Art. 18.1 del RD 364/1995",
-  "correcta": 0,
+  "precepto": "Art. 18.1 del RD 364/1995 y bases de la convocatoria",
+  "correcta": 2,
   "justificaciones": [
-   "Es esta. Es esta. El plazo es de veinte días naturales y han pasado 26. Ya no está a tiempo (**art. 18.1**).",
-   "No. El plazo es de veinte días naturales, no quince hábiles (**art. 18.1**).",
-   "No. El plazo es de veinte días naturales, no hábiles (**art. 18.1**).",
-   "No. El plazo es de veinte días naturales, no treinta (**art. 18.1**)."
+   "No. Si el plazo fuera de veinte días naturales (**art. 18.1**) ya habría pasado, pero la pregunta pide aplicar las bases de la convocatoria, que dan veinte días hábiles.",
+   "No. El plazo de las bases es de veinte días hábiles, no quince.",
+   "Es esta. Las bases de la convocatoria dan veinte días hábiles, y a Carlitos solo le han pasado 16 hábiles. Todavía está a tiempo. (El art. 18.1 del reglamento habla de veinte días naturales, pero manda lo que digan las bases).",
+   "No. Ni treinta ni naturales: son veinte días hábiles según las bases."
   ]
  },
  "su-19-016": {
@@ -1223,7 +1217,7 @@
    "No. La fecha de publicación de la convocatoria no es la que cuenta (**art. 18.2**).",
    "No. La fecha de presentación de la solicitud no es la que cuenta (**art. 18.2**).",
    "No. No hace falta tenerlo antes del primer ejercicio, sino al terminar el plazo de solicitudes (**art. 18.2**).",
-   "Es esta. Es esta. Los requisitos se miran en la fecha de expiración del plazo de presentación. Chencho lo reúne ese último día (**art. 18.2**)."
+   "Es esta. Los requisitos se miran en la fecha de expiración del plazo de presentación. Chencho lo reúne ese último día (**art. 18.2**)."
   ]
  },
  "su-19-017": {
@@ -1231,7 +1225,7 @@
   "precepto": "Art. 20.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Un mes desde que expira el plazo (29 diciembre), es decir, hasta el viernes 29 de enero de 2027, y debe publicarse en el BOE (**art. 20.1**).",
+   "Es esta. Un mes desde que expira el plazo (29 diciembre), es decir, hasta el viernes 29 de enero de 2027, y debe publicarse en el BOE (**art. 20.1**).",
    "No. Debe publicarse en el BOE (**art. 20.1**).",
    "No. El plazo es de un mes, no de dos (**art. 20.1**).",
    "No. El plazo es de un mes, no de dos, y debe publicarse (**art. 20.1**)."
@@ -1245,7 +1239,7 @@
    "No. Sí es obligatorio: plazo de diez días hábiles para subsanar (**art. 20.1**).",
    "No. Sí es obligatorio: lugar y fecha de comienzo de los ejercicios (**art. 20.1**).",
    "No. Sí se incluye, cuando proceda: orden de actuación (**art. 20.1**).",
-   "Es esta. Es esta (la que NO). La designación del Tribunal o de la Comisión Permanente va en la convocatoria (**art. 16.g**), no en la lista de admitidos."
+   "Es esta (la que NO). La designación del Tribunal o de la Comisión Permanente va en la convocatoria (**art. 16.g**), no en la lista de admitidos."
   ]
  },
  "su-19-019": {
@@ -1256,9 +1250,8 @@
    "No. No lo nombra el Secretario de Estado de Función Pública, sino la autoridad que convocó (**art. 24.1**).",
    "No. No lo nombra el ministro de función pública (**art. 24.1**).",
    "No. Chencho es del Cuerpo de Inspectores de Pesca, adscrito a Agricultura, no a Hacienda (**art. 24.1**).",
-   "Es esta. Es esta. Nombra funcionarios en prácticas la autoridad que convocó. Para Inspectores de Pesca, el subsecretario de Agricultura, Pesca y Alimentación (**art. 24.1 y 9**)."
-  ],
-  "revisar": "El art. 9 dice que convoca el Departamento al que está adscrito el Cuerpo. Que en los Cuerpos generales sea la Secretaría de Estado de Función Pública viene de la delegación de competencias, no del texto del artículo."
+   "Es esta. Nombra funcionarios en prácticas la autoridad que convocó. Para Inspectores de Pesca, el subsecretario de Agricultura, Pesca y Alimentación (**art. 24.1 y 9**)."
+  ]
  },
  "su-19-020": {
   "bloque": "rd364",
@@ -1266,29 +1259,28 @@
   "correcta": 1,
   "justificaciones": [
    "No. El Secretario de Estado no nombra interinos del Cuerpo General Administrativo (**art. 27.1**).",
-   "Es esta. Es esta. Los interinos de Cuerpos que dependen de Función Pública los nombra el director general de la Función Pública (Carlitos), y los de Cuerpos de otro Departamento, su subsecretario (Chencho) (**art. 27.1**).",
+   "Es esta. Los interinos de Cuerpos que dependen de Función Pública los nombra el director general de la Función Pública (Carlitos), y los de Cuerpos de otro Departamento, su subsecretario (Chencho) (**art. 27.1**).",
    "No. Al director general de la Función Pública solo le corresponde el Cuerpo de Carlitos (**art. 27.1**).",
    "No. El Secretario de Estado no nombra interinos (**art. 27.1**)."
   ]
  },
  "su-19-021": {
   "bloque": "rd364",
-  "precepto": "Art. 23.1 del RD 364/1995",
+  "precepto": "Art. 23.1 del RD 364/1995 y bases de la convocatoria",
   "correcta": 2,
   "justificaciones": [
    "No. El plazo se cuenta desde la publicación en el BOE, no desde la sede electrónica del INAP (**art. 23.1**).",
    "No. Falla el origen del plazo (cuenta desde el BOE) y la cifra (son veinte días, no quince) (**art. 23.1**).",
-   "Es esta. Es esta, con duda: cuenta desde el BOE y son veinte días (**art. 23.1**). El reglamento dice «naturales», no «hábiles».",
+   "Es esta. Cuenta desde el día siguiente a la publicación en el BOE y son veinte días hábiles según las bases de la convocatoria. (El art. 23.1 del reglamento dice veinte días naturales, pero manda lo que digan las bases).",
    "No. Cuenta desde el BOE, pero son veinte días, no quince (**art. 23.1**)."
-  ],
-  "revisar": "El art. 23.1 dice veinte días NATURALES desde la publicación en el BOE. Ninguna opción dice eso exactamente. Se marca la que acierta en el cómputo desde el BOE y en los veinte días, aunque diga «hábiles». Conviene confirmar con la clave del aula."
+  ]
  },
  "su-19-022": {
   "bloque": "rd364",
   "precepto": "Art. 25.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Los funcionarios de carrera los nombra el Secretario de Estado de Función Pública (**art. 25.1**).",
+   "Es esta. Los funcionarios de carrera los nombra el Secretario de Estado de Función Pública (**art. 25.1**).",
    "No. No los nombra el ministro (**art. 25.1**).",
    "No. No los nombra el Consejo de Ministros (**art. 25.1**).",
    "No. No los nombra el director general (**art. 25.1**). El director general nombra a los interinos."
@@ -1302,7 +1294,7 @@
    "No. No es por libre designación, y el destino inicial no es provisional (**art. 26.1**).",
    "No. No es provisional (**art. 26.1**).",
    "No. Es definitivo, pero equivale al de concurso, no al de libre designación (**art. 26.1**).",
-   "Es esta. Es esta. Es definitivo y equivale a todos los efectos a un destino obtenido por concurso (**art. 26.1**)."
+   "Es esta. Es definitivo y equivale a todos los efectos a un destino obtenido por concurso (**art. 26.1**)."
   ]
  },
  "su-20-001": {
@@ -1311,7 +1303,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. La oposición es un sistema de ingreso, no de provisión (**art. 36.1**).",
-   "Es esta. Es esta. El concurso es el sistema normal de provisión (**art. 36.1**).",
+   "Es esta. El concurso es el sistema normal de provisión (**art. 36.1**).",
    "No. El concurso-oposición es de ingreso, no de provisión (**art. 36.1**).",
    "No. La libre designación es la excepción, no el sistema normal (**art. 36.1**)."
   ]
@@ -1324,7 +1316,7 @@
    "No. En el BOE se publican también las convocatorias de libre designación (**art. 38.2**).",
    "No. En el BOE se publican también las convocatorias de concurso (**art. 38.2**).",
    "No. Se publican en el BOE, y si hace falta en otros boletines, no solo en la sede electrónica (**art. 38.2**).",
-   "Es esta. Es esta. En el BOE se publican las convocatorias de concurso y de libre designación, y sus resoluciones (**art. 38.2**)."
+   "Es esta. En el BOE se publican las convocatorias de concurso y de libre designación, y sus resoluciones (**art. 38.2**)."
   ]
  },
  "su-20-003": {
@@ -1332,7 +1324,7 @@
   "precepto": "Arts. 36.1 y 51 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Tanto el concurso como la libre designación dan un destino definitivo (**art. 36.1**). Lo provisional es lo temporal (comisión de servicios, adscripción provisional) (**art. 36.3**).",
+   "Es esta. Tanto el concurso como la libre designación dan un destino definitivo (**art. 36.1**). Lo provisional es lo temporal (comisión de servicios, adscripción provisional) (**art. 36.3**).",
    "No. El de concurso también es definitivo (**art. 36.1**).",
    "No. El de concurso es definitivo, y el de libre designación también (**art. 36.1**).",
    "No. Ninguno de los dos es provisional (**art. 36.1 y 36.3**)."
@@ -1344,22 +1336,21 @@
   "correcta": 1,
   "justificaciones": [
    "No. Para otro ministerio no puede: hacen falta dos años. Solo se libra en su Secretaría de Estado (**art. 41.2**).",
-   "Es esta. Es esta. Los dos años no se exigen dentro de la misma Secretaría de Estado. Solo puede pedir puestos de la Secretaría de Estado de Transportes (**art. 41.2**).",
+   "Es esta. Los dos años no se exigen dentro de la misma Secretaría de Estado. Solo puede pedir puestos de la Secretaría de Estado de Transportes (**art. 41.2**).",
    "No. La Dirección General no es el límite: es la Secretaría de Estado (**art. 41.2**).",
    "No. Sí puede pedir algunos: los de su Secretaría de Estado (**art. 41.2**)."
   ]
  },
  "su-20-005": {
   "bloque": "rd364",
-  "precepto": "Art. 40.1 del RD 364/1995 y art. 63 de la Ley 40/2015",
-  "correcta": 1,
+  "precepto": "Art. 40.1 del RD 364/1995 y art. 63.1.n de la Ley 40/2015",
+  "correcta": 3,
   "justificaciones": [
-   "No. No convoca el Secretario de Estado, sino el Ministerio (**art. 40.1**).",
-   "Es esta. Es esta. Cada Ministerio convoca y resuelve sus concursos, y la competencia propia es del ministro (**art. 40.1 y art. 63 Ley 40/2015**).",
-   "No. El subdirector general no convoca (**art. 40.1**).",
-   "No. El subsecretario no tiene la competencia propia (**art. 40.1**)."
-  ],
-  "revisar": "El art. 40.1 dice «cada Ministerio». Se entiende ministro por competencia propia (art. 63 Ley 40/2015), pero en la práctica suele estar delegado en el subsecretario."
+   "No. El Secretario de Estado no convoca los concursos del Departamento (**art. 63.1.n Ley 40/2015**).",
+   "No. El ministro es el titular del Departamento, pero esta competencia la atribuye la ley al subsecretario (**art. 63.1.n Ley 40/2015**).",
+   "No. El subdirector general no convoca concursos. Solo es el jefe del puesto que se ofrece (**art. 63.1.n Ley 40/2015**).",
+   "Es esta. Al subsecretario le corresponde convocar y resolver los concursos de personal funcionario del Departamento (**art. 63.1.n Ley 40/2015**)."
+  ]
  },
  "su-20-006": {
   "bloque": "rd364",
@@ -1367,7 +1358,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. No lo autoriza Hacienda (**art. 39**).",
-   "Es esta. Es esta. La Secretaría de Estado de Función Pública autoriza las convocatorias de concursos, a iniciativa del Departamento (**art. 39**).",
+   "Es esta. La Secretaría de Estado de Función Pública autoriza las convocatorias de concursos, a iniciativa del Departamento (**art. 39**).",
    "No. No es la Dirección General (**art. 39**).",
    "No. El INAP no autoriza convocatorias (**art. 39**)."
   ]
@@ -1379,7 +1370,7 @@
   "justificaciones": [
    "No. Son quince días hábiles desde el día siguiente al de la publicación. El lunes 14 es demasiado pronto (**art. 42.2**).",
    "No. El martes 15 no cierra los quince días hábiles (**art. 42.2**).",
-   "Es esta. Es esta. Contados los hábiles desde el 1 de febrero, el día quince es el lunes 21 de febrero de 2028 (**art. 42.2**).",
+   "Es esta. Contados los hábiles desde el 1 de febrero, el día quince es el lunes 21 de febrero de 2028 (**art. 42.2**).",
    "No. El martes 29 sería contar días naturales (**art. 42.2**)."
   ]
  },
@@ -1389,7 +1380,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Sí se valora el trabajo desarrollado (**art. 44.1.c**).",
-   "Es esta. Es esta (la que NO). Los méritos se miran con referencia al cierre del plazo (**art. 44.5**), y su grado personal aún no estaba consolidado. Solo se valora el grado consolidado (**art. 44.1.b**).",
+   "Es esta (la que NO). Los méritos se miran con referencia al cierre del plazo (**art. 44.5**), y su grado personal aún no estaba consolidado. Solo se valora el grado consolidado (**art. 44.1.b**).",
    "No. Sí se valora la antigüedad (**art. 44.1.e**).",
    "No. Sí se valora un curso de formación incluido en la convocatoria (**art. 44.1.d**)."
   ]
@@ -1401,7 +1392,7 @@
   "justificaciones": [
    "No. 15 puntos es el 20 %, no el máximo (**art. 44.3**).",
    "No. 25 puntos no es el máximo (**art. 44.3**).",
-   "Es esta. Es esta. El máximo por concepto es el 40 % de 75, es decir, 30 puntos (**art. 44.3**).",
+   "Es esta. El máximo por concepto es el 40 % de 75, es decir, 30 puntos (**art. 44.3**).",
    "No. 40 puntos es más del 40 % de 75 (**art. 44.3**)."
   ]
  },
@@ -1412,7 +1403,7 @@
   "justificaciones": [
    "No. En caso de empate se miran los méritos por orden, y la antigüedad es la última (**art. 44.4**).",
    "No. El artículo no habla de dejar desierto por falta de candidatos (**art. 44**).",
-   "Es esta. Es esta. La convocatoria debe fijar una puntuación mínima para adjudicar el destino (**art. 44.6**).",
+   "Es esta. La convocatoria debe fijar una puntuación mínima para adjudicar el destino (**art. 44.6**).",
    "No. El artículo no exige entrevista personal (**art. 44**)."
   ]
  },
@@ -1423,7 +1414,7 @@
   "justificaciones": [
    "No. Los sindicatos más representativos tienen derecho a participar como miembros (**art. 46.1**).",
    "No. No es un mínimo, es un tope (**art. 46.1**).",
-   "Es esta. Es esta. Los representantes sindicales no pueden ser igual o superior en número a los de la Administración. Con cuatro, como máximo tres (**art. 46.1**).",
+   "Es esta. Los representantes sindicales no pueden ser igual o superior en número a los de la Administración. Con cuatro, como máximo tres (**art. 46.1**).",
    "No. Cuatro igualaría a los de la Administración (**art. 46.1**)."
   ]
  },
@@ -1432,7 +1423,7 @@
   "precepto": "Art. 47.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Dos meses desde el día siguiente al fin del plazo de presentación (**art. 47.1**).",
+   "Es esta. Dos meses desde el día siguiente al fin del plazo de presentación (**art. 47.1**).",
    "No. Se cuenta desde el fin del plazo de solicitudes, no desde la publicación (**art. 47.1**).",
    "No. Son dos meses, no tres (**art. 47.1**).",
    "No. Son dos meses y desde el fin del plazo de solicitudes (**art. 47.1**)."
@@ -1443,7 +1434,7 @@
   "precepto": "Art. 48.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. El cese debe producirse dentro de los tres días hábiles siguientes a la publicación de la resolución en el BOE (**art. 48.1**).",
+   "Es esta. El cese debe producirse dentro de los tres días hábiles siguientes a la publicación de la resolución en el BOE (**art. 48.1**).",
    "No. Son hábiles (**art. 48.1**).",
    "No. Son tres días, no cinco (**art. 48.1**).",
    "No. Un mes es el plazo de toma de posesión con cambio de residencia, no el del cese (**art. 48.1**)."
@@ -1457,7 +1448,7 @@
    "No. La Subsecretaría solo puede diferir el cese hasta veinte días hábiles (**art. 48.2**).",
    "No. La Secretaría de Estado de Transportes no es la competente (**art. 48.2**).",
    "No. La Dirección General no es competente (**art. 48.2**).",
-   "Es esta. Es esta. El aplazamiento excepcional lo hace la Secretaría de Estado de Función Pública, a propuesta del Departamento (**art. 48.2**)."
+   "Es esta. El aplazamiento excepcional lo hace la Secretaría de Estado de Función Pública, a propuesta del Departamento (**art. 48.2**)."
   ]
  },
  "su-20-015": {
@@ -1467,7 +1458,7 @@
   "justificaciones": [
    "No. Son tres meses, no dos (**art. 48.2**).",
    "No. Son tres meses, no dos (**art. 48.2**).",
-   "Es esta. Es esta. El máximo es tres meses, y en ellos ya cuenta la prórroga de veinte días hábiles (**art. 48.2**).",
+   "Es esta. El máximo es tres meses, y en ellos ya cuenta la prórroga de veinte días hábiles (**art. 48.2**).",
    "No. El plazo de tres meses incluye los veinte días, no se suma a ellos (**art. 48.2**)."
   ]
  },
@@ -1479,7 +1470,7 @@
    "No. El plazo es de un mes, porque cambia de residencia (**art. 48.1**).",
    "No. El plazo es de un mes, no de tres días hábiles (**art. 48.1**).",
    "No. Sí cuenta como servicio activo (**art. 48.4**).",
-   "Es esta. Es esta. Hay cambio de residencia (Sevilla a Madrid): un mes, y cuenta como servicio activo a todos los efectos (**art. 48.1 y 48.4**)."
+   "Es esta. Hay cambio de residencia (Sevilla a Madrid): un mes, y cuenta como servicio activo a todos los efectos (**art. 48.1 y 48.4**)."
   ]
  },
  "su-20-017": {
@@ -1489,7 +1480,7 @@
   "justificaciones": [
    "No. La prórroga de incorporación es independiente del aplazamiento del cese, aunque este ya haya llegado al máximo (**art. 48.2**).",
    "No. Quien la concede es el subsecretario del departamento del nuevo destino, no la Secretaría de Estado de Función Pública (**art. 48.2**).",
-   "Es esta. Es esta. La concede el subsecretario del Departamento del nuevo destino, hasta veinte días hábiles, si hay cambio de residencia y se pide con razones justificadas (**art. 48.2**).",
+   "Es esta. La concede el subsecretario del Departamento del nuevo destino, hasta veinte días hábiles, si hay cambio de residencia y se pide con razones justificadas (**art. 48.2**).",
    "No. El máximo es de veinte días hábiles, no quince (**art. 48.2**)."
   ]
  },
@@ -1499,7 +1490,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Los puestos de secretaría de altos cargos se cubren por libre designación, no por concurso (**art. 51.2**).",
-   "Es esta. Es esta. Libre designación (**art. 51.2**).",
+   "Es esta. Libre designación (**art. 51.2**).",
    "No. La redistribución no es un procedimiento de provisión de un puesto vacante de este tipo (**art. 59**).",
    "No. La adscripción provisional es temporal (**art. 63**)."
   ]
@@ -1512,7 +1503,7 @@
    "No. La exigencia de dos años es propia de los concursos, no de la libre designación (**art. 41.2**).",
    "No. La exigencia de dos años es propia de los concursos (**art. 41.2**).",
    "No. La exigencia de dos años no se aplica a la libre designación (**art. 41.2**).",
-   "Es esta. Es esta. El artículo 41.2 habla solo de los concursos de provisión. En la libre designación no hay permanencia mínima (**art. 41.2**)."
+   "Es esta. El artículo 41.2 habla solo de los concursos de provisión. En la libre designación no hay permanencia mínima (**art. 41.2**)."
   ]
  },
  "su-20-020": {
@@ -1521,7 +1512,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Contando quince días hábiles, el 3 de julio queda demasiado atrás (**art. 53**).",
-   "Es esta. Es esta. Quince días hábiles desde el día siguiente a la publicación: el último es el lunes 31 de julio, así que se publicó el lunes 10 de julio de 2028 (**art. 53**).",
+   "Es esta. Quince días hábiles desde el día siguiente a la publicación: el último es el lunes 31 de julio, así que se publicó el lunes 10 de julio de 2028 (**art. 53**).",
    "No. El 17 de julio da menos de quince días hábiles (**art. 53**).",
    "No. El 24 de julio da menos de quince días hábiles (**art. 53**)."
   ]
@@ -1531,7 +1522,7 @@
   "precepto": "Art. 56.1 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Un mes desde el fin del plazo de solicitudes, más un mes de prórroga: dos meses en total (**art. 56.1**).",
+   "Es esta. Un mes desde el fin del plazo de solicitudes, más un mes de prórroga: dos meses en total (**art. 56.1**).",
    "No. Se cuenta desde el fin del plazo de solicitudes, no desde la publicación (**art. 56.1**).",
    "No. Con la prórroga máxima son dos meses, no uno (**art. 56.1**).",
    "No. Se cuenta desde el fin del plazo de solicitudes y con la prórroga son dos meses (**art. 56.1**)."
@@ -1542,7 +1533,7 @@
   "precepto": "Arts. 54 y 55 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. Como viene de otro Departamento, hace falta informe favorable de Transportes. El de Cuerpos con puestos en exclusiva no aplica (**art. 54.1**).",
+   "Es esta. Como viene de otro Departamento, hace falta informe favorable de Transportes. El de Cuerpos con puestos en exclusiva no aplica (**art. 54.1**).",
    "No. No hace falta informe del ministerio de función pública, solo si su Cuerpo tuviera puestos reservados en exclusiva (**art. 55**).",
    "No. Solo hace falta el de Transportes (**art. 54.1**).",
    "No. No basta el informe del ministerio de destino: se requiere el favorable del Departamento de procedencia (**art. 54.1**)."
@@ -1556,7 +1547,7 @@
    "No. Es provisional, no definitivo (**art. 58.2**).",
    "No. El municipio debe ser el mismo, no basta la provincia, y el límite es el grado, no el nivel del puesto cesado (**art. 58.2**).",
    "No. El municipio debe ser el mismo, no la provincia (**art. 58.2**).",
-   "Es esta. Es esta. Adscripción provisional a un puesto de su Cuerpo, no inferior en más de dos niveles a su grado personal (18 menos 2, es decir, 16 o superior), en el mismo municipio (**art. 58.2**)."
+   "Es esta. Adscripción provisional a un puesto de su Cuerpo, no inferior en más de dos niveles a su grado personal (18 menos 2, es decir, 16 o superior), en el mismo municipio (**art. 58.2**)."
   ]
  },
  "su-21-001": {
@@ -1567,7 +1558,7 @@
    "No. No es solo el reingreso: también procede tras el cese en un puesto de libre designación (**art. 63.a**).",
    "No. No es solo la supresión o remoción: el cese en libre designación también lo permite (**art. 63.a**).",
    "No. El grado personal no garantiza un nivel concreto, solo marca el tope de bajada (**art. 58.2**).",
-   "Es esta. Es esta. Cesó en un puesto de libre designación, y el puesto asignado no puede ser inferior en más de dos niveles a su grado (18 menos 2 son 16) (**arts. 58.2 y 63.a**)."
+   "Es esta. Cesó en un puesto de libre designación, y el puesto asignado no puede ser inferior en más de dos niveles a su grado (18 menos 2 son 16) (**arts. 58.2 y 63.a**)."
   ]
  },
  "su-21-002": {
@@ -1575,7 +1566,7 @@
   "precepto": "Art. 62.2 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. El puesto se convoca en el plazo máximo de un año (**art. 62.2**).",
+   "Es esta. El puesto se convoca en el plazo máximo de un año (**art. 62.2**).",
    "No. Es un año, no dos (**art. 62.2**).",
    "No. No se prorroga (**art. 62.2**).",
    "No. Es un año y no se prorroga (**art. 62.2**)."
@@ -1588,7 +1579,7 @@
   "justificaciones": [
    "No. Sí están obligados: quien ocupa un puesto por adscripción provisional debe participar, sin plazo mínimo (**art. 72.2**).",
    "No. El artículo no obliga a pedir todos los puestos (**arts. 62.2 y 72.2**).",
-   "Es esta. Es esta. Ambos desempeñan puestos en adscripción provisional (ella por reingreso, él por cese). Están obligados a participar solicitando, al menos, el puesto que ocupan (**arts. 62.2 y 72.2**).",
+   "Es esta. Ambos desempeñan puestos en adscripción provisional (ella por reingreso, él por cese). Están obligados a participar solicitando, al menos, el puesto que ocupan (**arts. 62.2 y 72.2**).",
    "No. También está obligado Carlitos, que ocupa un puesto en adscripción provisional (**art. 72.2**)."
   ]
  },
@@ -1599,7 +1590,7 @@
   "justificaciones": [
    "No. Es verdad: obtuvo el puesto por concurso, así que es definitivo (**art. 26 y 36**).",
    "No. Es verdad: los puestos de concurso no se cesan a discreción, eso es de libre designación (**art. 58.1**).",
-   "Es esta. Es esta (la INCORRECTA). Quien accede por concurso sí puede ser removido por causas sobrevenidas: alteración del puesto o falta de capacidad (**art. 50.1**).",
+   "Es esta (la INCORRECTA). Quien accede por concurso sí puede ser removido por causas sobrevenidas: alteración del puesto o falta de capacidad (**art. 50.1**).",
    "No. Es verdad: en comisión de servicios se reserva el puesto (**art. 64.6**)."
   ]
  },
@@ -1609,7 +1600,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. La redistribución es por necesidades del servicio, sin supresión del puesto (**art. 59.1**).",
-   "Es esta. Es esta. Se suprime el puesto como consecuencia de un Plan de Empleo, y eso se resuelve por reasignación de efectivos, con carácter definitivo (**art. 60.1**).",
+   "Es esta. Se suprime el puesto como consecuencia de un Plan de Empleo, y eso se resuelve por reasignación de efectivos, con carácter definitivo (**art. 60.1**).",
    "No. La movilidad por cambio de adscripción mueve el puesto con su titular, no responde a una supresión (**art. 61.1**).",
    "No. La comisión de servicios es temporal, no definitiva (**art. 64**)."
   ]
@@ -1619,7 +1610,7 @@
   "precepto": "Art. 60.3 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta (la INCORRECTA). La primera fase dura como máximo seis meses desde la supresión, no tres (**art. 60.3, 1.ª fase**).",
+   "Es esta (la INCORRECTA). La primera fase dura como máximo seis meses desde la supresión, no tres (**art. 60.3, 1.ª fase**).",
    "No. Es verdad: sigue cobrando el puesto suprimido (**art. 60.3**).",
    "No. Es verdad: pueden encomendársele tareas propias de su Cuerpo (**art. 60.3**).",
    "No. Es verdad: es obligatoria para puestos del mismo municipio (**art. 60.3**)."
@@ -1633,7 +1624,7 @@
    "No. Es verdad: la segunda fase dura tres meses como máximo (**art. 60.3, 2.ª fase**).",
    "No. Es verdad: la Secretaría de Estado puede reasignarlo a otro departamento (**art. 60.3, 2.ª fase**).",
    "No. Es verdad: sigue cobrando el puesto suprimido (**art. 60.3**).",
-   "Es esta. Es esta (la INCORRECTA). La reasignación es obligatoria solo en el mismo municipio. Fuera del municipio es voluntaria, aunque siga siendo en Madrid (**art. 60.3**)."
+   "Es esta (la INCORRECTA). La reasignación es obligatoria solo en el mismo municipio. Fuera del municipio es voluntaria, aunque siga siendo en Madrid (**art. 60.3**)."
   ]
  },
  "su-21-008": {
@@ -1641,7 +1632,7 @@
   "precepto": "Art. 60 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. La reasignación tiene carácter definitivo, y es obligatoria porque el puesto está en el mismo municipio (Madrid) (**art. 60.1 y 60.3**).",
+   "Es esta. La reasignación tiene carácter definitivo, y es obligatoria porque el puesto está en el mismo municipio (Madrid) (**art. 60.1 y 60.3**).",
    "No. Es obligatoria en el mismo municipio (**art. 60.3**).",
    "No. Es definitivo, no provisional (**art. 60.1**).",
    "No. Es definitivo y, al ser el mismo municipio, obligatorio (**art. 60.1 y 60.3**)."
@@ -1652,7 +1643,7 @@
   "precepto": "Art. 60.3 del RD 364/1995",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Es esta. En la segunda fase reasigna la Secretaría de Estado de Función Pública, a un puesto de otro Departamento (**art. 60.3, 2.ª fase**).",
+   "Es esta. En la segunda fase reasigna la Secretaría de Estado de Función Pública, a un puesto de otro Departamento (**art. 60.3, 2.ª fase**).",
    "No. La subsecretaría de origen solo actúa en la primera fase (**art. 60.3, 1.ª fase**).",
    "No. El subsecretario de destino no es competente (**art. 60.3**).",
    "No. El director del SEPE no reasigna a funcionarios de otro ministerio (**art. 60.3**)."
@@ -1664,7 +1655,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. La excedencia forzosa es otra situación distinta (**art. 62.1**).",
-   "Es esta. Es esta. Tras las dos primeras fases se declara la expectativa de destino (**art. 60.3, 3.ª fase**).",
+   "Es esta. Tras las dos primeras fases se declara la expectativa de destino (**art. 60.3, 3.ª fase**).",
    "No. No se pasa a excedencia voluntaria por no obtener puesto (**art. 60.3**).",
    "No. La excedencia incentivada no es consecuencia de la reasignación (**art. 60.3**)."
   ]
@@ -1677,7 +1668,7 @@
    "No. Los motivos de salud pueden ser del cónyuge o de los hijos, no solo del funcionario (**art. 66 bis.1**).",
    "No. Los abuelos no están. Solo el funcionario, su cónyuge o sus hijos a su cargo (**art. 66 bis.1**).",
    "No. El informe del servicio médico se exige, pero no basta cuando el motivo no es de los previstos (**art. 66 bis.1**).",
-   "Es esta. Es esta. El artículo solo contempla la salud o rehabilitación del funcionario, de su cónyuge o de sus hijos a su cargo. El abuelo no entra (**art. 66 bis.1**)."
+   "Es esta. El artículo solo contempla la salud o rehabilitación del funcionario, de su cónyuge o de sus hijos a su cargo. El abuelo no entra (**art. 66 bis.1**)."
   ]
  },
  "su-21-012": {
@@ -1687,7 +1678,7 @@
   "justificaciones": [
    "No. El nivel del puesto es inferior, pero el complemento específico es superior, y no puede serlo (**art. 66 bis.2**).",
    "No. La suma no es el criterio: cada complemento (de destino y específico) debe ser igual o inferior por separado (**art. 66 bis.2**).",
-   "Es esta. Es esta. El complemento específico no puede ser superior al del puesto de origen (**art. 66 bis.2**).",
+   "Es esta. El complemento específico no puede ser superior al del puesto de origen (**art. 66 bis.2**).",
    "No. No hace falta el mismo nivel: basta con que no sea superior (**art. 66 bis.2**)."
   ]
  },
@@ -1697,7 +1688,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Es un año, pero prorrogable por otro año (**art. 64.3**).",
-   "Es esta. Es esta. Duración máxima de un año, prorrogable por otro si el puesto no se cubre con carácter definitivo (**art. 64.3**).",
+   "Es esta. Duración máxima de un año, prorrogable por otro si el puesto no se cubre con carácter definitivo (**art. 64.3**).",
    "No. Son un año, no dos (**art. 64.3**).",
    "No. Son un año prorrogable por otro, no dos años (**art. 64.3**)."
   ]
@@ -1710,7 +1701,7 @@
    "No. El puesto no queda vacante, se le reserva (**art. 64.6**).",
    "No. El artículo no limita la reserva a seis meses (**art. 64.6**).",
    "No. El artículo no limita la reserva a un año (**art. 64.6**).",
-   "Es esta. Es esta. En comisión de servicios se le reserva el puesto mientras dure (**art. 64.6**)."
+   "Es esta. En comisión de servicios se le reserva el puesto mientras dure (**art. 64.6**)."
   ]
  },
  "su-21-015": {
@@ -1719,7 +1710,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. El subsecretario actúa en el Departamento y entre este y sus organismos, pero respecto de los funcionarios del organismo decide su director (**art. 64.3**).",
-   "Es esta. Es esta. Los directores de los organismos autónomos acuerdan las comisiones de los funcionarios destinados en ellos (**art. 64.3.c**).",
+   "Es esta. Los directores de los organismos autónomos acuerdan las comisiones de los funcionarios destinados en ellos (**art. 64.3.c**).",
    "No. La Secretaría de Estado de Función Pública solo actúa si cambia de Departamento (**art. 64.3.a**).",
    "No. El subdelegado no interviene aquí (**art. 64.3.d**: delegados, solo entre servicios de distintos Departamentos)."
   ]
@@ -1730,22 +1721,21 @@
   "correcta": 1,
   "justificaciones": [
    "No. Tres días son los de una comisión sin cambio de residencia (**art. 64.4**).",
-   "Es esta. Es esta. Con cambio de residencia son ocho días en la comisión voluntaria (**art. 64.4**). Carlitos la acepta voluntariamente.",
+   "Es esta. Con cambio de residencia son ocho días en la comisión voluntaria (**art. 64.4**). Carlitos la acepta voluntariamente.",
    "No. Treinta días son los de la comisión forzosa (**art. 64.4**).",
    "No. Un mes no es el plazo de la voluntaria (**art. 64.4**)."
   ]
  },
  "su-21-017": {
   "bloque": "rd364",
-  "precepto": "Art. 64.6 del RD 364/1995",
-  "correcta": 1,
+  "precepto": "Arts. 64.6 y 70.12 del RD 364/1995",
+  "correcta": 2,
   "justificaciones": [
-   "No. Percibe las del puesto que realmente desempeña, no las del que se le reserva (**art. 64.6**).",
-   "Es esta. Es esta (con duda). Percibe la totalidad de sus retribuciones con cargo al puesto que realmente desempeña (**art. 64.6**).",
-   "No. El artículo no dice que el complemento de destino sea el del grado personal (**art. 64.6**).",
-   "No. Ese puesto se le reserva, pero no se cobra con cargo a él (**art. 64.6**)."
-  ],
-  "revisar": "El art. 64.6 dice que se cobra con cargo al puesto que realmente desempeña. Hay normas retributivas que dejan cobrar el complemento de destino del grado personal si es superior al nivel del puesto. Conviene confirmar qué quiere el profe."
+   "No. Ese puesto se le reserva, pero no cobra sus retribuciones (**art. 64.6**).",
+   "No. Cobra con cargo al puesto de Tarifa, pero el complemento de destino no baja al nivel 16: su grado personal le garantiza un mínimo (**arts. 64.6 y 70.12**).",
+   "Es esta. Cobra con cargo al puesto de Tarifa (**art. 64.6**), pero el grado personal da derecho como mínimo al complemento de destino de su nivel. Tiene grado 18, así que cobra el del nivel 18 (**art. 70.12**).",
+   "No. El nivel 22 es el de su puesto de Madrid, no el de su grado personal (**arts. 64.6 y 70.12**)."
+  ]
  },
  "su-21-018": {
   "bloque": "rd364",
@@ -1755,7 +1745,7 @@
    "No. La redistribución no es obligatoria para cambiar de municipio (**art. 59.1**).",
    "No. La conformidad no la hace posible si hay cambio de municipio: la redistribución no puede suponerlo (**art. 59.1**).",
    "No. Aunque llevara dos años, no podría haber cambio de municipio (**art. 59.1**).",
-   "Es esta. Es esta. Tarifa y Barbate son municipios distintos y la redistribución no puede suponer cambio de municipio (**art. 59.1**)."
+   "Es esta. Tarifa y Barbate son municipios distintos y la redistribución no puede suponer cambio de municipio (**art. 59.1**)."
   ]
  },
  "su-21-019": {
@@ -1765,7 +1755,7 @@
   "justificaciones": [
    "No. No hace falta la autorización de Función Pública dentro del mismo Departamento (**art. 61.1**).",
    "No. No es obligatoria si hay cambio de municipio (**art. 61.1**).",
-   "Es esta. Es esta. Tarifa y Barbate son municipios distintos, así que solo puede hacerse con la conformidad del titular (**art. 61.1**).",
+   "Es esta. Tarifa y Barbate son municipios distintos, así que solo puede hacerse con la conformidad del titular (**art. 61.1**).",
    "No. Sí puede hacerse, con la conformidad del titular (**art. 61.1**)."
   ]
  },
@@ -1777,7 +1767,7 @@
    "No. Son dos años, no uno (**art. 69**).",
    "No. Son dos años y las comisiones a petición de una Comunidad son solo voluntarias (**art. 69**).",
    "No. Son dos años, no uno, y voluntarias (**art. 69**).",
-   "Es esta. Es esta. A petición de las Comunidades Autónomas, comisiones de servicios voluntarias de hasta dos años (**art. 69**)."
+   "Es esta. A petición de las Comunidades Autónomas, comisiones de servicios voluntarias de hasta dos años (**art. 69**)."
   ]
  }
 }
