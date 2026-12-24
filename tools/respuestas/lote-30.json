@@ -283,8 +283,7 @@
    "No. Son dos niveles cada dos años, no tres (**art. 70.2**).",
    "No. No se puede consolidar un grado superior al intervalo de niveles del Cuerpo (**art. 70.2**).",
    "Es esta. Es esta. En ningún caso se puede superar el nivel del **puesto desempeñado** (**art. 70.2**)."
-  ],
-  "revisar": "La opción 0 también reproduce, sin precisión, el segundo párrafo del art. 70.2: solo vale para puestos más de dos niveles por encima del grado. Se marca la 3 por ser literal."
+  ]
  },
  "vo-13-027": {
   "bloque": "rd364",
@@ -295,8 +294,7 @@
    "No. El grado inicial es el del nivel del puesto adjudicado, no el inferior del Cuerpo (**art. 70.3**).",
    "No. Igual: el grado es el 17 y no el 16, y no surte efectos desde esa fecha.",
    "Es esta. Es esta. El grado inicial es el del **nivel del puesto adjudicado** (17) y se consolida a los dos años, el 1 de agosto de 2026 (**art. 70.2 y 70.3**)."
-  ],
-  "revisar": "Hay quien entiende que el grado inicial surte efectos desde la toma de posesión. Aquí se responde con la regla de los dos años del art. 70.2, que es la que usan las demás opciones."
+  ]
  },
  "vo-13-028": {
   "bloque": "rd364",
@@ -318,8 +316,7 @@
    "No. Sigue siendo el 17 y su fecha no es esa: no se considera efecto inmediato.",
    "Es esta. Es esta. El inicial es el **17** y se consolida el **1 de agosto de 2026**. Antes de consolidar el grado inicial, el tiempo en comisión de servicios cuenta. La regla de no computar comisiones de nivel inferior (**art. 70.6**) es para después.",
    "No. El grado inicial no es el 16, que es el nivel de la comisión."
-  ],
-  "revisar": "La regla del art. 70.6 sobre comisiones de nivel inferior se aplica una vez consolidado el grado inicial. Es lo que usa el test para dar por buena la fecha de 2026."
+  ]
  },
  "vo-13-030": {
   "bloque": "rd364",
@@ -462,8 +459,7 @@
    "No. El mínimo del C1 es el 16, no el 18.",
    "No. El mínimo del grupo B es el 18, no el 20.",
    "No. El mínimo del A1 es el 24, no el 22."
-  ],
-  "revisar": "Los intervalos de la DT 6.ª del RDL 6/2023: A1 24-30, A2 20-26, B 18-24, C1 16-22, C2 14-18."
+  ]
  },
  "vo-13-043": {
   "bloque": "rd364",
@@ -727,8 +723,7 @@
    "Es esta. Es esta. El específico retribuye las condiciones particulares **del puesto concreto** (**art. 23.3.b**).",
    "No. No es básica: es complementaria.",
    "No. No se fija en la ley el límite de tres veces el sueldo para el específico."
-  ],
-  "revisar": "Si la clave oficial fuera otra, conviene comprobarla en el aula: se ha seguido el texto del art. 23.3.b."
+  ]
  },
  "vo-14-020": {
   "bloque": "ley30",
@@ -784,7 +779,7 @@
    "Es esta. Es la que se marca como incorrecta. El TREBEP no obliga a «lograr» el 2 % a cada Administración, sino que fija el cupo para que **progresivamente** se alcance ese 2 % de efectivos (**art. 59.1**).",
    "No. Esto es cierto: al menos el dos por ciento es para discapacidad intelectual (**art. 59.1**)."
   ],
-  "revisar": "Las cuatro opciones parecen coherentes con el art. 59. Se marca la 2 por el matiz de «deberá lograr» frente a «progresivamente se alcance». Conviene confirmar la clave en el aula."
+  "revisar": "Texto del art. 59 TREBEP comprobado en el BOE: las cuatro opciones encajan, salvo que la 2 convierte «de modo que progresivamente se alcance el 2 %» en una obligación de cada Administración («deberá lograr»). Se marca la 2 por ese matiz. Confirmar la clave en el aula."
  },
  "vo-14-025": {
   "bloque": "rd2271",
@@ -1059,8 +1054,7 @@
    "Es esta. Es esta. Su grado inicial es el del puesto adjudicado, el **22**, y lo consolida a los dos años: **25/11/2026** (**art. 70.2 y 70.3**).",
    "No. No hay un grado «inferior al del Cuerpo»: el 22 está dentro del intervalo del A2 (20 a 26).",
    "No. El grado inicial es el 22, no el 20, y no son tres años."
-  ],
-  "revisar": "Se sigue la regla de los dos años del art. 70.2 para el grado inicial."
+  ]
  },
  "vo-15-016": {
   "bloque": "rd364",
@@ -1071,8 +1065,7 @@
    "No. El grado inicial es el 17, y la fecha es dos años desde la toma de posesión, no el 14/02/2027.",
    "No. El grado es el 17, pero la fecha es dos años desde el primer puesto: 17/12/2027.",
    "Es esta. Es esta. Grado inicial **17**. Se consolida a los dos años de su toma de posesión: **17/12/2027** (**art. 70.2 y 70.3**)."
-  ],
-  "revisar": "Mismo criterio que vo-15-015: grado inicial según el primer puesto y consolidación a los dos años."
+  ]
  },
  "vo-15-017": {
   "bloque": "rd364",
@@ -1084,7 +1077,7 @@
    "No. El 14/02/2027 no son dos años desde la toma de posesión.",
    "Es esta. Es esta. Pasa voluntariamente a un puesto inferior, así que su grado inicial es el **17** (**art. 70.3**). Cuenta el tiempo desde la toma de posesión, a su instancia: **17/12/2027** (**art. 70.5**)."
   ],
-  "revisar": "La fecha depende de que pida computar el tiempo en el puesto de nivel 18. Sin pedirlo, serían dos años desde el 14/02/2026."
+  "revisar": "La fecha 17/12/2027 supone pedir que cuente el tiempo en el puesto de nivel 18 (art. 70.5). Sin pedirlo, serían dos años desde el 14/02/2026. Confirmar con el profe."
  },
  "vo-15-018": {
   "bloque": "rd364",
