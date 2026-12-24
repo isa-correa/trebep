@@ -90,6 +90,21 @@
    "id": "caso-18",
    "titulo": "Supuesto práctico nº 4",
    "texto": "Fidel Casto es funcionario de carrera del Cuerpo Administrativo (subgrupo C1) de la Administración General de la Junta de Andalucía, y actualmente presta servicios en el Departamento de Gestión Económica y Contratación del Ministerio de Industria, Comercio y Turismo, tras haber obtenido dicho puesto mediante concurso de provisión convocado por dicho Ministerio abierto a funcionarios de Comunidades Autónomas. Desde el día 7 de enero de 2024, Fidel, inducido por su jefe directo, Nicolás Duro, funcionario del Cuerpo Superior de Administradores Generales (subgrupo A1), ha venido registrando diariamente los fichajes correspondientes a la entrada y salida del centro de trabajo de varios compañeros del departamento, con la intención de simular falsamente el cumplimiento del horario laboral por parte de dichos empleados. Fidel mantuvo esta práctica de forma continuada hasta el día 8 de mayo de 2024, fecha en la que, casualmente, advirtió la existencia de una cámara de vigilancia que podría estar grabando sus actos, por lo que inmediatamente cesó en esta conducta. En febrero de 2025, tras la investigación de estos hechos, la Administración acordó incoar sendos procedimientos disciplinarios contra Fidel Casto y contra Nicolás Duro. En el marco de estos procedimientos, se analizarán tanto la responsabilidad directa de Fidel en la realización de los fichajes como la conducta inductora de su superior jerárquico. Durante la instrucción de los procedimientos, Nicolás ha manifestado su intención de jubilarse voluntariamente, mientras que Fidel se plantea renunciar a su condición de funcionario de carrera. A partir de estos hechos, se formulan las siguientes preguntas."
+  },
+  "caso-19": {
+   "id": "caso-19",
+   "titulo": "Supuesto práctico nº 5",
+   "texto": "Carlitos, natural de Barbate (Cádiz), procede de una familia dedicada a la pesca del atún mediante la técnica de la almadraba. Un día, mientras renovaba su DNI, observó con curiosidad a los funcionarios que atendían al público, percibiendo en ellos tranquilidad y seguridad.\nSin tener muy claro qué era exactamente una oposición, Carlitos decidió comentarlo con su amigo Chencho, otro joven del pueblo tan perdido como él en estos temas, y ambos se acercaron al sindicato local en busca de orientación.\nTras recibir las primeras explicaciones, Carlitos optó por presentarse al Cuerpo General Administrativo del Estado, mientras que Chencho, decidido a no abandonar la mar, eligió el Cuerpo de Inspectores de Pesca, adscrito al Ministerio de Agricultura, Pesca y Alimentación.\nAsí, con más ilusión que conocimiento, los dos amigos comenzaron juntos la preparación de sus oposiciones.\nDesde aquella primera visita al sindicato y a lo largo de sus procesos selectivos, se les fueron planteando las siguientes cuestiones:"
+  },
+  "caso-20": {
+   "id": "caso-20",
+   "titulo": "Supuesto práctico nº 6",
+   "texto": "Tras superar su proceso selectivo, Carlitos fue nombrado funcionario de carrera del Cuerpo General Administrativo de la Administración del Estado. Como primer destino, le fue adjudicado un puesto de trabajo como jefe de negociado (nivel 16) en la Capitanía Marítima de Sevilla. La Capitanía depende de la Dirección General de la Marina Mercante, encuadrada en la Secretaría de Estado de Transportes y Movilidad Sostenible, dentro del ministerio del mismo nombre.\nAunque satisfecho con su destino inicial, Carlitos desea avanzar en su carrera administrativa. Tiene dos objetivos fundamentales: conseguir un destino en la provincia de Cádiz, más cerca de su Barbate natal, y acceder a puestos con mejores condiciones profesionales y retributivas. Para ello, se plantea participar en distintos concursos de provisión, aunque tampoco descarta solicitar algún puesto de libre designación.\nCon la misma ilusión con la que preparó sus oposiciones, Carlitos comienza a consultar las distintas convocatorias y preparar sus solicitudes. Al ser la primera vez que participa en este tipo de procedimientos, le surgen las siguientes dudas:"
+  },
+  "caso-21": {
+   "id": "caso-21",
+   "titulo": "Supuesto práctico nº 7",
+   "texto": "Tras su inesperado cese como secretario del director general de Trabajo, puesto que había obtenido por libre designación en el Ministerio de Trabajo y Economía Social, Carlitos cambia de ministerio sin salir de Madrid. Con el grado personal 18 ya consolidado, ha sido adscrito provisionalmente al puesto de jefe de Negociado de Información (nivel 16) en la Dirección General de la Policía, dependiente de la Secretaría de Estado de Seguridad del Ministerio del Interior.\nCarlitos se incorpora a su nuevo puesto con la dedicación de siempre y la esperanza de que su próximo destino lo acerque, por fin, a su Barbate natal. Poco imagina que la Administración tiene otros planes para él.\nA lo largo de esta nueva etapa se plantean las siguientes cuestiones, que deben ser resueltas:"
   }
  },
  "preguntas": [
@@ -23642,6 +23657,1241 @@
    ]
   },
   {
+   "id": "ex-19-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 1,
+   "enunciado": "El Real Decreto 364/1995, de 10 de marzo, regula determinadas materias relativas al personal de la Administración General del Estado y de sus organismos autónomos. Indique cuál de las siguientes NO forma parte de su ámbito objetivo de aplicación:",
+   "opciones": [
+    "Los procedimientos de ingreso del personal.",
+    "La provisión de puestos de trabajo de los funcionarios.",
+    "El régimen general de las situaciones administrativas de los funcionarios.",
+    "La promoción interna y la carrera profesional de los funcionarios."
+   ]
+  },
+  {
+   "id": "ex-19-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 2,
+   "enunciado": "De acuerdo con el artículo 2 del Real Decreto 364/1995, ¿qué modalidades pueden adoptar los planes de empleo y a quién corresponde su aprobación?",
+   "opciones": [
+    "Integrales y operativos. Los aprueba el Ministro de Hacienda.",
+    "Integrales y operativos. Los aprueba el Secretario de Estado para la Administración Pública.",
+    "Estructurales y funcionales. Los aprueba el Ministro de Hacienda.",
+    "Estructurales y funcionales. Los aprueba el Secretario de Estado para la Administración Pública."
+   ]
+  },
+  {
+   "id": "ex-19-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 3,
+   "enunciado": "Según el artículo 2.1 del Real Decreto 364/1995, ¿qué planes constituyen el instrumento básico de planificación global de los recursos humanos en sus respectivos ámbitos?",
+   "opciones": [
+    "Los planes integrales.",
+    "Los planes operativos.",
+    "Los planes estructurales.",
+    "Los planes funcionales."
+   ]
+  },
+  {
+   "id": "ex-19-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 4,
+   "enunciado": "Según el artículo 4 del Real Decreto 364/1995, de 10 de marzo, ¿cuál es el sistema ordinario de ingreso del personal funcionario en la Administración General del Estado?",
+   "opciones": [
+    "El concurso-oposición.",
+    "La oposición.",
+    "El concurso.",
+    "La oposición o el concurso-oposición."
+   ]
+  },
+  {
+   "id": "ex-19-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 5,
+   "enunciado": "Un ministerio detecta necesidades de recursos humanos que no puede cubrir con los efectivos de personal existentes y cuya cobertura considera conveniente durante el ejercicio. Según el artículo 7 del Real Decreto 364/1995, dichas necesidades serán objeto de:",
+   "opciones": [
+    "Oferta de empleo público, siempre que exista crédito presupuestario.",
+    "Oferta de empleo público, con independencia de que exista crédito presupuestario.",
+    "Concurso de provisión de puestos de trabajo, con independencia de que exista crédito presupuestario.",
+    "Concurso de provisión de puestos de trabajo, siempre que exista crédito presupuestario."
+   ]
+  },
+  {
+   "id": "ex-19-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 6,
+   "enunciado": "Conforme al artículo 8 del Real Decreto 364/1995, de 10 de marzo, la oferta de empleo público será aprobada, en su caso:",
+   "opciones": [
+    "Por el ministro competente en materia de función pública, en el primer trimestre de cada año.",
+    "Por el Gobierno, en el primer semestre de cada año.",
+    "Por el ministro competente en materia de función pública, en el primer semestre de cada año.",
+    "Por el Gobierno, en el primer trimestre de cada año."
+   ]
+  },
+  {
+   "id": "ex-19-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 7,
+   "enunciado": "Una oferta de empleo público incluye plazas del Cuerpo de Ayudantes de Instituciones Penitenciarias, adscrito al Ministerio del Interior, y del Cuerpo General Administrativo de la Administración del Estado. ¿A qué órganos corresponde convocar los respectivos procesos selectivos de ingreso?",
+   "opciones": [
+    "A la Subsecretaría del Ministerio del Interior y a la Dirección General de la Función Pública, respectivamente.",
+    "A la Secretaría General de Instituciones Penitenciarias y a la Secretaría de Estado de Función Pública, respectivamente.",
+    "A la Subsecretaría del Ministerio del Interior y a la Secretaría de Estado de Función Pública, respectivamente.",
+    "A la Secretaría General de Instituciones Penitenciarias y a la Dirección General de la Función Pública, respectivamente."
+   ]
+  },
+  {
+   "id": "ex-19-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 8,
+   "enunciado": "Según el artículo 10 del Reglamento aprobado por el Real Decreto 364/1995, de 10 de marzo, ¿cuáles son las dos clases de órganos de selección para el ingreso en cuerpos o escalas de funcionarios?",
+   "opciones": [
+    "Los tribunales y las comisiones de valoración.",
+    "Las comisiones permanentes de selección y las unidades de evaluación.",
+    "Las unidades de evaluación y las comisiones de valoración.",
+    "Los tribunales y las comisiones permanentes de selección."
+   ]
+  },
+  {
+   "id": "ex-19-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 9,
+   "enunciado": "Según el artículo 11 del Reglamento aprobado por el Real Decreto 364/1995, de 10 de marzo, ¿cuál de las siguientes afirmaciones sobre la composición de los tribunales de selección es correcta?",
+   "opciones": [
+    "Estarán constituidos por un número impar de miembros no inferior a siete.",
+    "Al menos la mitad de sus miembros deberán poseer titulación superior al exigido para el ingreso en el Cuerpo de que se trate.",
+    "Todos sus miembros han de ser funcionarios de carrera.",
+    "Se designará un miembro suplente por cada dos titulares."
+   ]
+  },
+  {
+   "id": "ex-19-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 10,
+   "enunciado": "Conforme al artículo 12 del Real Decreto 364/1995, las comisiones permanentes de selección se establecerán:",
+   "opciones": [
+    "Por orden del ministerio competente en materia de función pública.",
+    "Por real decreto del Consejo de Ministros.",
+    "Por resolución del órgano convocante.",
+    "Por resolución de la Secretaría de Estado de Función Pública."
+   ]
+  },
+  {
+   "id": "ex-19-011",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 11,
+   "enunciado": "En una convocatoria para el ingreso en el Cuerpo de Ayudantes de Instituciones Penitenciarias se designa un tribunal compuesto por siete miembros titulares. De acuerdo con el artículo 13.1 del Reglamento aprobado por el Real Decreto 364/1995, de 10 de marzo, ¿cuántos de esos siete miembros pueden pertenecer, como máximo, al cuerpo objeto de selección?",
+   "opciones": [
+    "Ninguno.",
+    "Tres.",
+    "Cuatro.",
+    "Siete."
+   ]
+  },
+  {
+   "id": "ex-19-012",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 12,
+   "enunciado": "El subsecretario del Interior convoca el proceso selectivo para el ingreso en el Cuerpo de Ayudantes de Instituciones Penitenciarias mediante una resolución en la que nombra a los miembros del tribunal calificador, incluido su presidente. Publicada la relación de aspirantes que han superado el primer ejercicio eliminatorio, una aspirante que no figura en ella interpone recurso de alzada contra dicho acuerdo del tribunal. Conforme al artículo 14.2 del Real Decreto 364/1995, ¿a quién corresponde resolver el recurso?",
+   "opciones": [
+    "Al presidente del tribunal calificador.",
+    "Al subsecretario del Interior.",
+    "Al ministro del Interior.",
+    "A ninguno de los anteriores, porque contra los acuerdos del tribunal no cabe recurso."
+   ]
+  },
+  {
+   "id": "ex-19-013",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 13,
+   "enunciado": "De acuerdo con los artículos 9 y 15 del Reglamento aprobado por el Real Decreto 364/1995, señale la afirmación INCORRECTA sobre las convocatorias para el ingreso en cuerpos o escalas de funcionarios de la Administración General del Estado:",
+   "opciones": [
+    "Se publicarán en el Boletín Oficial del Estado junto con sus bases.",
+    "Podrán ser de carácter unitario o para el ingreso en cuerpos o escalas determinados.",
+    "Requerirán el previo informe favorable de la Dirección General de la Función Pública.",
+    "Sus bases vinculan a los participantes y a los tribunales o comisiones permanentes de selección, pero no a la Administración."
+   ]
+  },
+  {
+   "id": "ex-19-014",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 14,
+   "enunciado": "Según el artículo 16.j) del Reglamento aprobado por el Real Decreto 364/1995, de 10 de marzo, ¿qué plazo debe transcurrir desde la total conclusión de un ejercicio o prueba hasta el comienzo del siguiente?",
+   "opciones": [
+    "Mínimo de 24 horas y máximo de 72 horas.",
+    "Mínimo de 72 horas y máximo de 15 días hábiles.",
+    "Mínimo de 72 horas y máximo de 45 días naturales.",
+    "Mínimo de 48 horas y máximo de 15 días naturales."
+   ]
+  },
+  {
+   "id": "ex-19-015",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 15,
+   "enunciado": "Según el Real Decreto 364/1995, ¿a quién corresponde determinar, con anterioridad al inicio de los ejercicios del proceso de selección, el orden de actuación de los aspirantes en todas las pruebas selectivas de ingreso que se celebren durante el año?",
+   "opciones": [
+    "A la Dirección General de la Función Pública.",
+    "Al Consejo de Ministros.",
+    "Al Instituto Nacional de Administración Pública.",
+    "A la Secretaría de Estado de Función Pública."
+   ]
+  },
+  {
+   "id": "ex-19-016",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 16,
+   "enunciado": "Una aspirante desea participar en las pruebas selectivas de ingreso en el Cuerpo General Auxiliar de la Administración del Estado. Reúne la titulación exigida y los demás requisitos, pero tiene dudas sobre el requisito de edad. ¿Cuál es la edad mínima exigida y qué fecha se toma como referencia para comprobar su cumplimiento?",
+   "opciones": [
+    "16 años, a la fecha de finalización del plazo de presentación de solicitudes.",
+    "16 años, a la fecha de publicación de la convocatoria en el Boletín Oficial del Estado.",
+    "18 años, a la fecha de finalización del plazo de presentación de solicitudes.",
+    "18 años, a la fecha de publicación de la convocatoria en el Boletín Oficial del Estado."
+   ]
+  },
+  {
+   "id": "ex-19-017",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 17,
+   "enunciado": "Conforme al artículo 20 del Real Decreto 364/1995, una vez expirado el plazo de presentación de solicitudes en un proceso selectivo, ¿de qué plazo dispone la autoridad convocante para dictar la resolución que aprueba la lista de aspirantes admitidos y excluidos?",
+   "opciones": [
+    "Diez días hábiles.",
+    "Quince días hábiles.",
+    "Veinte días naturales.",
+    "Un mes."
+   ]
+  },
+  {
+   "id": "ex-19-018",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 18,
+   "enunciado": "Según el artículo 21 del Real Decreto 364/1995, una vez comenzados los procesos selectivos, la publicación de los sucesivos anuncios de la celebración de las restantes pruebas deberá realizarse con una antelación mínima de:",
+   "opciones": [
+    "Setenta y dos horas, si se trata del mismo ejercicio, o cuarenta y cinco días naturales, si se trata de uno nuevo.",
+    "Veinticuatro horas, si se trata del mismo ejercicio, o setenta y dos horas, si se trata de uno nuevo.",
+    "Doce horas, si se trata del mismo ejercicio, o veinticuatro horas, si se trata de uno nuevo.",
+    "Doce horas, si se trata del mismo ejercicio, o setenta y dos horas, si se trata de uno nuevo."
+   ]
+  },
+  {
+   "id": "ex-19-019",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 19,
+   "enunciado": "Según el tenor literal del artículo 23.1 del Real Decreto 364/1995, una vez publicada en el BOE la relación definitiva de aprobados, ¿de qué plazo disponen los aspirantes propuestos para acreditar que reúnen los requisitos exigidos en la convocatoria?",
+   "opciones": [
+    "20 días naturales.",
+    "15 días hábiles.",
+    "10 días naturales.",
+    "Tales documentos deben aportarse junto a la solicitud de participación en las pruebas selectivas."
+   ]
+  },
+  {
+   "id": "ex-19-020",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 20,
+   "enunciado": "Según el artículo 24 del Real Decreto 364/1995, cuando la convocatoria establezca un período de prácticas o un curso selectivo, ¿quién nombrará funcionarios en prácticas a los aspirantes propuestos?",
+   "opciones": [
+    "La autoridad que haya efectuado la convocatoria.",
+    "El secretario de Estado de Función Pública.",
+    "El director general de la Función Pública.",
+    "El director del Instituto Nacional de Administración Pública."
+   ]
+  },
+  {
+   "id": "ex-19-021",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 21,
+   "enunciado": "Conforme al Real Decreto 364/1995, en el proceso de ingreso en el Cuerpo de Gestión de la Administración de la Seguridad Social, ¿qué órgano es competente para el nombramiento de funcionarios de carrera?",
+   "opciones": [
+    "El ministro de Inclusión, Seguridad Social y Migraciones.",
+    "El subsecretario de Inclusión, Seguridad Social y Migraciones.",
+    "El ministro para la Transformación Digital y de la Función Pública.",
+    "El secretario de Estado de Función Pública."
+   ]
+  },
+  {
+   "id": "ex-19-022",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 22,
+   "enunciado": "De acuerdo con el Real Decreto 364/1995, en el proceso de ingreso en el Cuerpo de Gestión de la Administración Civil del Estado, ¿qué órgano es competente para el nombramiento de funcionarios de carrera?",
+   "opciones": [
+    "El titular del Departamento al que se adscriba el funcionario de nuevo ingreso.",
+    "El ministro para la Transformación Digital y de la Función Pública.",
+    "El subsecretario del Departamento al que se adscriba el funcionario de nuevo ingreso.",
+    "El secretario de Estado de Función Pública."
+   ]
+  },
+  {
+   "id": "ex-19-023",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 23,
+   "enunciado": "De acuerdo con el artículo 26 del Real Decreto 364/1995, de 10 de marzo, el puesto adjudicado tras superar el proceso selectivo:",
+   "opciones": [
+    "Tiene carácter provisional, equivalente a todos los efectos a los obtenidos por concurso.",
+    "Tiene carácter definitivo, equivalente a todos los efectos a los obtenidos por concurso.",
+    "Tiene carácter provisional, con la obligación de concursar en la primera convocatoria que se publique.",
+    "Tiene carácter definitivo, pero debe concursar en el plazo máximo de dos años."
+   ]
+  },
+  {
+   "id": "ex-19-024",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 24,
+   "enunciado": "Se va a nombrar a un funcionario interino del Cuerpo de Ingenieros Técnicos de Arsenales, adscrito al Ministerio de Defensa. Según el artículo 27.1 del Real Decreto 364/1995, ¿a quién corresponde efectuar el nombramiento?",
+   "opciones": [
+    "Al secretario de Estado de Función Pública.",
+    "Al subsecretario del Ministerio de Defensa.",
+    "Al director General de la Función Pública.",
+    "Al director del Instituto Nacional de Administración Pública."
+   ]
+  },
+  {
+   "id": "ex-19-025",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 19) - RD 364/1995, ingreso (arts. 1 a 27)",
+   "n": 25,
+   "enunciado": "Se va a nombrar a un funcionario interino del Cuerpo General Administrativo de la Administración del Estado para desempeñar un puesto en el Ministerio de Defensa. Según el artículo 27 del Real Decreto 364/1995, ¿a quién corresponde efectuar el nombramiento?",
+   "opciones": [
+    "Al secretario de Estado de Función Pública.",
+    "Al subsecretario del Ministerio de Defensa.",
+    "Al director General de la Función Pública.",
+    "Al director del Instituto Nacional de Administración Pública."
+   ]
+  },
+  {
+   "id": "ex-20-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 1,
+   "enunciado": "De acuerdo con el artículo 36.1 del Reglamento aprobado por el Real Decreto 364/1995, de 10 de marzo, ¿cuál es el sistema normal de provisión de los puestos de trabajo adscritos a funcionarios?",
+   "opciones": [
+    "La oposición.",
+    "El concurso.",
+    "El concurso-oposición.",
+    "Tanto el concurso como la libre designación."
+   ]
+  },
+  {
+   "id": "ex-20-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 2,
+   "enunciado": "Según el artículo 36 del Real Decreto 364/1995, de 10 de marzo, ¿mediante qué dos procedimientos pueden cubrirse temporalmente los puestos de trabajo?",
+   "opciones": [
+    "Mediante comisión de servicios o reasignación de efectivos.",
+    "Mediante libre designación o adscripción provisional.",
+    "Mediante redistribución de efectivos o reasignación de efectivos.",
+    "Mediante comisión de servicios o adscripción provisional."
+   ]
+  },
+  {
+   "id": "ex-20-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 3,
+   "enunciado": "Conforme al artículo 37 del Real Decreto 364/1995, las diligencias de cese y toma de posesión de los funcionarios que accedan a un puesto de trabajo deberán ser comunicadas al Registro Central de Personal dentro de:",
+   "opciones": [
+    "Los tres días naturales siguientes a su formalización.",
+    "Los tres días hábiles siguientes a su formalización.",
+    "Los cinco días naturales siguientes a su formalización.",
+    "Los cinco días hábiles siguientes a su formalización."
+   ]
+  },
+  {
+   "id": "ex-20-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 4,
+   "enunciado": "Un ministerio va a proveer dos puestos de trabajo, uno por concurso y otro por libre designación. Según el artículo 38 del Real Decreto 364/1995, de 10 de marzo, ¿a qué actos se extiende la obligación de publicación en el Boletín Oficial del Estado?",
+   "opciones": [
+    "Únicamente a la convocatoria y a la resolución del concurso.",
+    "A la convocatoria y a la resolución del concurso y, en el caso de la libre designación, solo a la convocatoria.",
+    "A la convocatoria y a la resolución del concurso y, en el caso de la libre designación, solo a la resolución.",
+    "A las convocatorias de ambos procedimientos y a sus respectivas resoluciones."
+   ]
+  },
+  {
+   "id": "ex-20-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 5,
+   "enunciado": "El Ministerio de Educación, Formación Profesional y Deportes quiere convocar un concurso para cubrir varios puestos de trabajo. ¿A qué órgano atribuye el artículo 39 del Real Decreto 364/1995 la competencia para autorizar esa convocatoria?",
+   "opciones": [
+    "Al Secretario de Estado de Función Pública.",
+    "Al Subsecretario del Ministerio de Educación y Formación Profesional.",
+    "Al Ministro de Educación y Formación Profesional.",
+    "Al Director General de la Función Pública."
+   ]
+  },
+  {
+   "id": "ex-20-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 6,
+   "enunciado": "El Ministerio de Cultura quiere cubrir mediante concurso general varios puestos de trabajo del propio departamento. De acuerdo con el artículo 40 del Real Decreto 364/1995 y el artículo 63 de la Ley 40/2015, ¿a quién corresponde convocar y resolver el concurso?",
+   "opciones": [
+    "Al subsecretario de Cultura.",
+    "Al secretario de Estado de Función Pública.",
+    "Al ministro de Cultura.",
+    "Al subsecretario de Cultura le corresponde convocarlo y al ministro de Cultura, resolverlo."
+   ]
+  },
+  {
+   "id": "ex-20-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 7,
+   "enunciado": "Varios ministerios necesitan cubrir puestos de trabajo con funciones administrativas y auxiliares adscritos a cuerpos del Grupo C. Según el artículo 40.2 del Real Decreto 364/1995, ¿quién puede convocar un concurso unitario para cubrir esos puestos?",
+   "opciones": [
+    "El ministerio al que esté adscrito el mayor número de los puestos ofertados.",
+    "Los ministerios a los que estén adscritos los puestos ofertados, mediante convocatoria conjunta.",
+    "El ministerio competente en materia de función pública.",
+    "El ministerio competente en materia de hacienda."
+   ]
+  },
+  {
+   "id": "ex-20-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 8,
+   "enunciado": "Según el artículo 41.1 del Real Decreto 364/1995, ¿desde qué situaciones administrativas pueden los funcionarios de carrera participar en un concurso de provisión de puestos si, al finalizar el plazo de presentación de solicitudes, reúnen las condiciones generales y los requisitos de la convocatoria?",
+   "opciones": [
+    "Únicamente desde servicio activo.",
+    "Desde cualquier situación administrativa, sin excepción.",
+    "Desde cualquier situación administrativa, salvo la de suspensión firme mientras dure la suspensión.",
+    "Desde cualquier situación administrativa, salvo la de excedencia voluntaria durante sus primeros cinco años."
+   ]
+  },
+  {
+   "id": "ex-20-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 9,
+   "enunciado": "El Ministerio de Hacienda ha convocado un concurso para la provisión de puestos de trabajo. Una funcionaria de carrera que tomó posesión hace ocho meses de su primer destino en la Dirección General de Tributos de dicho ministerio está interesada en dos de los puestos ofertados, uno en la Dirección General del Catastro, dependiente de la misma Secretaría de Estado, y otro en la Subsecretaría. De acuerdo con el artículo 41.2 del Real Decreto 364/1995, ¿qué puestos puede solicitar?",
+   "opciones": [
+    "Ambos, por pertenecer al mismo ministerio.",
+    "Solo el de la Dirección General del Catastro.",
+    "Solo el de la Subsecretaría.",
+    "Ninguno, hasta que cumpla dos años en su primer destino."
+   ]
+  },
+  {
+   "id": "ex-20-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 10,
+   "enunciado": "Tras ser removido del puesto que obtuvo por concurso hace dos meses, un funcionario ha quedado adscrito provisionalmente a otro en la Dirección General de Derechos Culturales del Ministerio de Cultura. De acuerdo con el artículo 41.2 del Real Decreto 364/1995, ¿puede participar en un nuevo concurso de provisión de puestos de trabajo si reúne los demás requisitos de la convocatoria?",
+   "opciones": [
+    "Sí, pero solo si solicita puestos del Ministerio de Cultura.",
+    "Sí, pero solo si solicita puestos de su misma Secretaría de Estado.",
+    "Sí, aunque solicite puestos de otro ministerio.",
+    "No, hasta que transcurran dos años desde que tomó posesión del puesto del que fue removido."
+   ]
+  },
+  {
+   "id": "ex-20-011",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 11,
+   "enunciado": "Una funcionaria del Cuerpo General Auxiliar lleva un año en un puesto definitivo de doble adscripción C1/C2. Tras acceder por promoción interna al Cuerpo General Administrativo, permanece en el mismo puesto. Según el artículo 41.2 del Real Decreto 364/1995, ¿cuánto tiempo más debe permanecer en ese puesto para poder concursar a otro de distinto ministerio?",
+   "opciones": [
+    "Ninguno, porque la promoción interna la exime del plazo de permanencia.",
+    "Dos años, contados desde su toma de posesión como funcionaria del Cuerpo General Administrativo.",
+    "Un año y medio, porque el tiempo servido en el cuerpo de procedencia se computa por mitad.",
+    "Un año, porque se computa íntegramente el tiempo que ya ocupó el puesto como auxiliar."
+   ]
+  },
+  {
+   "id": "ex-20-012",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 12,
+   "enunciado": "David y Marta, funcionarios de carrera destinados en Madrid, participan en un concurso de provisión de puestos de trabajo y, por razones de convivencia familiar, condicionan sus peticiones a que ambos obtengan destino en el municipio de Mijas. Según el artículo 41.3 del Real Decreto 364/1995, ¿qué ocurre si solo David alcanza la puntuación necesaria para obtener destino en dicho municipio?",
+   "opciones": [
+    "Quedan anuladas las peticiones efectuadas por ambos.",
+    "Se adjudica el puesto a David y queda anulada únicamente la petición de Marta.",
+    "David solo puede aceptar el puesto si Marta obtiene destino en otro municipio de la provincia de Málaga.",
+    "David y Marta pueden optar de común acuerdo entre aceptar los destinos que les correspondan o dar por anuladas sus peticiones."
+   ]
+  },
+  {
+   "id": "ex-20-013",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 13,
+   "enunciado": "Según el artículo 42.2 del Real Decreto 364/1995, ¿de qué plazo disponen los funcionarios de carrera para solicitar su participación en un concurso de provisión de puestos de trabajo?",
+   "opciones": [
+    "Quince días naturales.",
+    "Quince días hábiles.",
+    "Veinte días naturales.",
+    "Veinte días hábiles."
+   ]
+  },
+  {
+   "id": "ex-20-014",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 14,
+   "enunciado": "Según el artículo 44.1 del Real Decreto 364/1995, ¿cuál de los siguientes conceptos NO se valora como mérito en los concursos de provisión de puestos de trabajo?",
+   "opciones": [
+    "La calificación obtenida en el proceso selectivo de ingreso en el cuerpo o escala.",
+    "El grado personal consolidado.",
+    "El trabajo desarrollado.",
+    "La antigüedad."
+   ]
+  },
+  {
+   "id": "ex-20-015",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 15,
+   "enunciado": "Según el artículo 44.2 del Real Decreto 364/1995, ¿cuál de las siguientes circunstancias puede valorarse por razones de conciliación de la vida familiar y laboral en un concurso de provisión de puestos de trabajo, cuando se cumplan los demás requisitos exigibles?",
+   "opciones": [
+    "El cuidado ordinario de un hijo de doce años.",
+    "El destino previo obtenido mediante convocatoria pública por la pareja de hecho del solicitante, también funcionaria.",
+    "El cuidado de un hermano que, a causa de un accidente, no puede valerse por sí mismo y no desempeña actividad retribuida.",
+    "El destino previo del cónyuge funcionario, cualquiera que sea la forma de provisión del puesto."
+   ]
+  },
+  {
+   "id": "ex-20-016",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 16,
+   "enunciado": "De acuerdo con el artículo 44 del Real Decreto 364/1995, ¿cuál de las siguientes afirmaciones sobre la valoración de los méritos en los concursos de provisión de puestos de trabajo es INCORRECTA?",
+   "opciones": [
+    "La convocatoria deberá fijar una puntuación mínima para la adjudicación de destino.",
+    "La puntuación máxima asignada a cada concepto no podrá ser inferior al 10% ni superior al 40% de la puntuación máxima total.",
+    "Los méritos se valorarán con referencia a la fecha de cierre del plazo de presentación de solicitudes.",
+    "En caso de empate, se atenderá en primer lugar a la puntuación obtenida por antigüedad."
+   ]
+  },
+  {
+   "id": "ex-20-017",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 17,
+   "enunciado": "El Ministerio de Cultura convoca un concurso específico en dos fases para proveer, entre otros puestos, una jefatura de sección. Conforme al artículo 45 del Real Decreto 364/1995, ¿cuál de las siguientes afirmaciones sobre este concurso es INCORRECTA?",
+   "opciones": [
+    "En la primera fase se valoran el grado personal, el trabajo desarrollado, los cursos de formación y la antigüedad.",
+    "En la segunda fase se comprueban y valoran los méritos específicos adecuados a cada puesto.",
+    "Las convocatorias fijarán las puntuaciones máximas y mínimas de las dos fases.",
+    "La propuesta de resolución recaerá sobre el candidato que, superando ambas fases, obtenga mayor puntuación en la segunda."
+   ]
+  },
+  {
+   "id": "ex-20-018",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 18,
+   "enunciado": "Conforme al artículo 46 del Real Decreto 364/1995, en las comisiones de valoración de concursos de provisión de puestos de trabajo, la autoridad convocante designará:",
+   "opciones": [
+    "Un mínimo de tres miembros.",
+    "Un mínimo de cuatro miembros.",
+    "Un máximo de siete miembros.",
+    "Un mínimo de siete miembros."
+   ]
+  },
+  {
+   "id": "ex-20-019",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 19,
+   "enunciado": "Conforme al artículo 47 del Real Decreto 364/1995, el plazo para la resolución de los concursos de provisión de puestos de trabajo, salvo que la propia convocatoria establezca otro distinto, será de:",
+   "opciones": [
+    "Dos meses contados desde el día siguiente al de la finalización del de la presentación de solicitudes.",
+    "Dos meses contados desde la publicación de la convocatoria en el Boletín Oficial del Estado.",
+    "Tres meses contados desde el día siguiente al de la finalización del de la presentación de solicitudes.",
+    "Tres meses contados desde la publicación de la convocatoria en el Boletín Oficial del Estado."
+   ]
+  },
+  {
+   "id": "ex-20-020",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 20,
+   "enunciado": "Una funcionaria en excedencia voluntaria por interés particular reingresa al servicio activo al obtener por concurso un puesto en el municipio donde reside. Según el artículo 48 del Real Decreto 364/1995, ¿de qué plazo dispone para tomar posesión?",
+   "opciones": [
+    "Tres días hábiles, que no se computan como servicio activo.",
+    "Tres días hábiles, que se computan como servicio activo.",
+    "Un mes, que no se computa como servicio activo.",
+    "Un mes, que se computa como servicio activo."
+   ]
+  },
+  {
+   "id": "ex-20-021",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 21,
+   "enunciado": "Según el artículo 48.2 del Real Decreto 364/1995, de 10 de marzo, ¿a qué órgano corresponde diferir el cese de un funcionario que ha obtenido un puesto por concurso y por qué plazo máximo?",
+   "opciones": [
+    "Al subsecretario del departamento donde preste servicios el funcionario, hasta un máximo de tres meses.",
+    "A la Secretaría de Estado de Función Pública, hasta un máximo de tres meses.",
+    "Al subsecretario del departamento donde haya obtenido el nuevo destino, hasta veinte días hábiles.",
+    "Al subsecretario del departamento donde preste servicios el funcionario, hasta veinte días hábiles."
+   ]
+  },
+  {
+   "id": "ex-20-022",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 22,
+   "enunciado": "Un funcionario que ha obtenido un puesto de trabajo por concurso tiene diferido su cese por necesidades del servicio durante veinte días hábiles. De acuerdo con el artículo 48.2 del Real Decreto 364/1995, ¿podría aplazarse aún más dicho cese y, en caso afirmativo, por qué órgano y hasta qué plazo máximo?",
+   "opciones": [
+    "No, porque el cese no puede diferirse más de veinte días hábiles.",
+    "Sí, por el subsecretario del departamento de origen, hasta un máximo de tres meses en total.",
+    "Sí, por la Secretaría de Estado de Función Pública, hasta un máximo de tres meses en total, incluidos los veinte días hábiles.",
+    "Sí, por la Secretaría de Estado de Función Pública, hasta tres meses adicionales a los veinte días hábiles."
+   ]
+  },
+  {
+   "id": "ex-20-023",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 23,
+   "enunciado": "De acuerdo con el artículo 48.2 del Real Decreto 364/1995, de 10 de marzo, ¿cuál de las siguientes afirmaciones sobre la prórroga de incorporación a un puesto obtenido por concurso es INCORRECTA?",
+   "opciones": [
+    "Corresponde concederla al subsecretario del departamento donde el funcionario haya obtenido su nuevo destino.",
+    "No podrá concederse si el cese del funcionario hubiera sido aplazado o diferido.",
+    "Requiere que el destino implique cambio de residencia y que el interesado la solicite por razones justificadas.",
+    "Podrá concederse por un plazo máximo de veinte días hábiles."
+   ]
+  },
+  {
+   "id": "ex-20-024",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 24,
+   "enunciado": "De acuerdo con el artículo 49.1 del Real Decreto 364/1995, de 10 de marzo, ¿en qué supuesto puede renunciarse a un destino adjudicado mediante concurso de provisión de puestos de trabajo?",
+   "opciones": [
+    "Cuando, antes de finalizar el plazo de toma de posesión, se haya obtenido otro destino mediante convocatoria pública.",
+    "Cuando, antes de finalizar el plazo de toma de posesión, se haya participado en otro concurso de provisión de puestos de trabajo.",
+    "Cuando el funcionario hubiera condicionado su solicitud a la obtención de otro destino en un concurso distinto.",
+    "En ningún supuesto, puesto que los destinos adjudicados por concurso son siempre irrenunciables."
+   ]
+  },
+  {
+   "id": "ex-20-025",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 25,
+   "enunciado": "Según el artículo 50.1 del Real Decreto 364/1995, de 10 de marzo, ¿cuál de las siguientes circunstancias puede justificar la remoción de un funcionario de un puesto obtenido por concurso?",
+   "opciones": [
+    "La alteración del contenido del puesto, aun cuando no se modifiquen los supuestos que sirvieron de base a la convocatoria.",
+    "La falta de capacidad para el desempeño del puesto, manifestada por rendimiento insuficiente, que no comporte inhibición.",
+    "La pérdida de confianza de la autoridad que le adjudicó el puesto.",
+    "La supresión del puesto de trabajo."
+   ]
+  },
+  {
+   "id": "ex-20-026",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 26,
+   "enunciado": "Según el artículo 50 del Real Decreto 364/1995, a los funcionarios removidos por causas sobrevenidas derivadas de una alteración en el contenido del puesto, se les atribuirá, en tanto no obtengan otro con carácter definitivo, el desempeño provisional de un puesto correspondiente a su Cuerpo o Escala:",
+   "opciones": [
+    "En el mismo municipio, no inferior en más de dos niveles al del puesto que ocupaban con carácter definitivo.",
+    "En el mismo municipio, no inferior en más de dos niveles al de su grado personal.",
+    "En la misma provincia, no inferior en más de dos niveles al del puesto que ocupaban con carácter definitivo.",
+    "En la misma provincia, no inferior en más de dos niveles al de su grado personal."
+   ]
+  },
+  {
+   "id": "ex-20-027",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 27,
+   "enunciado": "Un funcionario de carrera es removido del puesto que obtuvo por concurso, produciéndose su cese con fecha 10 de octubre de 2026. El 25 de octubre se le atribuye provisionalmente otro puesto de trabajo. De acuerdo con el artículo 50.5 del Real Decreto 364/1995, ¿desde qué fecha producirá efectos esta adscripción provisional?",
+   "opciones": [
+    "Desde el 10 de octubre de 2026.",
+    "Desde el 11 de octubre de 2026.",
+    "Desde el 25 de octubre de 2026.",
+    "Desde el 26 de octubre de 2026."
+   ]
+  },
+  {
+   "id": "ex-20-028",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 28,
+   "enunciado": "De acuerdo con el artículo 51 del Real Decreto 364/1995, ¿cuál de los siguientes puestos puede cubrirse por libre designación?",
+   "opciones": [
+    "Cualquier puesto de trabajo cuando razones de urgencia y necesidad así lo aconsejen.",
+    "Los puestos de trabajo reservados a personal eventual.",
+    "Los puestos de especial confianza y asesoramiento político.",
+    "Los puestos de Subdirector general."
+   ]
+  },
+  {
+   "id": "ex-20-029",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 29,
+   "enunciado": "En un ministerio existen varios puestos de secretaría adscritos a distintos órganos administrativos. Según el artículo 51 del Real Decreto 364/1995, ¿cuál de los siguientes NO se contempla expresamente entre los que pueden cubrirse mediante libre designación?",
+   "opciones": [
+    "El puesto de secretario de un secretario general.",
+    "El puesto de secretario del subsecretario.",
+    "El puesto de secretario de un secretario de Estado.",
+    "El puesto de secretario de un subdirector general."
+   ]
+  },
+  {
+   "id": "ex-20-030",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 30,
+   "enunciado": "El Ministerio de Cultura publica en el Boletín Oficial del Estado una convocatoria para cubrir, mediante libre designación, un puesto de vocal asesor. Una funcionaria de carrera que reúne los requisitos exigidos desea participar en el procedimiento. De acuerdo con el artículo 53 del Real Decreto 364/1995, de 10 de marzo, ¿de qué plazo dispone para presentar su solicitud?",
+   "opciones": [
+    "Diez días hábiles.",
+    "Veinte días naturales.",
+    "Veinte días hábiles.",
+    "Quince días hábiles."
+   ]
+  },
+  {
+   "id": "ex-20-031",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 31,
+   "enunciado": "El 15 de enero de 2027 finaliza el plazo de presentación de solicitudes de una convocatoria para cubrir un puesto por libre designación. El órgano competente acuerda prorrogar por el máximo permitido el plazo para efectuar el nombramiento. De acuerdo con el artículo 56.1 del Real Decreto 364/1995, de 10 de marzo, ¿cuál será el último día para efectuar dicho nombramiento?",
+   "opciones": [
+    "El 15 de febrero de 2027.",
+    "El 15 de marzo de 2027.",
+    "El 15 de abril de 2027.",
+    "El 16 de abril de 2027."
+   ]
+  },
+  {
+   "id": "ex-20-032",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 32,
+   "enunciado": "Un funcionario destinado en el Ministerio de Defensa solicita un puesto de libre designación convocado por el Ministerio de Cultura. Para efectuar su nombramiento, se requiere informe del departamento de procedencia. De acuerdo con el artículo 54.1 del Real Decreto 364/1995, ¿en qué plazo deberá emitirse dicho informe y qué efectos tendrá su falta de emisión?",
+   "opciones": [
+    "Quince días hábiles, considerándose desfavorable si no se emite en dicho plazo.",
+    "Quince días naturales, considerándose favorable si no se emite en dicho plazo.",
+    "Quince días naturales, considerándose desfavorable si no se emite en dicho plazo.",
+    "Quince días hábiles, considerándose favorable si no se emite en dicho plazo."
+   ]
+  },
+  {
+   "id": "ex-20-033",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 33,
+   "enunciado": "Un funcionario de carrera destinado en el Ministerio de Hacienda solicita un puesto de libre designación convocado por el Ministerio de Cultura. El informe solicitado al departamento de procedencia se emite en sentido desfavorable. De acuerdo con el artículo 54.1 del Real Decreto 364/1995, de 10 de marzo, señale la respuesta correcta:",
+   "opciones": [
+    "No podrá efectuarse el nombramiento, dado el carácter desfavorable del informe.",
+    "Podrá efectuarse el nombramiento, previa autorización del titular del centro al que esté adscrito el puesto convocado.",
+    "Podrá efectuarse el nombramiento, previa autorización del Subsecretario del Ministerio al que esté adscrito el puesto convocado.",
+    "Podrá efectuarse el nombramiento, previa autorización de la Secretaría de Estado de Función Pública."
+   ]
+  },
+  {
+   "id": "ex-20-034",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 34,
+   "enunciado": "Un funcionario de carrera destinado en el Ministerio de Defensa obtiene, mediante libre designación, un puesto de vocal asesor en el Ministerio de Cultura, sin que ello implique cambio de residencia. Su nombramiento se publica en el BOE el lunes 8 de febrero de 2027, y el cese en su puesto anterior se formaliza el miércoles 10 de febrero de 2027. De acuerdo con los artículos 48.1 y 57 del Real Decreto 364/1995, de 10 de marzo, ¿cuál será el último día del plazo para tomar posesión del nuevo puesto?",
+   "opciones": [
+    "El 11 de febrero de 2027.",
+    "El 12 de febrero de 2027.",
+    "El 15 de febrero de 2027.",
+    "El 16 de febrero de 2027."
+   ]
+  },
+  {
+   "id": "ex-20-035",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 20) - RD 364/1995, concurso y libre designación (arts. 36 a 58)",
+   "n": 35,
+   "enunciado": "Un funcionario de carrera que ocupaba con carácter definitivo un puesto de nivel 29 y tenía consolidado el grado personal 28 obtuvo, hace un año, un puesto de nivel 30 mediante libre designación, del que acaba de ser cesado sin haber consolidado un grado superior. De acuerdo con el artículo 58.2 del Real Decreto 364/1995, de 10 de marzo, ¿qué nivel mínimo podrá tener el puesto que se le atribuya provisionalmente tras su cese?",
+   "opciones": [
+    "Nivel 29.",
+    "Nivel 28.",
+    "Nivel 27.",
+    "Nivel 26."
+   ]
+  },
+  {
+   "id": "ex-21-001",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 1,
+   "enunciado": "Carlos, funcionario del Cuerpo General Administrativo, ocupa con carácter definitivo un puesto no singularizado en una comisaría de Málaga. Por necesidades del servicio, se le adscribe definitivamente a otro puesto vacante en una comisaría del mismo municipio, quedando vacante el anterior. Ambos puestos tienen la misma naturaleza, nivel de complemento de destino, complemento específico y forma de provisión. De acuerdo con el Real Decreto 364/1995, ¿qué forma de provisión de puestos de trabajo se ha utilizado?",
+   "opciones": [
+    "Reasignación de efectivos.",
+    "Redistribución de efectivos.",
+    "Comisión de servicios.",
+    "Movilidad por cambio de adscripción de puestos de trabajo."
+   ]
+  },
+  {
+   "id": "ex-21-002",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 2,
+   "enunciado": "Una funcionaria ocupa con carácter definitivo un puesto no singularizado en el municipio de Málaga. Por necesidades del servicio, se propone adscribirla a otro puesto de idénticas características y forma de provisión en Torremolinos, municipio de la provincia de Málaga en el que ya reside. La funcionaria presta su conformidad al traslado. Según el artículo 59.1 del Real Decreto 364/1995, ¿puede efectuarse esta adscripción mediante redistribución de efectivos?",
+   "opciones": [
+    "Sí, porque la funcionaria ha prestado su conformidad al traslado.",
+    "Sí, porque la adscripción no implica cambio de residencia.",
+    "No, porque los puestos están situados en municipios distintos.",
+    "Sí, porque ambos municipios pertenecen a la misma provincia."
+   ]
+  },
+  {
+   "id": "ex-21-003",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 3,
+   "enunciado": "Una funcionaria del Ministerio de Cultura es adscrita a otro puesto del mismo departamento mediante redistribución de efectivos, tras haber permanecido un año en el puesto anterior. Tiene intención de concursar a un puesto del Ministerio de Hacienda. Según el artículo 59.1 del Real Decreto 364/1995, ¿qué carácter tendrá el nuevo destino y cuánto tiempo le restará, desde la redistribución, para completar el tiempo de permanencia exigido para concursar?",
+   "opciones": [
+    "Definitivo, y le restará un año.",
+    "Definitivo, y le restarán dos años.",
+    "Provisional, y le restará un año.",
+    "Provisional, y podrá concursar de inmediato."
+   ]
+  },
+  {
+   "id": "ex-21-004",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 4,
+   "enunciado": "Una funcionaria ocupa con carácter definitivo un puesto no singularizado en una oficina del SEPE, organismo autónomo adscrito al Ministerio de Trabajo y Economía Social, en Málaga. Por necesidades del servicio, se propone su redistribución a otra oficina del mismo organismo situada en el mismo municipio. Si se cumplen los restantes requisitos, ¿a quién corresponde acordar esta redistribución según el artículo 59.2 del Real Decreto 364/1995?",
+   "opciones": [
+    "Al subsecretario de Trabajo y Economía Social.",
+    "Al secretario de Estado de Función Pública.",
+    "Al director general del SEPE.",
+    "Al subdelegado del Gobierno en Málaga."
+   ]
+  },
+  {
+   "id": "ex-21-005",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 5,
+   "enunciado": "Un funcionario ocupa con carácter definitivo un puesto no singularizado en los servicios centrales de la Subsecretaría del Ministerio de Trabajo, en Madrid. Por necesidades del servicio, se plantea su redistribución a otro puesto situado en el mismo municipio. Cumpliéndose los restantes requisitos, señale la afirmación INCORRECTA sobre el órgano competente para acordarla, conforme al artículo 59.2 del Real Decreto 364/1995:",
+   "opciones": [
+    "Si se le adscribe a la Secretaría General Técnica del mismo ministerio, corresponderá al subsecretario de Trabajo.",
+    "Si se le adscribe a la Subsecretaría del Ministerio de Sanidad, corresponderá al secretario de Estado de Función Pública.",
+    "Si se le adscribe a una Secretaría de Estado del mismo ministerio, corresponderá al subsecretario de Trabajo.",
+    "Si se le adscribe al SEPE, organismo autónomo adscrito al Ministerio de Trabajo, corresponderá al director general del SEPE."
+   ]
+  },
+  {
+   "id": "ex-21-006",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 6,
+   "enunciado": "De acuerdo con el artículo 61.1 del Real Decreto 364/1995, ¿en qué consiste la movilidad por cambio de adscripción de un puesto de trabajo no singularizado?",
+   "opciones": [
+    "En adscribir al funcionario a otro puesto de trabajo de la misma naturaleza, dejando vacante el que venía desempeñando.",
+    "En adscribir el puesto de trabajo a otra unidad o centro, permaneciendo su titular en la unidad de origen.",
+    "En adscribir el puesto de trabajo y al funcionario titular del mismo a otra unidad o centro.",
+    "En destinar al funcionario a otro puesto de trabajo como consecuencia de la supresión del que venía desempeñando."
+   ]
+  },
+  {
+   "id": "ex-21-007",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 7,
+   "enunciado": "Carlos, funcionario del Cuerpo General Administrativo, es titular de un puesto no singularizado en una comisaría de Málaga capital. El Ministerio del Interior pretende adscribir dicho puesto y a su titular a otra comisaría situada en Torremolinos, municipio de la misma provincia. De acuerdo con el artículo 61.1 del Real Decreto 364/1995, ¿es necesaria la conformidad de Carlos para llevar a cabo este cambio de adscripción?",
+   "opciones": [
+    "No, por tratarse de municipios pertenecientes a la misma provincia.",
+    "Sí, por implicar un cambio de municipio.",
+    "No, por efectuarse dentro del mismo departamento ministerial.",
+    "El cambio de adscripción no será posible, aun cuando Carlos preste su conformidad."
+   ]
+  },
+  {
+   "id": "ex-21-008",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 8,
+   "enunciado": "Una funcionaria es titular de un puesto no singularizado adscrito a una unidad del Ministerio del Interior situada en Benamocarra. Por necesidades del servicio, se pretende adscribir dicho puesto y a su titular a una unidad del Ministerio de Trabajo situada en el mismo municipio. Según el artículo 61.1 del Real Decreto 364/1995, ¿a quién corresponde llevar a efecto este cambio de adscripción?",
+   "opciones": [
+    "Al Ministerio del Interior, por ser el departamento al que está adscrito el puesto de trabajo.",
+    "Al Ministerio de Trabajo, por ser el departamento al que se pretende adscribir el puesto de trabajo.",
+    "A los Ministerios del Interior y de Trabajo, de común acuerdo.",
+    "Al ministerio competente en materia de función pública."
+   ]
+  },
+  {
+   "id": "ex-21-009",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 9,
+   "enunciado": "En el marco de un plan de empleo, una funcionaria de un área excedentaria obtiene por concurso una plaza en un organismo deficitario. Según el artículo 61.2 del Real Decreto 364/1995, ¿qué consecuencia tiene esta adjudicación en la relación de puestos de trabajo del organismo de origen?",
+   "opciones": [
+    "El puesto de origen quedará vacante para su posterior provisión.",
+    "Se deberá suprimir el puesto de origen.",
+    "Se deberá suprimir el puesto de origen u otro del mismo nivel de complemento de destino y complemento específico.",
+    "Se deberá suprimir el puesto de origen u otro del mismo nivel, con independencia de su complemento específico."
+   ]
+  },
+  {
+   "id": "ex-21-010",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 10,
+   "enunciado": "El Ministerio de Cultura ha suprimido los puestos de trabajo de Hipólito y David, ambos funcionarios de carrera. El puesto de Hipólito se ha suprimido como consecuencia de un Plan de Empleo y el de David, por una reorganización ajena a dicho plan. Conforme al artículo 60.1 del Real Decreto 364/1995, ¿a quién podrá adjudicarse otro puesto mediante reasignación de efectivos y qué carácter tendrá la adscripción?",
+   "opciones": [
+    "A ambos, con carácter definitivo.",
+    "Únicamente a Hipólito, con carácter provisional.",
+    "A ambos, con carácter provisional.",
+    "Únicamente a Hipólito, con carácter definitivo."
+   ]
+  },
+  {
+   "id": "ex-21-011",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 11,
+   "enunciado": "Hipólito García, funcionario del Cuerpo General Administrativo, ocupa un puesto del Ministerio del Interior en Málaga capital. Como consecuencia de un Plan de Empleo, se suprime su puesto de trabajo. En relación con la primera fase del procedimiento de reasignación de efectivos previsto en el artículo 60.3 del Real Decreto 364/1995, señale la afirmación INCORRECTA:",
+   "opciones": [
+    "El plazo máximo para efectuar la reasignación será de seis meses desde la supresión del puesto de trabajo.",
+    "El subsecretario del Interior podrá reasignarlo a un puesto del propio departamento o de sus organismos adscritos.",
+    "La reasignación tendrá carácter obligatorio siempre que el nuevo puesto esté situado en la provincia de Málaga.",
+    "Durante esta fase, Hipólito García permanecerá en situación de servicio activo."
+   ]
+  },
+  {
+   "id": "ex-21-012",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 12,
+   "enunciado": "Hipólito García, funcionario del Cuerpo General Administrativo, ocupaba un puesto del Ministerio del Interior en Málaga capital, suprimido como consecuencia de un Plan de Empleo. Finalizada la primera fase del procedimiento de reasignación de efectivos sin haber obtenido un nuevo puesto, se inicia la segunda. En relación con esta segunda fase, prevista en el artículo 60.3 del Real Decreto 364/1995, señale la afirmación CORRECTA:",
+   "opciones": [
+    "El plazo máximo para efectuar la reasignación será de seis meses.",
+    "El secretario de Estado de Función Pública podrá reasignarlo a un puesto de otro departamento ministerial.",
+    "La reasignación a un puesto del Ministerio de Hacienda situado en Coín, provincia de Málaga, tendrá carácter obligatorio.",
+    "Al iniciarse esta fase, Hipólito García pasará a la situación administrativa de expectativa de destino."
+   ]
+  },
+  {
+   "id": "ex-21-013",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 13,
+   "enunciado": "Hipólito García, funcionario del Cuerpo General Administrativo, ocupaba un puesto del Ministerio del Interior en Málaga capital, suprimido como consecuencia de un Plan de Empleo. Finalizadas las dos primeras fases del procedimiento de reasignación de efectivos sin haber obtenido un nuevo puesto, se inicia la tercera. En relación con esta tercera fase, prevista en el artículo 60.3 del Real Decreto 364/1995, señale la afirmación CORRECTA:",
+   "opciones": [
+    "El plazo máximo de permanencia en esta fase será de seis meses.",
+    "Corresponderá al subsecretario del departamento ministerial de destino acordar la reasignación.",
+    "La reasignación a un puesto de similares características situado en Marbella, provincia de Málaga, tendrá carácter voluntario.",
+    "Al iniciarse esta fase, Hipólito García pasará a la situación administrativa de expectativa de destino."
+   ]
+  },
+  {
+   "id": "ex-21-014",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 14,
+   "enunciado": "De acuerdo con el artículo 60.3 del Real Decreto 364/1995, ¿qué retribuciones le corresponde percibir a Hipólito García durante las dos primeras fases del procedimiento de reasignación de efectivos mientras no se le adjudique un nuevo puesto de trabajo?",
+   "opciones": [
+    "Las correspondientes al puesto de trabajo suprimido que venía desempeñando.",
+    "Las correspondientes al puesto que se le adjudique por reasignación, con efectos desde la fecha de supresión del anterior.",
+    "Únicamente las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo.",
+    "No tendrá derecho a percibir retribución alguna hasta que se le adjudique un nuevo puesto de trabajo."
+   ]
+  },
+  {
+   "id": "ex-21-015",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 15,
+   "enunciado": "Eloísa, funcionaria de carrera en situación de excedencia voluntaria por interés particular, desea reingresar al servicio activo. Conforme al artículo 62 del Real Decreto 364/1995, ¿por cuál de los siguientes procedimientos NO podrá hacerlo?",
+   "opciones": [
+    "Concurso.",
+    "Libre designación.",
+    "Reasignación de efectivos.",
+    "Adscripción provisional."
+   ]
+  },
+  {
+   "id": "ex-21-016",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 16,
+   "enunciado": "En relación con el reingreso al servicio activo mediante adscripción provisional, regulado en el artículo 62 del Real Decreto 364/1995, señale la afirmación INCORRECTA:",
+   "opciones": [
+    "El reingreso estará condicionado a las necesidades del servicio.",
+    "El funcionario deberá reunir los requisitos para el desempeño del puesto.",
+    "El puesto asignado deberá convocarse para su provisión definitiva en el plazo máximo de un año.",
+    "La adscripción provisional tendrá una duración máxima de un año."
+   ]
+  },
+  {
+   "id": "ex-21-017",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 17,
+   "enunciado": "Lucía ha reingresado al servicio activo mediante adscripción provisional. Convocado un concurso en el que se incluye el puesto que desempeña, ¿qué obligación le impone el artículo 62.2 del Real Decreto 364/1995?",
+   "opciones": [
+    "Participar en el concurso solicitando cualquiera de los puestos convocados.",
+    "Participar en el concurso solicitando el puesto que ocupa provisionalmente.",
+    "Participar en el concurso solicitando en primer lugar el puesto que ocupa provisionalmente.",
+    "Participar en el concurso solicitando todos los puestos convocados para los que reúna los requisitos de desempeño."
+   ]
+  },
+  {
+   "id": "ex-21-018",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 18,
+   "enunciado": "De acuerdo con el artículo 63 del Real Decreto 364/1995, ¿cuál de los siguientes supuestos NO está previsto para la provisión de puestos de trabajo mediante adscripción provisional?",
+   "opciones": [
+    "La necesidad urgente e inaplazable de cubrir un puesto de trabajo vacante.",
+    "La supresión del puesto de trabajo que venía desempeñando el funcionario.",
+    "La remoción de un puesto obtenido por concurso o el cese en uno de libre designación.",
+    "El reingreso al servicio activo de un funcionario sin reserva de puesto de trabajo."
+   ]
+  },
+  {
+   "id": "ex-21-019",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 19,
+   "enunciado": "¿Cuál de las siguientes circunstancias NO se contempla expresamente en el artículo 64.1 del Real Decreto 364/1995 para la cobertura de un puesto de trabajo en comisión de servicios de carácter voluntario?",
+   "opciones": [
+    "Que el puesto de trabajo haya quedado vacante.",
+    "Que su cobertura sea de urgente e inaplazable necesidad.",
+    "Que el funcionario reúna los requisitos establecidos para su desempeño en la relación de puestos de trabajo.",
+    "Que el puesto de trabajo haya quedado desierto en un concurso previo."
+   ]
+  },
+  {
+   "id": "ex-21-020",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 20,
+   "enunciado": "Según el artículo 64.3 del Real Decreto 364/1995, ¿cuál será la duración máxima de una comisión de servicios y por cuánto tiempo podrá prorrogarse si el puesto no se hubiera cubierto con carácter definitivo?",
+   "opciones": [
+    "Seis meses, prorrogables por otros seis meses.",
+    "Un año, prorrogable por seis meses.",
+    "Dos años, prorrogables por un año más.",
+    "Un año, prorrogable por otro año."
+   ]
+  },
+  {
+   "id": "ex-21-021",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 21,
+   "enunciado": "Ana, funcionaria de carrera destinada en los servicios centrales del Ministerio de Cultura, ha sido propuesta para ocupar en comisión de servicios un puesto vacante en el Instituto de la Cinematografía y de las Artes Audiovisuales (ICAA), organismo autónomo adscrito a dicho ministerio a través de la Secretaría de Estado de Cultura. Conforme al art. 64 del Real Decreto 364/1995, ¿a quién corresponde acordar esta comisión de servicios?",
+   "opciones": [
+    "Al secretario de Estado de Cultura.",
+    "Al subsecretario de Cultura.",
+    "Al director general del ICAA.",
+    "Al secretario de Estado de Función Pública."
+   ]
+  },
+  {
+   "id": "ex-21-022",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 22,
+   "enunciado": "Conforme al artículo 64.2 del Real Decreto 364/1995, ¿en cuál de los siguientes supuestos podrá acordarse una comisión de servicios de carácter forzoso?",
+   "opciones": [
+    "Cuando, celebrado concurso para la provisión de una vacante, esta se declare desierta y sea urgente para el servicio su provisión.",
+    "Cuando sea urgente cubrir una vacante y ningún funcionario haya solicitado ocuparla en comisión de servicios voluntaria.",
+    "Cuando deba asignarse un nuevo destino a un funcionario removido de un puesto obtenido por concurso.",
+    "Cuando deba asignarse un nuevo destino a un funcionario como consecuencia de la supresión de su puesto de trabajo."
+   ]
+  },
+  {
+   "id": "ex-21-023",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 23,
+   "enunciado": "El Ministerio de Cultura acuerda cubrir un puesto de trabajo en comisión de servicios de carácter forzoso. Los siguientes funcionarios reúnen los requisitos para su desempeño y prestan servicios en el municipio más próximo al de destino. Conforme al artículo 64.2 del Real Decreto 364/1995 y en igualdad de las restantes condiciones, ¿a cuál de ellos corresponderá designar?",
+   "opciones": [
+    "A Lucía, destinada en el Ministerio de Hacienda, sin cargas familiares y con un año de antigüedad.",
+    "A Jesús, destinado en el Ministerio de Cultura, sin cargas familiares y con cuatro años de antigüedad.",
+    "A Carmen, destinada en el Ministerio de Cultura, con cargas familiares y dos años de antigüedad.",
+    "A Carlos, destinado en el Ministerio de Cultura, sin cargas familiares y con ocho años de antigüedad."
+   ]
+  },
+  {
+   "id": "ex-21-024",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 24,
+   "enunciado": "El lunes 8 de febrero de 2027 se notifica a Jesús el acuerdo por el que se le destina en comisión de servicios de carácter forzoso a un puesto de trabajo que no implica cambio de residencia. Si el cese en su puesto de origen se produce el miércoles 10 de febrero, ¿cuál será el último día del plazo para tomar posesión, conforme al artículo 64.4 del Real Decreto 364/1995?",
+   "opciones": [
+    "El miércoles 10 de febrero.",
+    "El jueves 11 de febrero.",
+    "El viernes 12 de febrero.",
+    "El lunes 15 de febrero."
+   ]
+  },
+  {
+   "id": "ex-21-025",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 25,
+   "enunciado": "A Eva se le concede una comisión de servicios de carácter voluntario y Juan es destinado en comisión de servicios de carácter forzoso. Si ambas comisiones implican cambio de residencia, ¿de qué plazo dispondrán, respectivamente, para el cese y la toma de posesión, conforme al artículo 64.4 del Real Decreto 364/1995?",
+   "opciones": [
+    "Tres días y treinta días.",
+    "Ocho días y un mes.",
+    "Ocho días y treinta días.",
+    "Tres días y ocho días."
+   ]
+  },
+  {
+   "id": "ex-21-026",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 26,
+   "enunciado": "Jesús, titular de un puesto de trabajo de nivel 16, pasa a desempeñar otro de nivel 22 en comisión de servicios. De acuerdo con el artículo 64.6 del Real Decreto 364/1995, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+   "opciones": [
+    "Se le reservará el puesto de origen y percibirá sus retribuciones con cargo a los créditos del puesto de nivel 22.",
+    "Se le reservará el puesto de origen y percibirá sus retribuciones con cargo a los créditos del puesto de nivel 16.",
+    "No se le reservará el puesto de origen y percibirá sus retribuciones con cargo a los créditos del puesto de nivel 22.",
+    "No se le reservará el puesto de origen y percibirá sus retribuciones con cargo a los créditos del puesto de nivel 16."
+   ]
+  },
+  {
+   "id": "ex-21-027",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 27,
+   "enunciado": "Carmen desempeña en comisión de servicios un puesto de trabajo cuya forma de provisión es el concurso. Conforme al artículo 64.5 del Real Decreto 364/1995, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+   "opciones": [
+    "El puesto deberá convocarse en el plazo máximo de un año y Carmen estará obligada a solicitarlo.",
+    "El puesto se incluirá, en su caso, en el siguiente concurso y Carmen estará obligada a solicitarlo.",
+    "El puesto deberá convocarse en el plazo máximo de un año y Carmen no estará obligada a solicitarlo.",
+    "El puesto se incluirá, en su caso, en el siguiente concurso y Carmen no estará obligada a solicitarlo."
+   ]
+  },
+  {
+   "id": "ex-21-028",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 28,
+   "enunciado": "Una funcionaria de carrera destinada en el Ministerio de Cultura ha sido propuesta para participar durante seis meses en una misión de cooperación internacional al servicio de la ONU. Conforme al artículo 65 del Real Decreto 364/1995 y al 87 del TREBEP, señale la afirmación INCORRECTA:",
+   "opciones": [
+    "La comisión de servicios será acordada, en su caso, por el subsecretario de Cultura.",
+    "Deberá constar el interés de la Administración, conforme a los criterios establecidos por el Ministerio de Asuntos Exteriores.",
+    "La funcionaria pasará a la situación administrativa de servicios especiales.",
+    "La resolución que acuerde la comisión determinará si percibirá la retribución del puesto de origen o del que vaya a desempeñar."
+   ]
+  },
+  {
+   "id": "ex-21-029",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 29,
+   "enunciado": "Jesús, funcionario del Cuerpo General Administrativo destinado en una comisaría de Málaga, desempeña habitualmente tareas relacionadas con la expedición del DNI. Ante un incremento coyuntural de las solicitudes de pasaporte, se acuerda atribuirle temporalmente funciones relacionadas con su tramitación. Conforme al artículo 66 del Real Decreto 364/1995, señale la afirmación INCORRECTA:",
+   "opciones": [
+    "La atribución temporal de funciones podrá ser acordada por el subsecretario del Interior.",
+    "Jesús deberá pasar a ocupar en comisión de servicios un puesto de trabajo vacante en la unidad de pasaportes.",
+    "Jesús continuará percibiendo las retribuciones correspondientes a su puesto de trabajo.",
+    "Jesús podrá percibir las indemnizaciones por razón del servicio a las que tenga derecho."
+   ]
+  },
+  {
+   "id": "ex-21-030",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 30,
+   "enunciado": "Varios funcionarios de carrera de la Administración General del Estado se plantean solicitar un cambio de puesto de trabajo por razones de salud o de rehabilitación. ¿Cuál de los siguientes funcionarios fundamentaría su solicitud en un motivo NO contemplado expresamente en el artículo 66 bis.1 del Real Decreto 364/1995?",
+   "opciones": [
+    "Patricia, por la necesidad de rehabilitación de su cónyuge.",
+    "Javier, por motivos de salud de un hijo mayor de edad a su cargo.",
+    "Elena, por la necesidad de rehabilitación de su pareja de hecho, inscrita en un registro público.",
+    "Andrés, por motivos relacionados con su propia salud."
+   ]
+  },
+  {
+   "id": "ex-21-031",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 31,
+   "enunciado": "Ana y Leo, funcionarios de carrera del Ministerio de Cultura, solicitan un cambio de puesto de trabajo. Ana lo solicita por motivos de salud de su cónyuge y Leo, por motivos de salud propios. Conforme al Real Decreto 364/1995, ¿qué informes serán preceptivos?",
+   "opciones": [
+    "El del servicio médico oficial en ambos casos y, además, el del Servicio de Prevención de Riesgos Laborales en el caso de Leo.",
+    "El del servicio médico oficial en ambos casos y, además, el del Servicio de Prevención de Riesgos Laborales en el caso de Ana.",
+    "Tanto el del servicio médico oficial como el del Servicio de Prevención de Riesgos Laborales en ambos casos.",
+    "Únicamente el del servicio médico oficial en ambos casos."
+   ]
+  },
+  {
+   "id": "ex-21-032",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 32,
+   "enunciado": "Javier, funcionario de carrera de la AGE, ocupa con carácter definitivo un puesto de nivel 17 con un complemento específico anual de 5.000 euros. Tras solicitar un cambio de puesto por motivos de salud, ¿a cuál de los siguientes puestos podría ser adscrito conforme al artículo 66 bis.2 del Real Decreto 364/1995, suponiendo que se cumplan los restantes requisitos?",
+   "opciones": [
+    "A un puesto de nivel 18 con un complemento específico anual de 4.500 euros.",
+    "A un puesto de nivel 16 con un complemento específico anual de 5.500 euros.",
+    "A un puesto de nivel 17 con un complemento específico anual de 4.500 euros.",
+    "A un puesto de nivel 17 con un complemento específico anual de 5.500 euros."
+   ]
+  },
+  {
+   "id": "ex-21-033",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 33,
+   "enunciado": "José Luis, funcionario de carrera del Ministerio de Política Territorial destinado en Sevilla, solicita por motivos de salud su adscripción a un puesto de otra unidad administrativa del mismo ministerio en Almería, lo que implicaría un cambio de residencia. Conforme al artículo 66 bis del Real Decreto 364/1995, señale la afirmación CORRECTA:",
+   "opciones": [
+    "Resolverá el delegado del Gobierno en Andalucía y el plazo para el cese y la toma de posesión será de un mes.",
+    "Resolverá el subsecretario de Política Territorial y el plazo para el cese y la toma de posesión será de treinta días.",
+    "Resolverá el subsecretario de Política Territorial y el plazo para el cese y la toma de posesión será de un mes.",
+    "Resolverá el delegado del Gobierno en Andalucía y el plazo para el cese y la toma de posesión será de treinta días."
+   ]
+  },
+  {
+   "id": "ex-21-034",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 34,
+   "enunciado": "Tras la supresión de su puesto definitivo, Laura fue adscrita provisionalmente a otro en Málaga. Como víctima de violencia de género, solicita y obtiene el traslado a un puesto en Jaén, con cambio de residencia. Según el artículo 66 del Real Decreto 364/1995, ¿qué carácter tendrán la nueva adscripción y el traslado?",
+   "opciones": [
+    "Adscripción definitiva y traslado voluntario.",
+    "Adscripción provisional y traslado voluntario.",
+    "Adscripción definitiva y traslado forzoso.",
+    "Adscripción provisional y traslado forzoso."
+   ]
+  },
+  {
+   "id": "ex-21-035",
+   "origen": "examenes",
+   "test": "TREBEP (Examen 21) - RD 364/1995, otras formas de provisión (arts. 59 a 69)",
+   "n": 35,
+   "enunciado": "La Junta de Andalucía solicita al Ministerio de Cultura que autorice a Patricia, funcionaria de carrera destinada en dicho ministerio, a desempeñar un puesto de trabajo en la Administración autonómica en comisión de servicios de carácter voluntario. Conforme al artículo 69 del Real Decreto 364/1995, ¿por cuánto tiempo podrá autorizarse inicialmente dicha comisión de servicios?",
+   "opciones": [
+    "Por un máximo de seis meses.",
+    "Por un máximo de un año.",
+    "Por un máximo de dieciocho meses.",
+    "Por un máximo de dos años."
+   ]
+  },
+  {
    "id": "ej-01-001",
    "origen": "ejercicios",
    "test": "TREBEP (Ejercicio 1 - Materias objeto de negociación (art. 37))",
@@ -26965,6 +28215,930 @@
     "El cumplimiento de la sanción."
    ],
    "caso": "caso-18"
+  },
+  {
+   "id": "su-19-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 1,
+   "enunciado": "En el sindicato informan a Chencho de que en Barbate existen 20 puestos vacantes de inspector de pesca. De los 15 que se considera conveniente cubrir durante el presente ejercicio, solo 10 cuentan con crédito presupuestario. Además, el Ministerio puede cubrir la mitad de esos 10 puestos con su propio personal. Según el artículo 7 del Real Decreto 364/1995, ¿cuántas plazas deberán incluirse en la oferta de empleo público para atender las necesidades de personal detectadas en Barbate?",
+   "opciones": [
+    "20.",
+    "15.",
+    "10.",
+    "5."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 2,
+   "enunciado": "Al hilo de las explicaciones que recibe Chencho, a Carlitos le surge una duda. De acuerdo con el artículo 8 del Real Decreto 364/1995, ¿a quién corresponde aprobar la oferta de empleo público de la Administración General del Estado?",
+   "opciones": [
+    "A cada ministro, respecto de las plazas de su departamento, a propuesta del correspondiente subsecretario.",
+    "Al Gobierno, a propuesta del ministro competente en materia de Hacienda.",
+    "Al Gobierno, a propuesta del ministro competente en materia de función pública.",
+    "Al ministro competente en materia de función pública, a propuesta del ministro de Hacienda."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 3,
+   "enunciado": "En el sindicato les explican, además, los trámites previos a la aprobación de la oferta de empleo público. De acuerdo con el artículo 8 del Real Decreto 364/1995, de 10 de marzo, ¿se requiere algún informe favorable para su aprobación?",
+   "opciones": [
+    "Sí, del ministerio competente en materia de Hacienda.",
+    "Sí, del ministerio competente en materia de función pública.",
+    "Sí, de los ministerios competentes en materia de Hacienda y de función pública.",
+    "No, salvo que se trate de ofertas de empleo público para ámbitos administrativos específicos."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 4,
+   "enunciado": "A Carlitos, que nunca ha trabajado en la Administración, le preocupa que aquellos aspirantes que ya hayan prestado servicios en ella puedan obtener puntos adicionales por su experiencia profesional. Si se aplica el sistema ordinario de ingreso del personal funcionario previsto en el artículo 4 del Real Decreto 364/1995, de 10 de marzo, ¿se valorará dicha experiencia como mérito?",
+   "opciones": [
+    "Sí, puesto que el sistema ordinario de ingreso es el concurso.",
+    "No, puesto que el sistema ordinario de ingreso es la oposición.",
+    "No, puesto que en los procesos selectivos de ingreso libre no cabe la valoración de méritos.",
+    "Sí, puesto que el sistema ordinario de ingreso es el concurso-oposición."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 5,
+   "enunciado": "Una vez aprobada la oferta de empleo público, ¿a quién corresponderá convocar los procesos selectivos de Carlitos y Chencho?",
+   "opciones": [
+    "Al Secretario de Estado de Función Pública, en ambos casos.",
+    "Al subsecretario del ministerio competente en materia de función pública, en ambos casos.",
+    "A los subsecretarios de los respectivos ministerios de adscripción.",
+    "Al secretario de Estado de Función Pública y al subsecretario de Agricultura, Pesca y Alimentación, respectivamente."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 6,
+   "enunciado": "Durante su preparación, Carlitos supo que el desarrollo y calificación de sus pruebas selectivas, a diferencia de las de Chencho, estaba encomendado a una Comisión Permanente de Selección. Según el Real Decreto 364/1995, ¿qué motivos pudieron aconsejar la creación de dicha Comisión Permanente de Selección?",
+   "opciones": [
+    "El elevado número de plazas convocadas y el nivel de titulación o especialización exigidos.",
+    "El elevado número de aspirantes y el nivel de titulación o especialización exigidos.",
+    "La periodicidad anual del proceso selectivo y la ausencia de fase de concurso.",
+    "El elevado número de plazas convocadas y la periodicidad anual del proceso selectivo."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 7,
+   "enunciado": "Carlitos, interesado en conocer algo más sobre la Comisión Permanente de Selección encargada de sus pruebas selectivas, decide buscar en el BOE su disposición de creación. Según el artículo 12 del Real Decreto 364/1995, ¿qué tipo de disposición deberá buscar?",
+   "opciones": [
+    "Una resolución de la Secretaría de Estado de Función Pública.",
+    "Un real decreto aprobado por el Consejo de Ministros.",
+    "Una orden del ministerio competente en materia de Función Pública.",
+    "Una ley aprobada por las Cortes Generales."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 8,
+   "enunciado": "A Chencho, por su parte, le informan en el sindicato de que el órgano encargado del desarrollo y la calificación de sus pruebas selectivas se nombrará en la propia convocatoria. Según el Real Decreto 364/1995, ¿cómo se denomina dicho órgano de selección?",
+   "opciones": [
+    "Tribunal.",
+    "Comisión de valoración.",
+    "Comisión de selección.",
+    "Tribunal permanente de selección."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 9,
+   "enunciado": "Chencho asegura que el órgano de selección de su proceso selectivo debe contar con un mínimo de siete miembros titulares. Carlitos, por su parte, afirma que la Comisión Permanente de Selección la integra un total de cuarenta y nueve funcionarios de carrera. ¿Quién está en lo cierto?",
+   "opciones": [
+    "Únicamente Chencho.",
+    "Únicamente Carlitos.",
+    "Ambos.",
+    "Ninguno de los dos."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 10,
+   "enunciado": "Repasando las bases de la convocatoria, Carlitos ha constatado que uno de los miembros de la Comisión Permanente de Selección, don Tonino, fue el preparador de su tío Lolo, quien hace ya unas décadas, intentó, sin éxito, adquirir la condición de funcionario. ¿Puede don Tonino formar parte del órgano de selección, dada su participación en tareas de preparación de aspirantes?",
+   "opciones": [
+    "Sí, siempre que el tío Lolo no participe en esta convocatoria.",
+    "Sí, salvo que haya preparado aspirantes en los cinco años previos a la publicación de la convocatoria.",
+    "Sí, salvo que haya preparado aspirantes en los diez años previos a la publicación de la convocatoria.",
+    "Sí, salvo que haya preparado aspirantes en los cinco años previos a la celebración de las pruebas."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-011",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 11,
+   "enunciado": "Carlitos, tras leer detenidamente la convocatoria, echa en falta un dato que considera de especial relevancia. Conforme al artículo 16 del Real Decreto 364/1995, ¿cuál de los siguientes datos NO forma parte del contenido mínimo de la convocatoria?",
+   "opciones": [
+    "El número y las características de las plazas convocadas.",
+    "La duración máxima del proceso de celebración de los ejercicios.",
+    "El día y la hora de celebración de los ejercicios.",
+    "El sistema de calificación."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-012",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 12,
+   "enunciado": "Chencho, convencido de que al existir plazas en Barbate su convocatoria se publica en el Boletín Oficial de la Provincia de Cádiz, lleva varios días consultándolo sin éxito. Según el artículo 15 del Real Decreto 364/1995, ¿dónde debe publicarse la convocatoria, junto con sus bases?",
+   "opciones": [
+    "En el Boletín Oficial del Estado.",
+    "En el Boletín Oficial del Estado, así como en el Diario Oficial de la Unión Europea.",
+    "En el Boletín Oficial del Estado y en los boletines oficiales de las provincias donde existan plazas vacantes.",
+    "Exclusivamente en la sede electrónica del órgano convocante."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-013",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 13,
+   "enunciado": "Chencho está bastante preocupado porque, de los dos ejercicios de que consta su oposición, lleva muy bien preparado el primero, pero apenas ha comenzado a estudiar el segundo. Carlitos trata de tranquilizarlo haciéndole ver que en la convocatoria se ha previsto agotar el plazo máximo legalmente permitido entre ambos ejercicios. Conforme al artículo 16.j) del Real Decreto 364/1995, ¿cuánto tiempo transcurrirá desde la total conclusión del primer ejercicio hasta el comienzo del segundo?",
+   "opciones": [
+    "De setenta y dos horas.",
+    "De cuarenta y cinco días naturales.",
+    "De cuarenta y cinco días hábiles.",
+    "De sesenta días naturales."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-014",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 14,
+   "enunciado": "El jueves a las 10:00 horas, el tribunal anuncia que el segundo ejercicio tendrá lugar el viernes a las 9:00 horas. Chencho, que debe desplazarse desde Barbate hasta Madrid para realizarlo, considera que no le han avisado con suficiente antelación. De acuerdo con el artículo 21 del Real Decreto 364/1995, ¿ha respetado el tribunal la antelación mínima exigida para efectuar dicho anuncio?",
+   "opciones": [
+    "Sí, puesto que basta con una antelación mínima de doce horas.",
+    "Sí, puesto que basta con que el anuncio se publique el día anterior a la celebración del ejercicio.",
+    "No, puesto que se exige una antelación mínima de veinticuatro horas.",
+    "No, puesto que se exige una antelación mínima de setenta y dos horas."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-015",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 15,
+   "enunciado": "El 22 de diciembre de 2026, Carlitos, con un ojo puesto en el sorteo de la Lotería de Navidad y otro en la convalidación de los reales decretos-leyes por la Diputación Permanente del Congreso, recuerda angustiado que aún no ha presentado su solicitud de participación en el proceso selectivo. Al consultar el calendario, comprueba que, desde el día siguiente al de la publicación de la convocatoria en el BOE, han transcurrido 26 días naturales, de los cuales 16 han sido hábiles. De acuerdo con las bases de la convocatoria, ¿está todavía a tiempo Carlitos de presentar su solicitud?",
+   "opciones": [
+    "No, puesto que el plazo es de veinte días naturales.",
+    "No, puesto que el plazo es de quince días hábiles.",
+    "Sí, puesto que el plazo es de veinte días hábiles.",
+    "Sí, puesto que el plazo es de treinta días naturales."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-016",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 16,
+   "enunciado": "Cuando Chencho presentó su solicitud de participación, aún tenía pendiente la defensa de su Trabajo Fin de Grado. Sin embargo, consiguió aprobarlo, obteniendo el título de grado exigido en la convocatoria el último día del plazo de presentación de solicitudes. Conforme al artículo 18 del Real Decreto 364/1995, ¿cumple Chencho el requisito de titulación?",
+   "opciones": [
+    "No, porque debía reunirlo en la fecha de publicación de la convocatoria.",
+    "No, porque debía reunirlo en el momento de presentar su solicitud.",
+    "Sí, porque basta con reunirlo antes de la celebración del primer ejercicio.",
+    "Sí, porque lo reunía en la fecha de expiración del plazo de presentación de solicitudes."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-017",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 17,
+   "enunciado": "El 22 de diciembre, cuando se disponía a presentar su solicitud, Carlitos sufrió un cólico nefrítico. Tras una semana hospitalizado, consiguió presentarla el 29 de diciembre de 2026, último día del plazo. De acuerdo con el artículo 20 del Real Decreto 364/1995, ¿cuándo vence, salvo ampliación, el plazo para dictar la resolución que aprueba la lista de admitidos y excluidos?",
+   "opciones": [
+    "El viernes 29 de enero de 2027, siendo obligatoria su publicación en el BOE.",
+    "El viernes 29 de enero de 2027, sin que sea obligatoria su publicación en el BOE.",
+    "El lunes 1 de marzo de 2027, siendo obligatoria su publicación en el BOE.",
+    "El lunes 1 de marzo de 2027, sin que sea obligatoria su publicación en el BOE."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-018",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 18,
+   "enunciado": "Carlitos y Chencho consultan en el BOE las resoluciones por las que se aprueban las listas provisionales de admitidos y excluidos de sus respectivos procesos selectivos. Según el artículo 20 del Real Decreto 364/1995, ¿cuál de los siguientes extremos NO es obligatorio incluir en dichas resoluciones?",
+   "opciones": [
+    "El señalamiento de un plazo de diez días hábiles para subsanación.",
+    "La determinación del lugar y fecha de comienzo de los ejercicios.",
+    "El orden de actuación de los aspirantes, en su caso.",
+    "La designación del Tribunal calificador o indicación de la Comisión Permanente de Selección que haya de actuar."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-019",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 19,
+   "enunciado": "Chencho, al comprobar que, a diferencia del proceso de Carlitos, el suyo incluye la superación de un curso selectivo, se pregunta con incertidumbre qué ocurrirá si supera la fase de oposición. Carlitos le aclara que en tal caso sería nombrado funcionario en prácticas. De acuerdo con el Real Decreto 364/1995, ¿a quién correspondería efectuar dicho nombramiento?",
+   "opciones": [
+    "Al Secretario de Estado de Función Pública.",
+    "Al ministro competente en materia de función pública.",
+    "Al ministro de Agricultura, Pesca y Alimentación.",
+    "Al subsecretario de Agricultura, Pesca y Alimentación."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-020",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 20,
+   "enunciado": "Carlitos y Chencho, tras realizar sus respectivos exámenes, comienzan a soñar con su ansiada plaza. En el sindicato les recomiendan prudencia hasta conocer los resultados y les explican que, aun cuando no lograran plaza, podrían nombrarles funcionarios interinos. Según el Real Decreto 364/1995, ¿a quién correspondería, en su caso, nombrar funcionarios interinos a Carlitos y a Chencho?",
+   "opciones": [
+    "Al secretario de Estado de Función Pública y al subsecretario de Agricultura, Pesca y Alimentación, respectivamente.",
+    "Al director general de la Función Pública y al subsecretario de Agricultura, Pesca y Alimentación, respectivamente.",
+    "Al director general de la Función Pública, en ambos casos.",
+    "Al secretario de Estado de Función Pública, en ambos casos."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-021",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 21,
+   "enunciado": "Carlitos, eufórico al ver su nombre en la relación de aprobados publicada en la sede electrónica del INAP, aunque triste por la suerte de su amigo Chencho, que no ha superado las pruebas, se dispone a reunir la documentación exigida. Días después, dicha relación se publica en el BOE. De acuerdo con las bases de la convocatoria, ¿de qué plazo dispone Carlitos para presentar la documentación acreditativa del cumplimiento de los requisitos exigidos?",
+   "opciones": [
+    "Veinte días hábiles desde el día siguiente al de la publicación en la sede electrónica del INAP.",
+    "Quince días naturales desde el día siguiente al de la publicación en la sede electrónica del INAP.",
+    "Veinte días hábiles desde el día siguiente al de la publicación en el BOE.",
+    "Quince días naturales desde el día siguiente al de la publicación en el BOE."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-022",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 22,
+   "enunciado": "Tras presentar la documentación en tiempo y forma, Carlitos consulta cada mañana el BOE con la ilusión de ver publicado su nombramiento. Según el artículo 25 del Real Decreto 364/1995, ¿a quién corresponde nombrar funcionario de carrera a Carlitos?",
+   "opciones": [
+    "Al secretario de Estado de Función Pública.",
+    "Al ministro competente en materia de función pública.",
+    "Al Consejo de Ministros.",
+    "Al director general de la Función Pública."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-19-023",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 5)",
+   "n": 23,
+   "enunciado": "Atendiendo a sus preferencias y al orden obtenido en el proceso selectivo, a Carlitos se le adjudica un puesto de trabajo de nivel 16 en la Capitanía Marítima de Sevilla. \"¡Y eso que el que no quería abandonar la mar era yo!\", le comenta Chencho al conocer la noticia. De acuerdo con el artículo 26 del Real Decreto 364/1995, ¿qué carácter tendrá el destino adjudicado a Carlitos?",
+   "opciones": [
+    "Provisional, equivalente a todos los efectos a los obtenidos por libre designación.",
+    "Provisional, equivalente a todos los efectos a los obtenidos por concurso.",
+    "Definitivo, equivalente a todos los efectos a los obtenidos por libre designación.",
+    "Definitivo, equivalente a todos los efectos a los obtenidos por concurso."
+   ],
+   "caso": "caso-19"
+  },
+  {
+   "id": "su-20-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 1,
+   "enunciado": "Carlitos le comenta a Chencho que, para conseguir un destino más próximo a Barbate, recurrirá en primer lugar al sistema normal de provisión de puestos de trabajo. De acuerdo con el artículo 36 del Real Decreto 364/1995, ¿cuál es dicho sistema?",
+   "opciones": [
+    "La oposición.",
+    "El concurso.",
+    "El concurso-oposición.",
+    "La libre designación con convocatoria pública."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 2,
+   "enunciado": "Carlitos, que desea enterarse de todas las convocatorias de provisión de puestos de trabajo aprobadas por la Administración General del Estado, tanto por concurso como por libre designación, revisa cuidadosamente cada mañana el Boletín Oficial del Estado. ¿Podrá conocer de este modo cualquier convocatoria por la que se oferten puestos mediante dichas formas de provisión?",
+   "opciones": [
+    "No, en el Boletín Oficial del Estado solo se publican las convocatorias de concurso.",
+    "No, en el Boletín Oficial del Estado solo se publican las convocatorias de libre designación.",
+    "No, las convocatorias de provisión se publican únicamente en la sede electrónica del órgano convocante.",
+    "Sí, en el Boletín Oficial del Estado se publican tanto las convocatorias de concurso como las de libre designación."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 3,
+   "enunciado": "Carlitos ha localizado dos puestos en la provincia de Cádiz. Uno se oferta por concurso y el otro, por libre designación. Antes de presentar sus solicitudes, consulta en el sindicato qué carácter tendría su destino en cada caso. ¿Qué deberían responderle?",
+   "opciones": [
+    "Definitivo en ambos casos.",
+    "Definitivo por concurso y provisional por libre designación.",
+    "Provisional por concurso y definitivo por libre designación.",
+    "Provisional en ambos casos."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 4,
+   "enunciado": "Carlitos, especialmente interesado en el puesto ofertado por concurso, recuerda que apenas ha transcurrido un año desde que tomó posesión de su destino inicial. Conforme al Real Decreto 364/1995, ¿a qué puestos puede optar actualmente por este procedimiento?",
+   "opciones": [
+    "A todos los del Ministerio de Transportes y Movilidad Sostenible.",
+    "Únicamente a los de la Secretaría de Estado de Transportes y Movilidad Sostenible.",
+    "Únicamente a los de la Dirección General de la Marina Mercante.",
+    "A ninguno, hasta que cumpla dos años en su destino inicial."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 5,
+   "enunciado": "Aunque ello suponga alejarse aún más de Barbate, Carlitos decide dar prioridad a su carrera administrativa. Así, participa en un concurso convocado por el Ministerio de Transportes y Movilidad Sostenible y solicita el puesto de secretario del subdirector general de Aeropuertos y Navegación Aérea (nivel 18), adscrito a su misma Secretaría de Estado. Conforme al artículo 63 de la Ley 40/2015, ¿a quién corresponde convocar dicho concurso?",
+   "opciones": [
+    "Al Secretario de Estado de Transporte y Movilidad Sostenible.",
+    "Al Ministro de Transporte y Movilidad Sostenible.",
+    "Al Subdirector General de Aeropuertos y Navegación Aérea.",
+    "Al Subsecretario del Ministerio de Transporte y Movilidad Sostenible."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 6,
+   "enunciado": "Con carácter previo a la convocatoria del concurso, el Ministerio de Transportes y Movilidad Sostenible debe obtener la preceptiva autorización. Conforme al artículo 39 del Real Decreto 364/1995, ¿a qué órgano corresponde otorgarla?",
+   "opciones": [
+    "Al Ministerio de Hacienda.",
+    "A la Secretaría de Estado Función Pública.",
+    "A la Dirección General de Función Pública.",
+    "Al Instituto Nacional de Administración Pública."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 7,
+   "enunciado": "La convocatoria del concurso en el que participa Carlitos se publicó en el Boletín Oficial del Estado el lunes 31 de enero de 2028. Conforme al artículo 42 del Real Decreto 364/1995, ¿cuál fue el último día del plazo para presentar su solicitud?",
+   "opciones": [
+    "El lunes 14 de febrero de 2028.",
+    "El martes 15 de febrero de 2028.",
+    "El lunes 21 de febrero de 2028.",
+    "El martes 29 de febrero de 2028."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 8,
+   "enunciado": "Tras el susto de aquel cólico nefrítico, Carlitos no quiso asumir ningún tipo de riesgo y presentó su solicitud el 1 de febrero de 2028, primer día del plazo. De acuerdo con el artículo 44 del Real Decreto 364/1995, ¿cuál de los siguientes méritos alegados por Carlitos NO será objeto de valoración en el concurso?",
+   "opciones": [
+    "El trabajo desarrollado como jefe de negociado en la Capitanía Marítima de Sevilla.",
+    "El grado personal 16, aún en proceso de consolidación al finalizar el plazo de presentación de solicitudes.",
+    "Su año de antigüedad como funcionario de carrera.",
+    "Un curso de formación superado por Carlitos y expresamente incluido en la convocatoria."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 9,
+   "enunciado": "A Carlitos, que apenas lleva un año en la Administración, le preocupa que las bases del concurso atribuyan a la antigüedad el porcentaje máximo permitido por el artículo 44.3 del Real Decreto 364/1995. ¿Cuántos de los 75 puntos asignados al conjunto de los méritos podrán obtenerse por este concepto?",
+   "opciones": [
+    "15 puntos.",
+    "25 puntos.",
+    "30 puntos.",
+    "40 puntos."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 10,
+   "enunciado": "Pese a su escasa puntuación por méritos, Carlitos confía en conseguir el puesto ante la poca concurrencia prevista. De acuerdo con el artículo 44.6 del Real Decreto 364/1995, ¿qué advertencia le hacen en el sindicato?",
+   "opciones": [
+    "En caso de empate, el puesto se adjudicará, en todo caso, al candidato con mayor antigüedad.",
+    "El órgano convocante podría declarar desierto el puesto si lo solicitan menos de tres candidatos.",
+    "En la convocatoria ha debido fijarse una puntuación mínima para la adjudicación de destino.",
+    "En caso de concurrir un único candidato, será obligatorio superar una entrevista personal."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-011",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 11,
+   "enunciado": "Carlitos llama al sindicato para interesarse por la participación de las organizaciones sindicales en la Comisión de Valoración del concurso. Si se han designado cuatro miembros a propuesta de la Administración, ¿cuántos representantes sindicales podrán formar parte de dicha comisión, conforme al artículo 46 del Real Decreto 364/1995?",
+   "opciones": [
+    "Ninguno, puesto que la pertenencia a la comisión debe ser siempre a título individual.",
+    "Tres como mínimo.",
+    "Tres como máximo.",
+    "Cuatro como máximo."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-012",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 12,
+   "enunciado": "Carlitos, impaciente por conocer el resultado del concurso, comprueba que la convocatoria no establece un plazo específico para su resolución. Conforme al artículo 47 del Real Decreto 364/1995, ¿en qué plazo deberá resolverse el concurso?",
+   "opciones": [
+    "Dos meses contados desde el día siguiente al de la finalización del plazo de presentación de solicitudes.",
+    "Dos meses contados desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial del Estado.",
+    "Tres meses contados desde el día siguiente al de la finalización del plazo de presentación de solicitudes.",
+    "Tres meses contados desde el día siguiente al de la publicación de la convocatoria en el Boletín Oficial del Estado."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-013",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 13,
+   "enunciado": "Publicada la resolución del concurso en el Boletín Oficial del Estado, Carlitos comprueba con satisfacción que le ha sido adjudicado el puesto de secretario del subdirector general de Aeropuertos y Navegación Aérea (nivel 18), ubicado en Madrid. Según el artículo 48.1 del Real Decreto 364/1995, ¿en qué plazo deberá producirse, con carácter general, su cese en la Capitanía Marítima de Sevilla?",
+   "opciones": [
+    "Tres días hábiles.",
+    "Tres días naturales.",
+    "Cinco días hábiles.",
+    "Un mes."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-014",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 14,
+   "enunciado": "Una inundación en la Capitanía Marítima de Sevilla ha ocasionado graves daños en su archivo. Aunque el cese de Carlitos ya se ha diferido veinte días hábiles, su presencia sigue siendo imprescindible para coordinar la reconstrucción de los expedientes afectados. Conforme al Real Decreto 364/1995, ¿qué órgano tiene atribuida la competencia para aplazar excepcionalmente la fecha de su cese?",
+   "opciones": [
+    "La Subsecretaría de Transportes y Movilidad Sostenible.",
+    "La Secretaría de Estado de Transportes y Movilidad Sostenible.",
+    "La Dirección General de la Marina Mercante.",
+    "La Secretaría de Estado de Función Pública."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-015",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 15,
+   "enunciado": "Finalmente, a propuesta del Ministerio de Transportes y Movilidad Sostenible, se acuerda aplazar la fecha de cese de Carlitos por el máximo permitido. Teniendo en cuenta que su cese ya se había diferido veinte días hábiles, ¿cuál será la duración total del aplazamiento conforme al artículo 48.2 del Real Decreto 364/1995?",
+   "opciones": [
+    "Dos meses, computada la prórroga anterior.",
+    "Dos meses, sin computar la prórroga anterior.",
+    "Tres meses, computada la prórroga anterior.",
+    "Tres meses, sin computar la prórroga anterior."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-016",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 16,
+   "enunciado": "Carlitos, pendiente aún de la entrega de las llaves del piso que ha alquilado en Madrid, llama al sindicato para saber de qué plazo dispone tras su cese en Sevilla para tomar posesión de su nuevo destino y organizar la mudanza. Conforme al artículo 48 del Real Decreto 364/1995, ¿qué respuesta deberán darle?",
+   "opciones": [
+    "Dispone de tres días hábiles, que se considerarán de servicio activo a todos los efectos.",
+    "Dispone de tres días hábiles, que no se considerarán de servicio activo.",
+    "Dispone de un mes, que no se considerará de servicio activo.",
+    "Dispone de un mes, que se considerará de servicio activo a todos los efectos."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-017",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 17,
+   "enunciado": "Para desesperación de Carlitos, el mismo día de su cese, el propietario del piso le comunica que, debido a un retraso en las obras, no podrá entregarle las llaves hasta dentro de cinco semanas. Ante esta situación, Carlitos solicita una prórroga de incorporación, acreditando debidamente dicha circunstancia. Conforme al artículo 48.2 del Real Decreto 364/1995, ¿podría concedérsele?",
+   "opciones": [
+    "No, puesto que su cese ya fue aplazado por el máximo permitido.",
+    "Sí, por el secretario de Estado de Función Pública, hasta un máximo de quince días hábiles.",
+    "Sí, por el subsecretario de Transportes y Movilidad Sostenible, hasta un máximo de veinte días hábiles.",
+    "Sí, por el subsecretario de Transportes y Movilidad Sostenible, hasta un máximo de quince días hábiles."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-018",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 18,
+   "enunciado": "Ya afianzado en su nuevo destino, Carlitos se interesa por el puesto de secretario del secretario de Estado de Transportes y Movilidad Sostenible, vacante tras la jubilación de su titular, doña Antigua. ¿Qué procedimiento de provisión contempla expresamente el artículo 51.2 del Real Decreto 364/1995 para este tipo de puestos?",
+   "opciones": [
+    "Concurso.",
+    "Libre designación.",
+    "Redistribución de efectivos.",
+    "Adscripción provisional."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-019",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 19,
+   "enunciado": "Ante el retraso en la convocatoria del puesto que dejó vacante doña Antigua, Carlitos solicita el de secretario del director general de Trabajo, convocado por el Ministerio de Trabajo y Economía Social mediante libre designación. Si reúne los demás requisitos, ¿deberá admitirse su solicitud aunque aún no lleve dos años en el puesto obtenido por concurso?",
+   "opciones": [
+    "No, para optar a puestos de otro ministerio debe permanecer dos años en su puesto actual.",
+    "No, para optar a puestos fuera de su Secretaría de Estado debe permanecer dos años en su puesto actual.",
+    "No, para optar a puestos de libre designación debe permanecer dos años en su puesto actual.",
+    "Sí, al tratarse de un procedimiento de libre designación, no resulta aplicable la exigencia de permanencia mínima de dos años."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-020",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 20,
+   "enunciado": "El lunes 31 de julio de 2028, último día del plazo, Carlitos presentó su solicitud para optar al puesto de secretario del director general de Trabajo. Conforme al artículo 53 del Real Decreto 364/1995, ¿en qué fecha se publicó en el BOE la convocatoria del puesto?",
+   "opciones": [
+    "El lunes 3 de julio de 2028.",
+    "El lunes 10 de julio de 2028.",
+    "El lunes 17 de julio de 2028.",
+    "El lunes 24 de julio de 2028."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-021",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 21,
+   "enunciado": "Impaciente por conocer el resultado, Carlitos relee las bases de la convocatoria y comprueba que el plazo previsto para efectuar el nombramiento incluye la prórroga máxima permitida. Conforme al artículo 56 del Real Decreto 364/1995, ¿cuál es el plazo total de que dispone la Administración para efectuar el nombramiento?",
+   "opciones": [
+    "Dos meses desde la finalización del plazo de presentación de solicitudes.",
+    "Dos meses desde la publicación de la convocatoria en el BOE.",
+    "Un mes desde la finalización del plazo de presentación de solicitudes.",
+    "Un mes desde la publicación de la convocatoria en el BOE."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-022",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 22,
+   "enunciado": "Tras varias semanas de espera, Carlitos comprueba con alegría que el Ministerio de Trabajo y Economía Social le ha adjudicado el puesto de secretario del director general de Trabajo, previo informe favorable de la unidad a la que está adscrito dicho puesto. Teniendo en cuenta que Carlitos estaba destinado en el Ministerio de Transportes y Movilidad Sostenible y que el cuerpo al que pertenece no tiene reservados puestos en exclusiva, ¿debió recabarse algún otro informe antes de su nombramiento, conforme a los artículos 54 y 55 del Real Decreto 364/1995?",
+   "opciones": [
+    "Sí, del Ministerio de Transportes y Movilidad Sostenible.",
+    "Sí, del ministerio competente en materia de función pública.",
+    "Sí, del Ministerio de Transportes y Movilidad Sostenible y del competente en materia de función pública.",
+    "No, bastaba con el informe emitido en el Ministerio de Trabajo y Economía Social."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-20-023",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 6)",
+   "n": 23,
+   "enunciado": "Cuando todo parecía marcharle bien y apenas unos días después de consolidar el grado personal 18, Carlitos recibe la inesperada noticia de su cese como secretario del director general de Trabajo. Conforme al artículo 58 del Real Decreto 364/1995, ¿en qué condiciones deberá ser adscrito a un nuevo puesto de trabajo de su cuerpo?",
+   "opciones": [
+    "Con carácter definitivo, a un puesto de nivel 18 o superior, en el mismo municipio.",
+    "Con carácter provisional, a un puesto de nivel 18 o superior, en la misma provincia.",
+    "Con carácter provisional, a un puesto de nivel 16 o superior, en la misma provincia.",
+    "Con carácter provisional, a un puesto de nivel 16 o superior, en el mismo municipio."
+   ],
+   "caso": "caso-20"
+  },
+  {
+   "id": "su-21-001",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 1,
+   "enunciado": "\"¿Otra vez un nivel 16?\", se pregunta Carlitos al recordar su primer destino en la Capitanía Marítima de Sevilla. Conforme a los artículos 58 y 63 del Real Decreto 364/1995, ¿procede su adscripción provisional al puesto de jefe de Negociado de Información?",
+   "opciones": [
+    "No, la adscripción provisional únicamente procede en caso de reingreso al servicio activo sin reserva de puesto de trabajo.",
+    "No, la adscripción provisional únicamente procede en caso de supresión o remoción del puesto de trabajo.",
+    "No, puesto que su grado personal consolidado le garantiza un puesto de nivel 18 o superior.",
+    "Sí, tras su cese procede la adscripción provisional y el puesto asignado no es inferior en más de dos niveles a su grado personal."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-002",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 2,
+   "enunciado": "Al incorporarse a su nuevo puesto en la Dirección General de la Policía, Carlitos conoce a Linda, una compañera que acaba de reingresar al servicio activo mediante adscripción provisional. Conforme al artículo 62 del Real Decreto 364/1995, ¿en qué plazo deberá convocarse para su provisión definitiva el puesto que ocupa Linda?",
+   "opciones": [
+    "En el plazo máximo de un año.",
+    "En el plazo máximo de dos años.",
+    "En el plazo máximo de un año, prorrogable por otro.",
+    "En el plazo máximo de dos años, prorrogable por otro."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-003",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 3,
+   "enunciado": "\"¿Has visto el BOE? ¡Han sacado nuestros puestos a concurso!\", le anuncia Linda a Carlitos. Apenas han transcurrido seis meses desde que ambos se incorporaron al negociado. Conforme al Real Decreto 364/1995, ¿quién estará obligado a participar en el concurso convocado por el Ministerio del Interior y en qué términos?",
+   "opciones": [
+    "Ninguno de los dos, puesto que aún no han permanecido dos años en sus respectivos puestos.",
+    "Ambos, con la obligación de solicitar todos los puestos convocados para cuyo desempeño reúnan los requisitos exigidos.",
+    "Ambos, con la obligación de solicitar, al menos, el puesto que cada uno ocupa provisionalmente.",
+    "Únicamente Linda, por haber reingresado al servicio activo mediante adscripción provisional."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-004",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 4,
+   "enunciado": "\"¿Te quedas?\", le pregunta Linda al publicarse la resolución del concurso. \"¡Me quedo! ¡Y con un 22!\", responde Carlitos, eufórico. Aunque no ha conseguido el puesto que ocupaba provisionalmente, le han adjudicado otro de nivel 22 en el mismo Negociado. Seguirá trabajando con Linda. Sin embargo, al recordar su inesperado cese, se pregunta si esta vez habrá conseguido la estabilidad. Conforme al Real Decreto 364/1995, señale la afirmación INCORRECTA:",
+   "opciones": [
+    "El destino adjudicado a Carlitos tiene carácter definitivo.",
+    "Carlitos no podrá ser cesado discrecionalmente en su nuevo puesto.",
+    "Carlitos no podrá ser removido de su nuevo puesto por haberlo obtenido mediante concurso.",
+    "Si Carlitos pasara a desempeñar otro puesto en comisión de servicios, se le reservaría el obtenido en el concurso."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-005",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 5,
+   "enunciado": "\"¿Pero no era definitivo?\", le pregunta Carlitos a Linda, descolocado. Acaban de comunicarle que, como consecuencia de un Plan de Empleo dirigido a mejorar la eficiencia administrativa del Ministerio del Interior, se ha suprimido, entre otros, el puesto de nivel 22 que había obtenido por concurso. Conforme al Real Decreto 364/1995, ¿mediante qué procedimiento podrá ser destinado Carlitos a otro puesto de trabajo con carácter definitivo?",
+   "opciones": [
+    "La redistribución de efectivos.",
+    "La reasignación de efectivos.",
+    "La movilidad por cambio de adscripción.",
+    "La comisión de servicios."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-006",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 6,
+   "enunciado": "Preocupado por la supresión de su puesto, Carlitos llama a su sindicato. «¡Hombre, Carlitos! ¡Qué alegría oírte!», le saluda una voz que le resulta tremendamente familiar. ¡Era Chencho! Animado por sus progresos en la preparación de las oposiciones, su amigo acababa de incorporarse al sindicato como colaborador. Chencho le explica que el procedimiento de movilidad puede desarrollarse en varias fases. Conforme al Real Decreto 364/1995, ¿cuál de las siguientes indicaciones sobre la primera fase es INCORRECTA?",
+   "opciones": [
+    "Tendrá una duración máxima de tres meses desde la supresión del puesto.",
+    "Continuará percibiendo las retribuciones del puesto de trabajo suprimido.",
+    "Podrán encomendársele tareas adecuadas a su cuerpo o escala de pertenencia.",
+    "Deberá aceptar puestos de similares características, funciones y retribuciones que radiquen en el mismo municipio."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-007",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 7,
+   "enunciado": "Agotado el plazo máximo de la primera fase sin haber obtenido un nuevo puesto, Carlitos vuelve a llamar a Chencho para preguntarle qué le espera en la segunda fase del procedimiento de movilidad. Conforme al Real Decreto 364/1995, ¿cuál de las siguientes indicaciones de su amigo es INCORRECTA?",
+   "opciones": [
+    "La duración máxima de esta fase será de tres meses.",
+    "Podrá ser reasignado a un puesto de similares características, funciones y retribuciones en otro departamento ministerial.",
+    "Continuará percibiendo las retribuciones del puesto de trabajo suprimido mientras no sea reasignado.",
+    "Estará obligado a aceptar un puesto de similares características, funciones y retribuciones en cualquier municipio de Madrid."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-008",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 8,
+   "enunciado": "Antes de que concluya la segunda fase del procedimiento de movilidad, Carlitos conoce por fin su nuevo destino. Se trata de un puesto de jefe de área (nivel 22) en la Oficina de Prestaciones nº 16 de Madrid, situada en Sanchinarro, en la zona norte de la ciudad. Esta oficina pertenece al Servicio Público de Empleo Estatal (SEPE), organismo autónomo adscrito al Ministerio de Trabajo y Economía Social. Conforme al Real Decreto 364/1995, ¿qué carácter tendrá la adscripción de Carlitos a su nuevo puesto?",
+   "opciones": [
+    "Definitivo y obligatorio.",
+    "Definitivo y voluntario.",
+    "Provisional y obligatorio.",
+    "Provisional y voluntario."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-009",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 9,
+   "enunciado": "Con su incorporación al SEPE, Carlitos vuelve a cambiar de ministerio sin salir de Madrid. Atrás quedan el Ministerio del Interior y las mañanas de trabajo con Linda. Conforme al artículo 60 del Real Decreto 364/1995, ¿qué órgano tiene atribuida la competencia para acordar la reasignación de Carlitos a su nuevo puesto?",
+   "opciones": [
+    "La Secretaría de Estado de Función Pública.",
+    "La Subsecretaría del Interior.",
+    "La Subsecretaría de Trabajo y Economía Social.",
+    "La Dirección General del SEPE."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-010",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 10,
+   "enunciado": "Aliviado por haber conseguido un nuevo destino sin renunciar al nivel 22, Carlitos llama a Chencho para darle la buena noticia. Antes de colgar, aprovecha para plantearle una última duda. Conforme al Real Decreto 364/1995, ¿en qué situación administrativa habría sido declarado Carlitos si tampoco hubiera obtenido un puesto de trabajo en la segunda fase del procedimiento de movilidad?",
+   "opciones": [
+    "Excedencia forzosa.",
+    "Expectativa de destino.",
+    "Excedencia voluntaria por interés particular.",
+    "Excedencia voluntaria incentivada."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-011",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 11,
+   "enunciado": "Cada vez que visita Barbate, a Carlitos le cuesta más regresar a Madrid. La salud de su abuelo Nino se ha deteriorado considerablemente y desea estar cerca de él para atenderlo. Por ello, solicita un traslado a su localidad natal por razones de salud. Conforme al artículo 66 bis del Real Decreto 364/1995, ¿podría concedérsele el traslado solicitado?",
+   "opciones": [
+    "No, porque los motivos de salud o rehabilitación deben concurrir en el propio funcionario.",
+    "Sí, siempre que acredite que su abuelo, familiar de segundo grado de consanguinidad, se encuentra a su cargo.",
+    "Sí, siempre que aporte informe favorable del servicio médico oficial que acredite la necesidad del traslado.",
+    "No, porque únicamente se contemplan motivos de salud o rehabilitación del propio funcionario, su cónyuge o hijos a su cargo."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-012",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 12,
+   "enunciado": "Mientras espera la resolución de su solicitud, Carlitos tiene conocimiento de la existencia en Barbate de un puesto vacante de nivel 20, dotado presupuestariamente y de necesaria provisión, cuyo complemento específico es superior al de su puesto en Sanchinarro. Suponiendo que se cumplieran los restantes requisitos, ¿podría ser adscrito a dicho puesto conforme al Real Decreto 364/1995?",
+   "opciones": [
+    "Sí, puesto que el nivel de complemento de destino es inferior al del puesto de origen.",
+    "Sí, siempre que la suma de ambos complementos no supere la correspondiente al puesto de origen.",
+    "No, puesto que el complemento específico es superior al del puesto de origen.",
+    "No, puesto que ambos puestos deben tener el mismo nivel de complemento de destino."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-013",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 13,
+   "enunciado": "Tras desestimarse su solicitud de movilidad por razones de salud, el SEPE ofrece a Carlitos la posibilidad de desempeñar en comisión de servicios un puesto de nivel 16 en su oficina de Tarifa (Cádiz). ¡Quién le iba a decir que volver a ocupar un puesto de nivel 16 le haría tanta ilusión! Acepta sin dudarlo. Por fin podrá estar cerca de su abuelo Nino, aunque le apena dejar en Madrid a Linda... Conforme al artículo 64 del Real Decreto 364/1995, ¿cuál será la duración máxima de la comisión de servicios concedida a Carlitos?",
+   "opciones": [
+    "Un año improrrogable.",
+    "Un año, prorrogable por otro en caso de no haberse cubierto el puesto con carácter definitivo.",
+    "Dos años improrrogables.",
+    "Dos años, prorrogables por otro en caso de no haberse cubierto el puesto con carácter definitivo."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-014",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 14,
+   "enunciado": "Mientras prepara su traslado a Tarifa, Carlitos consulta a la unidad de personal qué sucederá con el puesto de nivel 22 que ocupa en la oficina del SEPE de Sanchinarro. Conforme al artículo 64 del Real Decreto 364/1995, ¿qué respuesta deberá recibir?",
+   "opciones": [
+    "El puesto quedará vacante y deberá incluirse en la siguiente convocatoria para su provisión definitiva.",
+    "Se le reservará durante un máximo de seis meses.",
+    "Se le reservará durante un máximo de un año.",
+    "Se le reservará durante todo el tiempo que permanezca en comisión de servicios."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-015",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 15,
+   "enunciado": "Carlitos recibe la notificación de la comisión de servicios que le permitirá pasar de la oficina del SEPE en Sanchinarro (Madrid) a la de Tarifa (Cádiz). Conforme al artículo 64 del Real Decreto 364/1995, ¿a quién corresponde acordar dicha comisión de servicios?",
+   "opciones": [
+    "Al subsecretario de Trabajo y Economía Social.",
+    "Al director general del SEPE.",
+    "Al secretario de Estado de Función Pública.",
+    "Al subdelegado del Gobierno en Cádiz."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-016",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 16,
+   "enunciado": "Una vez notificado el acuerdo de comisión de servicios, Carlitos comienza a organizar su mudanza de Madrid a Tarifa. Conforme al artículo 64 del Real Decreto 364/1995, ¿en qué plazo deberá producirse el cese en su puesto actual y la toma de posesión en el nuevo?",
+   "opciones": [
+    "Tres días.",
+    "Ocho días.",
+    "Treinta días.",
+    "Un mes."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-017",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 17,
+   "enunciado": "Carlitos ya se ha incorporado a la oficina del SEPE de Tarifa (Cádiz), donde desempeña en comisión de servicios un puesto de trabajo de nivel 16. Teniendo en cuenta que es titular de un puesto de nivel 22 en Madrid y que ya consolidó el grado personal 18, ¿qué retribuciones percibirá mientras desempeñe el puesto de Tarifa, conforme al Real Decreto 364/1995?",
+   "opciones": [
+    "Las correspondientes al puesto del que es titular en Madrid.",
+    "Las correspondientes al puesto de Tarifa, incluido el complemento de destino del nivel 16.",
+    "Las correspondientes al puesto de Tarifa, salvo el complemento de destino, que será el del nivel 18.",
+    "Las correspondientes al puesto de Tarifa, salvo el complemento de destino, que será el del nivel 22."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-018",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 18,
+   "enunciado": "Tan a gusto se encuentra Carlitos en la oficina del SEPE de Tarifa que, cuando se convoca a concurso el puesto de nivel 16 que desempeña en comisión de servicios, lo solicita y le es adjudicado con carácter definitivo. Apenas unos días después de tomar posesión, le comunican que el departamento tramita una redistribución de efectivos por la que pasaría a ocupar un puesto en la oficina del SEPE de Barbate (Cádiz). ¡Carlitos no se lo puede creer! Esta vez la Administración y él comparten los mismos planes. Conforme al artículo 59 del Real Decreto 364/1995, ¿podría llevarse a cabo dicha redistribución de efectivos?",
+   "opciones": [
+    "Sí, con carácter obligatorio, al tratarse de puestos ubicados en la misma provincia.",
+    "Sí, siempre que Carlitos preste su conformidad.",
+    "No, hasta que transcurran dos años desde su toma de posesión en Tarifa.",
+    "No, puesto que supondría un cambio de municipio."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-019",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 19,
+   "enunciado": "Ante la necesidad de reforzar la plantilla de su oficina de Barbate, el SEPE estudia ahora la posibilidad de adscribir a dicha oficina el puesto de trabajo no singularizado del que Carlitos es titular en Tarifa. Carlitos, por si acaso, prefiere esperar un poco antes de darle la noticia a su abuelo Nino... Conforme al artículo 61 del Real Decreto 364/1995, ¿cuál de las siguientes afirmaciones es correcta en relación con esta movilidad por cambio de adscripción?",
+   "opciones": [
+    "Solo será posible previa autorización de la Secretaría de Estado de Función Pública.",
+    "Tendrá carácter obligatorio para Carlitos.",
+    "Solamente podrá llevarse a cabo con la conformidad de Carlitos.",
+    "No podrá llevarse a cabo por implicar un cambio de municipio."
+   ],
+   "caso": "caso-21"
+  },
+  {
+   "id": "su-21-020",
+   "origen": "supuestos",
+   "test": "TREBEP (Supuesto práctico nº 7)",
+   "n": 20,
+   "enunciado": "Ya destinado en el SEPE de Barbate, Carlitos se reencuentra por sorpresa con Linda, quien le explica que, a petición de la Junta de Andalucía, el Ministerio del Interior le ha autorizado una comisión de servicios en el Servicio Andaluz de Empleo (SAE). Esa misma tarde, Carlitos llama a Chencho para preguntarle por la duración máxima de dicha comisión y por su carácter voluntario o forzoso. Conforme al Real Decreto 364/1995, ¿qué debería responderle Chencho?",
+   "opciones": [
+    "Su duración máxima es de un año y puede tener carácter voluntario o forzoso.",
+    "Su duración máxima es de dos años y puede tener carácter voluntario o forzoso.",
+    "Su duración máxima es de un año y solo puede tener carácter voluntario.",
+    "Su duración máxima es de dos años y solo puede tener carácter voluntario."
+   ],
+   "caso": "caso-21"
   }
  ]
 }

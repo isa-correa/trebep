@@ -197,6 +197,14 @@ CLASES = [
         ("caso-17", "Supuesto práctico 1 · TREBEP, RD 365/1995 y RD 33/1986"),
         ("caso-18", "Supuesto práctico 2 · TREBEP, RD 365/1995 y RD 33/1986"),
     ]),
+    ("Clase práctica nº 6 · RD 364/1995 (arts. 1 a 69)", [
+        ("ex-19", "Cuestionario teórico 1 · Ingreso (arts. 1 a 27)"),
+        ("caso-19", "Supuesto práctico 1 · Ingreso (arts. 1 a 27)"),
+        ("ex-20", "Cuestionario teórico 2 · Concurso y libre designación (arts. 36 a 58)"),
+        ("caso-20", "Supuesto práctico 2 · Concurso y libre designación (arts. 36 a 58)"),
+        ("ex-21", "Cuestionario teórico 3 · Otras formas de provisión (arts. 59 a 69)"),
+        ("caso-21", "Supuesto práctico 3 · Otras formas de provisión (arts. 59 a 69)"),
+    ]),
 ]
 porcaso = {c["id"]: c for c in casos}
 for i, (_, items) in enumerate(CLASES):
