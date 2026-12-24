@@ -1,0 +1,902 @@
+{
+ "au-31-001": {
+  "bloque": "ley30",
+  "precepto": "Art. 3.1 de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Dirigir la política de personal sí le corresponde al Gobierno (**art. 3.1**).",
+   "No. La función ejecutiva sí es del Gobierno (**art. 3.1**).",
+   "No. La potestad reglamentaria sí es del Gobierno (**art. 3.1**).",
+   "Es esta. La función **legislativa** es de las Cortes Generales, no del Gobierno. El Gobierno dirige la política de personal y ejerce la función ejecutiva y la potestad reglamentaria (**art. 3.1**)."
+  ]
+ },
+ "au-31-002": {
+  "bloque": "ley30",
+  "precepto": "Art. 3.2 de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí le corresponde aprobar la oferta de empleo de la Administración del Estado (**art. 3.2.g**).",
+   "No. Sí le corresponde aprobar la estructura en grados del personal (**art. 3.2.h**).",
+   "Es esta. El Gobierno solo **fija las instrucciones** de quienes negocian y da validez a los acuerdos. No asume toda la negociación (**art. 3.2.b**).",
+   "No. Sí le corresponde aprobar los intervalos de niveles de cada Cuerpo o Escala (**art. 3.2.h**)."
+  ]
+ },
+ "au-31-003": {
+  "bloque": "ley30",
+  "precepto": "Art. 6.1 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La Conferencia Sectorial no es el órgano que cita la ley para esto.",
+   "Es esta. El **Consejo Superior de la Función Pública** es el órgano superior colegiado de coordinación y consulta de la política de Función Pública y de participación del personal (**art. 6.1**).",
+   "No. La Comisión de Coordinación de la Función Pública coordina la política de personal entre la Administración del Estado y las Comunidades Autónomas (**art. 8.1**).",
+   "No. La Comisión Superior de Personal es un órgano de coordinación, documentación y asesoramiento para la política de personal del Estado (**art. 9**)."
+  ],
+  "revisar": "Esta ley está derogada en gran parte por el TREBEP, pero sigue vigente en lo que no se oponga a él. Los tests la usan tal como está en el BOE."
+ },
+ "au-31-004": {
+  "bloque": "ley30",
+  "precepto": "Art. 9 de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La Conferencia Sectorial no aparece en este artículo.",
+   "No. El Consejo Superior de la Función Pública es el órgano superior de coordinación y consulta, no el de la política de personal del Estado (**art. 6.1**).",
+   "No. La Comisión de Coordinación coordina la política de personal entre el Estado y las Comunidades Autónomas (**art. 8.1**).",
+   "Es esta. La **Comisión Superior de Personal** es el órgano colegiado de coordinación, documentación y asesoramiento para la política de personal del Estado (**art. 9**)."
+  ]
+ },
+ "au-31-005": {
+  "bloque": "ley30",
+  "precepto": "Art. 15.1 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las **relaciones de puestos de trabajo** son el instrumento técnico para ordenar al personal según las necesidades de los servicios y fijar los requisitos de cada puesto (**art. 15.1**).",
+   "No. Los planes de ordenación de recursos humanos son otra herramienta, que no define este artículo.",
+   "No. La oferta de empleo público sirve para cubrir las necesidades que no se cubren con el personal existente (**art. 18.4**).",
+   "No. Las plantillas presupuestarias salen de los créditos de la Ley de Presupuestos (**art. 14.3**)."
+  ]
+ },
+ "au-31-006": {
+  "bloque": "ley30",
+  "precepto": "Art. 15.1 de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí comprenden los puestos del personal funcionario de cada Centro gestor (**art. 15.1.a**).",
+   "No. Sí comprenden el número y las características de los puestos de personal eventual (**art. 15.1.a**).",
+   "No. Sí comprenden los puestos que puede desempeñar personal laboral (**art. 15.1.a**).",
+   "Es esta. Es la **incorrecta**: las relaciones no incluyen puestos de funcionario interino. Solo recogen funcionarios, eventuales y laborales (**art. 15.1.a**)."
+  ]
+ },
+ "au-31-007": {
+  "bloque": "ley30",
+  "precepto": "Art. 15.1.c de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los puestos de confianza o asesoramiento especial no están en la lista de puestos laborales de este artículo.",
+   "No. Es al revés: solo los puestos **en el extranjero** con funciones administrativas de trámite y colaboración pueden ser de personal laboral (**art. 15.1.c**).",
+   "Es esta. Pueden ser de personal laboral los puestos de **naturaleza no permanente** y los que atienden necesidades periódicas y discontinuas (**art. 15.1.c**).",
+   "No. Las funciones administrativas con participación indirecta en potestades públicas son de funcionarios, no de laborales."
+  ]
+ },
+ "au-31-008": {
+  "bloque": "ley30",
+  "precepto": "Art. 15.1.c de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los puestos que impliquen participación en la salvaguardia de los intereses generales no pueden ser de personal laboral: son de funcionarios.",
+   "No. Los puestos propios de oficios pueden ser de personal laboral (**art. 15.1.c**).",
+   "No. Los puestos instrumentales de mantenimiento y conservación de edificios pueden ser de personal laboral (**art. 15.1.c**).",
+   "No. Los puestos que requieren conocimientos técnicos especializados, cuando no hay Cuerpos con esa preparación, pueden ser de personal laboral (**art. 15.1.c**)."
+  ],
+  "revisar": "Respondida por eliminación: las otras tres están en la lista de puestos laborales del art. 15.1.c. La frase sobre la salvaguardia de los intereses generales no está en el texto actual del BOE (el Tribunal Constitucional anuló un inciso de ese artículo)."
+ },
+ "au-31-009": {
+  "bloque": "ley30",
+  "precepto": "Art. 18.4 de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El concurso sirve para cubrir puestos con el personal que ya existe, no para estas necesidades.",
+   "No. La libre designación es un sistema de provisión de puestos.",
+   "Es esta. Las necesidades con dinero asignado que no se cubren con el personal existente son objeto de **Oferta de Empleo Público** (**art. 18.4**).",
+   "No. No existe una convocatoria extraordinaria y urgente para esto en la ley."
+  ]
+ },
+ "au-31-010": {
+  "bloque": "ley30",
+  "precepto": "Art. 18.6 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La Oferta de Empleo Público la aprueba el **Gobierno**, a propuesta del Ministerio de Administraciones Públicas (hoy, el competente en Función Pública) (**art. 18.6**).",
+   "No. Se propone por el Ministerio de Función Pública, no por el de Hacienda.",
+   "No. No la aprueban las Cortes Generales.",
+   "No. No la aprueban las Cortes Generales ni se propone así."
+  ]
+ },
+ "au-31-011": {
+  "bloque": "ley30",
+  "precepto": "Art. 18.4 de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las vacantes de las plazas de ingreso de nuevo personal **no** exigen concurso previo (**art. 18.4**).",
+   "No. Tampoco hace falta concurso previo entre interinos.",
+   "No. Ni entre interinos ni entre funcionarios de carrera.",
+   "Es esta. **No precisan** concurso previo entre quienes ya son funcionarios (**art. 18.4, segundo párrafo**)."
+  ]
+ },
+ "au-31-012": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.1 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las retribuciones de los funcionarios son **básicas y complementarias** (**art. 23.1**).",
+   "No. Las indemnizaciones por razón del servicio se perciben aparte, no son un tipo de retribución (**art. 23.4**).",
+   "No. «Ordinarias y extraordinarias» no es la clasificación de la ley.",
+   "No. «Fijas y variables» no es la clasificación de la ley."
+  ]
+ },
+ "au-31-013": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.2 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Faltan las pagas extraordinarias, que también son retribución básica (**art. 23.2.c**).",
+   "Es esta. Son retribuciones básicas el **sueldo**, los **trienios** y las **pagas extraordinarias** (**art. 23.2**).",
+   "No. El complemento de destino es una retribución complementaria (**art. 23.3.a**).",
+   "No. Los complementos de destino y específico son complementarios (**art. 23.3**)."
+  ]
+ },
+ "au-31-014": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.2.b de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El complemento de productividad es complementario (**art. 23.3.c**).",
+   "No. El complemento específico es complementario (**art. 23.3.b**).",
+   "No. Las gratificaciones por servicios extraordinarios son complementarias (**art. 23.3.d**).",
+   "Es esta. Los **trienios** son una retribución básica (**art. 23.2.b**)."
+  ]
+ },
+ "au-31-015": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.a de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El sueldo es una retribución básica (**art. 23.2.a**).",
+   "No. Las pagas extraordinarias son retribuciones básicas (**art. 23.2.c**).",
+   "No. Las indemnizaciones por razón del servicio se perciben aparte (**art. 23.4**).",
+   "Es esta. El **complemento de destino** es una retribución complementaria (**art. 23.3.a**)."
+  ]
+ },
+ "au-31-016": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.d de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las **gratificaciones por servicios extraordinarios** son una retribución complementaria (**art. 23.3.d**).",
+   "No. Las pagas extraordinarias son básicas (**art. 23.2.c**).",
+   "No. Los trienios son básicos (**art. 23.2.b**).",
+   "No. Las indemnizaciones por razón del servicio no son retribuciones complementarias (**art. 23.4**)."
+  ]
+ },
+ "au-31-017": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.2.c de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El complemento de destino es complementario, no básico (**art. 23.3.a**).",
+   "No. Las indemnizaciones por razón del servicio se perciben aparte y no son complementarias (**art. 23.4**).",
+   "Es esta. Las **pagas extraordinarias** son una retribución básica (**art. 23.2.c**).",
+   "No. El complemento de productividad sí es retributivo: es una retribución complementaria (**art. 23.3.c**)."
+  ]
+ },
+ "au-31-018": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.2.b de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se pierden los trienios de los grupos anteriores: se siguen cobrando.",
+   "No. No se cobran solo los del grupo actual.",
+   "No. No hay que elegir: se siguen percibiendo los de los grupos anteriores.",
+   "Es esta. Tendrá derecho a **seguir percibiendo** los trienios devengados en los grupos anteriores (**art. 23.2.b**)."
+  ]
+ },
+ "au-31-019": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.2.c de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las pagas extraordinarias son retribuciones **básicas** (**art. 23.2.c**).",
+   "No. El texto dice un importe **mínimo** de una mensualidad de sueldo y trienios. Sin esa palabra la frase no es exacta (**art. 23.2.c**).",
+   "Es esta. Se devengan en los meses de **junio y diciembre** (**art. 23.2.c**).",
+   "No. Esa frase es de las gratificaciones por servicios extraordinarios (**art. 23.3.d**)."
+  ],
+  "revisar": "La opción 1 es casi correcta, pero le falta la palabra «mínimo» del art. 23.2.c. Respondida con la opción 2, que copia el texto exacto."
+ },
+ "au-31-020": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.c de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El complemento de destino va ligado al nivel del puesto. Las condiciones particulares las retribuye el específico (**art. 23.3**).",
+   "No. El específico retribuye las condiciones particulares del puesto. El que corresponde al nivel del puesto es el de destino (**art. 23.3**).",
+   "Es esta. El **complemento de productividad** retribuye el especial rendimiento, la actividad extraordinaria y el interés o iniciativa del funcionario (**art. 23.3.c**).",
+   "No. Lo que es de conocimiento público es la cuantía de la productividad, no la de las gratificaciones (**art. 23.3.c**)."
+  ]
+ },
+ "au-31-021": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sí es una retribución complementaria (**art. 23.3.b**).",
+   "Es esta. Es la **incorrecta**. Esa frase es de las gratificaciones por servicios extraordinarios (**art. 23.3.d**). El específico sí puede ser fijo y periódico.",
+   "No. Sí retribuye las condiciones particulares de algunos puestos (**art. 23.3.b**).",
+   "No. Es cierto: nunca puede haber más de un específico por puesto (**art. 23.3.b**)."
+  ]
+ },
+ "au-31-022": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El complemento de destino va ligado al nivel del puesto (**art. 23.3.a**).",
+   "Es esta. El **complemento específico** retribuye la dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad de algunos puestos (**art. 23.3.b**).",
+   "No. La productividad retribuye el rendimiento y la iniciativa (**art. 23.3.c**).",
+   "No. Las gratificaciones retribuyen servicios fuera de la jornada normal (**art. 23.3.d**)."
+  ]
+ },
+ "au-31-023": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.c de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El complemento de destino va ligado al nivel del puesto (**art. 23.3.a**).",
+   "No. El específico retribuye las condiciones particulares del puesto (**art. 23.3.b**).",
+   "Es esta. El **complemento de productividad** retribuye el especial rendimiento, la actividad extraordinaria y el interés o iniciativa (**art. 23.3.c**).",
+   "No. Las gratificaciones pagan servicios extraordinarios fuera de la jornada normal (**art. 23.3.d**)."
+  ]
+ },
+ "au-31-024": {
+  "bloque": "ley30",
+  "precepto": "Art. 24.1 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las cuantías de las retribuciones **básicas** (sueldo y trienios) son iguales en todas las Administraciones para cada grupo, y las de las pagas extraordinarias también (**art. 24.1**).",
+   "No. Las retribuciones complementarias no tienen por qué ser iguales en todas las Administraciones.",
+   "No. Las indemnizaciones por razón del servicio no se citan en el **art. 24.1**.",
+   "No. Solo son iguales las básicas, no las complementarias (**art. 24.1**)."
+  ]
+ },
+ "au-31-025": {
+  "bloque": "ley30",
+  "precepto": "Art. 24.1 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El tope es de **tres** veces, no de dos (**art. 24.1**).",
+   "Es esta. El sueldo del grupo A no puede exceder en más de **tres veces** al del grupo E (**art. 24.1**).",
+   "No. El tope es de **tres** veces, no de cuatro (**art. 24.1**).",
+   "No. El tope es de **tres** veces, no de seis (**art. 24.1**)."
+  ]
+ },
+ "au-32-001": {
+  "bloque": "rd2271",
+  "precepto": "Art. 1.1 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Persona con discapacidad es quien tiene reconocido un grado **igual o superior al 33 %** (**art. 1.1**).",
+   "No. El 33 % cuenta: es «igual o superior», no solo «superior».",
+   "No. El 65 % no es el umbral de este real decreto.",
+   "No. El 65 % no es el umbral de este real decreto."
+  ]
+ },
+ "au-32-002": {
+  "bloque": "rd2271",
+  "precepto": "Art. 1.3 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La igualdad de oportunidades sí es uno de los principios (**art. 1.3**).",
+   "No. La no discriminación sí es uno de los principios (**art. 1.3**).",
+   "Es esta. **Atribución de ventajas** no es un principio. Los cuatro son igualdad de oportunidades, no discriminación, accesibilidad universal y compensación de desventajas (**art. 1.3**).",
+   "No. La accesibilidad universal sí es uno de los principios (**art. 1.3**)."
+  ]
+ },
+ "au-32-003": {
+  "bloque": "rd2271",
+  "precepto": "Art. 2.2 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es obligatorio el turno independiente.",
+   "No. No es obligatorio incluirlas siempre en las ordinarias.",
+   "Es esta. Las plazas reservadas **podrán** incluirse en las convocatorias ordinarias o convocarse en un **turno independiente** (**art. 2.2**).",
+   "No. No hay un reparto equitativo obligatorio."
+  ]
+ },
+ "au-32-004": {
+  "bloque": "rd2271",
+  "precepto": "Art. 2.1 del RD 2271/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La opción no es obligatoria: la persona decide si se presenta por el cupo.",
+   "Es esta. La opción a las plazas reservadas **se formula en la solicitud de participación** (**art. 2.1**).",
+   "No. No es obligatoria, ni el umbral es el 65 %.",
+   "No. No puede formularse en cualquier momento: hay que hacerlo en la solicitud."
+  ]
+ },
+ "au-32-005": {
+  "bloque": "rd2271",
+  "precepto": "Art. 4 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí están reservadas a personas con un grado del 33 % o más (**art. 4**).",
+   "No. Sí: el órgano convocante puede pedirlas al Ministerio de Administraciones Públicas (**art. 4**).",
+   "No. Sí: las pruebas tienen el mismo contenido y exigencia que las ordinarias (**art. 4**).",
+   "Es esta. Es la **incorrecta**: esas plazas **sí se computan** en el cupo reservado en la oferta de empleo público (**art. 4**)."
+  ]
+ },
+ "au-32-006": {
+  "bloque": "rd2271",
+  "precepto": "Art. 3.1 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se da preferencia y mayor cupo a los cuerpos cuyos integrantes **desempeñan actividades más compatibles** con una posible discapacidad (**art. 3.1**).",
+   "No. No se da preferencia a los cuerpos con menos presencia de personas con discapacidad.",
+   "No. No se da preferencia a los cuerpos con más presencia.",
+   "No. Las plazas desiertas no son el criterio de reparto."
+  ]
+ },
+ "au-32-007": {
+  "bloque": "rd2271",
+  "precepto": "Art. 6.1 del RD 2271/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El umbral no es el 65 %, es el 33 %.",
+   "Es esta. Se reserva cupo cuando se convocan **20 plazas o más** en un mismo ámbito de participación y hay fase de oposición (**art. 6.1**).",
+   "No. La reserva solo aplica cuando la convocatoria **incluye fase de oposición**.",
+   "No. El cupo no es del tres, sino de **no menos del cinco por ciento** (**art. 6.1**)."
+  ]
+ },
+ "au-32-008": {
+  "bloque": "rd2271",
+  "precepto": "Art. 59.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta autorización del Consejo de Ministros.",
+   "Es esta. **Cada Administración Pública** adopta las medidas precisas para las adaptaciones y ajustes razonables de tiempos y medios (**art. 59.2 TREBEP**).",
+   "No. La Conferencia Sectorial no lo decide.",
+   "No. Las Cortes Generales no intervienen."
+  ]
+ },
+ "au-32-009": {
+  "bloque": "rd2271",
+  "precepto": "Art. 8.3 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es un informe del Ministerio de Trabajo.",
+   "No. No interviene el Consejo General de la Discapacidad.",
+   "Es esta. Se fija con una **resolución conjunta de los Ministerios de Administraciones Públicas y de Trabajo y Asuntos Sociales** (**art. 8.3**).",
+   "No. No es un informe anual de la Comisión Superior de Personal."
+  ]
+ },
+ "au-32-010": {
+  "bloque": "rd2271",
+  "precepto": "Art. 8.2 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las adaptaciones buscan **igualdad de condiciones**, no ventajas (**art. 8.1**).",
+   "No. No se exigen diez días de antelación.",
+   "No. No se exige ningún plazo de un mes: la petición va en la solicitud de participación (**art. 8.2**).",
+   "Es esta. Hay que formular la **petición concreta en la solicitud de participación** (**art. 8.2**)."
+  ]
+ },
+ "au-32-011": {
+  "bloque": "rd2271",
+  "precepto": "Art. 8.5 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es **falso** que sean automáticas: la adaptación no se otorga de forma automática (**art. 8.5**).",
+   "No. Es cierto: la petición concreta va en la solicitud (**art. 8.2**).",
+   "No. Es cierto: la adaptación de tiempos es un tiempo adicional para los ejercicios (**art. 8.3**).",
+   "No. Es cierto: solo se otorgan cuando la discapacidad guarda relación directa con la prueba (**art. 8.5**)."
+  ]
+ },
+ "au-32-012": {
+  "bloque": "rd2271",
+  "precepto": "Art. 9 del RD 2271/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La inclusión de una plaza en otro ámbito territorial no es lo que dice el artículo: se altera el orden de elección dentro del ámbito de la convocatoria.",
+   "Es esta. Por motivos de **dependencia personal, dificultades de desplazamiento u otras análogas**, debidamente acreditados (**art. 9**).",
+   "No. El artículo no habla de familiares de primer grado.",
+   "No. No se concede automáticamente: la decide el órgano convocante si está justificado (**art. 9**)."
+  ]
+ },
+ "au-32-013": {
+  "bloque": "rd2271",
+  "precepto": "Art. 10.1 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La adaptación se puede pedir en la solicitud de destino, antes de obtener el puesto (**art. 10.1**).",
+   "No. No corre a cargo del empleado público (**art. 10.2**).",
+   "Es esta. La compatibilidad con las funciones del puesto se valora **teniendo en cuenta las adaptaciones** que se puedan hacer (**art. 10.1**).",
+   "No. La financia el ministerio u organismo al que está adscrito el puesto, no Hacienda (**art. 10.2**)."
+  ]
+ },
+ "au-32-014": {
+  "bloque": "rd2271",
+  "precepto": "Art. 2.1 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El cupo del **art. 2.1** no es del diez por ciento: el diez es el límite máximo de acumulación (**art. 3.2**).",
+   "No. El siete por ciento es el que fija el TREBEP, no el texto de este real decreto.",
+   "No. El tres por ciento es la tasa mínima de cobertura, no el cupo (**art. 3.2**).",
+   "Es esta. Un cupo **no inferior al cinco por ciento** de las vacantes (**art. 2.1**)."
+  ],
+  "revisar": "El texto de este real decreto en el BOE dice cinco por ciento. El TREBEP (art. 59.1) lo sube al siete por ciento. Con la pregunta «tenor literal del art. 2 del RD 2271/2004», se responde cinco."
+ },
+ "au-32-015": {
+  "bloque": "rd2271",
+  "precepto": "Art. 13.2 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Consejo no elabora el informe, solo lo recibe.",
+   "No. La Comisión Superior de Personal solo recibe el informe.",
+   "No. El Ministerio de Trabajo no lo elabora.",
+   "Es esta. Lo elabora cada año el **Ministerio competente en Función Pública** (entonces, Administraciones Públicas) (**art. 13.2**)."
+  ]
+ },
+ "au-32-016": {
+  "bloque": "rd2271",
+  "precepto": "Art. 10.2 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Pedir la adaptación se hace en la solicitud de destino, no en la de las pruebas (**art. 10.1**).",
+   "No. Es al revés: se valora **teniendo en cuenta** las adaptaciones posibles (**art. 10.1**).",
+   "No. El Ministerio de Asuntos Sociales no financia las adaptaciones.",
+   "Es esta. El **ministerio u organismo al que esté adscrito el puesto** valora, realiza y financia las adaptaciones (**art. 10.2**)."
+  ]
+ },
+ "au-32-017": {
+  "bloque": "rd2271",
+  "precepto": "Art. 11.3 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es cierto: se pueden hacer cursos solo para personas con discapacidad (**art. 11.3**).",
+   "No. Es cierto: entre los criterios de valoración se incluye tener un 33 % o más (**art. 11.1**).",
+   "Es esta. Es la **incorrecta**. Los cursos sirven para el mejor desempeño del puesto **o** para apoyar la promoción, no como único fin (**art. 11.3**).",
+   "No. Es cierto: se hacen adaptaciones a petición de las personas con discapacidad (**art. 11.2**)."
+  ]
+ },
+ "au-32-018": {
+  "bloque": "rd2271",
+  "precepto": "Art. 9 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se solicita al **órgano convocante** (**art. 9**).",
+   "No. No es el Director General de Función Pública.",
+   "No. No es el Secretario de Estado de Función Pública.",
+   "No. No es el Ministerio de Asuntos Sociales."
+  ]
+ },
+ "au-32-019": {
+  "bloque": "rd2271",
+  "precepto": "Art. 9 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Consiste en la **mínima modificación necesaria** del orden de prelación (**art. 9**).",
+   "No. No se sustituye la plaza por otra: se cambia lo mínimo el orden.",
+   "No. No hay adjudicación directa: solo se cambia lo mínimo el orden de elección (**art. 9**).",
+   "No. No hay adjudicación directa, y menos de una plaza no ofertada."
+  ]
+ },
+ "au-32-020": {
+  "bloque": "rd2271",
+  "precepto": "Art. 59.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El tres por ciento no es el cupo del TREBEP.",
+   "No. El cinco por ciento es el del RD 2271/2004, no el del TREBEP.",
+   "Es esta. El TREBEP reserva un cupo **no inferior al siete por ciento** (**art. 59.1**).",
+   "No. El diez por ciento no es el cupo del TREBEP."
+  ]
+ },
+ "of-26-001": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.2.c de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las indemnizaciones por razón del servicio no son retribuciones básicas (**art. 23.4**).",
+   "No. El complemento específico es complementario (**art. 23.3.b**).",
+   "Es esta. Las **pagas extraordinarias** son retribución básica (**art. 23.2.c**).",
+   "No. El complemento de destino es complementario (**art. 23.3.a**)."
+  ]
+ },
+ "of-26-002": {
+  "bloque": "ley30",
+  "precepto": "Art. 24.1 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El tope es de **tres** veces, no de cuatro (**art. 24.1**).",
+   "Es esta. El sueldo del grupo A no puede exceder en más de **tres veces** al del grupo E (**art. 24.1**).",
+   "No. No se compara con el grupo D, sino con el E.",
+   "No. No son cuatro veces ni se compara con el grupo D."
+  ]
+ },
+ "of-26-003": {
+  "bloque": "ley30",
+  "precepto": "Art. 9 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **Comisión Superior de Personal** es un órgano colegiado de coordinación, documentación y asesoramiento para la política de personal del Estado (**art. 9**).",
+   "No. Esa descripción no es de este órgano.",
+   "No. El órgano de participación del personal es el Consejo Superior de la Función Pública (**art. 6.1**).",
+   "No. Coordinar la política de personal del Estado y de las Comunidades Autónomas es función de la Comisión de Coordinación (**art. 8.1**)."
+  ]
+ },
+ "of-26-004": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.a de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los trienios son retribución básica (**art. 23.2.b**).",
+   "No. Las pagas extraordinarias son retribución básica (**art. 23.2.c**).",
+   "Es esta. El **complemento de destino** es complementario (**art. 23.3.a**).",
+   "No. El sueldo es retribución básica (**art. 23.2.a**)."
+  ]
+ },
+ "of-26-005": {
+  "bloque": "ley30",
+  "precepto": "Art. 24.1 de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Solo el sueldo tiene ese tope de tres veces, no todas las retribuciones.",
+   "No. El tope se refiere al sueldo, no a todas las retribuciones básicas.",
+   "Es esta. El **sueldo** del grupo A no puede exceder en más de tres veces al del grupo E (**art. 24.1**).",
+   "No. No son cuatro veces ni se compara el grupo A consigo mismo."
+  ]
+ },
+ "of-26-006": {
+  "bloque": "ley30",
+  "precepto": "Art. 24.1 de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las retribuciones son básicas y complementarias. Extraordinarias no es una categoría (**art. 23.1**).",
+   "No. Las pagas extraordinarias se devengan en junio y diciembre, no en noviembre, y su importe es de una mensualidad mínima (**art. 23.2.c**).",
+   "Es esta. El **sueldo y los trienios** son iguales en todas las Administraciones para cada grupo (**art. 24.1**).",
+   "No. El tope es de tres veces, no dos (**art. 24.1**)."
+  ]
+ },
+ "of-26-007": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.d de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hay límite de dos al año. Eso son las pagas extraordinarias.",
+   "No. No son fijas ni en su cuantía ni en su devengo.",
+   "No. No se fija un tope por el complemento de destino.",
+   "Es esta. **En ningún caso serán fijas** en su cuantía ni periódicas en su devengo (**art. 23.3.d**)."
+  ]
+ },
+ "of-26-008": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.c de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El complemento de destino va ligado al nivel del puesto (**art. 23.3.a**).",
+   "No. El específico retribuye las condiciones particulares del puesto (**art. 23.3.b**).",
+   "Es esta. El **complemento de productividad** retribuye el rendimiento especial, la actividad extraordinaria y el interés (**art. 23.3.c**).",
+   "No. Las gratificaciones pagan servicios fuera de la jornada normal (**art. 23.3.d**)."
+  ]
+ },
+ "of-26-009": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.2.b de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los dos trienios no se cobran en la cuantía de C2.",
+   "No. No se calcula en proporción al tiempo en cada subgrupo.",
+   "Es esta. Los trienios ya devengados se **siguen cobrando** como en C2, y la fracción de tiempo del trienio en curso cuenta como servicio en el nuevo grupo, así que el segundo se cobra como **C1** (**art. 23.2.b**).",
+   "No. El primer trienio ya estaba devengado en C2 y se mantiene en esa cuantía."
+  ],
+  "revisar": "Es un caso práctico. Se responde con el art. 23.2.b: trienios anteriores se siguen percibiendo y la fracción del trienio en curso cuenta en el nuevo grupo. Confirmar con el profe si lo explica distinto."
+ },
+ "of-26-010": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.1 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las retribuciones son **básicas y complementarias** (**art. 23.1**).",
+   "No. «Extraordinarias» no es una categoría. Las pagas extraordinarias son básicas.",
+   "No. Ni extraordinarias ni gratificaciones son categorías.",
+   "No. «Especiales» no es una categoría de la ley."
+  ]
+ },
+ "of-26-011": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.d de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La productividad retribuye el rendimiento y el interés, no el exceso de trabajo fuera de la jornada (**art. 23.3.c**).",
+   "No. El específico singular no es el concepto de la ley para esto.",
+   "No. El «complemento de puesto» no existe en la ley.",
+   "Es esta. El trabajo **fuera de la jornada normal** se paga con **gratificaciones por servicios extraordinarios** (**art. 23.3.d**)."
+  ]
+ },
+ "of-26-012": {
+  "bloque": "ley30",
+  "precepto": "Art. 6.1 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La Comisión de Coordinación coordina la política de personal entre el Estado y las Comunidades Autónomas (**art. 8.1**).",
+   "Es esta. El **Consejo Superior de la Función Pública** es el órgano superior colegiado de coordinación y consulta (**art. 6.1**).",
+   "No. El Gobierno no es un órgano colegiado de coordinación y consulta.",
+   "No. La «Comisión Internacional de Recursos Humanos» no existe en esta ley."
+  ],
+  "revisar": "Esta ley está derogada en gran parte por el TREBEP, pero sigue vigente en lo que no se oponga a él. Los tests la usan tal como está en el BOE."
+ },
+ "of-26-013": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La productividad retribuye el rendimiento especial (**art. 23.3.c**).",
+   "No. El complemento de destino va ligado al nivel del puesto (**art. 23.3.a**).",
+   "No. El «complemento de dedicación exclusiva» no existe en la ley.",
+   "Es esta. El **complemento específico** (**art. 23.3.b**)."
+  ]
+ },
+ "of-26-014": {
+  "bloque": "ley30",
+  "precepto": "Art. 24.1 de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El sueldo no se fija cada año en un acuerdo, lo recoge la Ley de Presupuestos (**art. 24.2**).",
+   "No. Las retribuciones básicas son sueldo, trienios y pagas extraordinarias, no gratificaciones (**art. 23.2**).",
+   "Es esta. El sueldo del grupo A no puede superar **tres veces** el del grupo E (**art. 24.1**).",
+   "No. Los trienios no son iguales para todos los grupos: son una cantidad igual para cada grupo (**art. 23.2.b**)."
+  ]
+ },
+ "of-26-015": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.d de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las pagas extraordinarias son básicas (**art. 23.2.c**).",
+   "No. Los trienios son básicos (**art. 23.2.b**).",
+   "No. El sueldo es básico (**art. 23.2.a**).",
+   "Es esta. Las **gratificaciones por servicios extraordinarios** son complementarias (**art. 23.3.d**)."
+  ]
+ },
+ "of-26-016": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.c de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El específico no va ligado al nivel del puesto: eso es el complemento de destino (**art. 23.3.a**).",
+   "No. El de destino va ligado al nivel del puesto, no a las condiciones particulares (**art. 23.3.a**).",
+   "Es esta. El **complemento de productividad** es complementario (**art. 23.3.c**).",
+   "No. Los trienios son retribución básica (**art. 23.2.b**)."
+  ]
+ },
+ "of-26-017": {
+  "bloque": "ley30",
+  "precepto": "Art. 18.6 de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La oferta de empleo cubre necesidades que **no** se pueden cubrir con el personal existente (**art. 18.4**).",
+   "No. Las vacantes de nuevo ingreso **no** precisan concurso previo entre funcionarios (**art. 18.4**).",
+   "Es esta. La aprueba el **Gobierno**, a propuesta del Ministerio competente en Función Pública (**art. 18.6**).",
+   "No. La oferta no la aprueba el Congreso, sino el Gobierno (**art. 18.6**)."
+  ]
+ },
+ "of-26-018": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La productividad no retribuye la peligrosidad ni la penosidad (**art. 23.3.c**).",
+   "Es esta. La peligrosidad o penosidad se retribuyen con el **complemento específico** (**art. 23.3.b**).",
+   "No. El de destino va ligado al nivel del puesto (**art. 23.3.a**).",
+   "No. Las gratificaciones pagan servicios fuera de la jornada normal (**art. 23.3.d**)."
+  ]
+ },
+ "of-26-019": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las gratificaciones no retribuyen esas condiciones del puesto.",
+   "No. La productividad retribuye el rendimiento (**art. 23.3.c**).",
+   "No. El de destino va ligado al nivel del puesto (**art. 23.3.a**).",
+   "Es esta. El **complemento específico** (**art. 23.3.b**)."
+  ]
+ },
+ "of-26-020": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Son complementarias: destino, específico, productividad y **gratificaciones por servicios extraordinarios** (**art. 23.3**).",
+   "No. Las gratificaciones sí son complementarias (**art. 23.3.d**).",
+   "No. Las indemnizaciones por razón del servicio no son complementarias (**art. 23.4**).",
+   "No. Las indemnizaciones por razón del servicio no son complementarias (**art. 23.4**)."
+  ]
+ },
+ "of-26-021": {
+  "bloque": "ley30",
+  "precepto": "Art. 9 de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Comisión Permanente de Selección es otro órgano.",
+   "No. La Comisión Paritaria del convenio es de personal laboral.",
+   "Es esta. La **Comisión Superior de Personal** es el órgano de coordinación, documentación y asesoramiento en política de personal del Estado (**art. 9**).",
+   "No. La Mesa General negocia condiciones de trabajo, no coordina criterios de aplicación."
+  ],
+  "revisar": "La ley solo habla de coordinación, documentación y asesoramiento (art. 9). Respondida con la Comisión Superior de Personal, que además es el órgano que regula su reglamento."
+ },
+ "of-26-022": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso describe el complemento de destino (**art. 23.3.a**).",
+   "Es esta. El específico se asigna a puestos concretos y retribuye sus condiciones particulares (**art. 23.3.b**).",
+   "No. Es una retribución complementaria, no básica (**art. 23.3.b**).",
+   "No. La ley no dice que no pueda superar tres veces el sueldo."
+  ]
+ },
+ "of-26-023": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **complemento específico** (**art. 23.3.b**).",
+   "No. La productividad retribuye el rendimiento (**art. 23.3.c**).",
+   "No. El de destino va ligado al nivel del puesto (**art. 23.3.a**).",
+   "No. El «complemento de responsabilidad» no existe en la ley."
+  ]
+ },
+ "of-26-024": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **complemento específico** (**art. 23.3.b**).",
+   "No. La productividad retribuye el rendimiento (**art. 23.3.c**).",
+   "No. El de destino va ligado al nivel del puesto (**art. 23.3.a**).",
+   "No. El «complemento de responsabilidad» no existe en la ley."
+  ]
+ },
+ "of-26-025": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El específico no se paga en 12 pagas fijas por la ley. No hay esa regla.",
+   "No. Lo que corresponde al nivel del puesto es el complemento de destino (**art. 23.3.a**).",
+   "No. Es una retribución complementaria, no básica (**art. 23.3.b**).",
+   "Es esta. **En ningún caso** puede asignarse más de un específico a cada puesto (**art. 23.3.b**)."
+  ]
+ },
+ "of-26-026": {
+  "bloque": "ley30",
+  "precepto": "Art. 24.1 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El tope es de **tres** veces, no de dos (**art. 24.1**).",
+   "Es esta. **Tres veces** el sueldo del grupo E, como máximo (**art. 24.1**).",
+   "No. El sueldo no «podrá» exceder: tiene un tope.",
+   "No. El sueldo no «podrá» exceder: tiene un tope de tres veces."
+  ]
+ },
+ "of-26-027": {
+  "bloque": "ley30",
+  "precepto": "Art. 23.3.b de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El de destino va ligado al nivel del puesto (**art. 23.3.a**).",
+   "Es esta. La penosidad se retribuye con el **complemento específico** (**art. 23.3.b**).",
+   "No. La productividad retribuye el rendimiento (**art. 23.3.c**).",
+   "No. Las indemnizaciones compensan gastos del servicio, no la penosidad (**art. 23.4**)."
+  ]
+ },
+ "of-27-001": {
+  "bloque": "rd2271",
+  "precepto": "Art. 3.2 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las plazas no cubiertas se **acumulan al cupo del 5 %** de la oferta siguiente, con un límite máximo del **10 %** (**art. 3.2**).",
+   "No. No se acumulan al turno de promoción interna.",
+   "No. No sube el porcentaje de reserva de ese Cuerpo en la oferta siguiente.",
+   "No. No se convocan aparte de forma independiente."
+  ]
+ },
+ "of-27-002": {
+  "bloque": "rd2271",
+  "precepto": "Art. 9 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El artículo no pone un grado del 45 %.",
+   "No. El artículo no limita la alteración a cónyuges e hijos menores.",
+   "No. No hace falta tener ya un destino previo en esa localidad.",
+   "Es esta. Solo puede pedirlo quien ha sido admitido en la convocatoria ordinaria **con plazas reservadas para personas con discapacidad**. Aquí quien tiene discapacidad es la madre, no el aspirante (**art. 9**)."
+  ],
+  "revisar": "El art. 9 habla de personas con discapacidad que ingresan. Se responde la opción 3 porque es la única que apunta a ese requisito. Conviene confirmar con el profe el enfoque de esta pregunta."
+ },
+ "of-27-003": {
+  "bloque": "rd2271",
+  "precepto": "Art. 10.2 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No se hacen todas las adaptaciones pedidas: hay que valorar la procedencia (**art. 10.1**).",
+   "No. Sí se prevén adaptaciones de puestos (**art. 10**).",
+   "Es esta. El ministerio u organismo **valora, realiza y financia** las adaptaciones necesarias (**art. 10.2**).",
+   "No. La entrevista personal no es el procedimiento del artículo."
+  ]
+ },
+ "of-27-004": {
+  "bloque": "rd2271",
+  "precepto": "Art. 4 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El grado mínimo es del 33 %, no del 50 %.",
+   "No. Sí aplica a la promoción interna: tiene su propia reserva (**art. 5**).",
+   "No. El cupo no es del tres por ciento: es de **no menos del cinco** (**art. 2.1**).",
+   "Es esta. Se pueden hacer **convocatorias en turno independiente** para personas con discapacidad (**art. 4**)."
+  ]
+ },
+ "of-27-005": {
+  "bloque": "rd2271",
+  "precepto": "Art. 10.2 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Ministerio de servicios sociales no financia las adaptaciones.",
+   "No. Las adaptaciones no las paga el trabajador: las financia el ministerio u organismo (**art. 10.2**).",
+   "Es esta. Las financia el **ministerio u organismo al que esté adscrito el puesto** (**art. 10.2**).",
+   "No. Sí tienen coste: se financian, sin perjuicio de subvenciones y ayudas."
+  ]
+ },
+ "of-27-006": {
+  "bloque": "rd2271",
+  "precepto": "Art. 3.3 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las pruebas tienen **idéntico contenido** para todos, sin perjuicio de las adaptaciones del **art. 8** (**art. 3.3**).",
+   "No. No tienen distinto contenido ni exigencia según el turno.",
+   "No. Las adaptaciones **no se otorgan automáticamente** (**art. 8.5**).",
+   "No. No se otorgan automáticamente a nadie, ni solo por el cupo de reserva (**art. 8.5**)."
+  ]
+ },
+ "of-27-007": {
+  "bloque": "rd2271",
+  "precepto": "Art. 9 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El artículo no se aplica a familiares: se aplica a la persona con discapacidad que ingresa.",
+   "No. El artículo no habla del grado del familiar de primer grado.",
+   "No. No es cierto que no se pueda alterar nunca: sí se puede para las personas con discapacidad que cumplan el **art. 9**.",
+   "Es esta. Quien pide la alteración es la **persona con discapacidad** que ingresa. Un padre sin discapacidad no puede, aunque su hijo la tenga (**art. 9**)."
+  ],
+  "revisar": "Las opciones 2 y 3 se parecen mucho. Se responde la 3 («en este supuesto»), porque la 2 («en ningún supuesto») es falsa: el art. 9 sí permite la alteración a personas con discapacidad."
+ },
+ "of-27-008": {
+  "bloque": "rd2271",
+  "precepto": "Art. 8.5 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se otorga automáticamente ni de forma proporcional al grado.",
+   "No. El Tribunal no tiene un tope discrecional del 33 % de tiempo adicional.",
+   "No. No hace falta que se conceda también la de medios.",
+   "Es esta. Para valorar la adaptación se solicita al candidato el **certificado o información adicional** (**art. 8.5**)."
+  ]
+ },
+ "of-27-009": {
+  "bloque": "rd2271",
+  "precepto": "Art. 9 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No elige en primer lugar: se hace solo la mínima modificación.",
+   "No. No se añade ningún puesto: se modifica lo mínimo el orden de elección (**art. 9**).",
+   "Es esta. Se altera el orden **lo mínimo necesario** para que pueda obtener algún destino de los ofertados en Madrid (**art. 9**).",
+   "No. Sí está previsto: es el **art. 9**, que permite alterar el orden de elección de plazas."
+  ]
+ }
+}

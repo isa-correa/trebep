@@ -6239,6 +6239,466 @@
      ]
     }
    ]
+  },
+  {
+   "test": "Ley 30/1984 (Autoevaluación)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "De acuerdo con la Ley 30/1984, NO corresponde al Gobierno en materia de función pública de la Administración del Estado:",
+     "opciones": [
+      "Dirigir la política de personal.",
+      "Ejercer la función ejecutiva.",
+      "Ejercer la potestad reglamentaria.",
+      "Ejercer la función legislativa."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "En materia de función pública de la Administración del Estado, NO corresponde al Gobierno:",
+     "opciones": [
+      "Aprobar la oferta de empleo de la Administración del Estado.",
+      "Aprobar la estructura en grados del personal de la Administración del Estado.",
+      "Asumir toda negociación con la representación sindical de los funcionarios públicos sobre sus condiciones de empleo.",
+      "Aprobar los intervalos de niveles de puestos de trabajo asignados a cada Cuerpo o Escala."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "Conforme a la Ley 30/1984, ¿cuál es el órgano superior colegiado de coordinación y consulta de la política de Función Pública, así como de participación del personal al servicio de las Administraciones Públicas?",
+     "opciones": [
+      "La Conferencia Sectorial de Administración Pública.",
+      "El Consejo Superior de la Función Pública.",
+      "La Comisión de Coordinación de la Función Pública.",
+      "La Comisión Superior de Personal."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "Conforme a la Ley 30/1984, ¿cuál es el órgano colegiado de coordinación, documentación y asesoramiento para la elaboración de la política de personal al servicio de la Administración del Estado?",
+     "opciones": [
+      "La Conferencia Sectorial de Administración Pública.",
+      "El Consejo Superior de la Función Pública.",
+      "La Comisión de Coordinación de la Función Pública.",
+      "La Comisión Superior de Personal."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "De acuerdo con la Ley 30/1984, ¿cómo se denomina el instrumento técnico a través del cual se realiza la ordenación del personal, de acuerdo con las necesidades de los servicios y se precisan los requisitos para el desempeño de cada puesto?",
+     "opciones": [
+      "Relaciones de puestos de trabajo.",
+      "Planes de ordenación de recursos humanos.",
+      "Oferta de empleo público.",
+      "Plantillas presupuestarias."
+     ]
+    },
+    {
+     "n": 6,
+     "enunciado": "Señale la respuesta incorrecta. Las relaciones de puestos de trabajo de la Administración del Estado comprenderán, conjunta o separadamente:",
+     "opciones": [
+      "Los puestos de trabajo del personal funcionario de cada Centro gestor.",
+      "El número y las características de los que puedan ser ocupados por personal eventual.",
+      "Los puestos que puedan desempeñarse por personal laboral.",
+      "Los puestos que deban desempeñarse por personal funcionario interino."
+     ]
+    },
+    {
+     "n": 7,
+     "enunciado": "Con carácter general, según la Ley 30/1984, los puestos de trabajo de la Administración del Estado y sus Organismos Autónomos serán desempeñados por funcionarios públicos. Se exceptúan de la regla anterior y podrán desempeñarse por personal laboral:",
+     "opciones": [
+      "Los puestos que impliquen la realización de funciones expresamente calificadas como de confianza o asesoramiento especial.",
+      "Los puestos de trabajo con funciones administrativas de trámite y colaboración, salvo que se encuentren en el extranjero.",
+      "Los puestos de naturaleza no permanente.",
+      "Los puestos con funciones administrativas aun cuando impliquen participación indirecta en el ejercicio de potestades públicas."
+     ]
+    },
+    {
+     "n": 8,
+     "enunciado": "Señale cuál de los siguientes puestos no podrá desempeñarse por personal laboral:",
+     "opciones": [
+      "Los que impliquen participación en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas.",
+      "Los puestos cuyas actividades sean propias de oficios.",
+      "Los puestos de carácter instrumental correspondientes a las áreas de mantenimiento y conservación de edificios.",
+      "Los puestos correspondientes a áreas de actividades que requieran conocimientos técnicos especializados."
+     ]
+    },
+    {
+     "n": 9,
+     "enunciado": "Las necesidades de recursos humanos con asignación presupuestaria que no puedan ser cubiertas con los efectivos de personal existentes serán objeto de:",
+     "opciones": [
+      "Convocatoria de concurso.",
+      "Convocatoria de libre designación.",
+      "Oferta de Empleo Público.",
+      "Convocatoria extraordinaria y urgente."
+     ]
+    },
+    {
+     "n": 10,
+     "enunciado": "De acuerdo con la Ley 30/1984, la Oferta de Empleo Público será aprobada por:",
+     "opciones": [
+      "El Gobierno, a propuesta del Ministerio competente en materia de función pública.",
+      "El Gobierno, a propuesta del Ministerio de Hacienda.",
+      "Las Cortes Generales, a propuesta del Gobierno.",
+      "Las Cortes Generales, a propuesta del Ministerio competente en materia de función pública."
+     ]
+    },
+    {
+     "n": 11,
+     "enunciado": "Según la Ley 30/1984, las vacantes correspondientes a las plazas incluidas en las convocatorias para ingreso de nuevo personal:",
+     "opciones": [
+      "Precisarán de la realización de concurso previo entre quienes ya tuvieren la condición de funcionario de carrera.",
+      "Precisarán de la realización de concurso previo entre quienes ya tuvieren la condición de funcionario interino.",
+      "Precisarán de la realización de concurso previo entre quienes ya tuvieren la condición de funcionario interino o de carrera.",
+      "No precisarán de la realización de concurso previo entre quienes ya tuvieren la condición de funcionarios."
+     ]
+    },
+    {
+     "n": 12,
+     "enunciado": "De acuerdo con el artículo 23 de la Ley 30/1984, las retribuciones de los funcionarios son:",
+     "opciones": [
+      "Básicas y complementarias.",
+      "Básicas, complementarias e indemnizaciones por razón del servicio.",
+      "Ordinarias y extraordinarias.",
+      "Fijas y variables."
+     ]
+    },
+    {
+     "n": 13,
+     "enunciado": "Según la Ley 30/1984, son retribuciones básicas:",
+     "opciones": [
+      "El sueldo y los trienios, exclusivamente.",
+      "El sueldo, los trienios y las pagas extraordinarias.",
+      "El sueldo, los trienios y el complemento de destino.",
+      "El sueldo, los trienios, el complemento de destino y el complemento específico."
+     ]
+    },
+    {
+     "n": 14,
+     "enunciado": "Señale cuál de las siguientes es una retribución básica, conforme a la Ley 30/1984:",
+     "opciones": [
+      "El complemento de productividad.",
+      "El complemento específico.",
+      "Las gratificaciones por servicios extraordinarios.",
+      "Los trienios."
+     ]
+    },
+    {
+     "n": 15,
+     "enunciado": "Señale cuál de las siguientes es una retribución complementaria, conforme a la Ley 30/1984:",
+     "opciones": [
+      "El sueldo.",
+      "Las pagas extraordinarias.",
+      "Las indemnizaciones por razón del servicio.",
+      "El complemento de destino."
+     ]
+    },
+    {
+     "n": 16,
+     "enunciado": "Señale cuál de las siguientes es una retribución complementaria, conforme a la Ley 30/1984:",
+     "opciones": [
+      "Las gratificaciones por servicios extraordinarios.",
+      "Las pagas extraordinarias.",
+      "Los trienios.",
+      "Las indemnizaciones por razón del servicio."
+     ]
+    },
+    {
+     "n": 17,
+     "enunciado": "Señale la respuesta correcta, de acuerdo con la Ley 30/1984:",
+     "opciones": [
+      "El complemento de destino es una retribución de carácter básico.",
+      "Las indemnizaciones por razón del servicio son retribuciones complementarias.",
+      "Las pagas extraordinarias son retribuciones básicas.",
+      "El complemento de productividad no tiene carácter retributivo."
+     ]
+    },
+    {
+     "n": 18,
+     "enunciado": "Conforme a la Ley 30/1984, en el caso de que un funcionario preste sus servicios sucesivamente en diferentes Cuerpos, Escalas, Clases o Categorías de distinto grupo de clasificación:",
+     "opciones": [
+      "Tendrá derecho a percibir únicamente los trienios devengados en los grupos anteriores.",
+      "Tendrá derecho a percibir únicamente los trienios devengados en el grupo en que se encuentre.",
+      "Podrá optar por percibir los trienios devengados en los grupos anteriores o los devengados en el grupo en que se encuentre.",
+      "Tendrá derecho a seguir percibiendo los trienios devengados en los grupos anteriores."
+     ]
+    },
+    {
+     "n": 19,
+     "enunciado": "Señale la respuesta correcta respecto a las pagas extraordinarias, según la Ley 30/1984:",
+     "opciones": [
+      "Son retribuciones complementarias.",
+      "Serán de dos al año por un importe cada una de ellas de una mensualidad del sueldo y trienios.",
+      "Se devengarán en los meses de junio y diciembre.",
+      "En ningún caso podrán ser fijas en su cuantía y periódicas en su devengo."
+     ]
+    },
+    {
+     "n": 20,
+     "enunciado": "Señale la respuesta correcta en relación con las retribuciones complementarias de los funcionarios públicos, de acuerdo con la Ley 30/1984:",
+     "opciones": [
+      "El complemento de destino retribuye las condiciones particulares de algunos puestos de trabajo.",
+      "El complemento específico corresponde al nivel del puesto que se desempeñe.",
+      "El complemento de productividad retribuye, entre otros aspectos, el interés con que el funcionario desempeñe su trabajo.",
+      "Las gratificaciones por servicios extraordinarios serán de conocimiento público de los demás funcionarios del Departamento."
+     ]
+    },
+    {
+     "n": 21,
+     "enunciado": "Señale la respuesta incorrecta en relación con el complemento específico, de acuerdo con la Ley 30/1984:",
+     "opciones": [
+      "Es una retribución complementaria.",
+      "En ningún caso podrán ser fijo en su cuantía ni periódico en su devengo.",
+      "Retribuye las condiciones particulares de algunos puestos de trabajo.",
+      "En ningún caso podrá asignarse más de un complemento específico a cada puesto de trabajo."
+     ]
+    },
+    {
+     "n": 22,
+     "enunciado": "Según la Ley 30/1984, el concepto retributivo destinado a retribuir las condiciones particulares de algunos puestos de trabajo en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad es:",
+     "opciones": [
+      "El complemento de destino.",
+      "El complemento específico.",
+      "El complemento de productividad.",
+      "Las gratificaciones por servicios extraordinarios."
+     ]
+    },
+    {
+     "n": 23,
+     "enunciado": "Conforme a la Ley 30/1984, el concepto retributivo destinado a retribuir el especial rendimiento, la actividad extraordinaria y el interés o iniciativa con que el funcionario desempeñe su trabajo es:",
+     "opciones": [
+      "El complemento de destino.",
+      "El complemento específico.",
+      "El complemento de productividad.",
+      "Las gratificaciones por servicios extraordinarios."
+     ]
+    },
+    {
+     "n": 24,
+     "enunciado": "Señale la respuesta correcta respecto a la determinación de la cuantía de los conceptos retributivo para cada uno de los grupos en que se clasifican los cuerpos o escalas, conforme al artículo 24 de la Ley 30/1984:",
+     "opciones": [
+      "Las cuantías de las retribuciones básicas serán iguales en todas las Administraciones públicas.",
+      "Las cuantías de las retribuciones complementarias serán iguales en todas las Administraciones públicas.",
+      "Las cuantías de las las indemnizaciones por razón del servicio serán iguales en todas las Administraciones públicas.",
+      "Las cuantías de las retribuciones básicas y complementarias serán iguales en todas las Administraciones públicas."
+     ]
+    },
+    {
+     "n": 25,
+     "enunciado": "De acuerdo con la Ley 30/1984, el sueldo de los funcionarios del grupo A no podrá exceder al sueldo de los funcionarios del grupo E en mas de:",
+     "opciones": [
+      "Dos veces.",
+      "Tres veces.",
+      "Cuatro veces.",
+      "Seis veces."
+     ]
+    }
+   ]
+  },
+  {
+   "test": "Real Decreto 2271/2004 (Autoevaluación)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "A efectos de lo dispuesto en el Real Decreto 2271/2004, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad, se entiende por persona con discapacidad:",
+     "opciones": [
+      "Aquella a quien se le haya reconocido un grado de discapacidad igual o superior al 33%.",
+      "Aquella a quien se le haya reconocido un grado de discapacidad superior al 33%.",
+      "Aquella a quien se le haya reconocido un grado de discapacidad igual o superior al 65%.",
+      "Aquella a quien se le haya reconocido un grado de discapacidad superior al 65%."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "No es un principio que inspira el acceso de las personas con discapacidad al empleo público, según el Real Decreto 2271/2004:",
+     "opciones": [
+      "Igualdad de oportunidades.",
+      "No discriminación.",
+      "Atribución de ventajas.",
+      "Accesibilidad universal."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "Según el Real Decreto 2271/2004, las plazas reservadas en las ofertas de empleo público para personas con discapacidad:",
+     "opciones": [
+      "Deberán convocarse en un turno independiente.",
+      "Deberán incluirse dentro de las convocatorias de las plazas de ingreso ordinario.",
+      "Podrán incluirse dentro de las convocatorias de plazas de ingreso ordinario o convocarse en un turno independiente.",
+      "Deberán distribuirse equitativamente entre convocatorias de ingreso ordinario y turno independiente."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "En las ofertas de empleo público se reservará un cupo de las vacantes, para ser cubiertas entre personas con discapacidad, cuyo grado de discapacidad sea igual o superior al 33 por ciento, señalándose al respecto que:",
+     "opciones": [
+      "La opción a estas plazas es obligatoria para los aspirantes que tengan reconocido un grado de discapacidad superior al 33%.",
+      "La opción a estas plazas reservadas habrá de formularse en la solicitud de participación en las convocatorias.",
+      "La opción a estas plazas es obligatoria para los aspirantes que tengan reconocido un grado de discapacidad superior al 65%.",
+      "La opción a estas plazas podrá formularse en cualquier momento anterior a la celebración del proceso selectivo."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "Señale la respuesta incorrecta en relación con las convocatorias en turno independiente para personas con discapacidad:",
+     "opciones": [
+      "Estarán reservadas para personas con discapacidad cuyo grado de discapacidad reconocido sea del 33% o superior.",
+      "En el ámbito de la AGE, el órgano convocante podrá solicitar su realización al Ministerio de Función Pública.",
+      "Las pruebas tendrán el mismo contenido y grado de exigencia que las que se realicen en las convocatorias ordinarias.",
+      "Las plazas incluidas en estas convocatorias no computan en el cupo reservado para personas con discapacidad."
+     ]
+    },
+    {
+     "n": 6,
+     "enunciado": "De acuerdo con el artículo 3 del Real Decreto 2271/2004, el Ministerio de Administraciones Públicas realizará la distribución de las plazas reservadas para personas con discapacidad dando preferencia y mayor cupo de vacantes en cuerpos o escalas:",
+     "opciones": [
+      "Cuyos integrantes normalmente desempeñen actividades compatibles en mayor medida con la existencia de una discapacidad.",
+      "En los que la presencia de personas con discapacidad sea inferior.",
+      "En los que la presencia de personas con discapacidad sea superior.",
+      "En los que hubieran quedado desiertas, en convocatorias anteriores, plazas reservadas a personas con discapacidad."
+     ]
+    },
+    {
+     "n": 7,
+     "enunciado": "De conformidad con lo dispuesto en el Real Decreto 2271/2004, en relación con las convocatorias para la cobertura de plazas por personal temporal, se reservará un cupo de las plazas para ser cubiertas entre personas con discapacidad:",
+     "opciones": [
+      "Cuyo grado de minusvalía sea igual o superior a 65 por ciento.",
+      "En los casos en que se convoquen 20 plazas o más en un mismo ámbito de participación.",
+      "Con independencia de que en tales convocatoria se incluya, o no, fase de oposición.",
+      "Siendo este cupo no inferior al tres por ciento de las plazas en dichos ámbitos."
+     ]
+    },
+    {
+     "n": 8,
+     "enunciado": "De acuerdo con el artículo 59 del TREBEP, ¿a quién corresponde adoptar las medidas precisas para establecer las adaptaciones y ajustes razonables de tiempos y medios en el proceso selectivo para las personas con discapacidad?",
+     "opciones": [
+      "Al Gobierno, previa autorización del Consejo de Ministros.",
+      "A cada Administración Pública.",
+      "A la Conferencia Sectorial de Administraciones Públicas.",
+      "A las Cortes Generales."
+     ]
+    },
+    {
+     "n": 9,
+     "enunciado": "Conforme al Real Decreto 2271/2004, ¿cómo se establecerán los criterios generales para determinar la adaptación de tiempos en el desarrollo de los procesos selectivos, mediante la concesión de un tiempo adicional para la realización de los ejercicios para los aspirantes con discapacidad?",
+     "opciones": [
+      "Mediante un informe que elaborará el Ministerio de Trabajo y Asuntos Sociales.",
+      "Mediante una resolución conjunta del Consejo General de la Discapacidad y el Ministerio de Administraciones Públicas.",
+      "Mediante una resolución conjunta de los Ministerios de Administraciones Públicas y de Trabajo y Asuntos Sociales.",
+      "Mediante un informe anual elaborado por la Comisión Superior de Personal."
+     ]
+    },
+    {
+     "n": 10,
+     "enunciado": "Según el artículo 8 del Real Decreto 2271/2004, respecto a las adaptaciones y los ajustes razonables necesarios de tiempo y medios para la realización de las pruebas selectivas, es cierto que:",
+     "opciones": [
+      "Se establecen para asegurar que las personas con discapacidad participan en condiciones más ventajosas.",
+      "Los interesados deberán manifestar la necesidad de adaptaciones con diez días de antelación al inicio de las pruebas selectivas.",
+      "Los interesados deberán manifestar la necesidad adaptaciones con un mes de antelación al inicio de las pruebas selectivas.",
+      "Los interesados deberán formular la correspondiente petición concreta en la solicitud de participación."
+     ]
+    },
+    {
+     "n": 11,
+     "enunciado": "Según el artículo 8 del Real Decreto 2271/2004, respecto a las adaptaciones y los ajustes razonables necesarios de tiempo y medios para la realización de las pruebas selectivas, es falso que:",
+     "opciones": [
+      "Las adaptaciones se otorgarán de forma automática, sin perjuicio del deber del aspirante de fundamentar su petición.",
+      "Los interesados deberán formular la correspondiente petición concreta en la solicitud de participación.",
+      "La adaptación de tiempos consiste en la concesión de un tiempo adicional para la realización de los ejercicios.",
+      "Las adaptaciones se otorgarán únicamente en los casos en que la discapacidad guarde relación directa con la prueba a realizar."
+     ]
+    },
+    {
+     "n": 12,
+     "enunciado": "Según el artículo 9 del Real Decreto 2271/2004, las personas admitidas en convocatorias ordinarias con plazas reservadas para personas con discapacidad que superen el proceso selectivo, podrán solicitar la alteración del orden de prelación:",
+     "opciones": [
+      "Así como la inclusión de una plaza dentro del ámbito territorial que precisen.",
+      "Por motivos de dependencia personal, dificultades de desplazamiento u otras análogas.",
+      "Por tener a cargo un familiar, dentro del primer grado, que no pueda valerse por sí mismo.",
+      "La cual les será automáticamente concedida."
+     ]
+    },
+    {
+     "n": 13,
+     "enunciado": "Señale la respuesta correcta en relación con la adaptación de los puestos de trabajo para empleados públicos con discapacidad, de acuerdo con lo dispuesto en el artículo 10 del Real Decreto 2271/2004:",
+     "opciones": [
+      "No podrá solicitarse la adaptación del puesto hasta que se haya obtenido el mismo.",
+      "La adaptación se realizará, en todo caso, a costa del empleado público.",
+      "Para valorar la compatibilidad con el desempeño del puesto se tendrán en cuenta las adaptaciones que se puedan realizar en él.",
+      "Las adaptaciones necesarias serán financiadas, en su caso, por el Ministerio de Hacienda."
+     ]
+    },
+    {
+     "n": 14,
+     "enunciado": "Según el tenor literal del artículo 2 del Real Decreto 2271/2004, en las ofertas de empleo público se reservará, para ser cubiertas entre personas con discapacidad, cuyo grado de minusvalía sea igual o superior al 33 por ciento:",
+     "opciones": [
+      "Un cupo no inferior al diez por ciento de las vacantes.",
+      "Un cupo no inferior al siete por ciento de las vacantes.",
+      "Un cupo no inferior al tres por ciento de las vacantes.",
+      "Un cupo no inferior al cinco por ciento de las vacantes."
+     ]
+    },
+    {
+     "n": 15,
+     "enunciado": "¿A quién corresponde elaborar con carácter anual un informe balance en el que constará toda la información y las estadísticas relevantes producidas en el período sobre acceso de personas con discapacidad al empleo público?",
+     "opciones": [
+      "Al Consejo General de la Discapacidad.",
+      "A la Comisión Superior de personal.",
+      "Al Ministerio de Trabajo y Asuntos Sociales.",
+      "Al Ministerio competente en materia de Función Pública."
+     ]
+    },
+    {
+     "n": 16,
+     "enunciado": "Señale la respuesta correcta en relación con la adaptación de puestos, conforme al artículo 10 del Real Decreto 2271/2004:",
+     "opciones": [
+      "Los aspirantes con discapacidad deben pedir la adaptación del puesto en la solicitud de participación a las pruebas selectivas.",
+      "La compatibilidad con el desempeño del puesto se valorará sin tener en cuenta las adaptaciones que se puedan realizar en él.",
+      "Corresponde al Ministerio competente en materia de Asuntos Sociales la financiación de las adaptaciones necesarias.",
+      "El Ministerio al que esté adscrito el puesto de trabajo será el encargado de la realización y la financiación de las adaptaciones."
+     ]
+    },
+    {
+     "n": 17,
+     "enunciado": "Señale la respuesta incorrecta en relación con los cursos de formación contemplados en el Real Decreto 2271/2004 como medida favorecedora de la integración:",
+     "opciones": [
+      "La Administración podrá realizar cursos de formación destinados únicamente a personas con discapacidad.",
+      "Entre los criterios de valoración para la participación en ellos se incluirá tener una discapacidad igual o superior al 33 %.",
+      "Los cursos tendrán como único fin la formación de los trabajadores para el mejor desempeño de su puesto de trabajo.",
+      "A solicitud de personas con discapacidad, podrán realizarse adaptaciones para poder participar en condiciones de igualdad."
+     ]
+    },
+    {
+     "n": 18,
+     "enunciado": "Según el artículo 9 del Real Decreto 2271/2004, ¿a quién deben solicitar, en su caso, la alteración del orden de prelación para la elección de las plazas las personas con discapacidad que ingresen en la Administración General del Estado?",
+     "opciones": [
+      "Al órgano convocante.",
+      "Al Director General de Función Pública.",
+      "Al Secretario de Estado de Función Pública.",
+      "Al Ministerio competente en materia de Asuntos Sociales."
+     ]
+    },
+    {
+     "n": 19,
+     "enunciado": "En caso de estar debidamente justificada, ¿en qué consistirá la alteración del orden de prelación a que se refiere el artículo 9 del Real Decreto 2271/2004?",
+     "opciones": [
+      "En la mínima modificación necesaria en el orden de prelación para posibilitar el acceso al puesto de la persona discapacitada.",
+      "En la sustitución de la plaza que correspondería a la persona discapacitada por otra en el municipio que precise.",
+      "En la adjudicación directa de la plaza solicitada por la persona con discapacidad, de entre las que hayan sido ofertadas.",
+      "En la adjudicación directa de la plaza solicitada por la persona con discapacidad, con independencia de que haya sido ofertada."
+     ]
+    },
+    {
+     "n": 20,
+     "enunciado": "Según el artículo 59 del TREBEP, en las ofertas de empleo público se reservará para ser cubiertas entre personas con discapacidad:",
+     "opciones": [
+      "Un cupo no inferior al tres por ciento de las vacantes.",
+      "Un cupo no inferior al cinco por ciento de las vacantes.",
+      "Un cupo no inferior al siete por ciento de las vacantes.",
+      "Un cupo no inferior al diez por ciento de las vacantes."
+     ]
+    }
+   ]
   }
  ],
  "trebep_oficiales": [
@@ -11349,6 +11809,376 @@
       "A partir de la toma de posesión, tendrá derecho a un permiso retribuido de un mes o de tres días hábiles, en función de que el destino implique o no, cambio de residencia.",
       "Podrá prorrogar la incorporación hasta 20 días hábiles retribuidos, si el destino implica cambio de residencia y así lo solicita por razones justificadas.",
       "No le corresponde ningún tipo de permiso."
+     ]
+    }
+   ]
+  },
+  {
+   "test": "Ley 30/1984 (Oficial)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "De acuerdo con lo establecido en la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, señale cuál de los siguientes conceptos retributivos tiene consideración de básica:",
+     "opciones": [
+      "Indemnización por razón de servicio.",
+      "Complemento específico.",
+      "Pagas extraordinarias.",
+      "Complemento de destino."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "De acuerdo con la Ley 30/1984, de Medidas para la Reforma de la Función Pública, el sueldo de los funcionarios del grupo A:",
+     "opciones": [
+      "No podrá exceder en más de cuatro veces al sueldo de los funcionarios del grupo E.",
+      "No podrá exceder en más de tres veces al sueldo de los funcionarios del grupo E.",
+      "No podrá exceder en más de tres veces al sueldo de los funcionarios del grupo D.",
+      "No podrá exceder en más de cuatro veces al sueldo de los funcionarios del grupo D."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "Conforme a la Ley 30/1984, de 2 de agosto, la Comisión Superior de Personal es:",
+     "opciones": [
+      "El órgano colegiado de coordinación, documentación y asesoramiento para la elaboración de la política de personal al servicio de la Administración General del Estado.",
+      "El órgano de coordinación de las políticas de personal de todos los Entes, órganos e Instituciones Constitucionales del Estado.",
+      "El órgano superior de participación del personal al servicio de las Administraciones Públicas.",
+      "El órgano encargado de coordinar la política de personal de la Administración del Estado y de las Comunidades Autónomas."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "Señale cuál de los siguientes conceptos retributivos es una retribución complementaria:",
+     "opciones": [
+      "Trienios.",
+      "Pagas extraordinarias.",
+      "Complemento de destino.",
+      "Sueldo."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "De acuerdo con lo previsto en la Ley de Medidas para la Reforma de la Función Pública:",
+     "opciones": [
+      "Las retribuciones de los funcionarios de grupo A no podrán exceder en más de tres veces las retribuciones de los de grupo E.",
+      "Las retribuciones básicas de los funcionarios de grupo A no podrán exceder en más de tres veces las de los de grupo E.",
+      "El sueldo de los funcionarios de grupo A no podrá exceder en más de tres veces el sueldo de los de grupo E.",
+      "Las retribuciones básicas de los funcionarios de grupo A no podrán exceder en más de cuatro veces las de los de grupo A."
+     ]
+    },
+    {
+     "n": 6,
+     "enunciado": "De acuerdo con la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública:",
+     "opciones": [
+      "Las retribuciones de los funcionarios son básicas, complementarias y extraordinarias.",
+      "Las pagas extraordinarias son de dos al año por un importe mínimo cada una de ellas de una mensualidad del sueldo y trienios, que se devengan los meses de junio y noviembre y se perciben en julio y diciembre.",
+      "El sueldo y los trienios serán iguales en todas las Administraciones públicas, para cada uno de los grupos en que se clasifican los cuerpos y escalas.",
+      "El sueldo de los funcionarios del grupo A no podrá exceder en más de dos veces al sueldo de los funcionarios del grupo E."
+     ]
+    },
+    {
+     "n": 7,
+     "enunciado": "Conforme a la Ley 30/1984, de medidas para la reforma de la Función Pública, las gratificaciones por servicios extraordinarios:",
+     "opciones": [
+      "No podrán ser más de dos al año.",
+      "Serán fijas en su cuantía pero no en su devengo.",
+      "No podrán superar la cuantía del complemento de destino.",
+      "En ningún caso serán fijas en su cuantía."
+     ]
+    },
+    {
+     "n": 8,
+     "enunciado": "Conforme a la Ley 30/1984, de Medidas para la Reforma de la Función Pública, el complemento destinado a retribuir el especial rendimiento, la actividad extraordinaria y el interés o iniciativa con que el funcionario desempeñe su trabajo es:",
+     "opciones": [
+      "El complemento de destino.",
+      "El complemento específico.",
+      "El complemento de productividad.",
+      "Las gratificaciones por servicios extraordinarios."
+     ]
+    },
+    {
+     "n": 9,
+     "enunciado": "Un funcionario cuyo cuerpo de pertenencia está adscrito al subgrupo C2 accede por promoción interna a otro Cuerpo clasificado en el subgrupo C1. Cuando aprueba la oposición de C1 tiene 5 años y 8 meses de antigüedad, lo que supone un trienio completo y dos años y 8 meses más. Cuando cumpla el sexto año de antigüedad, cobrará un segundo trienio. ¿De qué cuantía?",
+     "opciones": [
+      "Los dos los cobrará en la cuantía correspondiente a C2.",
+      "El primero en la cuantía propia de un C2 y el segundo en proporción al tiempo desempeñado en cada subgrupo.",
+      "El primero en la cuantía correspondiente a C2 y el segundo en la cuantía correspondiente a C1.",
+      "Cobrará los dos trienios en la cuantía correspondiente a C1."
+     ]
+    },
+    {
+     "n": 10,
+     "enunciado": "Según la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública, las retribuciones de los funcionarios se clasifican en:",
+     "opciones": [
+      "Básicas y complementarias.",
+      "Básicas, complementarias y extraordinarias.",
+      "Básicas, complementarias, extraordinarias y gratificaciones.",
+      "Básicas, complementarias y especiales."
+     ]
+    },
+    {
+     "n": 11,
+     "enunciado": "Dada la escasez de personal y el exceso de trabajo realizado fuera de la jornada habitual por algunos funcionarios para definir los programas para la solicitud de los Fondos de Recuperación, se ha decidido abonar una retribución a estos funcionarios. ¿A través de qué concepto se abonará esta retribución?",
+     "opciones": [
+      "Del complemento de productividad.",
+      "Del complemento específico singular.",
+      "Del complemento de puesto.",
+      "Mediante gratificaciones por servicios extraordinarios."
+     ]
+    },
+    {
+     "n": 12,
+     "enunciado": "El órgano superior colegiado de coordinación y consulta de la política de Función Pública, así como de participación del personal al servicio de las Administraciones Públicas es:",
+     "opciones": [
+      "La Comisión de Coordinación de la Función Pública.",
+      "El Consejo Superior de la Función Pública.",
+      "El Gobierno.",
+      "La Comisión Internacional de Recursos Humanos."
+     ]
+    },
+    {
+     "n": 13,
+     "enunciado": "La retribución complementaria destinada a retribuir las condiciones particulares de algunos puestos de personal funcionario en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad, se denomina:",
+     "opciones": [
+      "Complemento de productividad.",
+      "Complemento de destino.",
+      "Complemento de dedicación exclusiva.",
+      "Complemento específico."
+     ]
+    },
+    {
+     "n": 14,
+     "enunciado": "Por lo que se refiere a las retribuciones básicas de los funcionarios de carrera, señale la afirmación correcta:",
+     "opciones": [
+      "El sueldo de todos los grupos se fija anualmente en el Acuerdo Administración-Sindicatos.",
+      "Son sueldo, trienios y gratificaciones.",
+      "El sueldo de los funcionarios de grupo A no puede superar en más de tres veces el sueldo de los funcionarios de grupo E.",
+      "Los trienios son una cuantía igual para todos los grupos, que reconoce los servicios prestados cada tres años."
+     ]
+    },
+    {
+     "n": 15,
+     "enunciado": "De acuerdo con la Ley 30/1984, entre las retribuciones complementarias de los funcionarios se encuentran:",
+     "opciones": [
+      "Las pagas extraordinarias.",
+      "Los trienios.",
+      "El sueldo.",
+      "Las gratificaciones por servicios extraordinarios."
+     ]
+    },
+    {
+     "n": 16,
+     "enunciado": "De acuerdo con la Ley 30/1984, dentro de las retribuciones complementarias de los funcionarios se encuentra:",
+     "opciones": [
+      "El complemento específico correspondiente al nivel del puesto que se desempeñe.",
+      "El complemento de destino destinado a retribuir las condiciones particulares de algunos puestos de trabajo.",
+      "El complemento de productividad.",
+      "Los trienios, consistentes en una cantidad igual para cada grupo por cada tres años de servicio en el Cuerpo o Escala."
+     ]
+    },
+    {
+     "n": 17,
+     "enunciado": "Señale la respuesta correcta, de acuerdo con lo establecido en el artículo 18 de la Ley 30/1984, de medidas para la reforma de la Función Pública, en relación con la oferta de empleo público:",
+     "opciones": [
+      "Tendrá por objeto las necesidades de recursos humanos que puedan ser cubiertas con los efectivos de personal existentes.",
+      "Las vacantes incluidas en ella precisarán de concurso previo entre quienes ya tuvieren la condición de funcionarios.",
+      "Será aprobada por el Gobierno a propuesta del Ministerio competente en materia de Función Pública.",
+      "Será aprobada por el Congreso a propuesta del Ministerio competente en materia de Función Pública."
+     ]
+    },
+    {
+     "n": 18,
+     "enunciado": "Señale cómo se retribuye la peligrosidad o penosidad de un puesto de trabajo:",
+     "opciones": [
+      "Complemento de productividad.",
+      "Complemento específico.",
+      "Complemento de destino.",
+      "Gratificación por servicios extraordinarios."
+     ]
+    },
+    {
+     "n": 19,
+     "enunciado": "De acuerdo con la Ley 30/1984, ¿qué concepto retributivo tiene como finalidad atender la especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad, exigible para el desempeño de determinados puestos de trabajo?",
+     "opciones": [
+      "Las gratificaciones extraordinarias.",
+      "El complemento de productividad.",
+      "El complemento de destino.",
+      "El complemento específico."
+     ]
+    },
+    {
+     "n": 20,
+     "enunciado": "Según la Ley 30/1984, de medidas para la reforma de la Función Pública son retribuciones complementarias:",
+     "opciones": [
+      "Los complementos de destino, específico, de productividad y las gratificaciones por servicios extraordinarios.",
+      "Los complementos de destino, específico y de productividad, pero no las gratificaciones por servicios extraordinarios.",
+      "Los complementos de destino, específico, de productividad y las indemnizaciones por razón del servicio.",
+      "Los complementos de destino, específico, de productividad, las gratificaciones y las indemnizaciones por razón del servicio."
+     ]
+    },
+    {
+     "n": 21,
+     "enunciado": "¿Qué órgano colegiado con competencias atribuidas en materia de personal al servicio de la Administración General del Estado tiene reglamentariamente asignada la función de coordinar los criterios de aplicación del régimen jurídico de la función pública?",
+     "opciones": [
+      "La Comisión Permanente de Selección.",
+      "La Comisión Paritaria del IV Convenio Único.",
+      "La Comisión Superior de Personal.",
+      "La Mesa General de Negociación de las Administraciones Públicas."
+     ]
+    },
+    {
+     "n": 22,
+     "enunciado": "Según el artículo 23 de la Ley 30/1984, el complemento específico es un concepto retributivo que:",
+     "opciones": [
+      "Está vinculado al nivel del puesto que se ocupa o, en su caso, al grado personal consolidado.",
+      "Está vinculado al puesto concreto que se desempeñe.",
+      "Es una retribución básica.",
+      "No puede superar en más de tres veces la cuantía del sueldo."
+     ]
+    },
+    {
+     "n": 23,
+     "enunciado": "Conforme a la ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública, ¿qué complemento retribuye las condiciones particulares de algunos puestos de trabajo en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad?",
+     "opciones": [
+      "Complemento específico.",
+      "Complemento de productividad.",
+      "Complemento de destino.",
+      "Complemento de responsabilidad."
+     ]
+    },
+    {
+     "n": 24,
+     "enunciado": "Conforme al artículo 23 de la ley 30/1984, de de 2 de agosto, de medidas para la reforma de la Función Pública, vigente en los términos previstos en la Disposición final cuarta del texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué complemento retribuye las condiciones particulares de algunos puestos de trabajo en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad de un puesto de trabajo?",
+     "opciones": [
+      "Complemento específico.",
+      "Complemento de productividad.",
+      "Complemento de destino.",
+      "Complemento de responsabilidad."
+     ]
+    },
+    {
+     "n": 25,
+     "enunciado": "De acuerdo con la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública, señale la respuesta correcta respecto al complemento específico:",
+     "opciones": [
+      "Se percibe en 12 pagas.",
+      "Es el correspondiente al nivel del puesto que se desempeñe.",
+      "Es una retribución básica, que se devenga con carácter fijo y periodicidad mensual.",
+      "En ningún caso podrá asignarse más de un complemento específico a cada puesto de trabajo."
+     ]
+    },
+    {
+     "n": 26,
+     "enunciado": "De conformidad con la Ley 30/1984 de medidas para la reforma de la Función Pública, señale la respuesta correcta:",
+     "opciones": [
+      "El sueldo de los funcionarios del grupo A no podrá exceder en más de dos veces al sueldo de los funcionarios del grupo E",
+      "El sueldo de los funcionarios del grupo A no podrá exceder en más de tres veces al sueldo de los funcionarios del grupo E.",
+      "El sueldo de los funcionarios del grupo A podrá exceder en más de cinco veces al sueldo de los funcionarios del grupo E.",
+      "El sueldo de los funcionarios del grupo A podrá exceder en más de tres veces al sueldo de los funcionarios del grupo E."
+     ]
+    },
+    {
+     "n": 27,
+     "enunciado": "Conforme a la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, la penosidad de determinados puestos de trabajo de personal funcionario podrá ser retribuida a través de:",
+     "opciones": [
+      "El complemento de destino.",
+      "El complemento específico.",
+      "El complemento de productividad.",
+      "Las indemnizaciones por razón del servicio."
+     ]
+    }
+   ]
+  },
+  {
+   "test": "Real Decreto 2271/2004 (Oficial)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Según el Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de personas con discapacidad, si las plazas reservadas que han sido cubiertas por personas con discapacidad no alcanzan la tasa del 3% de las plazas convocadas:",
+     "opciones": [
+      "Las plazas no cubiertas se acumularán al cupo del 5% de la oferta siguiente, con un límite máximo del 10%.",
+      "Las plazas no cubiertas se acumularán al cupo de discapacidad del turno de promoción interna de la siguiente convocatoria.",
+      "Se incrementará el porcentaje de reserva del turno de discapacidad para ese concreto Cuerpo en la siguiente OEP.",
+      "Se procederá a la convocatoria independiente de las plazas no cubiertas."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "El Sr. Gómez tiene una madre con un grado de discapacidad reconocido del 35 %, por lo que, en el momento de la elección de los destinos para el nombramiento del Sr. Gómez como funcionario de carrera en la AGE solicita que le sea adjudicada una plaza en Salamanca, localidad de residencia habitual de su madre. ¿Es posible reconocerle ese derecho?",
+     "opciones": [
+      "No; para poder reconocer dicha alteración del orden de prelación es preciso que la persona dependiente tenga reconocido un grado de discapacidad igual o superior al 45 %.",
+      "No; la alteración del orden de prelación solo está prevista para los supuestos de atención de los cónyuges y de los hijos e hijas menores con un grado de discapacidad reconocido igual o superior al 33 %.",
+      "No; la alteración del orden de prelación, en estos casos, solo está prevista cuando la persona aspirante alegue que tiene ya un destino previo en la localidad donde reside el familiar con discapacidad.",
+      "No; para poder solicitar la alteración del orden de prelación es preciso que la persona aspirante haya participado por el turno de personas con discapacidad."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "Un funcionario de nuevo ingreso tiene una discapacidad y en su solicitud de adjudicación de destinos pidió adaptaciones para su incorporación. Adjuntaba un informe sobre la necesidad de dichas adaptaciones expedido por la autoridad competente. ¿Cuál debe ser la forma de actuar del Departamento en este caso de acuerdo con la normativa vigente?",
+     "opciones": [
+      "Deberán llevarse a cabo todas las adaptaciones solicitadas para la incorporación del funcionario de nuevo ingreso.",
+      "La normativa no prevé la posibilidad de adaptaciones de puestos.",
+      "El Departamento debe valorar la adaptación que solicita y, en caso de autorizarse, llevarla a cabo y financiarla.",
+      "La Comisión de Valoración recabará al interesado, en entrevista personal, la información que estime necesaria."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "Señale la respuesta correcta en relación con el Real Decreto 2271/2004, que regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad:",
+     "opciones": [
+      "Se entiende que no es una persona con discapacidad aquella a que se le ha reconocido un grado de minusvalía inferior al 50%.",
+      "Su ámbito de aplicación excluye las pruebas selectivas por promoción interna.",
+      "Se establece un cupo de reserva no inferior al tres por ciento de las vacantes.",
+      "Se podrán realizar convocatorias en turno independiente para personas con discapacidad."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "Según el Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad, en caso de que sea preciso realizar la adaptación de un puesto de trabajo adjudicado a un empleado con discapacidad tras un proceso de selección o provisión, ¿quién deberá financiar dicha adaptación?",
+     "opciones": [
+      "El Ministerio que tenga la competencia en materia de servicios sociales.",
+      "El trabajador, debiendo contemplarse la compensación de esos gastos en el Plan de Acción Social.",
+      "El Ministerio u organismo al que esté adscrito el puesto de trabajo.",
+      "Nadie, ya que una condición para realizar la adaptación es que no genere coste."
+     ]
+    },
+    {
+     "n": 6,
+     "enunciado": "Señale la afirmación correcta sobre las pruebas selectivas de acceso de las personas con discapacidad al empleo público:",
+     "opciones": [
+      "Las pruebas selectivas tendrán idéntico contenido para todos los aspirantes, independientemente del turno por el que se opte, sin perjuicio de las adaptaciones previstas en el artículo 8 del Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad.",
+      "Las pruebas selectivas tendrán distinto contenido y grado de evaluación para los aspirantes, según el turno por el que se opte, sin perjuicio de las adaptaciones previstas en el artículo 8 del Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad.",
+      "Las adaptaciones previstas en el artículo 8 del Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad, se otorgarán de forma automática cuando sean solicitadas por los aspirantes.",
+      "Las adaptaciones previstas en el artículo 8 del Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad, se otorgarán de manera automática únicamente a los aspirantes que opten por el turno de cupo de reserva."
+     ]
+    },
+    {
+     "n": 7,
+     "enunciado": "Don Carlos García, padre de un hijo con discapacidad reconocida del 75%, solicita alterar el orden de prelación para la elección de plazas en un proceso selectivo. ¿En qué condiciones cabría aplicarle dicha alteración?",
+     "opciones": [
+      "Siempre que existan motivos de dependencia personal, dificultades de desplazamiento u otras análogas respecto a su hijo.",
+      "Siempre que la discapacidad del familiar de primer grado sea superior al 33 por ciento.",
+      "El orden de prelación para la elección de plazas no puede ser alterado en ningún supuesto.",
+      "El orden de prelación para la elección de plazas no puede ser alterado en este supuesto."
+     ]
+    },
+    {
+     "n": 8,
+     "enunciado": "De acuerdo con el Real Decreto 2271/2004, ante la solicitud de adaptación de tiempos:",
+     "opciones": [
+      "Se otorgará automáticamente, y de forma proporcional al grado de discapacidad.",
+      "El Tribunal podrá, discrecionalmente, otorgar hasta un 33% de tiempo adicional.",
+      "Solo se otorgará si procede también la adaptación de medios.",
+      "Se podrá solicitar al candidato información adicional para valorar la procedencia de la adaptación."
+     ]
+    },
+    {
+     "n": 9,
+     "enunciado": "Uno de los aspirantes, previa acreditación documental, justifica una dependencia personal y solicita alterar el orden de prelación para poder elegir uno de los puestos ubicados en Madrid. Ante esta solicitud, el órgano convocante:",
+     "opciones": [
+      "Alterará el orden de prelación para la elección de las plazas de forma que la persona con discapacidad elija en primer lugar.",
+      "Añadirá un puesto adicional en Madrid, para que ninguno de los otros aspirantes resulte perjudicado.",
+      "Alterará el orden de prelación para que la persona con discapacidad pueda obtener alguno de los destinos ofertados en Madrid.",
+      "No está previsto en la normativa la posibilidad de alterar el orden de prelación para la elección de las plazas."
      ]
     }
    ]
