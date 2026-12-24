@@ -45,7 +45,9 @@ BLOQUES = [("ambito", "Ámbito de aplicación (arts. 1 a 7)"), ("clases", "Clase
            ("rd364-4", "RD 364/1995 · Arts. 70 a 72"),
            ("rd364-5", "RD 364/1995 · Arts. 73 a 80 y disposiciones"),
            ("rd33", "RD 33/1986 · Régimen disciplinario de los funcionarios de la AGE"),
-           ("d315", "Decreto 315/1964 · Ley de Funcionarios Civiles del Estado")]
+           ("d315", "Decreto 315/1964 · Ley de Funcionarios Civiles del Estado"),
+           ("ley30", "Ley 30/1984 · Medidas para la reforma de la Función Pública"),
+           ("rd2271", "RD 2271/2004 · Acceso al empleo público y provisión de puestos de personas con discapacidad")]
 validos = {b for b, _ in BLOQUES}
 norm = lambda x: re.sub(r"\W+", "", x.lower())
 clave = lambda p: norm(p["enunciado"]) + "|" + "|".join(sorted(map(norm, p["opciones"])))
@@ -206,7 +208,7 @@ for i, (_, items) in enumerate(CLASES):
         if ids:
             casos.append({"id": "cl-" + src, "titulo": nombre, "texto": "", "corto": True, "ids": ids, "clase": i, "orden": j})
 # Cada norma anexa es un tema aparte en la app, con su único bloque; el TREBEP se queda con sus bloques y los supuestos.
-ANEXOS = ["rd365", "rd364", "rd33", "d315"]
+ANEXOS = ["rd365", "rd364", "rd33", "d315", "ley30", "rd2271"]
 TRAMOS364 = [b for b, _ in BLOQUES if b.startswith("rd364-")]
 nombres = dict(BLOQUES)
 temas = [{"id": "trebep", "nombre": "TREBEP, Estatuto Básico del Empleado Público",
