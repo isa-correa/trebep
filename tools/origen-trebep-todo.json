@@ -5524,6 +5524,721 @@
      "correcta_aula": 2
     }
    ]
+  },
+  {
+   "test": "RD 364/1995 (Autoevaluación 3)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "De conformidad con lo dispuesto en el Real Decreto 364/1995, en relación con la redistribución de efectivos no es cierto que:",
+     "opciones": [
+      "Solo es posible entre funcionarios que ocupen con carácter definitivo puestos no singularizados.",
+      "El puesto de trabajo al que se accede a través de la redistribución de efectivos tendrá carácter definitivo.",
+      "El puesto adjudicado deberá tener mismo nivel de complemento de destino y mismo complemento específico que el ocupado.",
+      "Excepcionalmente, podrá suponer cambio de municipio."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "Según el artículo 59 del Real Decreto 364/1995, acordar una redistribución de efectivos entre el Departamento y sus Organismos autónomos corresponde a:",
+     "opciones": [
+      "La Secretaría de Estado para la Administración Pública.",
+      "El Subsecretario del Departamento.",
+      "Los Presidentes o Directores del Organismo autónomo afectado.",
+      "Los Delegados del Gobierno, en el ámbito de sus respectivas competencias."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "Según el Real Decreto 364/1995, ¿qué órgano es competente para acordar la redistribución de efectivos cuando la adscripción se efectúe en el ámbito de los servicios centrales de distintos Departamentos?",
+     "opciones": [
+      "La Secretaría de Estado de Función Pública.",
+      "Los Delegados de Gobierno, en el ámbito de sus respectivas competencias.",
+      "El Subsecretario del Departamento en que se encontraran destinados.",
+      "El Director General de la Función Pública."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "Señale la respuesta correcta en relación con la reasignación de efectivos conforme al artículo 60 del Real Decreto 364/1995:",
+     "opciones": [
+      "La adscripción al puesto adjudicado por reasignación tendrá carácter provisional.",
+      "Durante las dos primeras fases la reasignación tendrá carácter obligatorio para puestos en el mismo municipio.",
+      "La segunda fase de la reasignación de efectivos tendrá una duración máxima de seis meses.",
+      "La primera fase de la reasignación de efectivos tendrá una duración máxima de tres meses."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "Según el Real Decreto 364/1995, si en la primera fase de la reasignación de efectivos un funcionario no hubiera obtenido puesto en el Ministerio donde estaba destinado, ¿quién lo podrá reasignar, a un puesto en otro Departamento ministerial, en las mismas condiciones establecidas en la primera fase?",
+     "opciones": [
+      "El Subsecretario del Departamento Ministerial donde estuviera destinado el funcionario, en el plazo de seis meses.",
+      "El Subsecretario del Departamento Ministerial donde estuviera destinado el funcionario, en el plazo de tres meses.",
+      "La Secretaría de Estado de Función Pública, en el plazo de seis meses.",
+      "La Secretaría de Estado de Función Pública, en el plazo de tres meses."
+     ]
+    },
+    {
+     "n": 6,
+     "enunciado": "El plazo máximo para resolver las 2 primeras fases de un proceso de reasignación de efectivos son:",
+     "opciones": [
+      "1ª Fase - 3 meses; 2ª fase - 3 meses.",
+      "1ª Fase - 4 meses; 2ª fase - 5 meses.",
+      "1ª Fase - 6 meses; 2ª fase- 6 meses.",
+      "1ª Fase - 6 meses; 2ª fase - 3 meses."
+     ]
+    },
+    {
+     "n": 7,
+     "enunciado": "¿A quién corresponde, en su caso, acordar la reasignación de efectivos de funcionarios de la Administración General del Estado en otras Administraciones Públicas?",
+     "opciones": [
+      "A Director General de la Función Pública.",
+      "Al Secretario de Estado de Función Pública.",
+      "Al Subsecretario del Departamento correspondiente.",
+      "A los correspondientes Departamentos ministeriales."
+     ]
+    },
+    {
+     "n": 8,
+     "enunciado": "Según el artículo 61 del Real Decreto 364/1995, señale la respuesta incorrecta respecto a la movilidad por cambio de adscripción de puestos de trabajo:",
+     "opciones": [
+      "Si la adscripción supusiera cambio de municipio, solamente podrá llevarse a cabo con la conformidad del titular del puesto.",
+      "Tendrá por objeto puestos de trabajo no singularizados.",
+      "Conlleva la movilidad de los funcionarios titulares de los puestos que sean objeto de cambio de adscripción.",
+      "En ningún caso la adscripción podrá suponer cambio de Departamento ministerial."
+     ]
+    },
+    {
+     "n": 9,
+     "enunciado": "Señale la respuesta correcta respecto a la comisión de servicios, según el artículo 64 del Real Decreto 364/1995:",
+     "opciones": [
+      "Los funcionarios en comisión de servicios percibirán las retribuciones de los puestos de trabajo que realmente desempeñan.",
+      "Si no implica cambio de residencia del funcionario, el cese y la toma de posesión deberán producirse en el plazo de un mes.",
+      "A los funcionarios en comisión de servicios se les reservará el puesto de trabajo y percibirán las retribuciones de dicho puesto.",
+      "Si no implica cambio de residencia del funcionario, el cese y la toma de posesión deberán producirse en el plazo de ocho días."
+     ]
+    },
+    {
+     "n": 10,
+     "enunciado": "Conforme al Real Decreto 364/1995, las comisiones de servicios tendrán una duración:",
+     "opciones": [
+      "Máxima de un año, prorrogable por otro en caso de no haberse cubierto el puesto con carácter definitivo.",
+      "Máxima de un año improrrogable.",
+      "Máxima de dos años, prorrogables por otro en caso de no haberse cubierto el puesto con carácter definitivo.",
+      "Máxima de dos años improrrogables."
+     ]
+    },
+    {
+     "n": 11,
+     "enunciado": "Conforme al Real Decreto 364/1995, en las comisiones de servicio de carácter forzoso que impliquen cambio de residencia, el cese y la toma de posesión, deberán producirse en el plazo de:",
+     "opciones": [
+      "30 días desde la notificación del acuerdo de comisión de servicios.",
+      "20 días desde la notificación del acuerdo de comisión de servicios.",
+      "8 días desde la notificación del acuerdo de comisión de servicios.",
+      "3 días desde la notificación del acuerdo de comisión de servicios."
+     ]
+    },
+    {
+     "n": 12,
+     "enunciado": "Según el Real Decreto 364/1995, ¿cuál es el plazo de toma de posesión de un puesto en comisión de servicios, contado desde la notificación del acuerdo de la comisión?",
+     "opciones": [
+      "Si no implica cambio de residencia del funcionario, cinco días.",
+      "Si implica cambio de residencia del funcionario, ocho días cuando la comisión de servicio sea de carácter voluntario.",
+      "Si implica cambio de residencia del funcionario, un mes cuando la comisión de servicio sea de carácter forzoso.",
+      "Si implica cambio de residencia del funcionario, cinco días."
+     ]
+    },
+    {
+     "n": 13,
+     "enunciado": "Conforme al Reglamento General de Ingreso, las comisiones de servicios de carácter forzoso se producirán:",
+     "opciones": [
+      "Cuando en un concurso un puesto se declare desierto y sea urgente para el servicio su provisión.",
+      "Las comisiones siempre tienen carácter forzoso.",
+      "Cuando haya necesidades del servicio y el puesto no pueda cubrirse mediante adscripción provisional.",
+      "No hay comisiones de carácter forzoso, todas tienen carácter voluntario."
+     ]
+    },
+    {
+     "n": 14,
+     "enunciado": "Conforme al Real Decreto 364/1995, la movilidad basada en motivos de salud o de rehabilitación, cuando estas concurran en el funcionario solicitante, estará condicionada a:",
+     "opciones": [
+      "Que el funcionario pudiese concursar en el plazo de dos años desde que ocupase la plaza a la que haya sido adscrito.",
+      "Que el funcionario hubiese desempeñado puestos similares en los últimos diez años.",
+      "Existencia de informe del servicio de prevención de riesgos laborales del Departamento u organismo donde preste servicios.",
+      "Que el funcionario tenga cónyuge o hijo a su cargo."
+     ]
+    },
+    {
+     "n": 15,
+     "enunciado": "Según el Real Decreto 364/1995, corresponde al Ministro competente en materia de Función Pública convocar, a propuesta de las Comunidades Autónomas, concursos para la provisión de puestos de trabajo de las mismas, previo informe, en su caso, de:",
+     "opciones": [
+      "La Dirección General de Gobernanza Pública.",
+      "La Dirección General de Función Pública.",
+      "Los Departamentos a los que figuren adscritos los Cuerpos o Escalas cuyos miembros puedan participar en aquellos.",
+      "El Secretario de Estado de Función Pública."
+     ]
+    },
+    {
+     "n": 16,
+     "enunciado": "En relación con la movilidad de las funcionarias víctimas de violencia de género, el cese de la misma en el puesto de origen y la toma de posesión en el nuevo puesto deberán producirse en el plazo de:",
+     "opciones": [
+      "3 días hábiles si no implica cambio de residencia, o de 1 mes si comporta cambio de residencia.",
+      "5 días hábiles si no implica cambio de residencia, o de 2 meses si comporta cambio de residencia.",
+      "3 días hábiles si no implica cambio de residencia, o de 15 días si comporta cambio de residencia.",
+      "3 días hábiles en todo caso."
+     ]
+    },
+    {
+     "n": 17,
+     "enunciado": "Señale la respuesta incorrecta. Según el artículo 62 del Real Decreto 364/1995, el reingreso al servicio activo de los funcionarios que no tengan reserva de puesto de trabajo podrá efectuarse:",
+     "opciones": [
+      "Mediante su participación en las convocatorias de concurso o de libre designación.",
+      "Mediante comisiones de servicio.",
+      "Por reasignación de efectivos para funcionarios en situación de expectativa de destino.",
+      "Por adscripción provisional, condicionada a las necesidades del servicio."
+     ]
+    },
+    {
+     "n": 18,
+     "enunciado": "Conforme al artículo 66 ter del Real Decreto 364/1995, el cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo de la funcionaria víctima de violencia de género, si comporta cambio de residencia, deberán producirse en el plazo de:",
+     "opciones": [
+      "Ocho días hábiles.",
+      "Un mes.",
+      "Treinta días naturales.",
+      "Treinta días hábiles."
+     ]
+    },
+    {
+     "n": 19,
+     "enunciado": "Conforme al RD 364/1995, ¿mediante qué técnica los funcionarios que ocupen con carácter definitivo puestos no singularizados podrán ser adscritos a otros de la misma naturaleza, nivel de complemento de destino y complemento específico?",
+     "opciones": [
+      "Redistribución de efectivos.",
+      "Reasignación de efectivos.",
+      "Movilidad por cambio de adscripción de puestos de trabajo.",
+      "Comisión de servicio forzoso."
+     ]
+    },
+    {
+     "n": 20,
+     "enunciado": "Los Planes de Empleo son un instrumento que despliega efectos en el seno de:",
+     "opciones": [
+      "La redistribución de efectivos.",
+      "La reasignación de efectivos.",
+      "La extinción de contratos laborales en los organismos autónomos y entidades públicas empresariales.",
+      "La movilidad por cambio de adscripción."
+     ]
+    },
+    {
+     "n": 21,
+     "enunciado": "En la Administración General del Estado, la movilidad o adscripción a un puesto diferente por razón de salud o rehabilitación:",
+     "opciones": [
+      "Solo se puede llevar a cabo si el funcionario ocupa su puesto con carácter definitivo.",
+      "Solo se puede llevar a cabo si el funcionario ocupa su puesto con carácter temporal.",
+      "Se puede llevar a cabo si el funcionario ocupa su puesto con carácter tanto definitivo como provisional.",
+      "En el ámbito de la Administración General del Estado no existe este tipo de movilidad."
+     ]
+    },
+    {
+     "n": 22,
+     "enunciado": "Según el Real Decreto 364/1995, para que los funcionarios de la Administración General del Estado puedan obtener destino en Administraciones de Comunidades Autónomas mediante participación en concursos para la provisión de puestos será necesario:",
+     "opciones": [
+      "El informe favorable del Departamento donde preste servicios.",
+      "El informe favorable del Ministerio al que esté adscrito el Cuerpo o Escala al que pertenezca.",
+      "Que el funcionario haya permanecido dos años en el puesto de destino desde el que participa.",
+      "Todas las respuestas anteriores son correctas."
+     ]
+    },
+    {
+     "n": 23,
+     "enunciado": "Los puestos de trabajo podrán proveerse por medio de adscripción provisional en caso de:",
+     "opciones": [
+      "Remoción o cese en un puesto de trabajo obtenido por comisión de servicios o libre designación.",
+      "Supresión del puesto de trabajo.",
+      "Reingreso al servicio activo de los funcionarios con reserva de puesto de trabajo.",
+      "Todas son correctas."
+     ]
+    },
+    {
+     "n": 24,
+     "enunciado": "Según el Real Decreto 364/1995, el puesto asignado con carácter provisional se convocará para su provisión definitiva en el plazo máximo de:",
+     "opciones": [
+      "Un año y el funcionario tendrá obligación de participar en la convocatoria, solicitando el puesto que ocupa provisionalmente.",
+      "Dos años y el funcionario tendrá obligación de participar en la convocatoria, solicitando el puesto ocupado provisionalmente.",
+      "Un año, sin que el funcionario tenga obligación de solicitar el puesto que ocupa provisionalmente.",
+      "Dos años, sin que el funcionario tenga obligación de solicitar el puesto que ocupa provisionalmente."
+     ]
+    },
+    {
+     "n": 25,
+     "enunciado": "Durante las dos primeras fases de un proceso de reasignación de efectivos el funcionario afectado percibirá:",
+     "opciones": [
+      "Las retribuciones complementarias del futuro puesto a adjudicar.",
+      "Las retribuciones del puesto que desempeñaba, salvo los trienios.",
+      "Las retribuciones básicas del puesto que desempeñaba y las retribuciones complementarias del futuro puesto a adjudicar.",
+      "Las retribuciones del puesto suprimido que desempeñaba."
+     ]
+    },
+    {
+     "n": 26,
+     "enunciado": "¿Por cuánto tiempo los Subsecretarios podrán acordar comisiones de servicio a funcionarios en ellos destinados para participar en programas de cooperación internacional al servicio de Organizaciones Internacionales, Entidades o Gobiernos extranjeros?",
+     "opciones": [
+      "Siempre por el tiempo imprescindible para poder desarrollar por completo el programa de que se trate.",
+      "Por un tiempo máximo de seis meses, salvo casos excepcionales.",
+      "La duración máxima será de un año prorrogable por otro.",
+      "No podrá exceder en ningún caso de dos años."
+     ]
+    },
+    {
+     "n": 27,
+     "enunciado": "Según el RD 364/1995, los funcionarios de la Administración del Estado podrán obtener destino en las Administraciones de las Comunidades Autónomas mediante el sistema de libre designación, siendo necesario:",
+     "opciones": [
+      "Un informe favorable del Departamento donde preste servicios.",
+      "Haber permanecido en el puesto de destino desde el que participa durante un periodo de dos años.",
+      "Haber permanecido en el puesto de destino desde el que participa durante un periodo de tres años.",
+      "Haber permanecido en el puesto desde el que participa dos años e informe favorable del Departamento donde preste servicios."
+     ]
+    },
+    {
+     "n": 28,
+     "enunciado": "¿Cuál de los siguientes órganos es competente para acordar una comisión de servicios en el ámbito de los servicios periféricos cuando implique cambio de Departamento?",
+     "opciones": [
+      "El Secretario de Estado de Función Pública.",
+      "Los Delegados del Gobierno.",
+      "Los Subsecretarios.",
+      "Los Ministros."
+     ]
+    },
+    {
+     "n": 29,
+     "enunciado": "El Reglamento General de Provisión de Puestos de Trabajo y Promoción Profesional de los Funcionarios de la Administración Civil del Estado establece una serie de formas de provisión de puestos, entre las que no se encuentra:",
+     "opciones": [
+      "El concurso-oposición.",
+      "El concurso.",
+      "La libre designación.",
+      "La comisión de servicios."
+     ]
+    },
+    {
+     "n": 30,
+     "enunciado": "A un funcionario se le concede una comisión de servicios voluntaria que comporta cambio de residencia, ¿en qué plazo deberá producirse el cese y la toma de posesión en el nuevo Centro de trabajo?",
+     "opciones": [
+      "En el plazo de treinta días desde la notificación del acuerdo.",
+      "En el plazo de ocho días desde la notificación del acuerdo.",
+      "En el plazo de diez días desde la notificación del acuerdo.",
+      "En el plazo de un mes desde la notificación del acuerdo."
+     ]
+    }
+   ]
+  },
+  {
+   "test": "RD 364/1995 (Autoevaluación 4)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Señale la respuesta incorrecta en relación con los intervalos de niveles de los puestos de trabajo que corresponden a cada Cuerpo o Escala, según el Grupo o Subgrupo en el que figuren clasificados:",
+     "opciones": [
+      "Subgrupo A2 (Nivel mínimo: 20, Nivel máximo: 26).",
+      "Subgrupo C2 (Nivel mínimo: 14, Nivel máximo: 20).",
+      "Subgrupo A1 (Nivel mínimo: 24, Nivel máximo: 30).",
+      "Subgrupo C1 (Nivel mínimo: 16, Nivel máximo: 22)."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "El reconocimiento del grado personal se efectuará por el Subsecretario del Departamento donde preste servicios el funcionario, que dictará al efecto la oportuna resolución, que será comunicada al Registro central de personal dentro de:",
+     "opciones": [
+      "Los cinco días hábiles siguientes.",
+      "Los tres días hábiles siguientes.",
+      "Los seis días hábiles siguientes.",
+      "Los tres días naturales siguientes."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "El tiempo de servicios prestado en adscripción provisional por los funcionarios removidos en puestos obtenidos por concurso o cesados en puestos de libre designación no se considerará como interrupción a efectos de consolidación del grado personal si su duración es inferior a:",
+     "opciones": [
+      "Cuatro meses.",
+      "Doce meses.",
+      "Tres meses.",
+      "Seis meses."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "Los puestos de trabajo en la Administración General del Estado y sus organismos autónomos se clasifican en:",
+     "opciones": [
+      "20 niveles.",
+      "25 niveles.",
+      "30 niveles.",
+      "35 niveles."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "De acuerdo con el artículo 70 del Real Decreto 364/1995, los funcionarios que obtengan un puesto de trabajo superior en más de dos niveles al correspondiente a su grado personal, consolidarán:",
+     "opciones": [
+      "Cada tres años de servicios continuados el grado superior en dos niveles al que poseyesen.",
+      "Cada dos años de servicios continuados el grado superior en dos niveles al que poseyesen.",
+      "Cada dos de servicios continuados el grado superior en tres niveles al que poseyesen.",
+      "Cada año de servicio continuado el grado superior en dos niveles al que poseyesen."
+     ]
+    },
+    {
+     "n": 6,
+     "enunciado": "El tiempo de permanencia en servicios especiales será computado, a efectos de adquisición del grado personal, como prestado en:",
+     "opciones": [
+      "El puesto desempeñado en la situación de servicios especiales.",
+      "El último puesto desempeñado en la situación de servicio activo.",
+      "El primer puesto desempeñado tras reingresar al servicio activo.",
+      "El tiempo de permanencia en servicios especiales no computa a efectos de adquisición del grado personal."
+     ]
+    },
+    {
+     "n": 7,
+     "enunciado": "El grado personal comporta el derecho a la percepción:",
+     "opciones": [
+      "Como mínimo, del complemento específico de los puestos del nivel correspondiente al mismo.",
+      "Como mínimo, del complemento de destino de los puestos del nivel correspondiente al mismo.",
+      "Como máximo, del complemento específico de los puestos del nivel correspondiente al mismo.",
+      "Como máximo, del complemento de destino de los puestos del nivel correspondiente al mismo."
+     ]
+    },
+    {
+     "n": 8,
+     "enunciado": "¿Es correcto que un funcionario del Subgrupo A2 desempeñe un puesto que tenga asignado un nivel 27?",
+     "opciones": [
+      "Es correcto.",
+      "Es incorrecto, aunque admite excepciones.",
+      "Es correcto, siempre que el puesto de trabajo lo haya obtenido en comisión de servicios.",
+      "Es incorrecto."
+     ]
+    },
+    {
+     "n": 9,
+     "enunciado": "Todos los funcionarios adquirirán un grado personal por el desempeño de uno o más puestos del nivel correspondiente durante:",
+     "opciones": [
+      "Tres años continuados o cuatro con interrupción.",
+      "Un tiempo razonablemente prudencial.",
+      "Un año continuado o dos con interrupción.",
+      "Dos años continuados o tres con interrupción."
+     ]
+    },
+    {
+     "n": 10,
+     "enunciado": "Los intervalos de niveles de puestos de trabajo que van del 14 al 18 y del 20 al 26 son los correspondientes a los Subgrupos:",
+     "opciones": [
+      "C2 y C1, respectivamente.",
+      "C1 y A2, respectivamente.",
+      "C2 y A2, respectivamente.",
+      "C1 y A1, respectivamente."
+     ]
+    },
+    {
+     "n": 11,
+     "enunciado": "Si durante el tiempo en que el funcionario desempeña un puesto se modificase el nivel del mismo:",
+     "opciones": [
+      "No cabe la modificación del nivel de un puesto de trabajo mientras el mismo se encuentre ocupado.",
+      "El tiempo de desempeño se computará con el nivel más bajo en que dicho puesto hubiera estado clasificado.",
+      "El tiempo de desempeño se computará con el nivel en que dicho puesto hubiera estado clasificado en cada momento.",
+      "El tiempo de desempeño se computará con el nivel más alto en que dicho puesto hubiera estado clasificado."
+     ]
+    },
+    {
+     "n": 12,
+     "enunciado": "Según el Real Decreto 364/1995, los funcionarios consolidarán necesariamente como grado personal inicial el correspondiente al nivel del puesto de trabajo adjudicado tras la superación el proceso selectivo, salvo que:",
+     "opciones": [
+      "Con carácter voluntario pasen a desempeñar un puesto de nivel igual o superior.",
+      "Con carácter voluntario pasen a desempeñar un puesto de nivel inferior.",
+      "Como consecuencia de una redistribución de efectivos pasen a desempeñar un puesto de nivel inferior.",
+      "Como consecuencia de la supresión de su puesto de trabajo pasen a desempeñar un puesto de nivel inferior."
+     ]
+    },
+    {
+     "n": 13,
+     "enunciado": "Indique en cuál de los siguientes casos NO se computará el tiempo transcurrido a efectos de la adquisición del grado personal que tuviera en proceso de consolidación:",
+     "opciones": [
+      "Cuando el funcionario se encuentren en las dos primeras fases de reasignación de efectivos.",
+      "Cuando el funcionario se encuentren en la situación de expectativa de destino.",
+      "En caso de supresión de puestos de trabajo o alteración de su contenido.",
+      "En caso de remoción del puesto obtenido por concurso o cese en puestos de libre designación."
+     ]
+    },
+    {
+     "n": 14,
+     "enunciado": "De acuerdo con el Real Decreto 364/1995, el reconocimiento del grado personal se efectuará por:",
+     "opciones": [
+      "El Secretario de Estado de Función Pública.",
+      "El Subsecretario del Departamento donde preste servicios el funcionario.",
+      "El Jefe del Registro Central de personal.",
+      "El Director General de la Función Pública."
+     ]
+    },
+    {
+     "n": 15,
+     "enunciado": "Indique en cuál de los siguientes casos podría un funcionario obtener un puesto de trabajo no incluido en los niveles del intervalo correspondiente al Grupo en el que figure clasificado su Cuerpo o Escala:",
+     "opciones": [
+      "En caso de adscripción provisional por supresión del puesto.",
+      "En caso de reasignación de efectivos como consecuencia de un plan de empleo.",
+      "En caso de redistribución de efectivos, por necesidades del servicio.",
+      "En ninguno de los supuestos anteriores."
+     ]
+    },
+    {
+     "n": 16,
+     "enunciado": "Conforme al Real Decreto Ley 6/2023, de 19 de diciembre, un funcionario perteneciente a un Cuerpo clasificado en el Subgrupo A1 podrá ocupar un puesto de trabajo incluido en el siguiente intervalo de niveles:",
+     "opciones": [
+      "Mínimo 20, máximo 26.",
+      "Mínimo 22, máximo 28.",
+      "Mínimo 24, máximo 30.",
+      "Mínimo 20, máximo 30."
+     ]
+    },
+    {
+     "n": 17,
+     "enunciado": "Conforme al Real Decreto Ley 6/2023, de 19 de diciembre, un funcionario perteneciente a un Cuerpo clasificado en el Grupo B podrá ocupar un puesto de trabajo incluido en el siguiente intervalo de niveles:",
+     "opciones": [
+      "Mínimo 22, máximo 28.",
+      "Mínimo 20, máximo 26.",
+      "Mínimo 16, máximo 26.",
+      "Mínimo 18, máximo 24."
+     ]
+    },
+    {
+     "n": 18,
+     "enunciado": "Conforme al Real Decreto Ley 6/2023, de 19 de diciembre, un funcionario perteneciente a un Cuerpo clasificado en el Subgrupo C1 podrá ocupar un puesto de trabajo incluido en el siguiente intervalo de niveles:",
+     "opciones": [
+      "Mínimo 16, máximo 22.",
+      "Mínimo 16, máximo 24.",
+      "Mínimo 16, máximo 26.",
+      "Mínimo 11, máximo 22."
+     ]
+    },
+    {
+     "n": 19,
+     "enunciado": "Conforme al Real Decreto Ley 6/2023, un funcionario perteneciente a un Cuerpo clasificado en el Subgrupo A2 podrá ocupar un puesto de trabajo incluido en el siguiente intervalo de niveles:",
+     "opciones": [
+      "Mínimo 20, máximo 26.",
+      "Mínimo 18, máximo 24.",
+      "Mínimo 22, máximo 28.",
+      "Mínimo 18, máximo 24."
+     ]
+    },
+    {
+     "n": 20,
+     "enunciado": "Conforme al Real Decreto Ley 6/2023, un puesto de trabajo de nivel 15 podrá ser ocupado por un funcionario que pertenezca a un Cuerpo o Escala clasificado en los Subgrupos:",
+     "opciones": [
+      "C1 o C2.",
+      "C1, exclusivamente.",
+      "C2, exclusivamente.",
+      "A2 o C1."
+     ]
+    },
+    {
+     "n": 21,
+     "enunciado": "Conforme al Real Decreto Ley 6/2023, un puesto de trabajo de nivel 18 podrá ser ocupado por un funcionario que pertenezca a un Cuerpo o Escala clasificado en:",
+     "opciones": [
+      "El Grupo B o en los Subgrupos A2, C1 o C2.",
+      "El Grupo B o en los Subgrupos C1 o C2.",
+      "El Grupo B o en los Subgrupos A1 o A2.",
+      "En los Subgrupos A2, C1 o C2."
+     ]
+    },
+    {
+     "n": 22,
+     "enunciado": "Según el artículo 72 del Real Decreto 364/1995, se atribuirá el desempeño provisional de un puesto de trabajo, de acuerdo con las previsiones establecidas en el presente Reglamento, a:",
+     "opciones": [
+      "Los funcionarios cesados en puestos de libre designación.",
+      "Los funcionarios removidos de los puestos obtenidos por concurso.",
+      "Los funcionarios cuyo puesto de trabajo haya sido suprimido.",
+      "En todos los supuestos anteriores se atribuirá el desempeño provisional de un puesto de trabajo."
+     ]
+    },
+    {
+     "n": 23,
+     "enunciado": "A los funcionarios cesados en puestos de libre designación se les atribuirá el desempeño provisional de un puesto de trabajo de acuerdo con las previsiones establecidas en el presente Reglamento. Dicha atribución se llevará a cabo por:",
+     "opciones": [
+      "Los Subsecretarios, en el ámbito de su Departamento.",
+      "Los Ministros, en el ámbito de su Departamento.",
+      "Los Ministros, entre el Departamento y sus Organismos autónomos.",
+      "Los Presidentes o Directores de Organismos autónomos, entre su Organismo autónomo y el Departamento."
+     ]
+    },
+    {
+     "n": 24,
+     "enunciado": "Los funcionarios que cesen en el desempeño de los puestos de trabajo por alteración de su contenido continuarán percibiendo, en tanto se les atribuya otro puesto las retribuciones complementarias correspondientes al de procedencia:",
+     "opciones": [
+      "Durante un plazo máximo de tres meses.",
+      "Durante un plazo máximo de seis meses.",
+      "Durante un plazo máximo de doce meses.",
+      "Durante un plazo mínimo de seis meses."
+     ]
+    },
+    {
+     "n": 25,
+     "enunciado": "Señale la respuesta correcta en relación con los funcionarios removidos de su puesto de trabajo por una falta de capacidad para su desempeño manifestada por rendimiento insuficiente, que no comporte inhibición:",
+     "opciones": [
+      "Continuarán percibiendo, en tanto se les atribuya otro puesto, las retribuciones complementarias del puesto de procedencia.",
+      "Continuarán percibiendo, durante un plazo de tres meses, las retribuciones complementarias del puesto de procedencia.",
+      "Se computará el tiempo transcurrido en dichas circunstancias a efectos de adquisición del grado en proceso de consolidación.",
+      "No se considerará como interrupción a efectos de consolidación del grado personal si su duración es inferior a seis meses."
+     ]
+    }
+   ]
+  },
+  {
+   "test": "RD 364/1995 (Autoevaluación 5)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Para participar en pruebas de promoción interna los funcionarios deberán tener una antigüedad en el Cuerpo a que pertenezcan el día de la finalización del plazo de presentación de solicitudes de, al menos:",
+     "opciones": [
+      "Un año.",
+      "Dos años.",
+      "Cinco años.",
+      "Diez años."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "¿Quién podrá determinar los Cuerpos de la Administración General del Estado, a los que se pueda acceder por el procedimiento de promoción a Cuerpos del mismo grupo de titulación, cuando se deriven ventajas para la gestión de los servicios?",
+     "opciones": [
+      "El Ministerio competente en materia de Función Pública.",
+      "El Gobierno, a propuesta del Ministro competente en materia de Función Pública.",
+      "La Dirección General de la Función Pública.",
+      "El Ministerio de Economía y Hacienda."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "De conformidad con el Real Decreto 364/1995, las vacantes convocadas para promoción interna que queden desiertas:",
+     "opciones": [
+      "Se acumularán a los que se ofrezcan al resto de los aspirantes de acceso libre en todo caso.",
+      "Se acumularán a las siguientes convocatorias de promoción interna.",
+      "Se declararán nulas y sin efectos.",
+      "Se acumularán a las que se ofrezcan al resto de aspirantes de acceso libre, salvo en el caso de convocatorias independientes."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "Según el Real Decreto 364/1995, la promoción interna se efectuará mediante:",
+     "opciones": [
+      "El sistema de oposición o libre designación.",
+      "Libre designación o adscripción provisional.",
+      "El sistema de oposición o concurso oposición.",
+      "El sistema de concurso-oposición o libre designación."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "¿Quién podrá autorizar que las pruebas de promoción interna puedan llevarse a cabo en convocatorias independientes de las de ingreso, por conveniencia de la planificación general de los recursos humanos?",
+     "opciones": [
+      "La Comisión Permanente de Selección.",
+      "La Dirección General de la Función Pública.",
+      "El Gobierno o el órgano competente de las demás Administraciones Públicas.",
+      "El Secretario de Estado de Función Pública."
+     ]
+    },
+    {
+     "n": 6,
+     "enunciado": "Conforme al Real Decreto 364/1995, los funcionarios de promoción interna podrán conservar el grado personal consolidado en el Cuerpo de procedencia:",
+     "opciones": [
+      "De oficio, siempre que se encuentre incluido en el intervalo de niveles correspondiente al Cuerpo al que accedan.",
+      "A petición propia, siempre que se encuentre incluido en el intervalo de niveles correspondiente al Cuerpo al que accedan.",
+      "De oficio, aun cuando no se encuentre incluido en el intervalo de niveles correspondiente al Cuerpo al que accedan.",
+      "A petición propia, aun cuando no se encuentre incluido en el intervalo de niveles correspondiente al Cuerpo al que accedan."
+     ]
+    },
+    {
+     "n": 7,
+     "enunciado": "Los funcionarios de carrera en servicio activo que accedan a un nuevo cuerpo o Escala tendrán derecho, a partir de la toma de posesión, a un permiso retribuido de:",
+     "opciones": [
+      "Tres días hábiles, con independencia de que el nuevo destino implique o no cambio de residencia.",
+      "Un mes, si el destino implica cambio de residencia.",
+      "Un mes, con independencia de que el nuevo destino implique o no cambio de residencia.",
+      "Tres días naturales, si el destino no implica cambio de residencia."
+     ]
+    },
+    {
+     "n": 8,
+     "enunciado": "Según el Real Decreto 364/1995, ¿a quién corresponde autorizar que a los funcionarios de promoción interna se les adjudique, tras la superación del proceso selectivo, el puesto que vinieran desempeñando?",
+     "opciones": [
+      "Al Ministerio competente en materia de Función Pública.",
+      "Al Director General de la Función Pública.",
+      "Al Ministerio u organismo en el que estén destinados los aspirantes aprobados.",
+      "Al Gobierno."
+     ]
+    },
+    {
+     "n": 9,
+     "enunciado": "Indique la respuesta correcta respecto a la fase de concurso en el acceso por promoción interna mediante concurso-oposición:",
+     "opciones": [
+      "La puntuación obtenida podrá aplicarse para superar la fase de oposición.",
+      "En ningún caso podrá fijarse una puntuación mínima para acceder a la fase de oposición.",
+      "La puntuación obtenida no podrá aplicarse para superar los ejercicios de la fase de oposición.",
+      "La participación de los aspirantes en la fase de concurso tendrá carácter opcional."
+     ]
+    },
+    {
+     "n": 10,
+     "enunciado": "Para participar en pruebas de promoción interna los funcionarios deberán tener una antigüedad de, al menos:",
+     "opciones": [
+      "Un año en el Cuerpo a que pertenezcan el día de la finalización del plazo de presentación de solicitudes de participación.",
+      "Dos años en el Cuerpo a que pertenezcan el día de publicación de la convocatoria de las pruebas selectivas.",
+      "Cinco años en el Cuerpo a que pertenezcan el día publicación de la convocatoria de las pruebas selectivas.",
+      "Dos años en el Cuerpo a que pertenezcan el día de la finalización del plazo de presentación de solicitudes de participación."
+     ]
+    },
+    {
+     "n": 11,
+     "enunciado": "El ascenso desde un cuerpo o escala de un Subgrupo, o Grupo de clasificación profesional en el supuesto de que éste no tenga Subgrupo, a otro superior, se denomina:",
+     "opciones": [
+      "Carrera horizontal.",
+      "Carrera vertical.",
+      "Promoción interna vertical.",
+      "Promoción interna horizontal."
+     ]
+    },
+    {
+     "n": 12,
+     "enunciado": "El acceso a cuerpos o escalas del mismo Subgrupo profesional se denomina:",
+     "opciones": [
+      "Carrera horizontal.",
+      "Carrera vertical.",
+      "Promoción interna vertical.",
+      "Promoción interna horizontal."
+     ]
+    },
+    {
+     "n": 13,
+     "enunciado": "De acuerdo con el Real Decreto 364/1995, ¿cuál de los siguientes NO es un sistema selectivo de promoción interna?",
+     "opciones": [
+      "La oposición.",
+      "El concurso.",
+      "El concurso-oposición.",
+      "Todos los anteriores son sistemas selectivos de promoción interna."
+     ]
+    },
+    {
+     "n": 14,
+     "enunciado": "Señale la respuesta correcta en relación con los procedimientos de promoción interna:",
+     "opciones": [
+      "Las pruebas deberán llevarse a cabo en convocatorias independientes de las de ingreso.",
+      "En el sistema de concurso-oposición las convocatorias fijarán una puntuación mínima para acceder a la fase de oposición.",
+      "La puntuación obtenida en la fase de concurso podrá aplicarse para superar los ejercicios de la fase de oposición.",
+      "Las pruebas estarán sometidas al principio de publicidad."
+     ]
+    },
+    {
+     "n": 15,
+     "enunciado": "Conforme a la Disposición adicional novena del Real Decreto 364/1995, en pruebas de promoción interna vertical desde Cuerpos del C2 a Cuerpos del C1, el requisito de titulación podrá sustituirse por una antigüedad en un Cuerpo o Escala del C2:",
+     "opciones": [
+      "De dos años.",
+      "De tres años.",
+      "De siete años.",
+      "De diez años."
+     ]
+    }
+   ]
   }
  ],
  "trebep_oficiales": [
@@ -10210,6 +10925,431 @@
       "Secretario de un Consejero del Consejo de Seguridad Nuclear."
      ],
      "correcta_aula": 2
+    }
+   ]
+  },
+  {
+   "test": "RD 364/1995 (Oficial 3)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Según el artículo 61 del Real Decreto 364/1995, ¿sería posible la adscripción de los puestos de trabajo no singularizados y de los funcionarios titulares de los mismos de un Ministerio a otro de nueva creación?",
+     "opciones": [
+      "Sí, mediante reasignación de efectivos.",
+      "Sí, mediante redistribución de efectivos.",
+      "Sí, mediante movilidad por cambio de adscripción de puestos de trabajo.",
+      "Sí, mediante reingreso al servicio activo."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "El Subsecretario del Ministerio acuerda que dos de sus funcionarios participen durante tres meses en una misión de cooperación internacional en materia de inmigración en un Gobierno extranjero. Podrán hacerlo:",
+     "opciones": [
+      "Únicamente si son declarados en la situación administrativa de servicios especiales.",
+      "A través de la figura de adscripción provisional, si lo autoriza previamente la Secretaría de Estado de Función Pública",
+      "A través de la figura de comisión de servicios siempre que conste el interés de la Administración, conforme a los criterios que establezca el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.",
+      "Si, siempre que previamente soliciten una excedencia por prestación de servicios en el sector público."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "De acuerdo con el Real Decreto 364/1995, ¿qué órgano es competente para acordar la comisión de servicios a la Administración de Aduanas de Madrid-Barajas teniendo en cuenta que los funcionarios que van a ser adscritos provienen del mismo Ministerio?",
+     "opciones": [
+      "El Delegado del Gobierno.",
+      "El correspondiente Subsecretario.",
+      "La Dirección General de la Función Pública.",
+      "La Secretaría de Estado de Función Pública."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "De conformidad con lo previsto en el Real Decreto 364/1995, una vez removido un funcionario del puesto de trabajo obtenido por concurso, la Administración:",
+     "opciones": [
+      "Le asignará a otro puesto de trabajo, en comisión de servicios.",
+      "Le asignará a otro puesto de trabajo, por redistribución de efectivos.",
+      "Le asignará a otro puesto de trabajo, por reasignación de efectivos.",
+      "Le asignará a otro puesto de trabajo, por adscripción provisional."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "Tras una reestructuración ministerial se cesa a un Subdirector General que antes de su nombramiento ocupaba un puesto nivel 28, teniendo consolidado un grado personal nivel 26. ¿A qué puesto se le adscribirá provisionalmente tras su cese?",
+     "opciones": [
+      "A un puesto con un nivel no inferior a 26.",
+      "A un puesto con un nivel no inferior a 28.",
+      "A un puesto de nivel 26 en todo caso.",
+      "A un puesto de nivel no inferior a 24."
+     ]
+    },
+    {
+     "n": 6,
+     "enunciado": "Los funcionarios cuyo puesto de trabajo sea objeto de supresión como consecuencia de un Plan de Empleo podrán ser destinados a otro puesto de trabajo por el siguiente procedimiento:",
+     "opciones": [
+      "Comisión de servicios.",
+      "Nombramiento provisional.",
+      "Redistribución de efectivos.",
+      "Reasignación de efectivos."
+     ]
+    },
+    {
+     "n": 7,
+     "enunciado": "De los siguientes sistemas de provisión de puestos de trabajo, tienen carácter forzoso por necesidades del servicio:",
+     "opciones": [
+      "La redistribución de efectivos.",
+      "El concurso por razón de interés público.",
+      "La libre designación.",
+      "La excedencia forzosa."
+     ]
+    },
+    {
+     "n": 8,
+     "enunciado": "Según el Real Decreto 364/1995, los puestos podrán proveerse por adscripción provisional, entre otras causas:",
+     "opciones": [
+      "Cuando no sea posible proveerlo mediante una comisión de servicios, por no autorizarla el superior jerárquico.",
+      "Por necesidades del servicio, cuando sea necesario cubrir el puesto.",
+      "Por supresión del puesto de trabajo.",
+      "Porque el funcionario deba moverse a otra unidad de forma rápida."
+     ]
+    },
+    {
+     "n": 9,
+     "enunciado": "Conforme al Reglamento General de ingreso, las comisiones de servicio de carácter forzoso se producirán:",
+     "opciones": [
+      "Cuando en un concurso un puesto se declare desierto y sea urgente para el servicio su provisión.",
+      "Las comisiones siempre tienen carácter forzoso.",
+      "Cuando haya necesidades del servicio y el puesto no pueda cubrirse mediante adscripción provisional.",
+      "No hay comisiones de carácter forzoso, todas tienen carácter voluntario."
+     ]
+    },
+    {
+     "n": 10,
+     "enunciado": "Según el Reglamento General de ingreso, la movilidad por razones de salud o rehabilitación, cuando concurra directamente en el funcionario solicitante, estará condicionada:",
+     "opciones": [
+      "A que el funcionario pudiese concursar en el plazo de 2 años desde que ocupase la plaza a la que haya sido adscrito.",
+      "A que el funcionario hubiese desempeñado puestos similares en los últimos 10 años.",
+      "A la existencia de informe del Servicio de prevención de riesgos laborales del departamento donde preste servicios.",
+      "A que el funcionario padezca una enfermedad propia, no siendo posible en caso de enfermedad de un familiar."
+     ]
+    },
+    {
+     "n": 11,
+     "enunciado": "Según el Real Decreto 364/1995, ¿en cuál de estos supuestos puede proveerse un puesto de trabajo por adscripción provisional?",
+     "opciones": [
+      "Por razones de urgente e inaplazable necesidad, por un funcionario que reúna los requisitos para su desempeño.",
+      "Por el reingreso al servicio activo de los funcionarios con reserva de puesto de trabajo.",
+      "Transcurridos dos años de desempeño de un puesto en comisión de servicios sin que se haya cubierto con carácter definitivo.",
+      "Por la remoción o cese en un puesto de trabajo obtenido por libre designación."
+     ]
+    },
+    {
+     "n": 12,
+     "enunciado": "Según el Real Decreto 364/1995, ¿cuál es el plazo de toma de posesión de un puesto en comisión de servicios?",
+     "opciones": [
+      "Si no implica cambio de residencia, 3 días; si implica cambio de residencia, 10 días en las voluntarias y 30 en las forzosas.",
+      "Si no implica cambio de residencia, 3 días; si implica cambio de residencia, 8 días en las voluntarias y 30 en las forzosas.",
+      "Si no implica cambio de residencia, 8 días; si implica cambio de residencia, 10 días en las voluntarias y 30 en las de forzosas.",
+      "Si no implica cambio de residencia, 8 días; si implica cambio de residencia,15 días en las voluntarias y 30 en las forzosas."
+     ]
+    },
+    {
+     "n": 13,
+     "enunciado": "Según el artículo 64 del RD 364/1995, ¿cuándo se puede cubrir una vacante con una comisión de servicios forzosa?",
+     "opciones": [
+      "Cuando se considere urgente su cobertura y, celebrado concurso para la provisión de la vacante, esta haya quedado desierta.",
+      "Cuando se considere la cobertura de urgente e inaplazable necesidad y no existan voluntarios para la comisión de servicios.",
+      "Cuando el servicio haya sido definido como prioritario en la Oferta de Empleo Público y no existan voluntarios.",
+      "Cuando su cobertura sea considerada tan urgente que no sea posible esperar a que finalice la tramitación de un concurso."
+     ]
+    },
+    {
+     "n": 14,
+     "enunciado": "El nombramiento de un funcionario que reingresa al servicio activo desde la situación administrativa de excedencia voluntaria por interés particular podrá efectuarse través del procedimiento de:",
+     "opciones": [
+      "Comisión de servicios.",
+      "Adscripción provisional.",
+      "Atribución temporal de funciones.",
+      "Redistribución de efectivos."
+     ]
+    },
+    {
+     "n": 15,
+     "enunciado": "Un funcionario de otra Dirección General solicita un traslado por motivos de salud. Desde la Subdirección General de Recursos Humanos se estudia la posibilidad de que se incorpore en un puesto de trabajo en la unidad deficitaria. En este caso, debe existir un puesto vacante dotado presupuestariamente de necesaria provisión que, además, deberá:",
+     "opciones": [
+      "Tener un nivel de complemento de destino y específico no superior al puesto de origen.",
+      "Tener el mismo nivel de complemento de destino y específico que el puesto de origen.",
+      "Tener un nivel de complemento de destino y específico inferior al puesto de origen.",
+      "Coincidir en todas las características con el puesto de origen."
+     ]
+    },
+    {
+     "n": 16,
+     "enunciado": "¿Cuál de los siguientes supuestos se corresponde con la \"atribución temporal de funciones\"?",
+     "opciones": [
+      "El desempeño temporal de funciones especiales no asignadas a los puestos incluidos en las relaciones de puestos de trabajo.",
+      "La asignación temporal de un puesto cuando, celebrado concurso para la provisión de una vacante, ésta se declare desierta.",
+      "La adscripción de un funcionario a un puesto de trabajo vacante cuando por necesidades del servicio resulte imprescindible.",
+      "El desempeño provisional de funciones propias de puestos de trabajo creados como consecuencia de un Plan de Empleo."
+     ]
+    },
+    {
+     "n": 17,
+     "enunciado": "Se decide llevar a cabo una redistribución de efectivos desde un Organismo Autónomo con sede en Murcia a Servicios Centrales del Ministerio. El órgano competente para acordarla será:",
+     "opciones": [
+      "El titular de la Secretaría de Estado de Función Pública.",
+      "El titular de la Subsecretaría del Departamento al que está adscrito el Organismo Autónomo.",
+      "El Presidente del Organismo Autónomo.",
+      "El titular de la Delegación del Gobierno."
+     ]
+    },
+    {
+     "n": 18,
+     "enunciado": "Se pretende acordar la movilidad de una funcionaria por cambio de adscripción de su puesto de trabajo desde Orense a Lugo. La funcionaria no está conforme con el cambio propuesto. Según el artículo 61 del Real Decreto 364/1995, ¿podría llevarse a cabo su movilidad y un cambio de adscripción de su puesto?",
+     "opciones": [
+      "Sí, siempre que esté debidamente motivada.",
+      "No, si la adscripción supone cambio de municipio solamente puede llevarse a cabo con la conformidad de la titular del puesto.",
+      "Sí, siempre que se trate de unidades administrativas de la misma Dirección General.",
+      "No, dado que el cambio de adscripción de puestos solo se puede llevar a cabo cuando el puesto esté vacante."
+     ]
+    },
+    {
+     "n": 19,
+     "enunciado": "¿Qué modalidad de provisión de puestos de trabajo, que no reviste carácter definitivo, prevé la normativa para el reingreso al servicio activo de un funcionario en una situación de excedencia sin reserva de puesto de trabajo?",
+     "opciones": [
+      "La comisión de servicios.",
+      "La adscripción provisional.",
+      "La atribución temporal de funciones.",
+      "La expectativa de destino."
+     ]
+    },
+    {
+     "n": 20,
+     "enunciado": "Según el Real Decreto 364/1995, si una comisión de servicios implica cambio de residencia, el plazo para la toma de posesión será de:",
+     "opciones": [
+      "Cinco días en las comisiones de carácter voluntario y treinta en las de carácter forzoso.",
+      "Diez días en las comisiones de carácter voluntario y de treinta en las de carácter forzoso.",
+      "Cinco días en las comisiones de carácter voluntario y de veinte en las de carácter forzoso.",
+      "Ocho días en las comisiones de carácter voluntario y de treinta en las de carácter forzoso."
+     ]
+    },
+    {
+     "n": 21,
+     "enunciado": "Según Real Decreto 364/1995, ¿pueden los funcionarios de la AGE obtener destino en las Administraciones de las Comunidades Autónomas mediante comisiones de servicios de carácter voluntario?",
+     "opciones": [
+      "No, solo podrán acceder a través de obtención de destinos definitivos (concurso o libre designación).",
+      "Sí, pero solo en el caso de existencia de convenio entre el Estado y la Comunidad Autónoma.",
+      "Sí, a petición de las Administraciones de las Comunidades Autónomas, con autorización de los Departamentos Ministeriales.",
+      "Sí, si se incluye mediante un procedimiento de transferencia de competencias."
+     ]
+    },
+    {
+     "n": 22,
+     "enunciado": "De acuerdo con el artículo 63 del Real Decreto 364/1995, de 10 de marzo, los puestos de trabajo podrán proveerse por adscripción provisional únicamente en los siguientes supuestos:",
+     "opciones": [
+      "Remoción o cese en un puesto obtenido por concurso o libre designación, supresión de puestos o reingreso al servicio activo.",
+      "Remoción en puestos obtenidos por concurso o cese en puestos adjudicados mediante libre designación, únicamente.",
+      "Remoción o cese en puestos obtenidos por concurso o libre designación, así como en supuestos de movilidad voluntaria.",
+      "Remoción o cese en puestos de trabajo, reingreso al servicio activo y cambios de adscripción derivados de Planes de Empleo."
+     ]
+    }
+   ]
+  },
+  {
+   "test": "RD 364/1995 (Oficial 4)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Los funcionarios, con independencia del puesto que desempeñen, tienen derecho a la percepción del complemento de destino:",
+     "opciones": [
+      "Correspondiente a aquellos puestos de trabajo no inferiores en dos niveles a su grado personal.",
+      "Correspondiente a aquellos puestos de trabajo del nivel de su grado personal.",
+      "Correspondiente al último puesto desempeñado.",
+      "Correspondiente a su grado individual."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "A efectos de consolidación del grado personal:",
+     "opciones": [
+      "El tiempo de permanencia en servicios especiales se computa como prestado en el puesto asignado al volver al servicio activo.",
+      "Se tendrá en cuenta el desempeño de uno o más puestos del nivel correspondiente durante dos años con interrupción.",
+      "Será computable el desempeño de un puesto en comisión de servicios una vez se adquiera el puesto con carácter definitivo.",
+      "No se computará el tiempo transcurrido en las dos primeras fases de reasignación de efectivos."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "Según el Real Decreto 364/1995, los funcionarios consolidarán necesariamente como grado personal inicial el correspondiente al nivel del puesto de trabajo adjudicado tras la superación del proceso selectivo, salvo que:",
+     "opciones": [
+      "Se les asigne en comisión de servicios de carácter forzoso un puesto de trabajo de nivel superior.",
+      "Sean objeto de un Plan de ordenación de empleo y sean reasignados a otro puesto de nivel de complemento de destino inferior.",
+      "Soliciten el reconocimiento de un grado superior.",
+      "Voluntariamente pasen a desempeñar un puesto de nivel inferior, en cuyo caso consolidarán el correspondiente a este último."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "Como consecuencia de una reestructuración, se suprimen varios puestos de trabajo del Ministerio. Conforme al Real Decreto 364/95, los funcionarios que han cesado como consecuencia de la misma continuarán percibiendo, en tanto se les atribuya otro puesto, las retribuciones complementarias correspondientes al de procedencia durante un plazo máximo de:",
+     "opciones": [
+      "Tres meses.",
+      "Seis meses.",
+      "Un mes.",
+      "Cinco meses."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "Una funcionaria que tomó posesión hace un año y medio en su puesto de Jefa de Sección Técnica de Nivel 24 comunica que ha sido elegida diputada en la Asamblea de Madrid. ¿Cuándo consolidará el grado 24?",
+     "opciones": [
+      "Como el desempeño de su puesto de trabajo se ve interrumpido, transcurridos 3 años desde su toma de posesión.",
+      "Al tratarse de una situación de servicios especiales, cuando reingrese y complete 2 años del servicio activo.",
+      "Al tratarse de una situación de excedencia, no consolidará el grado hasta que reingrese al servicio activo.",
+      "Al tratarse de una situación de servicios especiales, cuando se cumplan dos años desde su toma de posesión."
+     ]
+    },
+    {
+     "n": 6,
+     "enunciado": "El reconocimiento del grado personal de los funcionarios se efectúa por:",
+     "opciones": [
+      "El Subsecretario del Ministerio de Administraciones Públicas.",
+      "El Director General de la Función Pública.",
+      "El Subsecretario del Ministerio donde preste servicios el funcionario.",
+      "El Secretario General para la Administración Pública."
+     ]
+    },
+    {
+     "n": 7,
+     "enunciado": "El Real Decreto 364/1995, de 10 de marzo, determina que el grado personal comporta el derecho a la percepción como mínimo de un complemento del puesto del nivel correspondiente al mismo. ¿Cuál es ese complemento?",
+     "opciones": [
+      "El complemento específico.",
+      "El complemento de destino.",
+      "El complemento de productividad.",
+      "El complemento por dedicación exclusiva."
+     ]
+    },
+    {
+     "n": 8,
+     "enunciado": "El Real Decreto 364/1995 regula la consolidación del grado personal y establece al respecto que:",
+     "opciones": [
+      "Los puestos de trabajo se clasifican en veinte niveles.",
+      "El tiempo de servicios prestado en adscripción provisional por los funcionarios removidos en puestos obtenidos por concurso no se considerará como interrupción a efectos de consolidación del grado personal si su duración es inferior a 9 meses.",
+      "Comporta el derecho a la percepción del complemento específico de los puestos del nivel correspondiente al mismo.",
+      "El grado personal comporta el derecho a la percepción como mínimo del complemento de destino de los puestos del nivel correspondiente al mismo."
+     ]
+    },
+    {
+     "n": 9,
+     "enunciado": "De acuerdo con el artículo 70 del Real Decreto 364/1995, ¿cuál de las siguientes afirmaciones es correcta?",
+     "opciones": [
+      "El tiempo prestado en comisión de servicios será computable para consolidar el grado correspondiente al puesto de origen siempre que el puesto ocupado en comisión no sea inferior a dos niveles.",
+      "Cuando un funcionario obtenga destino de nivel inferior al del grado en proceso de consolidación, el tiempo prestado en este puesto de nivel inferior se computará para la consolidación del grado correspondiente al puesto ocupado anteriormente.",
+      "El tiempo de servicios prestado en adscripción provisional por los funcionarios cesados en puestos de libre designación no se considerará como interrupción a efectos de consolidación del grado personal si su duración es inferior a un año.",
+      "Si durante el tiempo en que el funcionario desempeña un puesto se modificase el nivel del mismo, el tiempo de desempeño se computará con el nivel más alto en que dicho puesto hubiera estado clasificado."
+     ]
+    },
+    {
+     "n": 10,
+     "enunciado": "Un funcionario de la Dirección General con grado inicial consolidado 24, toma posesión en un puesto de nivel 26 en comisión de servicios con fecha de 10 de septiembre de 2017. El 15 de mayo de 2019 toma posesión con carácter definitivo en dicho puesto. ¿Cuándo consolida el grado 26?",
+     "opciones": [
+      "El 10 de septiembre de 2020.",
+      "El 10 de septiembre de 2019.",
+      "El 15 de mayo de 2019.",
+      "El 15 de mayo de 2021."
+     ]
+    },
+    {
+     "n": 11,
+     "enunciado": "El Sr. Antonio Álvarez es funcionario del subgrupo A1, con grado consolidado 24 y lleva casi dos años en comisión de servicios en un puesto de nivel 28. Al llegar el día que cumple dos años en el puesto, ¿qué grado consolida?",
+     "opciones": [
+      "El 25.",
+      "El 26.",
+      "El 28.",
+      "No consolida grado alguno."
+     ]
+    },
+    {
+     "n": 12,
+     "enunciado": "Según el Real Decreto 364/1995, a efectos de consolidación del grado personal:",
+     "opciones": [
+      "No computará el tiempo de permanencia en la situación de servicios especiales.",
+      "No computará el tiempo de permanencia en la situación de excedencia por cuidado de hijos.",
+      "Computará el tiempo de permanencia en la situación de excedencia voluntaria por agrupación familiar.",
+      "No computará el tiempo en comisión de servicios en un puesto de nivel inferior al grado en proceso de consolidación."
+     ]
+    },
+    {
+     "n": 13,
+     "enunciado": "Un funcionario de nuevo ingreso toma posesión con fecha 17 de marzo de 2017 en un puesto nivel 16 de complemento de destino. Con fecha 24 de julio de 2017 se incorpora en comisión de servicios en un puesto de nivel 18. Finalmente, el 4 de enero de 2018 toma posesión por concurso del puesto ocupado en comisión de servicios. Señale la respuesta correcta:",
+     "opciones": [
+      "Adquirirá el grado personal 18 con fecha 4 de enero de 2020.",
+      "Adquirirá el grado 16 con efectos del 17 de marzo de 2019 y, posteriormente, el grado 18 con efectos del 4 de enero de 2020.",
+      "Una vez consolidado el grado inicial correspondiente, adquirirá el grado 18 con efectos del 17 de marzo de 2021.",
+      "Adquirirá el grado 18 con fecha 24 de julio de 2019."
+     ]
+    },
+    {
+     "n": 14,
+     "enunciado": "Tratándose de una funcionaria del Subgrupo C1, conforme a lo dispuesto en el Real Decreto Ley 6-2023, de 19 de diciembre, el puesto atribuido a Cristina Magán tras superar el proceso selectivo deberá estar entre el siguiente intervalo de niveles:",
+     "opciones": [
+      "Nivel mínimo 16 y máximo 20.",
+      "Nivel mínimo 16 y máximo 22.",
+      "Nivel mínimo 14 y máximo 20.",
+      "Nivel mínimo 15 y máximo 22."
+     ]
+    }
+   ]
+  },
+  {
+   "test": "RD 364/1995 (Oficial 5)",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "La promoción interna de los funcionarios:",
+     "opciones": [
+      "Está prevista para el personal eventual o interino con más de dos años de servicio.",
+      "Se realizará mediante la evaluación del desempeño por el superior jerárquico.",
+      "Se realizará mediante procesos selectivos que garanticen los principios constitucionales de igualdad, mérito y capacidad.",
+      "Supone la concreción del derecho a la carrera horizontal."
+     ]
+    },
+    {
+     "n": 2,
+     "enunciado": "Según lo dispuesto en el artículo 78.3 del Real Decreto 364/1995, los funcionarios de promoción interna podrán:",
+     "opciones": [
+      "Solicitar el reconocimiento automático como grado personal del nivel inferior de complemento de destino establecido para el intervalo de niveles asignado al subgrupo o grupo al que acceden por promoción interna.",
+      "Conservar, a petición propia, el grado personal consolidado en el Cuerpo desde el que participaron en el proceso de promoción interna, siempre que se encuentre incluido en el intervalo de niveles correspondiente al Cuerpo al que accedan.",
+      "Mantener, en todo caso, el grado personal que hubieran consolidado en el Cuerpo o Escala desde el que han participado.",
+      "Consolidar el grado inicial del Cuerpo al que accedan por el desempeño de uno o más puestos del mismo nivel durante un año continuado o dos con interrupción."
+     ]
+    },
+    {
+     "n": 3,
+     "enunciado": "Siguiendo lo dispuesto en el artículo 78 del Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de ingreso del personal al servicio de la Administración General del Estado y de provisión de puestos de trabajo y promoción profesional de los funcionarios civiles de la Administración General del Estado señale la respuesta correcta en relación con la promoción interna:",
+     "opciones": [
+      "La promoción interna se efectuará mediante el sistema de oposición o concurso.",
+      "La promoción interna consiste en el ascenso dentro del Grupo de titulación a puestos del superior nivel.",
+      "En las convocatorias deberá establecerse la exención de las pruebas sobre aquellas materias cuyo conocimiento se haya acreditado suficientemente en las de ingreso al Cuerpo o Escala de origen.",
+      "Los funcionarios que accedan a otros Cuerpos y Escalas por el turno de promoción interna tendrán, en todo caso, preferencia para cubrir los puestos vacantes de la respectiva convocatoria sobre los aspirantes que no procedan de este turno."
+     ]
+    },
+    {
+     "n": 4,
+     "enunciado": "El Real Decreto 364/1995 regula la consolidación del grado personal y establece al respecto que:",
+     "opciones": [
+      "Los puestos de trabajo se clasifican en veinte niveles.",
+      "El tiempo de servicios prestado en adscripción provisional por los funcionarios removidos en puestos obtenidos por concurso no se considerará como interrupción a efectos de consolidación del grado personal si su duración es inferior a 9 meses.",
+      "Comporta el derecho a la percepción del complemento específico de los puestos del nivel correspondiente al mismo.",
+      "Los funcionarios de promoción interna podrán conservar, a petición propia, el grado personal que hayan consolidado, siempre que se encuentre incluido en el intervalo de niveles correspondiente al Cuerpo o Escala a que accedan."
+     ]
+    },
+    {
+     "n": 5,
+     "enunciado": "Dª Cristina Magán venía prestando servicios en Turespaña como funcionaria de carrera del Cuerpo General Auxiliar de la AGE. ¿Le corresponde algún permiso por el cambio de Cuerpo tras superar el proceso selectivo del Cuerpo General Administrativo?",
+     "opciones": [
+      "A partir de la toma de posesión, tendrá derecho a un permiso retribuido de un día hábil para la incorporación al nuevo Cuerpo.",
+      "A partir de la toma de posesión, tendrá derecho a un permiso retribuido de un mes o de tres días hábiles, en función de que el destino implique o no, cambio de residencia.",
+      "Podrá prorrogar la incorporación hasta 20 días hábiles retribuidos, si el destino implica cambio de residencia y así lo solicita por razones justificadas.",
+      "No le corresponde ningún tipo de permiso."
+     ]
     }
    ]
   }
