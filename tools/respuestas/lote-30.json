@@ -1,0 +1,1199 @@
+{
+ "vo-13-001": {
+  "bloque": "rd364",
+  "precepto": "Art. 59.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **Subsecretarios** acuerdan la redistribución dentro de su Departamento y también entre el Departamento y sus organismos autónomos (**art. 59.2.b**).",
+   "No. El Presidente del organismo solo decide sobre los funcionarios destinados en su propio organismo (**art. 59.2.c**).",
+   "No. Los Delegados del Gobierno actúan cuando es entre servicios de distintos Departamentos (**art. 59.2.d**).",
+   "No. La Secretaría de Estado actúa cuando es entre servicios centrales de distintos Departamentos (**art. 59.2.a**). Aquí es dentro de un mismo Ministerio."
+  ]
+ },
+ "vo-13-002": {
+  "bloque": "rd364",
+  "precepto": "Art. 59.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es lo que **no** es cierto. Solo se puede redistribuir a funcionarios con puesto **definitivo** y **no singularizado** (**art. 59.1**).",
+   "No. Esto sí es cierto. Se acuerda por necesidades del servicio (**art. 59.1**).",
+   "No. Esto sí es cierto. No puede haber cambio de municipio (**art. 59.1**).",
+   "No. Esto sí es cierto. El nuevo puesto también es definitivo (**art. 59.1**)."
+  ]
+ },
+ "vo-13-003": {
+  "bloque": "rd364",
+  "precepto": "Art. 59.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La excedencia forzosa es una situación administrativa, no un sistema de provisión.",
+   "Es esta. La redistribución se acuerda **por necesidades del servicio**, sin pedirlo el funcionario (**art. 59.1**).",
+   "No. No existe un «concurso por razón de interés público» entre los sistemas de provisión.",
+   "No. La libre designación es un sistema de provisión que depende de una convocatoria y de quien se presenta."
+  ]
+ },
+ "vo-13-004": {
+  "bloque": "rd364",
+  "precepto": "Art. 60.3 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No existe esa situación para este caso.",
+   "No. La excedencia forzosa no es la situación que sigue a las dos primeras fases.",
+   "No. Mientras está en las dos primeras fases sigue en activo. Después cambia de situación (**art. 60.3**).",
+   "Es esta. Es esta. Si tras las dos primeras fases no tiene puesto, queda adscrito al Ministerio y pasa a **expectativa de destino** (**art. 60.3, 3.ª fase**)."
+  ]
+ },
+ "vo-13-005": {
+  "bloque": "rd364",
+  "precepto": "Art. 60.3 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La primera fase dura **seis meses**, no tres (**art. 60.3.1.ª**).",
+   "Es esta. Es esta. En la tercera fase la reasignación es **obligatoria en la misma provincia** y voluntaria en otra (**art. 60.3.3.ª**).",
+   "No. En las dos primeras fases es obligatoria en el mismo municipio y voluntaria en otro. Puede haber cambio de municipio si el funcionario quiere (**art. 60.3**).",
+   "No. La adscripción por reasignación es **definitiva**, no provisional (**art. 60.1**)."
+  ]
+ },
+ "vo-13-006": {
+  "bloque": "rd364",
+  "precepto": "Art. 60.3 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. En la **primera fase** (seis meses) reasigna el Subsecretario de su Departamento (**art. 60.3.1.ª**).",
+   "No. La Secretaría de Estado solo actúa en la segunda fase (tres meses).",
+   "No. En la primera fase no es la Secretaría de Estado, sino el Subsecretario.",
+   "No. La Secretaría de Estado reasigna en la segunda y la tercera fase, pero no en la primera (**art. 60.3**)."
+  ]
+ },
+ "vo-13-007": {
+  "bloque": "rd364",
+  "precepto": "Art. 61.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Que esté motivada no basta si hay cambio de municipio.",
+   "No. Que sean de la misma Dirección General no importa. Orense y Lugo son municipios distintos.",
+   "No. No se exige que el puesto esté vacante: se trata de cambiar la adscripción de un puesto y su titular.",
+   "Es esta. Es esta. Si la adscripción supone **cambio de municipio**, solo puede hacerse con la **conformidad del titular** del puesto (**art. 61.1**)."
+  ]
+ },
+ "vo-13-008": {
+  "bloque": "rd364",
+  "precepto": "Art. 61.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. Si hay cambio de Departamento, lo puede hacer el **Ministerio** competente en Función Pública (**art. 61.1**).",
+   "No. Solo se adscriben puestos no singularizados y a sus titulares. Los provisionales no se mencionan.",
+   "No. Solo se pueden adscribir puestos **no singularizados**, no los singularizados (**art. 61.1**).",
+   "No. Sí puede haber cambio de municipio, pero con la conformidad del titular (**art. 61.1**)."
+  ]
+ },
+ "vo-13-009": {
+  "bloque": "rd364",
+  "precepto": "Art. 63 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. Solo en tres casos: remoción o cese en un puesto por concurso o libre designación, supresión del puesto y reingreso sin reserva de puesto (**art. 63**).",
+   "No. Faltan la supresión del puesto y el reingreso. La lista del art. 63 tiene tres supuestos.",
+   "No. Los cambios de adscripción no son supuesto de adscripción provisional (**art. 63**).",
+   "No. La movilidad voluntaria no es supuesto de adscripción provisional (**art. 63**)."
+  ]
+ },
+ "vo-13-010": {
+  "bloque": "rd364",
+  "precepto": "Art. 63 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. La **supresión del puesto** es uno de los tres supuestos (**art. 63.b**).",
+   "No. Las necesidades del servicio no son un supuesto del art. 63.",
+   "No. Moverse rápido de unidad no es un supuesto del art. 63.",
+   "No. No autorizar una comisión de servicios no es un supuesto del art. 63."
+  ]
+ },
+ "vo-13-011": {
+  "bloque": "rd364",
+  "precepto": "Art. 62.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. Sin reserva de puesto se reingresa por concurso, libre designación o por **adscripción provisional** (**art. 62.2**).",
+   "No. La reasignación de efectivos es para expectativa de destino o excedencia forzosa (**art. 62.1**).",
+   "No. La comisión de servicios no es forma de reingreso.",
+   "No. No es «exclusivamente» concurso o libre designación: también cabe la adscripción provisional (**art. 62.2**)."
+  ]
+ },
+ "vo-13-012": {
+  "bloque": "rd364",
+  "precepto": "Art. 64.4 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son **ocho** días en las voluntarias y **treinta** en las forzosas, no cinco y veinte (**art. 64.4**).",
+   "Es esta. Es esta. Con cambio de residencia: **ocho días** si es voluntaria y **treinta** si es forzosa (**art. 64.4**).",
+   "No. Tres días es el plazo si **no** hay cambio de residencia (**art. 64.4**).",
+   "No. Cinco días no es plazo del reglamento. Son ocho en las voluntarias (**art. 64.4**)."
+  ]
+ },
+ "vo-13-013": {
+  "bloque": "rd364",
+  "precepto": "Art. 64.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La urgencia por sí sola no basta para la forzosa. Es un requisito de la voluntaria (**art. 64.1**).",
+   "Es esta. Es esta. Se puede cuando se celebró un concurso, la vacante quedó **desierta** y es urgente cubrirla (**art. 64.2**).",
+   "No. La Oferta de Empleo Público no es el requisito para la comisión forzosa.",
+   "No. Que no se pueda esperar a un concurso no es el supuesto. El art. 64.2 exige un concurso desierto."
+  ]
+ },
+ "vo-13-014": {
+  "bloque": "rd364",
+  "precepto": "Art. 64.3 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es prorrogable por otro año, no improrrogable (**art. 64.3**).",
+   "Es esta. Es esta. Duración máxima de **un año prorrogable por otro** si el puesto no se ha cubierto con carácter definitivo (**art. 64.3**).",
+   "No. Son un año de máximo, no dos improrrogables (**art. 64.3**).",
+   "No. El máximo es un año y la prórroga es de un año, no de tres en total (**art. 64.3**)."
+  ]
+ },
+ "vo-13-015": {
+  "bloque": "rd364",
+  "precepto": "Art. 61.1 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La redistribución es dentro del Departamento y sus organismos, no entre Ministerios (**art. 59.2**).",
+   "No. La reasignación es para puestos suprimidos por un Plan de Empleo (**art. 60**).",
+   "No. El reingreso al servicio activo es otro supuesto, para quien está fuera.",
+   "Es esta. Es esta. Pasar puestos no singularizados y sus titulares a otro Departamento es **cambio de adscripción de puestos** (**art. 61.1**)."
+  ]
+ },
+ "vo-13-016": {
+  "bloque": "rd364",
+  "precepto": "Art. 62.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La atribución temporal de funciones no sirve para reingresar (**art. 66**).",
+   "No. La comisión de servicios no es forma de reingreso.",
+   "Es esta. Es esta. El reingreso sin reserva de puesto puede hacerse por **adscripción provisional** (**art. 62.2**).",
+   "No. La libre designación sí es definitiva y no es la figura que pide la pregunta."
+  ]
+ },
+ "vo-13-017": {
+  "bloque": "rd364",
+  "precepto": "Art. 65 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta servicios especiales. Se hace en comisión de servicios (**art. 65.1**).",
+   "Es esta. Es esta. Los Subsecretarios pueden acordar **comisiones de servicios** para misiones de cooperación internacional, si consta el interés de la Administración (**art. 65.1**).",
+   "No. La adscripción provisional solo tiene tres supuestos (**art. 63**).",
+   "No. No hace falta excedencia ni solicitarla. Es comisión de servicios (**art. 65.1**)."
+  ]
+ },
+ "vo-13-018": {
+  "bloque": "rd364",
+  "precepto": "Art. 66 bis del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. Si el motivo de salud es del propio funcionario, se exige informe del **servicio de prevención de riesgos laborales** (**art. 66 bis.1**).",
+   "No. Se admite también la salud del cónyuge o de los hijos a cargo (**art. 66 bis.1**).",
+   "No. No se exige poder concursar en dos años. Lo que se exige es permanecer dos años si la adscripción es definitiva (**art. 66 bis.2**).",
+   "No. No se exige haber desempeñado puestos similares."
+  ]
+ },
+ "vo-13-019": {
+  "bloque": "rd364",
+  "precepto": "Art. 66 bis del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. El puesto vacante debe tener nivel de complemento de destino y específico **no superior** al del puesto de origen (**art. 66 bis.2**).",
+   "No. No tiene por qué ser inferior: basta con que no sea superior (**art. 66 bis.2**).",
+   "No. No tiene que coincidir en todo, solo no ser superior en nivel y complemento (**art. 66 bis.2**).",
+   "No. No tiene que ser igual: puede ser igual o inferior (**art. 66 bis.2**)."
+  ]
+ },
+ "vo-13-020": {
+  "bloque": "rd364",
+  "precepto": "Art. 64.3 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los Delegados del Gobierno acuerdan entre servicios de distintos Departamentos (**art. 64.3.d**).",
+   "Es esta. Es esta. Dentro del mismo Departamento acuerda el **Subsecretario** (**art. 64.3.b**).",
+   "No. La Secretaría de Estado acuerda cuando hay cambio de Departamento (**art. 64.3.a**).",
+   "No. La Dirección General de la Función Pública no aparece entre los órganos del art. 64.3."
+  ]
+ },
+ "vo-13-021": {
+  "bloque": "rd364",
+  "precepto": "Art. 69 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es un año: llega hasta **dos años** (**art. 69**).",
+   "No. No hay prórroga prevista de ese tipo. El límite es de dos años (**art. 69**).",
+   "Es esta. Es esta. A petición de las Comunidades Autónomas, los Departamentos pueden **autorizar comisiones voluntarias** de hasta dos años (**art. 69**).",
+   "No. Sí pueden por comisión de servicios, no solo con destinos definitivos (**art. 69**)."
+  ]
+ },
+ "vo-13-022": {
+  "bloque": "rd364",
+  "precepto": "Art. 65 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son improrrogables ni exactamente seis meses sin más: se admite excepción (**art. 65.1**).",
+   "Es esta. Es esta. Por tiempo que, salvo casos excepcionales, **no será superior a seis meses** (**art. 65.1**).",
+   "No. No es un año.",
+   "No. No son dos años."
+  ]
+ },
+ "vo-13-023": {
+  "bloque": "rd364",
+  "precepto": "Art. 68.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Dirección General de Función Pública no es el órgano que informa en este artículo.",
+   "No. No hay órgano llamado así en el art. 68.1.",
+   "Es esta. Es esta. Informan, en su caso, los **Departamentos a los que están adscritos los Cuerpos o Escalas** cuyos miembros pueden participar (**art. 68.1**).",
+   "No. El Secretario de Estado no es quien informa aquí (**art. 68.1**)."
+  ]
+ },
+ "vo-13-024": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son más niveles que cinco.",
+   "No. Son más niveles que seis.",
+   "Es esta. Es esta. Los puestos se clasifican en **30 niveles** (**art. 70.1**).",
+   "No. Son más que veinte."
+  ]
+ },
+ "vo-13-025": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Un año es muy poco: hacen falta dos.",
+   "No. No basta un año continuado ni se piden dos con interrupción.",
+   "No. Dos años sin más no basta: tienen que ser continuados, o tres con interrupción.",
+   "Es esta. Es esta. Se adquiere el grado por **dos años continuados o tres con interrupción** (**art. 70.2**)."
+  ]
+ },
+ "vo-13-026": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Solo ocurre con puestos superiores en **más de dos niveles** al grado, y no \"necesariamente\" para todos (**art. 70.2**).",
+   "No. Son dos niveles cada dos años, no tres (**art. 70.2**).",
+   "No. No se puede consolidar un grado superior al intervalo de niveles del Cuerpo (**art. 70.2**).",
+   "Es esta. Es esta. En ningún caso se puede superar el nivel del **puesto desempeñado** (**art. 70.2**)."
+  ],
+  "revisar": "La opción 0 también reproduce, sin precisión, el segundo párrafo del art. 70.2: solo vale para puestos más de dos niveles por encima del grado. Se marca la 3 por ser literal."
+ },
+ "vo-13-027": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.3 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La toma de posesión no consolida por sí sola el grado inicial: hacen falta dos años continuados (**art. 70.2**).",
+   "No. El grado inicial es el del nivel del puesto adjudicado, no el inferior del Cuerpo (**art. 70.3**).",
+   "No. Igual: el grado es el 17 y no el 16, y no surte efectos desde esa fecha.",
+   "Es esta. Es esta. El grado inicial es el del **nivel del puesto adjudicado** (17) y se consolida a los dos años, el 1 de agosto de 2026 (**art. 70.2 y 70.3**)."
+  ],
+  "revisar": "Hay quien entiende que el grado inicial surte efectos desde la toma de posesión. Aquí se responde con la regla de los dos años del art. 70.2, que es la que usan las demás opciones."
+ },
+ "vo-13-028": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El grado inicial no es el 18: sigue siendo el del primer puesto, el 17.",
+   "No. El grado inicial no surte efectos solo por tomar posesión: se consolida a los dos años.",
+   "Es esta. Es esta. El inicial es el **17** (primer puesto) y se consolida el **1 de agosto de 2026**. El tiempo en el puesto de nivel 21 cuenta porque es superior (**art. 70.2 y 70.5**).",
+   "No. El grado inicial no es el 18 y la fecha no es el 8 de agosto."
+  ]
+ },
+ "vo-13-029": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.6 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El grado inicial no es el 16: es el del primer puesto adjudicado, el 17 (**art. 70.3**).",
+   "No. Sigue siendo el 17 y su fecha no es esa: no se considera efecto inmediato.",
+   "Es esta. Es esta. El inicial es el **17** y se consolida el **1 de agosto de 2026**. Antes de consolidar el grado inicial, el tiempo en comisión de servicios cuenta. La regla de no computar comisiones de nivel inferior (**art. 70.6**) es para después.",
+   "No. El grado inicial no es el 16, que es el nivel de la comisión."
+  ],
+  "revisar": "La regla del art. 70.6 sobre comisiones de nivel inferior se aplica una vez consolidado el grado inicial. Es lo que usa el test para dar por buena la fecha de 2026."
+ },
+ "vo-13-030": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es la incorrecta. No puede pasar del **nivel del puesto**, que es el 20 (**art. 70.2**).",
+   "No. Esto es cierto: tras dos años, de 16 sube a 18.",
+   "No. Esto es cierto: tras otros dos años llega a 20, el nivel de su puesto.",
+   "No. Esto es cierto: ya consolidó el 20 y solo sube si obtiene otro puesto superior definitivo."
+  ]
+ },
+ "vo-13-031": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.5 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No llega al 19: solo lleva cuatro días en ese puesto.",
+   "No. No hace falta pedirlo: el 19 es superior al grado en proceso, así que el tiempo cuenta de oficio (**art. 70.5**).",
+   "No. El 18 no hay que pedirlo, es el grado en proceso y se consolida a los dos años.",
+   "Es esta. Es esta. El grado en proceso es el **18**. Al pasar a un puesto de nivel superior (19), el tiempo cuenta y consolida el 18 a los dos años, el 15/03/23 (**art. 70.5**)."
+  ]
+ },
+ "vo-13-032": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.5 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No consolida el 19: pasó a un nivel inferior dos días antes de cumplir los dos años.",
+   "No. No consolida el 18 de oficio. Al pasar a un puesto inferior hay que pedirlo (**art. 70.5**).",
+   "No. No consolida el 19 ni a petición: le faltan días para los dos años en ese puesto.",
+   "Es esta. Es esta. Pasó a un puesto de nivel **inferior** (18). El tiempo en el nivel superior vale para el 18 **a su instancia** (**art. 70.5**)."
+  ]
+ },
+ "vo-13-033": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.6 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son cuatro años desde la comisión y bastan dos (**art. 70.6**).",
+   "Es esta. Es esta. Al obtener el puesto de forma definitiva, cuenta el tiempo en comisión desde el **10/05/2018**, así que son dos años: **10 de mayo de 2020** (**art. 70.6**).",
+   "No. Serían cuatro años desde el concurso, y no hacen falta.",
+   "No. Serían dos años desde el concurso, pero solo si la comisión no valiera. Vale (**art. 70.6**)."
+  ]
+ },
+ "vo-13-034": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Serían dos años desde el concurso, pero la comisión también cuenta (**art. 70.6**).",
+   "No. Es la fecha en que consolida el 22, no el 23 (**art. 70.2**).",
+   "No. Serían cuatro años desde el concurso y no hacen falta.",
+   "Es esta. Es esta. El tiempo en comisión cuenta porque luego obtiene el puesto de forma definitiva. Primero el 22 (2022) y luego el **23 el 1 de marzo de 2024** (**art. 70.2 y 70.6**)."
+  ]
+ },
+ "vo-13-035": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.6 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Contaría desde 2019 solo si la comisión no valiera, pero vale.",
+   "No. Es la fecha del puesto definitivo, no la de inicio del cómputo.",
+   "Es esta. Es esta. Grado 24 y puesto 26 (dos niveles), así que dos años desde la comisión: **10 de septiembre de 2019** (**art. 70.6**).",
+   "No. Serían tres años desde la comisión, no dos."
+  ]
+ },
+ "vo-13-036": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.7 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. La remoción por **falta de capacidad** no está entre los casos que cuentan para el grado (**art. 70.7**).",
+   "No. Sí cuenta: la alteración del contenido del puesto (**art. 70.7**).",
+   "No. Sí cuenta la expectativa de destino (**art. 70.7**).",
+   "No. Sí cuenta la supresión de puestos (**art. 70.7**)."
+  ]
+ },
+ "vo-13-037": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.8 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Doce meses es demasiado: el límite es seis.",
+   "No. Nueve meses es demasiado: el límite es seis.",
+   "Es esta. Es esta. No es interrupción si dura **menos de seis meses** (**art. 70.8**).",
+   "No. Dieciocho meses es demasiado: el límite es seis."
+  ]
+ },
+ "vo-13-038": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.9 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es excedencia: ser diputada autonómica es **servicios especiales**.",
+   "No. En servicios especiales no hace falta reingresar para consolidar: el tiempo cuenta (**art. 70.9**).",
+   "Es esta. Es esta. En **servicios especiales** el tiempo se computa como prestado en el último puesto, así que consolida el 24 a los dos años de su toma de posesión (**art. 70.9**).",
+   "No. No hay interrupción por servicios especiales."
+  ]
+ },
+ "vo-13-039": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.11 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No lo reconoce el Secretario de Estado de Función Pública.",
+   "No. No lo reconoce el Director General.",
+   "No. No es el Subsecretario del Ministerio de Función Pública, sino el del Departamento donde sirve el funcionario.",
+   "Es esta. Es esta. Lo reconoce el **Subsecretario del Departamento donde presta servicios** (**art. 70.11**)."
+  ]
+ },
+ "vo-13-040": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.12 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. El grado da derecho como mínimo al **complemento de destino** del nivel del grado (**art. 70.12**).",
+   "No. La dedicación exclusiva no depende del grado.",
+   "No. El complemento específico depende del puesto, no del grado.",
+   "No. La productividad no depende del grado."
+  ]
+ },
+ "vo-13-041": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.12 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Percibe más que el 16, porque su grado le da derecho a un mínimo.",
+   "Es esta. Es esta. Su grado es el 20 y el grado da derecho como mínimo al complemento de destino de ese nivel, aunque el puesto sea de nivel inferior (**art. 70.12**).",
+   "No. El puesto reservado es el 18, pero el grado 20 le da más.",
+   "No. El 22 es superior a su grado."
+  ]
+ },
+ "vo-13-042": {
+  "bloque": "rd364",
+  "precepto": "Art. 71 del RD 364/1995 y DT 6.ª del RDL 6/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. Tras el RDL 6/2023 el subgrupo **A2** va de **20 a 26** (**DT 6.ª**).",
+   "No. El mínimo del C1 es el 16, no el 18.",
+   "No. El mínimo del grupo B es el 18, no el 20.",
+   "No. El mínimo del A1 es el 24, no el 22."
+  ],
+  "revisar": "Los intervalos de la DT 6.ª del RDL 6/2023: A1 24-30, A2 20-26, B 18-24, C1 16-22, C2 14-18."
+ },
+ "vo-13-043": {
+  "bloque": "rd364",
+  "precepto": "Art. 71 del RD 364/1995 y DT 6.ª del RDL 6/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. El máximo del **C1** es el **22** (**DT 6.ª**).",
+   "No. El máximo del grupo B es el 24, no el 26.",
+   "No. El máximo del A2 es el 26, no el 28.",
+   "No. El máximo del A1 es el 30, no el 28."
+  ]
+ },
+ "vo-13-044": {
+  "bloque": "rd364",
+  "precepto": "Art. 71 del RD 364/1995 y DT 6.ª del RDL 6/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Esto es cierto: el mínimo del C1 es 16.",
+   "No. Esto es cierto: el 22 está en los intervalos del A2 (20-26), B (18-24) y C1 (16-22).",
+   "No. Esto es cierto: solo el A1 llega a 28 (24-30).",
+   "Es esta. Es la incorrecta. El A2 va de 20 a 26, así que **sí puede** ocupar un puesto de nivel 26."
+  ]
+ },
+ "vo-13-045": {
+  "bloque": "rd364",
+  "precepto": "Art. 62.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es la incorrecta. El plazo para convocar el puesto es de **un año**, no de tres (**art. 62.2**).",
+   "No. Esto es cierto: si se cesa a un funcionario de libre designación se le atribuye un puesto provisional (**art. 72.1**).",
+   "No. Esto es cierto: se convocan por los sistemas de las RPT (**art. 72.2**).",
+   "No. Esto es cierto: tienen obligación de participar (**art. 72.2**)."
+  ]
+ },
+ "vo-13-046": {
+  "bloque": "rd364",
+  "precepto": "Art. 72.3 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. Por supresión o alteración del puesto se siguen cobrando las complementarias del puesto de procedencia durante un máximo de **tres meses** (**art. 72.3**).",
+   "No. Son tres meses, no seis.",
+   "No. Son tres meses, no uno.",
+   "No. Son tres meses, no cinco."
+  ]
+ },
+ "vo-13-047": {
+  "bloque": "rd364",
+  "precepto": "Art. 72.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Secretaría de Estado no atribuye el desempeño provisional (**art. 72.1**).",
+   "No. No es el titular del Departamento, sino el Subsecretario.",
+   "Es esta. Es esta. Lo atribuye el **Subsecretario** en el ámbito de su Departamento (**art. 72.1.a**).",
+   "No. El Director General de Función Pública no figura entre los órganos."
+  ]
+ },
+ "vo-14-001": {
+  "bloque": "rd364",
+  "precepto": "Art. 73 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. La promoción interna se hace con procesos selectivos que respetan **igualdad, mérito y capacidad** (**art. 74.1**, ver también art. 73).",
+   "No. No es para personal eventual o interino: es para funcionarios de carrera que ascienden de grupo o Cuerpo (**art. 73**).",
+   "No. No se hace por la evaluación del superior: es un proceso selectivo.",
+   "No. No es la carrera horizontal: es un ascenso de Cuerpo o grupo (**art. 73**)."
+  ]
+ },
+ "vo-14-002": {
+  "bloque": "rd364",
+  "precepto": "Art. 74.1 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El concurso solo no es el sistema: la regla es oposición o concurso-oposición, sin excepción (**art. 74.1**).",
+   "No. No hay un sistema preferente: se puede oposición o concurso-oposición (**art. 74.1**).",
+   "Es esta. Es esta. Por **oposición o concurso-oposición** (**art. 74.1**).",
+   "No. No siempre concurso-oposición: también cabe la oposición (**art. 74.1**)."
+  ]
+ },
+ "vo-14-003": {
+  "bloque": "rd364",
+  "precepto": "Art. 76 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son dos años, no cinco, y se cuentan al terminar el plazo de solicitudes (**art. 76**).",
+   "No. Son dos años, no cinco.",
+   "Es esta. Es esta. **Dos años** en el Cuerpo, contados el día en que **termina el plazo de solicitudes** (**art. 76**).",
+   "No. El momento es el fin del plazo de solicitudes, no la publicación de la convocatoria (**art. 76**)."
+  ]
+ },
+ "vo-14-004": {
+  "bloque": "rd364",
+  "precepto": "Art. 78.3 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. Pueden **conservar, a petición propia**, el grado que tuvieran consolidado si está dentro del intervalo del nuevo Cuerpo (**art. 78.3**).",
+   "No. No consolidan el grado inicial en un año: la regla es la general del art. 70.",
+   "No. No existe reconocimiento automático del nivel inferior.",
+   "No. No lo mantienen «en todo caso»: depende del intervalo y de que lo pidan (**art. 78.3**)."
+  ]
+ },
+ "vo-14-005": {
+  "bloque": "rd364",
+  "precepto": "Art. 78.2 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. En su puesto o en otros vacantes dotados presupuestariamente **en el municipio** (**art. 78.2**).",
+   "No. No en otro municipio: es en el mismo municipio (**art. 78.2**).",
+   "No. Tienen que estar dotados presupuestariamente (**art. 78.2**).",
+   "No. El ámbito es el municipio, no la provincia (**art. 78.2**)."
+  ]
+ },
+ "vo-14-006": {
+  "bloque": "rd364",
+  "precepto": "Art. 79 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es «en todo caso»: hay una excepción (**art. 79**).",
+   "No. La excepción es de las convocatorias **independientes** de promoción interna, no de las conjuntas (**art. 79**).",
+   "Es esta. Es esta. Se acumulan a las de acceso libre, salvo en las **convocatorias independientes** de promoción interna (**art. 79**).",
+   "No. Sí pueden acumularse, salvo en convocatorias independientes (**art. 79**)."
+  ]
+ },
+ "vo-14-007": {
+  "bloque": "rd364",
+  "precepto": "Art. 80 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es por concurso ni libre designación: es un procedimiento de promoción con pruebas (**art. 80**).",
+   "No. Sí es aplicable en la Administración General del Estado (**art. 80.2**).",
+   "No. Sí se exige la antigüedad: es promoción interna (**art. 76**).",
+   "Es esta. Es esta. El **Gobierno** determina los Cuerpos a los que se puede acceder por este procedimiento (**art. 80.2**)."
+  ]
+ },
+ "vo-14-008": {
+  "bloque": "rd364",
+  "precepto": "Disposición adicional 5.ª del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son tres días hábiles o un mes, no un día.",
+   "Es esta. Es esta. Tiene un permiso retribuido de **tres días hábiles** (sin cambio de residencia) o de **un mes** (con cambio) (**DA 5.ª**).",
+   "No. No hay prórroga de veinte días hábiles prevista.",
+   "No. Sí le corresponde un permiso (**DA 5.ª**)."
+  ]
+ },
+ "vo-14-009": {
+  "bloque": "rd364",
+  "precepto": "Disposición adicional 9.ª del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es cinco años **y** un curso, no cinco años o un curso (**DA 9.ª**).",
+   "Es esta. Es esta. Se sustituye la titulación por **diez años** de antigüedad en el Grupo D (**DA 9.ª**).",
+   "No. Cinco años solos no bastan: necesita además el curso (**DA 9.ª**).",
+   "No. El curso solo no basta: son cinco años y el curso (**DA 9.ª**)."
+  ]
+ },
+ "vo-14-010": {
+  "bloque": "ley30",
+  "precepto": "Art. 6 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. El **Consejo Superior de la Función Pública** es el órgano superior de coordinación, consulta y participación (**art. 6**).",
+   "No. No existe una «Comisión Internacional de Recursos Humanos».",
+   "No. El Gobierno no es un órgano colegiado de ese tipo.",
+   "No. La Comisión de Coordinación coordina la política de personal del Estado y las CCAA (**art. 8**)."
+  ]
+ },
+ "vo-14-011": {
+  "bloque": "ley30",
+  "precepto": "Art. 3 de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La Comisión Interministerial no aprueba esto.",
+   "No. Las Cortes aprueban leyes, no la estructura en grados.",
+   "No. El Ministerio propone, pero aprueba el Gobierno.",
+   "Es esta. Es esta. Lo aprueba el **Gobierno** (**art. 3, letra h**)."
+  ]
+ },
+ "vo-14-012": {
+  "bloque": "ley30",
+  "precepto": "Art. 9 de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es el Consejo Superior de la Función Pública (**art. 6**).",
+   "No. Eso es la Comisión de Coordinación de la Función Pública (**art. 8**).",
+   "Es esta. Es esta. La Comisión Superior de Personal es un **órgano colegiado de coordinación, documentación y asesoramiento** para la política de personal de la AGE (**art. 9**).",
+   "No. No coordina las políticas de todos los entes constitucionales (**art. 9**)."
+  ]
+ },
+ "vo-14-013": {
+  "bloque": "ley30",
+  "precepto": "Art. 15 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La Oferta de Empleo Público es otro instrumento, para cubrir necesidades (**art. 18**).",
+   "Es esta. Es esta. Las **relaciones de puestos de trabajo** son el instrumento técnico de ordenación del personal (**art. 15.1**).",
+   "No. Las plantillas presupuestarias no son ese instrumento.",
+   "No. Los Planes de Empleo son otra figura (**art. 18**)."
+  ]
+ },
+ "vo-14-014": {
+  "bloque": "ley30",
+  "precepto": "Art. 18 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las RPT no cubren las necesidades: son el instrumento de ordenación.",
+   "Es esta. Es esta. Esas necesidades son objeto de **Oferta de Empleo Público** (**art. 18.4**).",
+   "No. Los Planes de Empleo son otra cosa (**art. 18.1**).",
+   "No. La convocatoria de provisión de puestos es otro paso."
+  ]
+ },
+ "vo-14-015": {
+  "bloque": "ley30",
+  "precepto": "Art. 18 de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es a propuesta del Ministerio para las Administraciones Públicas, no de Hacienda.",
+   "No. No la aprueba el Ministerio: la aprueba el Gobierno (**art. 18**).",
+   "No. No la aprueban las Cortes ni por ley.",
+   "Es esta. Es esta. La aprueba el **Gobierno a propuesta del Ministerio para las Administraciones Públicas** (**art. 18**)."
+  ]
+ },
+ "vo-14-016": {
+  "bloque": "ley30",
+  "precepto": "Art. 23 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las extraordinarias y gratificaciones no son categorías aparte: están dentro de básicas y complementarias.",
+   "Es esta. Es esta. Las retribuciones son **básicas y complementarias** (**art. 23.1**).",
+   "No. Las extraordinarias son parte de las básicas (**art. 23.2.c**).",
+   "No. No hay retribuciones especiales como categoría."
+  ]
+ },
+ "vo-14-017": {
+  "bloque": "ley30",
+  "precepto": "Art. 23 de la Ley 30/1984",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las indemnizaciones por razón del servicio no son retribuciones básicas (**art. 23.4**).",
+   "No. El complemento específico es complementario (**art. 23.3.b**).",
+   "Es esta. Es esta. Las **pagas extraordinarias** son retribuciones básicas, junto al sueldo y los trienios (**art. 23.2.c**).",
+   "No. El complemento de destino es complementario (**art. 23.3.a**)."
+  ]
+ },
+ "vo-14-018": {
+  "bloque": "ley30",
+  "precepto": "Art. 23 de la Ley 30/1984",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El sueldo es retribución básica (**art. 23.2.a**).",
+   "No. Los trienios son retribución básica (**art. 23.2.b**).",
+   "No. Las pagas extraordinarias son retribución básica (**art. 23.2.c**).",
+   "Es esta. Es esta. Las **gratificaciones por servicios extraordinarios** son retribución complementaria (**art. 23.3.d**)."
+  ]
+ },
+ "vo-14-019": {
+  "bloque": "ley30",
+  "precepto": "Art. 23 de la Ley 30/1984",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso es el complemento de destino (**art. 23.3.a**).",
+   "Es esta. Es esta. El específico retribuye las condiciones particulares **del puesto concreto** (**art. 23.3.b**).",
+   "No. No es básica: es complementaria.",
+   "No. No se fija en la ley el límite de tres veces el sueldo para el específico."
+  ],
+  "revisar": "Si la clave oficial fuera otra, conviene comprobarla en el aula: se ha seguido el texto del art. 23.3.b."
+ },
+ "vo-14-020": {
+  "bloque": "ley30",
+  "precepto": "Art. 23 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. El trabajo fuera de la jornada normal se paga con **gratificaciones por servicios extraordinarios** (**art. 23.3.d**).",
+   "No. El específico singular no retribuye horas extra.",
+   "No. El «complemento de puesto» no es un concepto de la Ley 30/1984.",
+   "No. La productividad retribuye el especial rendimiento, no las horas fuera de jornada (**art. 23.3.c**)."
+  ]
+ },
+ "vo-14-021": {
+  "bloque": "ley30",
+  "precepto": "Art. 24 de la Ley 30/1984",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. El sueldo y los trienios son **iguales en todas las Administraciones públicas** para cada grupo (**art. 24.1**).",
+   "No. El sueldo del grupo A no puede pasar de **tres veces** el del E, no dos (**art. 24.1**).",
+   "No. Las retribuciones son básicas y complementarias, no «extraordinarias» (**art. 23.1**).",
+   "No. Las gratificaciones por servicios extraordinarios no pueden ser fijas en cuantía ni periódicas en su devengo (**art. 23.3.d**)."
+  ]
+ },
+ "vo-14-022": {
+  "bloque": "rd2271",
+  "precepto": "Art. 1 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. El **RD 2271/2004** regula el acceso y la provisión de puestos de las personas con discapacidad.",
+   "No. El RD 365/1995 regula las situaciones administrativas.",
+   "No. El RD 2073/1999 no es esa norma.",
+   "No. El RD 1708/2011 no es esa norma."
+  ]
+ },
+ "vo-14-023": {
+  "bloque": "acceso",
+  "precepto": "Art. 59.1 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El cinco por ciento es el del RD 2271/2004, no el del TREBEP.",
+   "Es esta. Es esta. El TREBEP reserva un cupo **no inferior al siete por ciento** de las vacantes (**art. 59.1**).",
+   "No. El diez por ciento no es el cupo del TREBEP.",
+   "No. El tres por ciento es la tasa de cobertura del RD 2271/2004."
+  ]
+ },
+ "vo-14-024": {
+  "bloque": "acceso",
+  "precepto": "Art. 59 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Esto es cierto: cada Administración adopta las adaptaciones y ajustes razonables (**art. 59.2**).",
+   "No. Esto es cierto: el resto del cupo es para cualquier otra discapacidad, el cinco por ciento (**art. 59.1**).",
+   "Es esta. Es la que se marca como incorrecta. El TREBEP no obliga a «lograr» el 2 % a cada Administración, sino que fija el cupo para que **progresivamente** se alcance ese 2 % de efectivos (**art. 59.1**).",
+   "No. Esto es cierto: al menos el dos por ciento es para discapacidad intelectual (**art. 59.1**)."
+  ],
+  "revisar": "Las cuatro opciones parecen coherentes con el art. 59. Se marca la 2 por el matiz de «deberá lograr» frente a «progresivamente se alcance». Conviene confirmar la clave en el aula."
+ },
+ "vo-14-025": {
+  "bloque": "rd2271",
+  "precepto": "Art. 2 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El cupo es del cinco por ciento, no del tres (**art. 2.1**).",
+   "No. Persona con discapacidad es quien tiene un grado igual o superior al **33 %**, no al 50 % (**art. 2.1**).",
+   "Es esta. Es esta. Las plazas reservadas pueden convocarse en **turno independiente** (**art. 2.2**).",
+   "No. Sí se aplica a promoción interna (**art. 5**)."
+  ]
+ },
+ "vo-14-026": {
+  "bloque": "rd2271",
+  "precepto": "Art. 1 del RD 2271/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es un principio: **no discriminación** (**art. 1.3**).",
+   "Es esta. Es la incorrecta. No es un principio la «atribución de ventajas». El cuarto principio es la **compensación de desventajas** (**art. 1.3**).",
+   "No. Es un principio: **igualdad de oportunidades** (**art. 1.3**).",
+   "No. Es un principio: **accesibilidad universal** (**art. 1.3**)."
+  ]
+ },
+ "vo-14-027": {
+  "bloque": "rd2271",
+  "precepto": "Art. 3 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se acumulan a promoción interna.",
+   "No. No se hace convocatoria independiente por esto.",
+   "No. No se incrementa el cupo en la OEP siguiente, sino que se acumulan.",
+   "Es esta. Es esta. Se acumulan al cupo del **cinco por ciento** de la oferta siguiente, con máximo del **diez por ciento** (**art. 3.2**)."
+  ]
+ },
+ "vo-14-028": {
+  "bloque": "rd2271",
+  "precepto": "Art. 3 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las pruebas tienen el **mismo contenido** en los dos turnos (**art. 3.3**).",
+   "No. No «en todo caso» por el cupo: pueden elegir el turno general.",
+   "No. La distribución da **preferencia** a Cuerpos compatibles con la discapacidad, no es proporcional (**art. 3.1**).",
+   "Es esta. Es esta. Hay **tratamiento diferenciado** en admitidos, llamamientos y aprobados (**art. 3.3**)."
+  ]
+ },
+ "vo-14-029": {
+  "bloque": "rd2271",
+  "precepto": "Art. 4 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las adaptaciones del art. 8 sí se aplican.",
+   "No. Sí se computan en el cupo.",
+   "Es esta. Es esta. Las pruebas tienen **el mismo contenido y grado de exigencia** que las ordinarias (**art. 4**).",
+   "No. No son solo para discapacidad intelectual."
+  ]
+ },
+ "vo-14-030": {
+  "bloque": "rd2271",
+  "precepto": "Art. 6 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. Con **20 plazas o más**, y las vacantes del cupo se **acumulan a las libres** (**art. 6.1**).",
+   "No. Son 20 plazas, no 10.",
+   "No. Son 20 plazas y se acumulan a las libres.",
+   "No. Se acumulan a las libres, no a la siguiente convocatoria."
+  ]
+ },
+ "vo-14-031": {
+  "bloque": "rd2271",
+  "precepto": "Art. 8 del RD 2271/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hay discrecionalidad por un 33 %: los criterios los fija una resolución conjunta (**art. 8.3**).",
+   "Es esta. Es esta. Se puede pedir al candidato **certificado o información adicional** (**art. 8.5**).",
+   "No. No depende de la adaptación de medios.",
+   "No. No es automática ni proporcional (**art. 8.5**)."
+  ]
+ },
+ "vo-14-032": {
+  "bloque": "rd2271",
+  "precepto": "Art. 8 del RD 2271/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. Solo se otorga si la discapacidad guarda **relación directa con la prueba** (**art. 8.5**).",
+   "No. El grado es del **33 %** o más, no del 25 % (**art. 8.1**).",
+   "No. La petición se hace en la **solicitud de participación**, no en cualquier momento (**art. 8.2**).",
+   "No. Sí incluye cursos de formación y períodos de prácticas (**art. 8.1**)."
+  ]
+ },
+ "vo-14-033": {
+  "bloque": "rd2271",
+  "precepto": "Art. 9 del RD 2271/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso lo puede pedir la persona con discapacidad que ingresa, no un familiar.",
+   "No. El umbral del 33 % no habilita a familiares.",
+   "No. No es cierto que no pueda alterarse nunca: pueden las personas con discapacidad admitidas por el cupo (**art. 9**).",
+   "Es esta. Es esta. El orden solo lo puede alterar la **persona con discapacidad que ingresa**. El padre no (**art. 9**)."
+  ]
+ },
+ "vo-14-034": {
+  "bloque": "rd2271",
+  "precepto": "Art. 9 del RD 2271/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No se pasa a elegir en primer lugar: se hace la **mínima modificación** necesaria (**art. 9**).",
+   "No. No se añaden puestos.",
+   "Es esta. Es esta. Se altera el orden lo **mínimo necesario** para que pueda acceder al puesto (**art. 9**).",
+   "No. Sí está previsto en la normativa (**art. 9**)."
+  ]
+ },
+ "vo-15-001": {
+  "bloque": "rd364",
+  "precepto": "Art. 59.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. La redistribución se hace **sin cambio de municipio**. Si el puesto está en otro municipio, no se puede (**art. 59.1**).",
+   "No. Esto no lo impide: es un requisito de la redistribución (misma naturaleza y mismo procedimiento) (**art. 59.1**).",
+   "No. Esto no lo impide: son justo los requisitos (**art. 59.1**).",
+   "No. Esto no lo impide: el nuevo puesto es definitivo y los dos años se cuentan desde el puesto anterior (**art. 59.1**)."
+  ]
+ },
+ "vo-15-002": {
+  "bloque": "rd364",
+  "precepto": "Art. 60.3 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No «iguales»: la ley dice **similares** características, funciones y retribuciones (**art. 60.3.1.ª**).",
+   "No. La reasignación es por supresión del puesto, no por remoción, y el plazo es de seis meses.",
+   "No. La reasignación es por supresión, no por cese, y el plazo es de seis meses.",
+   "Es esta. Es esta. En un máximo de **seis meses** desde la supresión, a un puesto de **similares** características, funciones y retribuciones (**art. 60.3.1.ª**)."
+  ]
+ },
+ "vo-15-003": {
+  "bloque": "rd364",
+  "precepto": "Art. 61 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No hace falta conformidad si cambia de Departamento: se necesita si cambia de **municipio** (**art. 61.1**).",
+   "No. El cambio de municipio exige la conformidad del titular, no lo decide el Ministerio solo (**art. 61.1**).",
+   "Es esta. Es esta. Los Departamentos pueden adscribir a otras unidades puestos **no singularizados** y a sus titulares (**art. 61.1**).",
+   "No. Los concursos de los Planes de Empleo son para centros **deficitarios** con funcionarios de áreas **excedentarias**, al revés de lo que dice (**art. 61.2**)."
+  ]
+ },
+ "vo-15-004": {
+  "bloque": "rd364",
+  "precepto": "Art. 63 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí procede (**art. 63.a**).",
+   "No. Sí procede (**art. 63.c**).",
+   "No. Sí procede (**art. 63.a**).",
+   "Es esta. Es esta. La comisión de servicios **no** es un supuesto de adscripción provisional (**art. 63**). Son tres: remoción o cese, supresión del puesto y reingreso."
+  ]
+ },
+ "vo-15-005": {
+  "bloque": "rd364",
+  "precepto": "Art. 64.4 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. **Tres días** sin cambio de residencia. Con cambio, **ocho** (voluntaria) o **treinta** (forzosa) (**art. 64.4**).",
+   "No. Con cambio de residencia no es un mes en la comisión: es ocho o treinta días.",
+   "No. Un mes no es plazo en comisiones de servicios.",
+   "No. Son treinta días en las forzosas, no veinte (**art. 64.4**)."
+  ]
+ },
+ "vo-15-006": {
+  "bloque": "rd364",
+  "precepto": "Art. 65 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las acuerdan los **Subsecretarios**, no los Secretarios de Estado (**art. 65.1**).",
+   "No. El límite es **no superior a seis meses**, salvo excepciones, no «inferior» (**art. 65.1**).",
+   "Es esta. Es esta. La resolución determina si se cobra la retribución del puesto de **origen o del que se va a desempeñar** (**art. 65.2**).",
+   "No. El plazo de toma de posesión no es de 30 días en este artículo."
+  ]
+ },
+ "vo-15-007": {
+  "bloque": "rd364",
+  "precepto": "Art. 66 bis del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es de familiar hasta segundo grado: son el funcionario, su **cónyuge** o los **hijos a su cargo** (**art. 66 bis.1**).",
+   "No. Es **previa solicitud**, no de oficio (**art. 66 bis.1**).",
+   "No. Los motivos son de **salud o rehabilitación**, no de dependencia (**art. 66 bis.1**).",
+   "Es esta. Es esta. **Previa solicitud**, por motivos de **salud o rehabilitación** del funcionario, su cónyuge o los hijos a su cargo (**art. 66 bis.1**)."
+  ]
+ },
+ "vo-15-008": {
+  "bloque": "rd364",
+  "precepto": "Art. 66 ter del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es definitiva solo si ocupaba su puesto de origen con carácter definitivo (**art. 66 ter.2**).",
+   "Es esta. Es esta. Si hay cambio de residencia, el traslado es **forzoso** (**art. 66 ter.2**).",
+   "No. Con cambio de residencia el plazo es de **un mes**; tres días hábiles es sin cambio (**art. 66 ter.2**).",
+   "No. Sin cambio de residencia el plazo es de **tres días hábiles**, no un mes (**art. 66 ter.2**)."
+  ]
+ },
+ "vo-15-009": {
+  "bloque": "rd364",
+  "precepto": "Art. 68 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En concurso se exigen dos años en el puesto. En libre designación se pide informe favorable (**art. 67**).",
+   "Es esta. Es esta. El Ministro competente **puede convocar**, a propuesta de las CCAA, concursos para sus puestos (**art. 68.1**).",
+   "No. Las comisiones del art. 69 son de hasta **dos años** y voluntarias, no un año prorrogable.",
+   "No. Los seleccionados pasan a servicio en CCAA **una vez toman posesión**, no antes (**art. 68.3**)."
+  ]
+ },
+ "vo-15-010": {
+  "bloque": "rd364",
+  "precepto": "Art. 72 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí atribuyen los Subsecretarios (**art. 72.1.a**).",
+   "No. Sí atribuyen los Presidentes o Directores de organismos autónomos (**art. 72.1.b**).",
+   "Es esta. Es la incorrecta. La Secretaría de Estado **no** figura entre los órganos del art. 72.1.",
+   "No. Sí atribuyen los Delegados del Gobierno, a propuesta de los servicios periféricos (**art. 72.1.c**)."
+  ]
+ },
+ "vo-15-011": {
+  "bloque": "rd364",
+  "precepto": "Art. 72.3 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son **tres meses**, no seis.",
+   "No. Son retribuciones **complementarias**, no básicas.",
+   "No. Es plazo **máximo**, no mínimo, y son las del puesto de procedencia.",
+   "Es esta. Es esta. Durante un máximo de **tres meses**, las complementarias del puesto de **procedencia** (**art. 72.3**)."
+  ]
+ },
+ "vo-15-012": {
+  "bloque": "rd364",
+  "precepto": "Art. 71 del RD 364/1995 y DT 6.ª del RDL 6/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Un puesto de nivel 22 no es de A1: el A1 va de 24 a 30.",
+   "No. El C2 llega hasta 18, no a 22 (**DT 6.ª**).",
+   "No. Falta el grupo B: el nivel 22 está también en su intervalo.",
+   "Es esta. Es esta. El 22 está en los intervalos del **C1 (16 a 22)**, **B (18 a 24)** y **A2 (20 a 26)** (**DT 6.ª RDL 6/2023**)."
+  ]
+ },
+ "vo-15-013": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es «sin interrupción» para tres años: son tres años con interrupción.",
+   "No. No son años «alternos»: son continuados.",
+   "No. Son dos años continuados, no tres.",
+   "Es esta. Es esta. **Dos años continuados o tres con interrupción** (**art. 70.2**)."
+  ]
+ },
+ "vo-15-014": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No consolida el 21 al obtener el puesto.",
+   "No. Dos años después consolida el 19, no el 21.",
+   "Es esta. Es esta. Grado 17 y puesto 22 (más de dos niveles): +2 cada dos años. En 2024 el 19 y el **17/12/2026 el 21** (**art. 70.2**).",
+   "No. En 2028 consolidaría el 22, no el 21."
+  ]
+ },
+ "vo-15-015": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.3 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El grado inicial se consolida a los dos años, no el mismo día de la toma de posesión (**art. 70.2**).",
+   "Es esta. Es esta. Su grado inicial es el del puesto adjudicado, el **22**, y lo consolida a los dos años: **25/11/2026** (**art. 70.2 y 70.3**).",
+   "No. No hay un grado «inferior al del Cuerpo»: el 22 está dentro del intervalo del A2 (20 a 26).",
+   "No. El grado inicial es el 22, no el 20, y no son tres años."
+  ],
+  "revisar": "Se sigue la regla de los dos años del art. 70.2 para el grado inicial."
+ },
+ "vo-15-016": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.3 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El grado inicial es el del primer puesto adjudicado (17), no el 18 (**art. 70.3**).",
+   "No. El grado inicial es el 17, y la fecha es dos años desde la toma de posesión, no el 14/02/2027.",
+   "No. El grado es el 17, pero la fecha es dos años desde el primer puesto: 17/12/2027.",
+   "Es esta. Es esta. Grado inicial **17**. Se consolida a los dos años de su toma de posesión: **17/12/2027** (**art. 70.2 y 70.3**)."
+  ],
+  "revisar": "Mismo criterio que vo-15-015: grado inicial según el primer puesto y consolidación a los dos años."
+ },
+ "vo-15-017": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.3 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El grado es el 17 porque pasa **voluntariamente** a un puesto de nivel inferior (**art. 70.3**).",
+   "No. El grado es el 17 y la fecha no es el 14/02/2027.",
+   "No. El 14/02/2027 no son dos años desde la toma de posesión.",
+   "Es esta. Es esta. Pasa voluntariamente a un puesto inferior, así que su grado inicial es el **17** (**art. 70.3**). Cuenta el tiempo desde la toma de posesión, a su instancia: **17/12/2027** (**art. 70.5**)."
+  ],
+  "revisar": "La fecha depende de que pida computar el tiempo en el puesto de nivel 18. Sin pedirlo, serían dos años desde el 14/02/2026."
+ },
+ "vo-15-018": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.4 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se divide por el tiempo que estuvo en vigor: se usa el nivel más alto (**art. 70.4**).",
+   "No. No es el «más alto de su intervalo»: es el más alto en que **ese puesto** estuvo clasificado (**art. 70.4**).",
+   "No. Es el más **alto**, no el más bajo (**art. 70.4**).",
+   "Es esta. Es esta. El tiempo se computa con el **nivel más alto** en que el puesto hubiera estado clasificado (**art. 70.4**)."
+  ]
+ },
+ "vo-15-019": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.2 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Esto es cierto: grado 18 y puesto 22. A los dos años (2028) consolida el 20.",
+   "No. Esto es cierto: a los cuatro años (2030) consolida el 22.",
+   "Es esta. Es la incorrecta. El 22 ya lo consolidó en 2030. En 2032 no consolida nada nuevo (**art. 70.2**).",
+   "No. Esto es cierto: no sube más sin otro puesto superior definitivo."
+  ]
+ },
+ "vo-15-020": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.5 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No llega al 22: con grado 18 y puesto 20 consolida el 20 a los dos años desde el 10/08/2025. El 22 necesita otros dos años.",
+   "Es esta. Es esta. El 10/08/2027 se cumplen **dos años** desde el 10/08/2025 y consolida el **20**. El paso al puesto superior (22) por libre designación suma el tiempo (**art. 70.5**).",
+   "No. No hace falta pedirlo: el nuevo puesto es **superior**, por lo que el tiempo cuenta de oficio (**art. 70.5**).",
+   "No. No hace falta pedirlo y no llega al 22."
+  ]
+ },
+ "vo-15-021": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.5 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No consolida el 22: pasó a un puesto de nivel inferior.",
+   "No. No es el 19 de oficio: al ir a un nivel inferior hay que pedirlo.",
+   "Es esta. Es esta. Pasa a un puesto de nivel **inferior** (19). El tiempo en el nivel superior vale para el 19 **a su instancia** (**art. 70.5**).",
+   "No. No llega al 22 y el tiempo en el superior no se cuenta para el 22."
+  ]
+ },
+ "vo-15-022": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.6 del RD 364/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es la fecha de inicio de la comisión, no la de consolidación.",
+   "No. Es la fecha del concurso, no la de consolidación.",
+   "Es esta. Es esta. La comisión cuenta porque luego obtiene el puesto **definitivo** de igual nivel (**art. 70.6**). Dos años desde el **18/05/2020**: **18/05/2022**.",
+   "No. Serían dos años desde el concurso, pero la comisión también cuenta."
+  ]
+ },
+ "vo-15-023": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.6 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es esa fecha: ya tenía el 22 consolidado.",
+   "No. No es esa fecha: ya tenía el 22 consolidado.",
+   "No. No es esa fecha: ya tenía el 22 consolidado.",
+   "Es esta. Es esta. Ya tenía consolidado el **22**. Lo que podría consolidar es el 24 (**art. 70.6**)."
+  ]
+ },
+ "vo-15-024": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.6 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El tiempo no cuenta, aunque esté en proceso de consolidación el 20.",
+   "Es esta. Es esta. **No** se computa el tiempo en comisión cuando el puesto es de nivel **inferior** al del grado en proceso de consolidación (**art. 70.6**).",
+   "No. Tampoco cuenta aunque pasen dos años.",
+   "No. Es un caso de grado en proceso, no consolidado. La respuesta es que no computa."
+  ]
+ },
+ "vo-15-025": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.8 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es «inferior a 3 meses»: el límite es seis.",
+   "No. No es «igual o inferior»: la ley dice **inferior** a seis meses.",
+   "No. Si pasa de seis meses sí es interrupción.",
+   "Es esta. Es esta. No es interrupción si dura **menos de seis meses** (**art. 70.8**)."
+  ]
+ },
+ "vo-15-026": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.11 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son días **hábiles**, no naturales, y son tres.",
+   "Es esta. Es esta. Se comunica al Registro Central de Personal en los **tres días hábiles** siguientes (**art. 70.11**).",
+   "No. Son tres días, no diez, y son hábiles.",
+   "No. Son tres días, no diez."
+  ]
+ },
+ "vo-15-027": {
+  "bloque": "rd364",
+  "precepto": "Art. 70.12 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es esta. El grado comporta el derecho a percibir **como mínimo** el **complemento de destino** del nivel del grado (**art. 70.12**).",
+   "No. No es el complemento específico: es el de destino.",
+   "No. No es un máximo: es un mínimo.",
+   "No. No es un máximo ni es el específico."
+  ]
+ }
+}

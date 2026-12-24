@@ -18972,6 +18972,1410 @@
    ]
   },
   {
+   "id": "vo-13-001",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 1,
+   "enunciado": "Se decide llevar a cabo una redistribución de efectivos desde Servicios Centrales de un Ministerio a un Organismo Autónomo adscrito al mismo. El órgano competente para acordarla será: (ADMVO-PI 2021 – Supuesto I)",
+   "opciones": [
+    "El titular de la Subsecretaría del Departamento.",
+    "El Presidente del Organismo Autónomo.",
+    "El titular de la Delegación del Gobierno.",
+    "El titular de la Secretaría de Estado de Función Pública."
+   ]
+  },
+  {
+   "id": "vo-13-002",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 2,
+   "enunciado": "De acuerdo con el RD 364/1995, indique cuál de las siguientes NO es una característica de la redistribución de efectivos:",
+   "opciones": [
+    "Podrán ser objeto de adscripción los funcionarios que ocupen con carácter provisional o definitivo puestos no singularizados.",
+    "Esta forma de provisión podrá acordarse por necesidades del servicio.",
+    "Los puestos objeto de provisión no podrán suponer cambio de municipio.",
+    "El puesto de trabajo al que se accede a través de la redistribución de efectivos tendrá carácter definitivo."
+   ]
+  },
+  {
+   "id": "vo-13-003",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 3,
+   "enunciado": "De los siguientes sistemas de provisión de puestos, tiene carácter forzoso por necesidades del servicio: (ADMVO-PI 2005)",
+   "opciones": [
+    "La excedencia forzosa.",
+    "La redistribución de efectivos.",
+    "El concurso por razón de interés público.",
+    "La libre designación."
+   ]
+  },
+  {
+   "id": "vo-13-004",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 4,
+   "enunciado": "Un funcionario que ocupaba un puesto que ha sido suprimido como consecuencia de un Plan de Empleo y no obtiene puesto en las dos primeras fases del procedimiento de reasignación de efectivos, pasa a la situación administrativa de: (AUX-LI 2003)",
+   "opciones": [
+    "Expectativa de nombramiento.",
+    "Excedencia forzosa.",
+    "Continúa en situación de servicio activo.",
+    "Expectativa de destino."
+   ]
+  },
+  {
+   "id": "vo-13-005",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 5,
+   "enunciado": "Según el Real Decreto 364/1995, ¿cuál de las siguientes es una característica del procedimiento de reasignación de efectivos?",
+   "opciones": [
+    "La primera fase tendrá una duración de tres meses desde la supresión del puesto de trabajo.",
+    "Durante la tercera fase, la reasignación tendrá carácter obligatorio cuando el puesto esté situado en la misma provincia.",
+    "Los puestos adjudicados no podrán suponer cambio de municipio en ninguna de sus fases.",
+    "La adscripción al puesto adjudicado por reasignación tendrá carácter provisional."
+   ]
+  },
+  {
+   "id": "vo-13-006",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 6,
+   "enunciado": "Indique cuál de los siguientes órganos será competente para la reasignación de un puesto de trabajo al funcionario cuyo puesto sea objeto de supresión como consecuencia de un Plan de Empleo:",
+   "opciones": [
+    "Durante la primera fase, el Subsecretario del Departamento ministerial donde estuviera destinado el funcionario.",
+    "Durante las dos primeras fases, el Secretario de Estado de Función Pública",
+    "Durante las dos primeras fases, el Subsecretario del Departamento donde estuviera destinado el funcionario.",
+    "El Secretario de Estado de Función Pública, en cualquiera de sus fases."
+   ]
+  },
+  {
+   "id": "vo-13-007",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 7,
+   "enunciado": "Se quiere acordar la movilidad de una funcionaria por cambio de adscripción de su puesto de trabajo desde Orense a Lugo. La funcionaria no está conforme. ¿Podría llevarse a cabo? (ADMVO-PI 2021 – Supuesto II)",
+   "opciones": [
+    "Sí, siempre que esté debidamente motivada por su Dirección General.",
+    "Sí, puesto que se trata de unidades administrativas de la misma Dirección General.",
+    "No, dado que el cambio de adscripción de puestos se puede llevar a cabo únicamente cuando el puesto esté vacante.",
+    "No, si la adscripción supone cambio de municipio solamente puede llevarse a cabo con la conformidad de la titular del puesto."
+   ]
+  },
+  {
+   "id": "vo-13-008",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 8,
+   "enunciado": "¿Cuál de las siguientes es una característica del procedimiento de movilidad por cambio de adscripción de puestos de trabajo?",
+   "opciones": [
+    "Cuando suponga cambio de Departamento ministerial podrá llevarse a efecto por el Ministerio de Función Pública.",
+    "Se podrá disponer la adscripción a otras unidades de funcionarios adscritos provisionalmente a un puesto de trabajo.",
+    "Los Departamentos ministeriales podrán disponer la adscripción a otras unidades de puestos de trabajo singularizados.",
+    "La adscripción no podrá suponer cambio de municipio en ningún caso."
+   ]
+  },
+  {
+   "id": "vo-13-009",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 9,
+   "enunciado": "De acuerdo con el artículo 63 del RD 364/1995, los puestos de trabajo podrán proveerse por adscripción provisional únicamente en los siguientes supuestos: (GACE-LI 2019)",
+   "opciones": [
+    "Remoción o cese en un puesto obtenido por concurso o libre designación, supresión de puestos o reingreso al servicio activo.",
+    "Remoción en puestos de trabajo obtenidos por concurso o cese en puestos adjudicados por libre designación, exclusivamente.",
+    "Remoción o cese en puestos de trabajo, supresión de plaza desempeñada provisionalmente y cambios de adscripción.",
+    "Remoción o cese en puestos obtenidos por concurso o libre designación, así como en supuestos de movilidad voluntaria."
+   ]
+  },
+  {
+   "id": "vo-13-010",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 10,
+   "enunciado": "Los puestos de trabajo podrán proveerse por medio de adscripción provisional, entre otras causas: (AGE 2010)",
+   "opciones": [
+    "Por supresión del puesto de trabajo.",
+    "Por necesidades del servicio, cuando sea necesario cubrir el puesto.",
+    "Porque el funcionario deba moverse a otra unidad de forma rápida.",
+    "Cuando no sea posible proveerlo mediante una comisión de servicios, por no autorizarla el superior jerárquico."
+   ]
+  },
+  {
+   "id": "vo-13-011",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 11,
+   "enunciado": "El reingreso al servicio activo desde la situación administrativa de excedencia voluntaria por interés particular podrá efectuarse a través del procedimiento de: (ADMVO-PI 2015)",
+   "opciones": [
+    "Adscripción provisional.",
+    "Reasignación de efectivos.",
+    "Comisión de servicios.",
+    "Concurso o libre designación, exclusivamente."
+   ]
+  },
+  {
+   "id": "vo-13-012",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 12,
+   "enunciado": "Conforme al Real Decreto 364/1995, sí una comisión de servicios implica cambio de residencia, el plazo para la toma de posesión será de: (GACE-LI 2010)",
+   "opciones": [
+    "Cinco días en las comisiones de carácter voluntario y de veinte en las de carácter forzoso.",
+    "Ocho días en las comisiones de carácter voluntario y de treinta en las de carácter forzoso.",
+    "Tres días en las comisiones de carácter voluntario y de treinta en las de carácter forzoso.",
+    "Cinco días en las comisiones de carácter voluntario y treinta en las de carácter forzoso."
+   ]
+  },
+  {
+   "id": "vo-13-013",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 13,
+   "enunciado": "Según el artículo 64 del Real Decreto 364/1995, ¿cuándo se puede cubrir una vacante con una comisión de servicios forzosa? (GACE-LI 2014)",
+   "opciones": [
+    "Cuando se considere la cobertura de urgente e inaplazable necesidad y no existan voluntarios para la comisión de servicios.",
+    "Cuando se considere urgente su cobertura y, celebrado concurso para la provisión de la vacante, esta haya quedado desierta.",
+    "Cuando el servicio haya sido definido como prioritario en la Oferta de Empleo Público y no existan voluntarios.",
+    "Cuando la cobertura sea tan urgente que no sea posible esperar a que finalice la tramitación de un concurso para su provisión."
+   ]
+  },
+  {
+   "id": "vo-13-014",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 14,
+   "enunciado": "Conforme al Reglamento General de ingreso, las comisiones de servicios tendrán una duración máxima de:",
+   "opciones": [
+    "Un año improrrogable.",
+    "Un año prorrogable por otro en caso de no haberse cubierto el puesto con carácter definitivo.",
+    "Dos años improrrogables.",
+    "Dos años prorrogables por otro en caso de no haberse cubierto el puesto con carácter definitivo."
+   ]
+  },
+  {
+   "id": "vo-13-015",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 15,
+   "enunciado": "Según el RD 364/1995, ¿sería posible la adscripción de los puestos de trabajo no singularizados y de los funcionarios titulares de los mismos del Ministerio de Trabajo al nuevo Ministerio de Migraciones? (ADMVO-LI 2019- Supuesto I)",
+   "opciones": [
+    "Sí, mediante redistribución de efectivos.",
+    "Sí, mediante reasignación de efectivos.",
+    "Sí, mediante reingreso al servicio activo.",
+    "Sí, mediante movilidad por cambio de adscripción de puestos de trabajo."
+   ]
+  },
+  {
+   "id": "vo-13-016",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 16,
+   "enunciado": "¿Qué modalidad de provisión de puestos de trabajo que no reviste carácter definitivo prevé la normativa para el reingreso al servicio activo de un funcionario en situación de excedencia sin reserva de puesto? (ADMVO-EST 2021)",
+   "opciones": [
+    "La atribución temporal de funciones.",
+    "La comisión de servicios.",
+    "La adscripción provisional.",
+    "La libre designación."
+   ]
+  },
+  {
+   "id": "vo-13-017",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 17,
+   "enunciado": "El Subsecretario acuerda que dos funcionarios del Ministerio participen 3 meses en una misión de cooperación internacional en un Gobierno extranjero. Podrán hacerlo: (ADMVO-LI 2019- Supuesto I)",
+   "opciones": [
+    "Únicamente si son declarados en la situación administrativa de servicios especiales.",
+    "A través de la figura de comisión de servicios siempre que conste el interés de la Administración, conforme a los criterios que establezca el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.",
+    "A través de la figura de adscripción provisional, si lo autoriza previamente la Secretaría de Estado de Función Pública.",
+    "Sí, siempre que previamente soliciten una excedencia por prestación de servicios en el sector público."
+   ]
+  },
+  {
+   "id": "vo-13-018",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 18,
+   "enunciado": "Según el Reglamento General de ingreso, la movilidad por razones de salud o rehabilitación, cuando concurra directamente en el funcionario solicitante, estará condicionada: (ADMVO-PI 2010)",
+   "opciones": [
+    "Al informe del servicio de prevención de riesgos laborales del Departamento u organismo donde preste sus servicios.",
+    "A que el funcionario padezca una enfermedad propia, no siendo posible en caso de enfermedad de un familiar.",
+    "A que el funcionario pudiese concursar en el plazo de 2 años desde que ocupase la plaza a la que haya sido adscrito.",
+    "A que el funcionario hubiese desempeñado puestos similares en los últimos 10 años."
+   ]
+  },
+  {
+   "id": "vo-13-019",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 19,
+   "enunciado": "Un funcionario de otra Dirección General solicita un traslado por motivos de salud. En este caso, debe existir un puesto vacante dotado presupuestariamente de necesaria provisión que, además, deberá: (ADMVO-PI 2015)",
+   "opciones": [
+    "Tener un nivel de complemento de destino y específico no superior al puesto de origen.",
+    "Tener un nivel de complemento de destino y específico inferior al puesto de origen.",
+    "Coincidir en todas las características con el puesto de origen.",
+    "Tener el mismo nivel de complemento de destino y específico que el puesto de origen."
+   ]
+  },
+  {
+   "id": "vo-13-020",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 20,
+   "enunciado": "Según el Real Decreto 364/1995, ¿qué órgano es el competente para acordar la comisión de servicios teniendo en cuenta que los funcionarios que van a ser adscritos provienen del mismo Departamento? (ADMVO-LI 2019- Supuesto II)",
+   "opciones": [
+    "El Delegado del Gobierno.",
+    "El correspondiente Subsecretario.",
+    "La Secretaría de Estado de Función Pública.",
+    "La Dirección General de la Función Pública."
+   ]
+  },
+  {
+   "id": "vo-13-021",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 21,
+   "enunciado": "Según el RD 364/1995, ¿pueden los funcionarios de la AGE obtener destino en las Comunidades Autónomas mediante comisiones de servicios con carácter voluntario? (GACE-LI 2015)",
+   "opciones": [
+    "Sí, con carácter voluntario hasta un año de duración.",
+    "Sí, con carácter voluntario hasta un año de duración, prorrogable por otro.",
+    "Sí, a petición de las Administraciones de las Comunidades Autónomas, con autorización de los Departamentos Ministeriales.",
+    "No, solo podrán acceder a través de obtención de destinos definitivos (concurso o libre designación)."
+   ]
+  },
+  {
+   "id": "vo-13-022",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 22,
+   "enunciado": "Los Subsecretarios de los Departamentos pueden acordar comisiones de servicios de funcionarios destinados en los mismos para participar en programas o misiones de cooperación internacional, por un plazo máximo de: (AUX-LI 2002)",
+   "opciones": [
+    "Seis meses improrrogables.",
+    "Seis meses, salvo casos excepcionales.",
+    "Un año.",
+    "Dos años."
+   ]
+  },
+  {
+   "id": "vo-13-023",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 23,
+   "enunciado": "El Ministro competente en materia de Función Pública podrá convocar, a propuesta de las Comunidades Autónomas, concursos para la provisión de puestos de trabajo de las mismas, previo informe, en su caso, de:",
+   "opciones": [
+    "La Dirección General de Función Pública.",
+    "La Dirección General de Gobernanza Pública.",
+    "Los Departamentos a los que figuren adscritos los Cuerpos o Escalas cuyos miembros puedan participar en aquellos.",
+    "El Secretario de Estado de Función Pública."
+   ]
+  },
+  {
+   "id": "vo-13-024",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 24,
+   "enunciado": "De acuerdo con el artículo 70 del Real Decreto 364/1995, ¿en cuántos niveles se clasifican los puestos de trabajo?",
+   "opciones": [
+    "5",
+    "6",
+    "30",
+    "20"
+   ]
+  },
+  {
+   "id": "vo-13-025",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 25,
+   "enunciado": "Conforme al artículo 70 del Real Decreto 364/1995, los funcionarios de carrera adquirirán un grado personal por el desempeño de uno o más puestos del nivel correspondiente durante:",
+   "opciones": [
+    "Un año.",
+    "Un año continuado o dos con interrupción.",
+    "Dos años.",
+    "Dos años continuados o tres con interrupción."
+   ]
+  },
+  {
+   "id": "vo-13-026",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 26,
+   "enunciado": "Señale la respuesta correcta respecto a la consolidación del grado, según lo previsto en el artículo 70 del Real Decreto 364/1995:",
+   "opciones": [
+    "Los funcionarios consolidarán, necesariamente, cada dos años de servicios, el grado superior en dos niveles al que poseyesen.",
+    "Los funcionarios consolidarán, necesariamente, cada dos años de servicios, el grado superior en tres niveles al que poseyesen.",
+    "Excepcionalmente, podrá consolidarse un grado superior al intervalo de niveles correspondiente al Cuerpo de pertenencia.",
+    "En ningún caso podrá consolidarse un grado superior al del puesto desempeñado."
+   ]
+  },
+  {
+   "id": "vo-13-027",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 27,
+   "enunciado": "Carlitos, tras superar el proceso selectivo al Cuerpo General Administrativo AGE, tomó posesión en un puesto de nivel 17 el 1 de agosto de 2024. ¿Cuál será el grado personal inicial de Carlitos?",
+   "opciones": [
+    "El grado 17, el cual surtirá efectos desde el 1 de agosto de 2024, fecha en que se produjo su toma de posesión.",
+    "El grado 16, el inferior del Cuerpo General Administrativo, que surtirá efectos desde 1 de agosto de 2026.",
+    "El grado 16, el inferior del Cuerpo General Administrativo, que surtirá efectos desde el 1 de agosto de 2024.",
+    "El grado 17, el cual consolidará con fecha 1 de agosto de 2026."
+   ]
+  },
+  {
+   "id": "vo-13-028",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 28,
+   "enunciado": "Si tras su toma de posesión inicial, con fecha 1 de agosto de 2024, en un puesto de nivel 17, Carlitos obtuviera por concurso un puesto de trabajo de nivel 21, con fecha 8 de agosto de 2024, ¿cuál será su grado personal inicial y en qué fecha lo consolidará?",
+   "opciones": [
+    "El grado 18, el cual consolidará con fecha 8 de agosto de 2026.",
+    "El grado 17, el cual surtirá efectos desde el 1 de agosto de 2024, fecha en que se produjo su toma de posesión.",
+    "El grado 17, el cual consolidará con fecha 1 de agosto de 2026.",
+    "El grado 18, el cual consolidará con fecha 1 de agosto de 2026."
+   ]
+  },
+  {
+   "id": "vo-13-029",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 29,
+   "enunciado": "Si tras su toma de posesión inicial, con fecha 1 de agosto de 2024, en un puesto de nivel 17, Carlitos obtuviera por comisión de servicios un puesto de nivel 16, con fecha 8 de agosto de 2024, ¿cuál será su grado personal inicial y en qué fecha lo consolidará?",
+   "opciones": [
+    "El grado 17, el cual surtirá efectos desde el 1 de agosto de 2024, fecha en que se produjo su toma de posesión.",
+    "El grado 16, el cual consolidará con fecha 1 de agosto de 2026.",
+    "El grado 17, el cual consolidará con fecha 1 de agosto de 2026.",
+    "El grado 16, el cual consolidará con fecha 8 de agosto de 2026."
+   ]
+  },
+  {
+   "id": "vo-13-030",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 30,
+   "enunciado": "Valentina, funcionaria de carrera del Cuerpo General Administrativo, con grado personal 16, resultó adjudicataria, mediante concurso, de un puesto de nivel 20, en el que tomó posesión el 14/02/22. Señale la respuesta incorrecta:",
+   "opciones": [
+    "Con fecha 14/02/28 consolidará el grado 22.",
+    "Con fecha 14/02/24 consolidará el grado 18.",
+    "Con fecha 14/02/26 consolidará el grado 20.",
+    "Con fecha 14/02/30 no consolidará nuevo grado, salvo que obtenga otro puesto de superior nivel con carácter definitivo."
+   ]
+  },
+  {
+   "id": "vo-13-031",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 31,
+   "enunciado": "Carlitos, Administrativo de la AGE, grado personal 17, tomó posesión el 15/03/21 en un puesto nivel 18 obtenido por concurso. Con fecha 11/03/23 tomó posesión en un puesto de nivel 19 por libre designación. ¿Qué grado consolidará el 15/03/23?",
+   "opciones": [
+    "Consolidará el grado 19.",
+    "Consolidará, a su instancia, el grado 19.",
+    "Consolidará, a su instancia, el grado 18.",
+    "Consolidará el grado 18."
+   ]
+  },
+  {
+   "id": "vo-13-032",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 32,
+   "enunciado": "Luisa, mujer de Carlitos, Administrativa de la AGE, grado personal 17, tomó posesión el 15/03/21 en un puesto nivel 19 obtenido por concurso. Con fecha 11/03/23 tomó posesión en un puesto de nivel 18 mediante el procedimiento de libre designación. ¿Qué grado consolidará el 15/03/23?",
+   "opciones": [
+    "Consolidará el grado 19.",
+    "Consolidará el grado 18.",
+    "Consolidará, a su instancia, el grado 19.",
+    "Consolidará, a su instancia, el grado 18."
+   ]
+  },
+  {
+   "id": "vo-13-033",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 33,
+   "enunciado": "Luisa, funcionaria con grado personal 22, desempeña desde el 10/05/18 un puesto de nivel 24 en comisión de servicios. Con fecha 13/02/19 le fue adjudicado el citado puesto a través de un concurso de méritos. ¿En qué fecha consolidará el grado 24?",
+   "opciones": [
+    "10 de mayo de 2022.",
+    "10 de mayo de 2020.",
+    "13 de febrero de 2023.",
+    "13 de febrero de 2021."
+   ]
+  },
+  {
+   "id": "vo-13-034",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 34,
+   "enunciado": "Anabel, funcionaria con grado personal 20, desempeña desde el 01/03/20 un puesto de trabajo nivel 23 en comisión de servicios. Con fecha 01/11/21 le fue adjudicado el citado puesto a través de un concurso de méritos. ¿En qué fecha consolidará el grado 23?",
+   "opciones": [
+    "1 de noviembre de 2023.",
+    "1 de marzo de 2022.",
+    "1 de noviembre de 2025.",
+    "1 de marzo de 2024."
+   ]
+  },
+  {
+   "id": "vo-13-035",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 35,
+   "enunciado": "Un funcionario con grado consolidado inicial 24, es nombrado en comisión de servicios en un puesto nivel 26 con fecha de 10 de septiembre de 2017. El 15 de mayo de 2019 obtiene con carácter definitivo dicho puesto. ¿Cuándo consolida el grado 26?",
+   "opciones": [
+    "El 15 de mayo de 2021.",
+    "El 15 de mayo de 2019.",
+    "El 10 de septiembre de 2019.",
+    "El 10 de septiembre de 2020."
+   ]
+  },
+  {
+   "id": "vo-13-036",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 36,
+   "enunciado": "De acuerdo con el Real Decreto 364/1995, ¿a cuál de los siguientes funcionarios NO le será computable el tiempo transcurrido a efectos de adquisición del grado personal en proceso de consolidación?",
+   "opciones": [
+    "A los removidos del puesto obtenido por concurso por falta de capacidad para su desempeño, que no comporte inhibición.",
+    "A los removidos del puesto obtenido por concurso por una alteración de su contenido.",
+    "A los que se encuentren en la situación de expectativa de destino.",
+    "A los afectados por la supresión de puestos de trabajo."
+   ]
+  },
+  {
+   "id": "vo-13-037",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 37,
+   "enunciado": "A efectos de consolidación del grado, el tiempo de servicios prestados en adscripción provisional por funcionarios removidos en puestos obtenidos por concurso o cesados en puestos de libre designación no se considera interrupción si su duración es:",
+   "opciones": [
+    "Inferior a doce meses.",
+    "Inferior a nueve meses.",
+    "Inferior a seis meses.",
+    "Inferior a dieciocho meses."
+   ]
+  },
+  {
+   "id": "vo-13-038",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 38,
+   "enunciado": "Una funcionaria, que tomó posesión hace un año y medio en su puesto de Jefa de Sección Técnica de Nivel 24, comunica que ha sido elegida diputada en la Asamblea de Madrid. ¿Cuándo consolidará el grado 24? (ADMVO-PI 2021 – Supuesto II)",
+   "opciones": [
+    "Al tratarse de una situación de excedencia, no consolidará el grado hasta que, una vez haya reingresado, desempeñe un puesto definitivo durante 2 años.",
+    "Al tratarse de una situación de servicios especiales, la consolidación del grado solo será posible cuando reingrese y complete 2 años del servicio activo.",
+    "Al tratarse de una situación de servicios especiales, la funcionaria consolidará el grado 24 cuando se cumplan 2 años desde su toma de posesión.",
+    "Al producirse una interrupción, la consolidación del grado inicialmente adjudicado tendrá lugar transcurridos 3 años desde su toma de posesión."
+   ]
+  },
+  {
+   "id": "vo-13-039",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 39,
+   "enunciado": "El reconocimiento del grado personal de los funcionarios se efectúa por: (GACE-LI 2007)",
+   "opciones": [
+    "El Secretario de Estado de Función Pública.",
+    "El Director General de la Función Pública.",
+    "El Subsecretario del Ministerio competente en materia de Función Pública.",
+    "El Subsecretario del Ministerio donde preste servicios el funcionario."
+   ]
+  },
+  {
+   "id": "vo-13-040",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 40,
+   "enunciado": "El Real Decreto 364/1995, de 10 de marzo, determina que el grado personal comporta el derecho a la percepción como mínimo de un complemento del puesto del nivel correspondiente al mismo. ¿Cuál es ese complemento? (GACE-LI 2019)",
+   "opciones": [
+    "El complemento de destino.",
+    "El complemento por dedicación exclusiva.",
+    "El complemento específico.",
+    "El complemento de productividad."
+   ]
+  },
+  {
+   "id": "vo-13-041",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 41,
+   "enunciado": "Un funcionario de su Departamento, que posee grado personal consolidado 20, desempeña en comisión de servicios un puesto de trabajo nivel 16. Asimismo, es titular, con carácter definitivo de un puesto de trabajo de nivel 18, el cual le ha sido reservado. De acuerdo con el Real Decreto 364/1995, dicho funcionario tendrá derecho a percibir el complemento de destino correspondiente a puestos del nivel:",
+   "opciones": [
+    "16",
+    "20",
+    "18",
+    "22"
+   ]
+  },
+  {
+   "id": "vo-13-042",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 42,
+   "enunciado": "Señale la respuesta correcta respecto a los intervalos de niveles correspondientes a cada grupo o subgrupo de clasificación:",
+   "opciones": [
+    "El nivel mínimo de los puestos de trabajo correspondientes a Cuerpos o Escalas clasificados en el Subgrupo A2 es el 20.",
+    "El nivel mínimo de los puestos de trabajo correspondientes a Cuerpos o Escalas clasificados en el Subgrupo C1 es el 18.",
+    "El nivel mínimo de los puestos de trabajo correspondientes a Cuerpos o Escalas clasificados en el Grupo B es el 20.",
+    "El nivel mínimo de los puestos de trabajo correspondientes a Cuerpos o Escalas clasificados en el Subgrupo A1 es el 22."
+   ]
+  },
+  {
+   "id": "vo-13-043",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 43,
+   "enunciado": "Señale la respuesta correcta respecto a los intervalos de niveles correspondientes a cada grupo o subgrupo de clasificación:",
+   "opciones": [
+    "El nivel máximo de los puestos de trabajo correspondientes a Cuerpos o Escalas clasificados en el Subgrupo C1 es el 22.",
+    "El nivel máximo de los puestos de trabajo correspondientes a Cuerpos o Escalas clasificados en el Grupo B es el 26.",
+    "El nivel máximo de los puestos de trabajo correspondientes a Cuerpos o Escalas clasificados en el Subgrupo A2 es el 28.",
+    "El nivel máximo de los puestos de trabajo correspondientes a Cuerpos o Escalas clasificados en el Subgrupo A1 es el 28."
+   ]
+  },
+  {
+   "id": "vo-13-044",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 44,
+   "enunciado": "Señale la respuesta incorrecta respecto a los intervalos de niveles correspondientes a cada grupo o subgrupo de clasificación:",
+   "opciones": [
+    "Un funcionario de un Cuerpo clasificado en el Subgrupo C1 no puede ocupar un puesto de trabajo de nivel 15.",
+    "Un puesto de trabajo nivel 22 puede ser cubierto por un funcionario de un Cuerpo clasificado en el Subgrupo A2, en el Grupo B o en el Subgrupo C1.",
+    "Un puesto de trabajo nivel 28 solo puede ser cubierto por un funcionario de un Cuerpo clasificado en el Subgrupo A1.",
+    "Un funcionario de un Cuerpo clasificado en el Subgrupo A2 no puede ocupar un puesto de trabajo de nivel 26."
+   ]
+  },
+  {
+   "id": "vo-13-045",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 45,
+   "enunciado": "Indique la opción incorrecta, según el Real Decreto 364/1995, respecto a los puestos cubiertos mediante adscripción provisional:",
+   "opciones": [
+    "El puesto asignado con carácter provisional se convocará para su provisión definitiva en el plazo máximo de tres años.",
+    "A los funcionarios cesados en puestos de libre designación se les atribuirá el desempeño provisional de un puesto de trabajo.",
+    "Se convocarán para su cobertura con carácter definitivo por los sistemas previstos en las relaciones de puestos de trabajo.",
+    "Los funcionarios que los desempeñen tendrán la obligación de participar en las correspondientes convocatorias."
+   ]
+  },
+  {
+   "id": "vo-13-046",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 46,
+   "enunciado": "Los funcionarios que cesen como consecuencia de una supresión de sus puestos continuarán percibiendo, en tanto se les atribuya otro, las retribuciones complementarias correspondientes al de procedencia durante un plazo máximo de:",
+   "opciones": [
+    "Tres meses.",
+    "Seis meses.",
+    "Un mes.",
+    "Cinco meses."
+   ]
+  },
+  {
+   "id": "vo-13-047",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 7)",
+   "n": 47,
+   "enunciado": "Según el artículo 72 del Real Decreto 364/1995, la atribución del desempeño provisional de un puesto de trabajo a un funcionario cuyo puesto haya sido suprimido en el ámbito de los servicios centrales de un Departamento Ministerial se llevará a cabo por:",
+   "opciones": [
+    "El Secretario de Estado de Función Pública.",
+    "El titular del Departamento ministerial.",
+    "El Subsecretario del Departamento correspondiente.",
+    "El Director General de Función Pública."
+   ]
+  },
+  {
+   "id": "vo-14-001",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 1,
+   "enunciado": "La promoción interna de los funcionarios: (ADMVO-EST 2021)",
+   "opciones": [
+    "Se realizará mediante procesos selectivos que garanticen los principios constitucionales de igualdad, mérito y capacidad.",
+    "Está prevista para el personal eventual o interino con más de dos años de servicio.",
+    "Se realizará mediante la evaluación del desempeño por el superior jerárquico.",
+    "Supone la concreción del derecho a la carrera horizontal."
+   ]
+  },
+  {
+   "id": "vo-14-002",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 2,
+   "enunciado": "Según el artículo 74 del RD 364/1995, ¿mediante qué sistema/s podrá efectuarse la promoción interna de los funcionarios?",
+   "opciones": [
+    "Mediante el sistema de oposición o concurso-oposición y, excepcionalmente el de concurso.",
+    "Mediante el sistema de concurso-oposición y, excepcionalmente el de oposición.",
+    "Mediante el sistema de oposición o concurso-oposición.",
+    "En todo caso, mediante el sistema de concurso-oposición."
+   ]
+  },
+  {
+   "id": "vo-14-003",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 3,
+   "enunciado": "Según el artículo 76 del RD 364/1995, para participar en pruebas de promoción interna se necesita una antigüedad de al menos:",
+   "opciones": [
+    "Cinco años en el Cuerpo a que pertenezcan el día de publicación de la respectiva convocatoria en el Boletín Oficial del Estado.",
+    "Cinco años en el Cuerpo a que pertenezcan el día de la finalización del plazo de presentación de solicitudes de participación.",
+    "Dos años en el Cuerpo a que pertenezcan el día de la finalización del plazo de presentación de solicitudes de participación.",
+    "Dos años en el Cuerpo a que pertenezcan el día de publicación de la respectiva convocatoria en el Boletín Oficial del Estado."
+   ]
+  },
+  {
+   "id": "vo-14-004",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 4,
+   "enunciado": "Según el artículo 78.3 del Real Decreto 364/1995, los funcionarios de promoción interna podrán: (ADMVO-PI 2016)",
+   "opciones": [
+    "Conservar, a petición propia, el grado personal que hubieran consolidado en el Cuerpo o Escala desde el que han participado, siempre que se encuentre incluido en el intervalo de niveles correspondiente al Cuerpo o Escala a que accedan.",
+    "Consolidar el grado inicial en el Cuerpo al que accedan por el desempeño de uno o más puestos durante un año continuado.",
+    "Solicitar el reconocimiento automático como grado personal del nivel inferior asignado al subgrupo o grupo al que acceden.",
+    "Mantener, en todo caso, el grado personal que hubieran consolidado en el Cuerpo o Escala desde el que han participado."
+   ]
+  },
+  {
+   "id": "vo-14-005",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 5,
+   "enunciado": "Según el artículo 78 del RD 364/1995, el Ministerio para las Administraciones públicas, a propuesta del Ministerio u organismo en el que estén destinados los aspirantes aprobados en el turno de promoción interna y previa solicitud de éstos, podrá autorizar que se les adjudique destino dentro del mismo:",
+   "opciones": [
+    "En el puesto que vinieran desempeñando o en otros puestos vacantes dotados presupuestariamente existentes en el municipio.",
+    "En el puesto que vinieran desempeñando o en otros vacantes, dotados presupuestariamente, existentes en distinto municipio.",
+    "En el puesto que vinieran desempeñando o en otros puestos vacantes dotados o no presupuestariamente.",
+    "En el puesto que vinieran desempeñando o en otros puestos vacantes dotados presupuestariamente existentes en la provincia."
+   ]
+  },
+  {
+   "id": "vo-14-006",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 6,
+   "enunciado": "Según el artículo 79 del Real Decreto 364/1995, ¿pueden acumularse las vacantes para promoción interna que queden desiertas a las que se ofrezcan al resto de aspirantes de acceso libre?",
+   "opciones": [
+    "Sí en todo caso.",
+    "Sí, salvo en el caso de convocatorias conjuntas con las de acceso libre.",
+    "Sí, salvo en el caso de convocatorias independientes de promoción interna.",
+    "No, en ningún caso."
+   ]
+  },
+  {
+   "id": "vo-14-007",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 7,
+   "enunciado": "Según el RD 364/1995, señale la respuesta correcta respecto a la promoción a Cuerpos o Escalas del mismo grupo de titulación:",
+   "opciones": [
+    "Se realizará a través del sistema de concurso o de libre designación con convocatoria pública.",
+    "No será de aplicación en el ámbito de la Administración General del Estado.",
+    "No exigirá el requisito de antigüedad en el Cuerpo o Escala a que pertenezcan los funcionarios.",
+    "Corresponde al Gobierno determinar los Cuerpos de la Administración General del Estado a los que se puede acceder por este procedimiento."
+   ]
+  },
+  {
+   "id": "vo-14-008",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 8,
+   "enunciado": "Dª Cristina Magán venía prestando servicios en Turespaña como funcionaria de carrera del Cuerpo General Auxiliar de la AGE. ¿Le corresponde algún permiso por el cambio de Cuerpo tras superar el proceso selectivo del Cuerpo General Administrativo? (ADMVO-LI 2017)",
+   "opciones": [
+    "A partir de la toma de posesión, tendrá derecho a un permiso retribuido de un día hábil para la incorporación al nuevo Cuerpo.",
+    "A partir de la toma de posesión, tendrá derecho a un permiso retribuido de un mes o de tres días hábiles, en función de que el destino implique o no, cambio de residencia.",
+    "Podrá prorrogar la incorporación hasta 20 días hábiles retribuidos, si el destino implica cambio de residencia y así lo solicita por razones justificadas.",
+    "No le corresponde ningún tipo de permiso."
+   ]
+  },
+  {
+   "id": "vo-14-009",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 9,
+   "enunciado": "Conforme al Real Decreto 364/1995, en la promoción interna del Grupo D (actual C2) al C (actual C1), el requisito de titulación podrá sustituirse por:",
+   "opciones": [
+    "Una antigüedad de cinco años en un Cuerpo o Escala del Grupo D o la superación de un curso específico de formación.",
+    "Una antigüedad de diez años en un Cuerpo o Escala del Grupo D.",
+    "Una antigüedad de cinco años en un Cuerpo o Escala del Grupo D.",
+    "La superación de un curso específico de formación al que se accederá por criterios objetivos."
+   ]
+  },
+  {
+   "id": "vo-14-010",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 10,
+   "enunciado": "El órgano superior colegiado de coordinación y consulta de la política de Función Pública, así como de participación del personal al servicio de las Administraciones Públicas es: (ADMVO-PI 2004)",
+   "opciones": [
+    "El Consejo Superior de la Función Pública.",
+    "La Comisión Internacional de Recursos Humanos.",
+    "El Gobierno.",
+    "La Comisión de Coordinación de la Función Pública."
+   ]
+  },
+  {
+   "id": "vo-14-011",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 11,
+   "enunciado": "Según la Ley 30/1984, de medidas para la reforma de la Función Pública, aprobar la estructura en grados del personal de la Administración del Estado, así como los intervalos de niveles de puestos de trabajo asignados a cada Cuerpo corresponde a:",
+   "opciones": [
+    "La Comisión Interministerial de Recursos Humanos.",
+    "Las Cortes Generales.",
+    "El Ministerio de Administraciones Públicas.",
+    "El Gobierno."
+   ]
+  },
+  {
+   "id": "vo-14-012",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 12,
+   "enunciado": "La Comisión Superior de Personal es: (GACE-LI 2019)",
+   "opciones": [
+    "El órgano superior de participación del personal al servicio de las Administraciones Públicas.",
+    "El órgano encargado de coordinar la política de personal de la Administración del Estado y de las Comunidades Autónomas.",
+    "El órgano colegiado de coordinación, documentación y asesoramiento para la elaboración de la política de personal al servicio de la AGE.",
+    "El órgano de coordinación de las políticas de personal de todos los Entes, órganos e Instituciones Constitucionales del Estado."
+   ]
+  },
+  {
+   "id": "vo-14-013",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 13,
+   "enunciado": "¿Cómo se denomina el instrumento técnico a través del cual se realiza la ordenación del personal, de acuerdo con las necesidades de los servicios?",
+   "opciones": [
+    "Oferta de empleo público.",
+    "Relaciones de puestos de trabajo.",
+    "Plantillas presupuestarias.",
+    "Planes de Empleo."
+   ]
+  },
+  {
+   "id": "vo-14-014",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 14,
+   "enunciado": "Conforme al artículo 18 de la Ley 30/1984, las necesidades de recursos humanos con asignación presupuestaria que no puedan ser cubiertas con los efectivos de personal existentes serán objeto de:",
+   "opciones": [
+    "Inclusión en las relaciones de puestos de trabajo.",
+    "Oferta de Empleo Público.",
+    "Planes de Empleo.",
+    "Convocatoria de provisión de puestos de trabajo."
+   ]
+  },
+  {
+   "id": "vo-14-015",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 15,
+   "enunciado": "De acuerdo con el artículo 18 de la Ley 30/1984, la Oferta de Empleo Público será aprobada por:",
+   "opciones": [
+    "El Gobierno a propuesta del Ministerio de Hacienda.",
+    "El Ministerio para las Administraciones Públicas.",
+    "Las Cortes Generales, mediante Ley.",
+    "El Gobierno a propuesta del Ministerio para las Administraciones Públicas."
+   ]
+  },
+  {
+   "id": "vo-14-016",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 16,
+   "enunciado": "Según la Ley 30/1984, de medidas para la reforma de la Función Pública, las retribuciones de los funcionarios son: (ADMVO-LI-EXT 2021)",
+   "opciones": [
+    "Básicas, complementarias, extraordinarias y gratificaciones.",
+    "Básicas y complementarias.",
+    "Básicas, complementarias y extraordinarias.",
+    "Básicas, complementarias y especiales."
+   ]
+  },
+  {
+   "id": "vo-14-017",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 17,
+   "enunciado": "De acuerdo con la Ley 30/1984, señale cuál de los siguientes conceptos retributivos tiene consideración de básica: (AUX-LI 2003)",
+   "opciones": [
+    "Indemnización por razón de servicio.",
+    "Complemento específico.",
+    "Pagas extraordinarias.",
+    "Complemento de destino."
+   ]
+  },
+  {
+   "id": "vo-14-018",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 18,
+   "enunciado": "De conformidad con lo previsto en la Ley 30/1984, entre las retribuciones complementarias de los funcionarios se encuentran: (ADMVO-PI 2005)",
+   "opciones": [
+    "El sueldo.",
+    "Los trienios.",
+    "Las pagas extraordinarias.",
+    "Las gratificaciones por servicios extraordinarios."
+   ]
+  },
+  {
+   "id": "vo-14-019",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 19,
+   "enunciado": "Según el artículo 23 de la Ley 30/1984, el complemento específico es un concepto retributivo que: (GACE-LI 2021)",
+   "opciones": [
+    "Está vinculado al nivel del puesto que se ocupa o, en su caso, al grado personal consolidado.",
+    "Está vinculado al puesto concreto que se desempeñe.",
+    "Es una retribución básica.",
+    "No puede superar en más de tres veces la cuantía del sueldo."
+   ]
+  },
+  {
+   "id": "vo-14-020",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 20,
+   "enunciado": "Debido al trabajo realizado fuera de la jornada habitual por algunos funcionarios, se ha decidido abonarles una retribución. ¿A través de qué concepto se abonará esta retribución? (ADMVO-LI 2021)",
+   "opciones": [
+    "Mediante gratificaciones por servicios extraordinarios.",
+    "Del complemento específico singular.",
+    "Del complemento de puesto.",
+    "Del complemento de productividad."
+   ]
+  },
+  {
+   "id": "vo-14-021",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 21,
+   "enunciado": "De acuerdo con la Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública: (AGE 2017)",
+   "opciones": [
+    "El sueldo y los trienios serán iguales en todas las Administraciones públicas, para cada uno de los grupos en que se clasifican los cuerpos y escalas.",
+    "El sueldo de los funcionarios del grupo A no podrá exceder en más de dos veces al sueldo de los funcionarios del grupo E.",
+    "Las retribuciones de los funcionarios son básicas, complementarias y extraordinarias.",
+    "Las gratificaciones por servicios extraordinarios serán fijas en su cuantía pero no en su devengo."
+   ]
+  },
+  {
+   "id": "vo-14-022",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 22,
+   "enunciado": "¿Cuál es la norma que regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad?",
+   "opciones": [
+    "El Real Decreto 2271/2004.",
+    "El Real Decreto 365/1995.",
+    "El Real Decreto 2073/1999.",
+    "El Real Decreto 1708/2011."
+   ]
+  },
+  {
+   "id": "vo-14-023",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 23,
+   "enunciado": "Según el artículo 59 del TREBEP, las ofertas de empleo público reservarán, para ser cubiertas entre personas con discapacidad:",
+   "opciones": [
+    "Un cupo no inferior al cinco por ciento de las vacantes.",
+    "Un cupo no inferior al siete por ciento de las vacantes.",
+    "Un cupo no inferior al diez por ciento de las vacantes.",
+    "Un cupo no inferior al tres por ciento de las vacantes."
+   ]
+  },
+  {
+   "id": "vo-14-024",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 24,
+   "enunciado": "Señale la respuesta incorrecta, conforme a lo previsto en el artículo 59 del TREBEP:",
+   "opciones": [
+    "Cada Administración Pública establecerá adaptaciones y ajustes razonables de tiempos y medios en el proceso selectivo.",
+    "Al menos el 5% de las plazas ofertadas se reservarán a personas que acrediten cualquier discapacidad distinta a la intelectual.",
+    "Cada Administración Pública, progresivamente, deberá lograr que el 2% de sus efectivos totales sean personas discapacitadas.",
+    "Al menos, el 2% de las plazas ofertadas se reservarán a personas que acrediten discapacidad intelectual."
+   ]
+  },
+  {
+   "id": "vo-14-025",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 25,
+   "enunciado": "Indique la respuesta correcta en relación con el Real Decreto 2271/2004, por el que se regula el acceso al empleo público de las personas con discapacidad: (GACE-LI 2005)",
+   "opciones": [
+    "Se establece un cupo de reserva no inferior al tres por ciento de las vacantes.",
+    "Se entiende que no es una persona con discapacidad aquella a la que se ha reconocido un grado de minusvalía inferior al 50%.",
+    "Se podrán realizar convocatorias en turno independiente para personas con discapacidad.",
+    "Su ámbito de aplicación excluye las pruebas selectivas por promoción interna."
+   ]
+  },
+  {
+   "id": "vo-14-026",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 26,
+   "enunciado": "Señale la afirmación incorrecta en relación con el Real Decreto 2271/2004. El acceso de las personas con discapacidad al empleo público al que se refiere este real decreto se inspirará en los principios de:",
+   "opciones": [
+    "No discriminación.",
+    "Atribución de ventajas.",
+    "Igualdad de oportunidades.",
+    "Accesibilidad universal."
+   ]
+  },
+  {
+   "id": "vo-14-027",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 27,
+   "enunciado": "Según el Real Decreto 2271/2004, si las plazas reservadas y cubiertas por las personas con discapacidad no alcanzaran la tasa del 3% de las plazas convocadas: (ADMVO-PI 2017)",
+   "opciones": [
+    "Las plazas no cubiertas se acumularán al cupo de discapacidad del turno de promoción interna de la siguiente convocatoria.",
+    "Se procederá a la convocatoria independiente de las plazas no cubiertas.",
+    "Se incrementará el cupo de reserva del turno de discapacidad para ese concreto proceso selectivo en la siguiente OEP.",
+    "Las plazas no cubiertas se acumularán al cupo del 5% de la oferta siguiente, con un límite máximo del 10%."
+   ]
+  },
+  {
+   "id": "vo-14-028",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 28,
+   "enunciado": "Señale la respuesta correcta respecto a las convocatorias ordinarias con reserva de plazas para personas con discapacidad, según el Real Decreto 2271/2004:",
+   "opciones": [
+    "El contenido de las pruebas selectivas será diferente según el turno por el que se opte.",
+    "Los aspirantes con discapacidad deberán concurrir, en todo caso, por el cupo de reserva.",
+    "La reserva de plazas se distribuirá proporcionalmente entre los diferentes Cuerpos incluidos en la Oferta de Empleo Público.",
+    "Se dará un tratamiento diferenciado a los dos turnos en lo que se refiere a las relaciones de admitidos."
+   ]
+  },
+  {
+   "id": "vo-14-029",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 29,
+   "enunciado": "Señale la respuesta correcta en relación con las convocatorias en turno independiente para personas con discapacidad:",
+   "opciones": [
+    "En las convocatorias en turno independiente no serán de aplicación las adaptaciones previstas en el artículo 8.",
+    "Las plazas incluidas en tales convocatorias no se computarán en el cupo reservado para personas con discapacidad.",
+    "Las pruebas tendrán el mismo contenido y grado de exigencia que las que se realicen en las convocatorias ordinarias.",
+    "Solo están previstas para la realización de pruebas específicas dirigidas a personas con discapacidad intelectual."
+   ]
+  },
+  {
+   "id": "vo-14-030",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 30,
+   "enunciado": "Según el Real Decreto 2271/2004, en las convocatorias para la cobertura de plazas por personal temporal que incluyan fase de oposición se reservará un cupo no inferior al cinco por ciento de las plazas en dichos ámbitos para ser cubiertas entre personas con discapacidad siempre que se convoquen de participación:",
+   "opciones": [
+    "20 plazas o más. Las plazas del cupo reservado que queden vacantes se acumularán a las libres.",
+    "10 plazas o más. Las plazas del cupo reservado que queden vacantes se acumularán a las libres.",
+    "10 plazas o más. Las plazas del cupo reservado que queden vacantes se acumularán a la siguiente convocatoria.",
+    "20 plazas o más. Las plazas del cupo reservado que queden vacantes se acumularán a la siguiente convocatoria."
+   ]
+  },
+  {
+   "id": "vo-14-031",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 31,
+   "enunciado": "De acuerdo con el Real Decreto 2271/2004, ante la solicitud de adaptación de tiempos: (ADMVO-PI 2010 – Supuesto II)",
+   "opciones": [
+    "El Tribunal podrá, discrecionalmente, otorgar hasta un 33% de tiempo adicional.",
+    "Se podrá solicitar al candidato información adicional para valorar la procedencia de la adaptación.",
+    "Solo se otorgará si procede también la adaptación de medios.",
+    "Se otorgará automáticamente, y de forma proporcional al grado de discapacidad."
+   ]
+  },
+  {
+   "id": "vo-14-032",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 32,
+   "enunciado": "Señale la respuesta correcta respecto a las adaptaciones y ajustes razonables, según el artículo 8 del Real Decreto 2271/2004:",
+   "opciones": [
+    "La adaptación se otorgará únicamente en caso de que la discapacidad guarde relación directa con la prueba a realizar.",
+    "Se establecerán para las personas con discapacidad con grado de minusvalía igual o superior al 25 por ciento que lo soliciten.",
+    "Los interesados podrán formular su petición concreta en cualquier momento anterior a la realización de las pruebas selectivas.",
+    "La concesión de adaptaciones y ajustes razonables no incluye los cursos de formación o períodos de prácticas, en su caso."
+   ]
+  },
+  {
+   "id": "vo-14-033",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 33,
+   "enunciado": "Don Carlos García, padre de un hijo con discapacidad reconocida del 75%, solicita alterar el orden de prelación para la elección de plazas en un proceso selectivo. ¿En qué condiciones cabría aplicarle dicha alteración? (ADMVO-PI 2007 – Supuesto II)",
+   "opciones": [
+    "Siempre que existan motivos de dependencia personal, dificultades de desplazamiento u otras análogas respecto a su hijo.",
+    "Siempre que la discapacidad del familiar de primer grado sea superior al 33 por ciento.",
+    "El orden de prelación para la elección de plazas no puede ser alterado en ningún supuesto.",
+    "El orden de prelación para la elección de plazas no puede ser alterado en este supuesto."
+   ]
+  },
+  {
+   "id": "vo-14-034",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase 8)",
+   "n": 34,
+   "enunciado": "Uno de los aspirantes, previa acreditación documental, justifica una dependencia personal y solicita alterar el orden de prelación para poder elegir uno de los puestos ubicados en Madrid. Ante esta solicitud, el órgano convocante: (ADMVO-PI 2013)",
+   "opciones": [
+    "Alterará el orden de prelación para la elección de las plazas de forma que la persona con discapacidad elija en primer lugar.",
+    "Añadirá un puesto adicional en Madrid, para que ninguno de los otros aspirantes resulte perjudicado.",
+    "Alterará el orden de prelación para que la persona con discapacidad pueda obtener alguno de los destinos ofertados en Madrid.",
+    "No está previsto en la normativa la posibilidad de alterar el orden de prelación para la elección de las plazas."
+   ]
+  },
+  {
+   "id": "vo-15-001",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 1,
+   "enunciado": "Según el artículo 59 del RD 364/95, ¿Cuál de las siguientes circunstancias impediría efectuar la redistribución de efectivos?",
+   "opciones": [
+    "Que el nuevo puesto tenga el mismo nivel de complemento de destino y complemento específico, pero esté ubicado en otro municipio.",
+    "Que el nuevo puesto tenga la misma naturaleza, siempre que la provisión esté prevista por el mismo procedimiento.",
+    "Que el nuevo puesto tenga la misma naturaleza, el mismo nivel de complemento de destino y complemento específico, y se provea mediante el mismo procedimiento que el puesto de origen.",
+    "Que el funcionario adquiera el nuevo puesto con carácter definitivo y el cómputo de los 2 años se inicie desde la fecha de acceso al puesto que desempeñaba en el momento de la redistribución."
+   ]
+  },
+  {
+   "id": "vo-15-002",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 2,
+   "enunciado": "En virtud del artículo 60 del RD 364/95. el Subsecretario del Departamento ministerial donde estuviera destinado el funcionario podrá reasignarle:",
+   "opciones": [
+    "En el plazo máximo de seis meses desde la supresión del puesto de trabajo, a un puesto de trabajo de iguales características, funciones y retribuciones en el ámbito del mismo y de los Organismos adscritos.",
+    "En el plazo máximo de tres meses desde la remoción del puesto de trabajo, a un puesto de trabajo de similares características, funciones y retribuciones en el ámbito del mismo y de los Organismos adscritos.",
+    "En el plazo máximo de tres meses desde el cese del puesto de trabajo, a un puesto de trabajo de similares características, funciones y retribuciones en el ámbito del mismo y de los Organismos adscritos.",
+    "En el plazo máximo de seis meses desde la supresión del puesto de trabajo, a un puesto de trabajo de similares características, funciones y retribuciones en el ámbito del mismo y de los Organismos adscritos."
+   ]
+  },
+  {
+   "id": "vo-15-003",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 3,
+   "enunciado": "Indique la correcta según lo establecido en el artículo 61 del RD 364/95:",
+   "opciones": [
+    "Si la adscripción supone cambio de Departamento ministerial, solamente podrá llevarse a cabo con la conformidad de los titulares.",
+    "Si la adscripción supone cambio de municipio, podrá llevarse a cabo por el Ministerio para las Administraciones Públicas.",
+    "Los Departamentos Ministeriales podrán disponer la adscripción a otras unidades de los puestos de trabajo no singularizados y los funcionarios titulares de los mismos.",
+    "En el marco de los Planes de Empleo podrá promoverse la celebración de concursos de provisión de puestos de trabajo dirigidos a cubrir plazas vacantes en organismos excedentarios, por funcionarios procedentes de áreas deficitarias."
+   ]
+  },
+  {
+   "id": "vo-15-004",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 4,
+   "enunciado": "¿En cuál de los siguientes supuestos NO procede la provisión de un puesto mediante adscripción provisional?:",
+   "opciones": [
+    "Remoción de un puesto obtenido por concurso.",
+    "Reingreso al servicio activo de un funcionario sin reserva de puesto.",
+    "Cese en un puesto obtenido por libre designación.",
+    "Comisión de servicios por urgente e inaplazable necesidad."
+   ]
+  },
+  {
+   "id": "vo-15-005",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 5,
+   "enunciado": "Según el RD 364/95, indique el plazo de toma de posesión de un puesto en comisión de servicios",
+   "opciones": [
+    "Si no implica cambio de residencia del funcionario, tres días; si implica cambio de residencia, ocho días en las comisiones de carácter voluntario y de treinta en las de carácter forzoso.",
+    "Si no implica cambio de residencia del funcionario, tres días; si implica cambio de residencia, un mes.",
+    "Si implica cambio de residencia del funcionario, un mes en las comisiones de carácter voluntario y de treinta días en las de carácter forzoso.",
+    "Si no implica cambio de residencia del funcionario, tres días; si implica cambio de residencia, ocho días en las comisiones de carácter voluntario y de veinte en las de carácter forzoso."
+   ]
+  },
+  {
+   "id": "vo-15-006",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 6,
+   "enunciado": "En relación con las misiones de cooperación internacional del artículo 65 del RD 364/95:",
+   "opciones": [
+    "Los Secretarios de Estado de Función Pública podrán acordarlas.",
+    "Salvo casos excepcionales, estas misiones se autorizarán por tiempo inferior a 6 meses.",
+    "La resolución determinará si se percibe la retribución correspondiente al puesto de origen o puesto a desempeñar.",
+    "El plazo tomar posesión es de 30 días."
+   ]
+  },
+  {
+   "id": "vo-15-007",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 7,
+   "enunciado": "El artículo 66 bis, establece que se podrá adscribir a los funcionarios a puestos de trabajo de distinta unidad administrativa, en la misma o en otra localidad:",
+   "opciones": [
+    "Previa solicitud basada en motivos de salud o rehabilitación de familiar hasta segundo grado.",
+    "De oficio basada en motivos de salud o rehabilitación del funcionario, su cónyuge, o los hijos a su cargo.",
+    "Previa solicitud basada en motivos de dependencia del funcionario, su cónyuge, o los hijos a su cargo.",
+    "Previa solicitud basada en motivos de salud o rehabilitación del funcionario, su cónyuge, o los hijos a su cargo."
+   ]
+  },
+  {
+   "id": "vo-15-008",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 8,
+   "enunciado": "En relación con la movilidad de funcionaria víctima de violencia de género del artículo 66 ter:",
+   "opciones": [
+    "La adscripción tendrá carácter definitivo, en todo caso.",
+    "Estos traslados, cuando impliquen cambio de residencia, tendrán la consideración de traslado forzoso.",
+    "El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de tres días hábiles si implica cambio de residencia de la funcionaria.",
+    "El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de un mes si no comporta cambio de residencia"
+   ]
+  },
+  {
+   "id": "vo-15-009",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 9,
+   "enunciado": "Indique la correcta, en relación al capítulo V del Título III del RD 364/95, artículos 67 a 69:",
+   "opciones": [
+    "En relación con las convocatorias de Comunidades Autónomas, artículo 67, como requisito para poder participar en libre designación, será necesario que el funcionario haya permanecido 2 años en el puesto desde el que participa.",
+    "En relación al artículo 68, el Ministro para las Administraciones Públicas, podrá convocar concursos para la provisión de puestos de trabajo de las CC.AA.",
+    "El artículo 69, comisiones de servicio, la duración será un año prorrogable por otro.",
+    "El artículo 68, convocatorias de la AGE, los funcionarios seleccionados, antes de tomar posesión de su nuevo puesto, pasarán a la situación de servicio en otras Administraciones Públicas."
+   ]
+  },
+  {
+   "id": "vo-15-010",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 10,
+   "enunciado": "El artículo 72 del RD 364/95, establece que la adscripción provisional se llevará a cabo por. Indique la INCORRECTA:",
+   "opciones": [
+    "Subsecretarios, en el ámbito de su Departamento ministerial.",
+    "Presidentes o Directores de OO.AA., respecto de los funcionarios destinados en ellos.",
+    "Secretaría de Estado de Función Pública, , cuando suponga cambio de Departamento ministerial y se efectúe en el ámbito de los servicios centrales.",
+    "Delegados y Subdelegados del Gobierno, en el ámbito de sus competencias, a propuesta de los Directores de los servicios periféricos de cada Departamento."
+   ]
+  },
+  {
+   "id": "vo-15-011",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 11,
+   "enunciado": "Según el artículo 72 del RD 364/95, los funcionarios que cesen en el desempeño de los puestos de trabajo por alteración de su contenido o supresión de los mismos en las correspondientes relaciones, continuarán percibiendo, en tanto se les atribuya otro puesto correspondiente a su Cuerpo o Escala no inferior en más de dos niveles al de su grado personal en el mismo municipio y:",
+   "opciones": [
+    "Durante un plazo máximo de seis meses, las retribuciones complementarias correspondientes al de procedencia.",
+    "Durante un plazo máximo de tres meses, las retribuciones básicas correspondientes al de procedencia.",
+    "Durante un plazo mínimo de tres meses, las retribuciones complementarias correspondientes al de destino.",
+    "Durante un plazo máximo de tres meses, las retribuciones complementarias correspondientes al de procedencia."
+   ]
+  },
+  {
+   "id": "vo-15-012",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 12,
+   "enunciado": "Conforme al Real Decreto Ley 6/2023, de 19 de diciembre, un puesto de trabajo de nivel 22, podrá ser ocupado por un funcionario que pertenezca a un Cuerpo o Escala clasificado en el Grupo y/o Subgrupo:",
+   "opciones": [
+    "A2 o A1.",
+    "C2 o C1.",
+    "C1 o A2.",
+    "C1, B y A2."
+   ]
+  },
+  {
+   "id": "vo-15-013",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 13,
+   "enunciado": "Todos los funcionarios de carrera adquirirán un grado personal por el desempeño de uno o más puestos del nivel correspondiente durante, por regla general, según el RD 364/95:",
+   "opciones": [
+    "2 años continuados o 3 sin interrupción",
+    "2 años alternos o tres con interrupción",
+    "3 años continuados o 2 con interrupción",
+    "2 años continuados o 3 con interrupción."
+   ]
+  },
+  {
+   "id": "vo-15-014",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 14,
+   "enunciado": "Según el artículo 70 del RD 364/95, un funcionario de carrera con grado personal 17, obtiene un puesto de trabajo definitivo de nivel 22 el 17/12/2022, ¿Cuándo consolidará el nivel 21?",
+   "opciones": [
+    "17/12/2022",
+    "17/12/2024",
+    "17/12/2026",
+    "17/12/2028"
+   ]
+  },
+  {
+   "id": "vo-15-015",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 15,
+   "enunciado": "Claudia, tras superar el proceso selectivo al Cuerpo de Gestión Civil del Estado (A2), tomó posesión en un puesto de nivel 22 el 25/11/2024. ¿Cuál será su grado inicial y cuándo lo consolidará?",
+   "opciones": [
+    "El grado 22, el 25/11/2024.",
+    "El grado 22, el 25/11/2026.",
+    "El grado 20, el inferior al del Cuerpo, el 25/11/2024.",
+    "El grado 20, el 25/11/2027."
+   ]
+  },
+  {
+   "id": "vo-15-016",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 16,
+   "enunciado": "Valeria, toma posesión en el Cuerpo General Administrativo AGE (C1) en un puesto de trabajo nivel 17 en fecha 17/12/2025, obtiene por concurso un puesto de trabajo nivel 18, con fecha 14/02/2026, ¿Cuál será su grado de personal inicial y en qué fecha lo consolidará?:",
+   "opciones": [
+    "El grado 18, el 17/12/2027.",
+    "El grado 18, el 14/02/2027.",
+    "El grado 17, el 14/02/2027.",
+    "El grado 17, el 17/12/2027."
+   ]
+  },
+  {
+   "id": "vo-15-017",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 17,
+   "enunciado": "Valeria, toma posesión en el Cuerpo General Administrativo AGE (C1) en un puesto de trabajo nivel 18 en fecha 17/12/2025, obtiene por concurso un puesto de trabajo nivel 17, con fecha 14/02/2026, ¿Cuál será su grado de personal inicial y en qué fecha lo consolidará?:",
+   "opciones": [
+    "El grado 18, el 17/12/2027.",
+    "El grado 18, el 14/02/2027.",
+    "El grado 17, el 14/02/2027.",
+    "El grado 17, el 17/12/2027."
+   ]
+  },
+  {
+   "id": "vo-15-018",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 18,
+   "enunciado": "Si durante el tiempo en que el funcionario desempeña un puesto se modificase el nivel del mismo:",
+   "opciones": [
+    "El tiempo de desempeño se computará en referencia al tiempo que estuvo en vigor.",
+    "El tiempo de desempeño se computará como el más alto de su intervalo.",
+    "El tiempo de desempeño se computará como el nivel más bajo en que hubiera estado clasificado.",
+    "El tiempo de desempeño se computará como el nivel más alto en que hubiera estado clasificado."
+   ]
+  },
+  {
+   "id": "vo-15-019",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 19,
+   "enunciado": "Marcos, funcionario de carrera del Cuerpo General Administrativo, con grado personal 18, obtuvo por concurso un puesto de nivel 22, en el que tomó posesión el 10/08/2026. Indique la incorrecta:",
+   "opciones": [
+    "El 10/08/2028, consolidará el grado 20.",
+    "El 10/08/2030, consolidará el grado 22.",
+    "El 10/08/2032, consolidará el grado 22.",
+    "Una vez consolide el grado 22, no consolidará nuevo grado, salvo que obtengan otro puesto de trabajo de superior nivel con carácter definitivo."
+   ]
+  },
+  {
+   "id": "vo-15-020",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 20,
+   "enunciado": "Lucas, funcionario de carrera del Cuerpo General Administrativo, con grado personal 18, obtuvo por concurso un puesto de nivel 20, en el que tomó posesión el 10/08/2025. Con fecha 14/04/2026, tomó posesión por libre designación en un puesto de nivel 22, ¿Qué grado consolidará el 10/08/2027?",
+   "opciones": [
+    "22",
+    "20",
+    "A su instancia, el 20.",
+    "A su instancia, el 22."
+   ]
+  },
+  {
+   "id": "vo-15-021",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 21,
+   "enunciado": "Juan, funcionario de carrera del Cuerpo General Administrativo, con grado personal 18, obtuvo por concurso un puesto de nivel 22, en el que tomó posesión el 10/08/2025. Con fecha 14/04/2026, tomó posesión por libre designación en un puesto de nivel 19, ¿Qué grado consolidará el 10/08/2027?",
+   "opciones": [
+    "22",
+    "19",
+    "A su instancia, el 19",
+    "A su instancia, el 22."
+   ]
+  },
+  {
+   "id": "vo-15-022",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 22,
+   "enunciado": "Eva, funcionaria de carrera con grado personal 20, ocupa desde el 18/05/2020 un puesto de nivel 22 en comisión de servicios. En fecha 14/03/2021 le adjudicaron el puesto mediante un concurso de méritos. ¿Cuándo consolidará el nivel 22?",
+   "opciones": [
+    "18/05/2020",
+    "14/03/2021",
+    "18/05/2022",
+    "14/03/2023"
+   ]
+  },
+  {
+   "id": "vo-15-023",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 23,
+   "enunciado": "Luis, funcionario de carrera con grado personal 22, ocupa desde el 18/05/2020 un puesto de nivel 25 en comisión de servicios. En fecha 14/03/2021 le adjudicaron un puesto mediante concurso de méritos de nivel 24. ¿Cuándo consolidará el nivel 22?",
+   "opciones": [
+    "14/03/2021.",
+    "14/03/2023.",
+    "18/05/2020.",
+    "No lo consolida, puesto que ya lo tenía consolidado."
+   ]
+  },
+  {
+   "id": "vo-15-024",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 24,
+   "enunciado": "Ana, funcionaria de carrera con grado personal en consolidación 20, ocupa desde el 18/05/2020 un puesto de nivel 18 en comisión de servicios, ¿Computa el tiempo en comisión de servicios?",
+   "opciones": [
+    "Si, al estar en proceso de consolidación el 20.",
+    "No, al ser de nivel inferior al correspondiente grado en proceso de consolidación.",
+    "Sí, si está 2 años.",
+    "No lo consolida, puesto que ya lo tenía consolidado."
+   ]
+  },
+  {
+   "id": "vo-15-025",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 25,
+   "enunciado": "Según el artículo 70 del RD 364/95, no se considera como interrupción a efectos de consolidación de grado personal, el tiempo de servicios prestados en adscripción provisional por los funcionarios removidos en puestos obtenidos por concurso, si su duración es:",
+   "opciones": [
+    "Inferior a 3 meses.",
+    "Igual o inferior a 6 meses.",
+    "Superior a 6 meses.",
+    "Inferior a 6 meses."
+   ]
+  },
+  {
+   "id": "vo-15-026",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 26,
+   "enunciado": "El reconocimiento del grado personal se efectuará por el Subsecretario del Departamento donde preste servicios el funcionario. La resolución de reconocimiento del grado personal dictada por el Subsecretario, se comunicará al Registro central de personal dentro de los:",
+   "opciones": [
+    "3 días naturales siguientes.",
+    "3 días hábiles siguientes.",
+    "10 días naturales siguientes.",
+    "10 días hábiles siguientes."
+   ]
+  },
+  {
+   "id": "vo-15-027",
+   "origen": "votaciones",
+   "test": "TREBEP (Votación Clase de repaso 7)",
+   "n": 27,
+   "enunciado": "El grado personal comporto el derecho a:",
+   "opciones": [
+    "La percepción como mínimo del complemento de destino de los puestos del nivel correspondiente al mismo.",
+    "La percepción como mínimo del complemento específico de los puestos del nivel correspondiente al mismo.",
+    "La percepción como máximo del complemento de destino de los puestos del nivel correspondiente al mismo.",
+    "La percepción como máximo del complemento de específico ino de los puestos del nivel correspondiente al mismo."
+   ]
+  },
+  {
    "id": "ex-01-001",
    "origen": "examenes",
    "test": "TREBEP (Examen 1) - Ámbito de aplicación (arts. 1 a 7)",
