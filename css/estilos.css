@@ -120,7 +120,7 @@ label.tema-abrir{cursor:pointer}
 .tema-abrir .nota-n{flex:none;display:flex;flex-direction:column;align-items:flex-end;font-size:var(--t-xl);font-weight:700;line-height:1;font-variant-numeric:tabular-nums;color:var(--violeta-oscuro)}
 .tema-abrir .nota-n small{margin-top:var(--e1);font-size:var(--t-xs);font-weight:500;color:var(--tinta-2)}
 .tema-abrir .nota-n.sin{font-size:var(--t-s);font-weight:500;color:var(--tinta-2)}
-@media (max-width:430px){.tema-abrir .nota-n{font-size:var(--t-l)}.tema-abrir .nota-n small{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.tema-abrir .nota-n.sin{font-size:var(--t-xs)}}
+@media (max-width:430px){.tema-abrir .nota-n{font-size:var(--t-l)}.tema-abrir .nota-n.sin{font-size:var(--t-xs)}}
 .tema-abrir[aria-expanded="true"] svg{transform:rotate(180deg)}
 .tema-dentro{display:grid;gap:var(--e2);padding:var(--e1) var(--e3) var(--e3)}
 .enlace{border:0;background:none;padding:var(--e1) 0;color:var(--violeta-oscuro);font-weight:600;font-size:var(--t-s);text-decoration:underline;text-underline-offset:3px}
@@ -203,8 +203,24 @@ label.tema-abrir{cursor:pointer}
 .dato.ok{background:var(--ok-fondo);color:var(--ok-tinta)}
 .dato.ko{background:var(--mal-fondo);color:var(--mal-tinta)}
 .dato.nu{background:var(--blanco-fondo);color:var(--blanco-tinta)}
-.neta{font-size:var(--t-m)}
-.neta b{font-size:var(--t-xl);font-weight:700}
+.neta,.nivel-n{font-size:var(--t-m)}
+.neta b,.nivel-n b{font-size:var(--t-xl);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* Equivalente al examen: barra de 0 a 70 con los cortes en 21 y 35. Los números van fuera de la barra para que quepan en móvil. */
+.escala{position:relative;margin:var(--e7) var(--e2) var(--e5)}
+.escala-barra{display:flex;height:var(--e4);border-radius:var(--r-total);overflow:hidden}
+.escala-barra i{display:block;height:100%}
+.escala-barra .bajo{background:var(--mal-fondo)}
+.escala-barra .medio{background:var(--blanco-fondo)}
+.escala-barra .alto{background:var(--ok-fondo)}
+.escala-marca{position:absolute;top:calc(var(--e2) * -1);width:3px;height:var(--e6);margin-left:-1px;background:var(--tinta);border-radius:var(--r-total)}
+.escala-marca em{position:absolute;bottom:calc(100% + var(--e1));left:50%;transform:translateX(-50%);font-style:normal;font-size:var(--t-xs);font-weight:600;white-space:nowrap}
+.escala-marca.izq em{left:0;transform:none}
+.escala-marca.der em{left:auto;right:0;transform:none}
+.escala-nums{position:relative;height:var(--e5);margin-top:var(--e2);font-size:var(--t-xs);color:var(--tinta-2);font-variant-numeric:tabular-nums}
+.escala-nums span{position:absolute;transform:translateX(-50%)}
+.escala-nums span:first-child{transform:none}
+.escala-nums span:last-child{transform:translateX(-100%)}
 .resultado{padding:var(--e4) 0;border-top:1px solid var(--linea);display:grid;gap:var(--e3)}
 .resultado:first-child{border-top:0;padding-top:0}
 .resultado-cab{display:flex;justify-content:space-between;gap:var(--e3);align-items:baseline;font-size:var(--t-xs);font-weight:600}
