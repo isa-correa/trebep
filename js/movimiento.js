@@ -131,7 +131,7 @@
   function resultados(raiz) {
     todos(raiz, ".dato b").forEach(function (b) { contar(b, parseInt(b.textContent, 10) || 0, 0); });
     var neta = raiz.querySelector(".neta b");
-    if (neta) contar(neta, parseFloat(neta.textContent.replace(",", ".")) || 0, 2);
+    if (neta) contar(neta, parseFloat(neta.textContent.replace(",", ".")) || 0, 1);
     /* Las barras de "Cómo vas por temas" crecen cuando el panel llega a la vista: está al final y, si no, se animarían sin que nadie las viera. */
     var est = raiz.querySelector(".estadistica");
     if (!est || !window.IntersectionObserver) return;
