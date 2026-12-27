@@ -49,6 +49,14 @@ BLOQUES = [("ambito", "Ámbito de aplicación (arts. 1 a 7)"), ("clases", "Clase
            ("ley30", "Ley 30/1984 · Medidas para la reforma de la Función Pública"),
            ("rd2271", "RD 2271/2004 · Acceso al empleo público y provisión de puestos de personas con discapacidad")]
 validos = {b for b, _ in BLOQUES}
+# Calendarios que se abren desde «Ver calendario» en una pregunta (campo «calendario» de su ajuste). Sábados y domingos
+# se pintan solos; aquí van los meses y los festivos que no caen en fin de semana (en estos meses no hay festivos nacionales).
+CALENDARIOS = {
+    "su-20-007": {"titulo": "Febrero de 2028", "year": 2028, "meses": [2], "festivos": [],
+                  "nota": "2028 es bisiesto: febrero tiene 29 días. El plazo empieza el martes 1 de febrero, día siguiente a la publicación del lunes 31 de enero."},
+    "su-20-020": {"titulo": "Julio de 2028", "year": 2028, "meses": [7], "festivos": [],
+                  "nota": "El plazo termina el lunes 31 de julio. Cuenta hacia atrás quince días hábiles: el primero es el siguiente a la publicación."},
+}
 norm = lambda x: re.sub(r"\W+", "", x.lower())
 clave = lambda p: norm(p["enunciado"]) + "|" + "|".join(sorted(map(norm, p["opciones"])))
 # Una pregunta repetida en otro test hereda la respuesta de la primera que se respondió.
@@ -221,7 +229,7 @@ TRAMOS364 = [b for b, _ in BLOQUES if b.startswith("rd364-")]
 nombres = dict(BLOQUES)
 temas = [{"id": "trebep", "nombre": "TREBEP, Estatuto Básico del Empleado Público",
           "bloques": [{"id": a, "nombre": b} for a, b in BLOQUES if a not in ANEXOS and a not in TRAMOS364],
-          "calendarios": {}, "clases": [n for n, _ in CLASES], "casos": casos,
+          "calendarios": CALENDARIOS, "clases": [n for n, _ in CLASES], "casos": casos,
           "preguntas": [p for p in salida if p["bloque"] not in ANEXOS and p["bloque"] not in TRAMOS364]}]
 for a in ANEXOS:
     ids = TRAMOS364 if a == "rd364" else [a]
