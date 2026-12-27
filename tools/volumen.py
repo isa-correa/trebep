@@ -177,6 +177,7 @@ HOJAS = {
     "121": ("t20-cese", "Cese diferido, aplazado y prórroga", "RD364 48", "teoria"),
     "122": ("t20-remocion", "Destinos y remoción", "RD364 49,RD364 50", "teoria"),
     "123": ("t20-libre-designacion", "Libre designación: qué puestos", "RD364 51", "teoria"),
+    "123b": ("t20-raya-alto-cargo", "La raya del alto cargo: libre designación o concurso en las secretarías", "RD364 51", "teoria"),
     "124": ("t20-procedimiento-ld", "Procedimiento de libre designación", "RD364 52,RD364 53,RD364 54,RD364 55,RD364 56,RD364 57", "teoria"),
     "125": ("t20-cese-ld", "El cese y los dos sistemas", "RD364 58", "teoria"),
     "22g": ("cifras-7", "Cifras y plazos: arts. 28 a 58, RD 364/1995", "", "cierre"),
@@ -221,7 +222,7 @@ BLOQUES = [
     ("17", "17", "RD 33/1986 · Régimen disciplinario", "Cómo se reparten las faltas, las leves y las graves, cuántos años de suspensión y traslado, la extinción de la responsabilidad y el procedimiento.", ["99", "100", "101", "102", "103"]),
     ("18", "18", "Decreto 315/1964", "La permuta y lo que sigue vigente de la Ley articulada de Funcionarios Civiles del Estado: recompensas, licencias y deber de residencia.", ["104", "105"]),
     ("19", "19", "RD 364/1995 · Ingreso (arts. 1 a 35)", "Qué regula el reglamento, los sistemas selectivos, la oferta y quién convoca, el tribunal y la CPS, los plazos del procedimiento, quién nombra a funcionarios de carrera e interinos y el ingreso del personal laboral.", ["106", "107", "108b", "109", "110", "111", "112"]),
-    ("20", "20", "RD 364/1995 · Provisión de puestos (arts. 36 a 58)", "Concurso y libre designación: quién es quién en el ministerio, quién convoca y quién puede concursar, los méritos, la comisión de valoración, los plazos del cese y la toma de posesión, la remoción y la libre designación.", ["113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "124", "125"]),
+    ("20", "20", "RD 364/1995 · Provisión de puestos (arts. 36 a 58)", "Concurso y libre designación: quién es quién en el ministerio, quién convoca y quién puede concursar, los méritos, la comisión de valoración, los plazos del cese y la toma de posesión, la remoción y la libre designación.", ["113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "123b", "124", "125"]),
     ("21", "21", "RD 364/1995 · Otras formas de provisión (arts. 59 a 69)", "Redistribución, reasignación y cambio de adscripción, reingreso y adscripción provisional, comisión de servicios, cooperación internacional, atribución temporal, salud y violencia de género, y la provisión en Comunidades Autónomas, con quién decide en cada caso.", ["126", "127", "128", "129", "130", "131", "132", "133", "134", "135", "136", "137"]),
     ("22", "22", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100 y del RD 364/1995 hasta el art. 69. Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "22g", "22h", "23", "23b", "23c", "23d", "23e", "23f", "23g", "70"]),
 ]
