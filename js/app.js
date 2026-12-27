@@ -1018,17 +1018,20 @@
     var cal = CALENDARIOS[k]; if (!cal) return "";
     var h = '<div class="dialogo-x"><button class="btn-cuadrado" data-a="cerrar" aria-label="Cerrar">' + ICONOS.cerrar + "</button></div><h2>" + esc(cal.titulo) + '</h2><p class="nota">En rojo y subrayado, sábados, domingos y festivos: no cuentan como días hábiles.</p>' + (cal.nota ? '<p class="nota">' + esc(cal.nota) + '</p>' : '') + '<div class="meses">';
     cal.meses.forEach(function (m) {
-      var primero = new Date(Date.UTC(cal.year, m - 1, 1));
-      var dias = new Date(Date.UTC(cal.year, m, 0)).getUTCDate();
+      /* Un mes es un número (del año del calendario) o un texto "2027-01" cuando el calendario cruza de un año a otro. */
+      var year = cal.year;
+      if (typeof m === "string") { year = +m.slice(0, 4); m = +m.slice(5); }
+      var primero = new Date(Date.UTC(year, m - 1, 1));
+      var dias = new Date(Date.UTC(year, m, 0)).getUTCDate();
       var nombre = primero.toLocaleDateString("es-ES", { month: "long", timeZone: "UTC" });
       var hueco = (primero.getUTCDay() + 6) % 7;
-      h += '<table class="mes"><caption>' + nombre + " " + cal.year + "</caption><thead><tr>";
+      h += '<table class="mes"><caption>' + nombre + " " + year + "</caption><thead><tr>";
       ["L", "M", "X", "J", "V", "S", "D"].forEach(function (d) { h += '<th scope="col">' + d + "</th>"; });
       h += "</tr></thead><tbody><tr>";
       for (var i = 0; i < hueco; i++) h += "<td></td>";
       for (var d = 1; d <= dias; d++) {
         var col = (hueco + d - 1) % 7;
-        var fecha = cal.year + "-" + (m < 10 ? "0" : "") + m + "-" + (d < 10 ? "0" : "") + d;
+        var fecha = year + "-" + (m < 10 ? "0" : "") + m + "-" + (d < 10 ? "0" : "") + d;
         var festivo = cal.festivos.indexOf(fecha) >= 0, domingo = col >= 5;
         h += '<td class="' + (festivo || domingo ? "rojo" : "") + (festivo ? " festivo" : "") + '"' + (festivo ? ' aria-label="' + d + ', festivo"' : "") + ">" + d + "</td>";
         if (col === 6 && d < dias) h += "</tr><tr>";
