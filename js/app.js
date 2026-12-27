@@ -1016,7 +1016,7 @@
   /* ---------- Calendario, dibujado con los datos ---------- */
   function htmlCalendario(k) {
     var cal = CALENDARIOS[k]; if (!cal) return "";
-    var h = '<div class="dialogo-x"><button class="btn-cuadrado" data-a="cerrar" aria-label="Cerrar">' + ICONOS.cerrar + "</button></div><h2>" + esc(cal.titulo) + '</h2><p class="nota">En rojo y subrayado, domingos y festivos. Los sábados también son inhábiles .</p><div class="meses">';
+    var h = '<div class="dialogo-x"><button class="btn-cuadrado" data-a="cerrar" aria-label="Cerrar">' + ICONOS.cerrar + "</button></div><h2>" + esc(cal.titulo) + '</h2><p class="nota">En rojo y subrayado, sábados, domingos y festivos: no cuentan como días hábiles.</p>' + (cal.nota ? '<p class="nota">' + esc(cal.nota) + '</p>' : '') + '<div class="meses">';
     cal.meses.forEach(function (m) {
       var primero = new Date(Date.UTC(cal.year, m - 1, 1));
       var dias = new Date(Date.UTC(cal.year, m, 0)).getUTCDate();
@@ -1029,7 +1029,7 @@
       for (var d = 1; d <= dias; d++) {
         var col = (hueco + d - 1) % 7;
         var fecha = cal.year + "-" + (m < 10 ? "0" : "") + m + "-" + (d < 10 ? "0" : "") + d;
-        var festivo = cal.festivos.indexOf(fecha) >= 0, domingo = col === 6;
+        var festivo = cal.festivos.indexOf(fecha) >= 0, domingo = col >= 5;
         h += '<td class="' + (festivo || domingo ? "rojo" : "") + (festivo ? " festivo" : "") + '"' + (festivo ? ' aria-label="' + d + ', festivo"' : "") + ">" + d + "</td>";
         if (col === 6 && d < dias) h += "</tr><tr>";
       }
