@@ -52,6 +52,9 @@ validos = {b for b, _ in BLOQUES}
 # Calendarios que se abren desde «Ver calendario» en una pregunta (campo «calendario» de su ajuste). Sábados y domingos
 # se pintan solos; aquí van los meses y los festivos que no caen en fin de semana (en estos meses no hay festivos nacionales).
 CALENDARIOS = {
+    "su-19-017": {"titulo": "De diciembre de 2026 a marzo de 2027", "year": 2026, "meses": [12, "2027-01", "2027-02", "2027-03"],
+                  "festivos": ["2026-12-25", "2027-01-01", "2027-01-06"],
+                  "nota": "El mes se cuenta de fecha a fecha: del martes 29 de diciembre al viernes 29 de enero, sin contar días hábiles. Dos meses llevarían al domingo 28 de febrero, que pasa al lunes 1 de marzo."},
     "su-20-007": {"titulo": "Febrero de 2028", "year": 2028, "meses": [2], "festivos": [],
                   "nota": "2028 es bisiesto: febrero tiene 29 días. El plazo empieza el martes 1 de febrero, día siguiente a la publicación del lunes 31 de enero."},
     "su-20-020": {"titulo": "Julio de 2028", "year": 2028, "meses": [7], "festivos": [],
