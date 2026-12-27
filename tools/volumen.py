@@ -174,7 +174,7 @@ HOJAS = {
     "118": ("t20-general-especifico", "Concurso general y específico", "RD364 45", "teoria"),
     "119": ("t20-comision", "Comisión de valoración", "RD364 46", "teoria"),
     "120": ("t20-boe-posesion", "Del BOE a la toma de posesión", "RD364 47,RD364 48", "teoria"),
-    "121": ("t20-cese", "Cese diferido, aplazado y prórroga", "RD364 48", "teoria"),
+    "121": ("t20-cese", "Dos relojes: cese y toma de posesión", "RD364 48", "teoria"),
     "122": ("t20-remocion", "Destinos y remoción", "RD364 49,RD364 50", "teoria"),
     "123": ("t20-libre-designacion", "Libre designación: qué puestos", "RD364 51", "teoria"),
     "123b": ("t20-raya-alto-cargo", "La raya del alto cargo: libre designación o concurso en las secretarías", "RD364 51", "teoria"),
