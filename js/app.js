@@ -368,22 +368,41 @@
   }
   function plural(n, uno, varios) { return n + " " + (n === 1 ? uno : varios); }
   function textoConteo(c) { return plural(c.a, "dominada", "dominadas") + " · " + plural(c.f, "fallada", "falladas") + " · " + plural(c.p, "pendiente", "pendientes"); }
-  /* Nota sobre lo hecho, como en el examen C1: cada fallo resta un tercio de acierto y las pendientes no cuentan. */
+  /* Equivalente al examen C1: la primera parte son 70 preguntas y cada fallo resta un tercio. Con menos de MUESTRA_MIN hechas se avisa de que fluctúa mucho. */
   var PENALIZACION = 1 / 3;
-  function notaConteo(c) {
-    var hechas = c.a + c.f;
-    if (!hechas) return null;
-    return Math.max(0, (c.a - c.f * PENALIZACION) / hechas) * 10;
-  }
+  var PREG_EXAMEN = 70, CORTE_MINIMO = 21, CORTE_SEGURO = 35, MUESTRA_MIN = 20;
+  function equivale(neta, hechas) { return hechas ? Math.max(0, neta / hechas) * PREG_EXAMEN : null; }
+  function notaConteo(c) { return equivale(c.a - c.f * PENALIZACION, c.a + c.f); }
   function numNota(n) { return n.toFixed(1).replace(".", ","); }
-  function prefijoNota(c, mayuscula) {
+  function prefijoNota(c, texto) {
     var n = notaConteo(c);
-    return n === null ? "" : (mayuscula ? "Nota " : "nota ") + numNota(n) + " · ";
+    return n === null ? "" : (texto || "") + numNota(n) + " de " + PREG_EXAMEN + " · ";
   }
   function htmlNota(c) {
     var n = notaConteo(c);
     if (n === null) return '<b class="nota-n sin">Sin nota</b>';
-    return '<b class="nota-n"><span class="solo-lector">Nota </span>' + numNota(n) + "<small>sobre 10</small></b>";
+    return '<b class="nota-n">' + numNota(n) + "<small>de " + PREG_EXAMEN + "</small></b>";
+  }
+  function textoZona(n) {
+    if (n < CORTE_MINIMO) return "Estás por debajo del mínimo posible, que son " + CORTE_MINIMO + ".";
+    if (n < CORTE_SEGURO) return "Estás en la zona que depende del año, entre " + CORTE_MINIMO + " y " + CORTE_SEGURO + ".";
+    return "Estás en la zona de apto seguro, desde " + CORTE_SEGURO + ".";
+  }
+  /* Barra de 0 a 70 con los cortes en 21 y 35. La zona se dice en el texto de debajo, no solo con el color. */
+  function htmlEscala(n) {
+    var pos = Math.min(100, n / PREG_EXAMEN * 100), lado = pos < 14 ? " izq" : pos > 86 ? " der" : "";
+    var c1 = CORTE_MINIMO / PREG_EXAMEN * 100, c2 = CORTE_SEGURO / PREG_EXAMEN * 100;
+    return '<div class="escala" role="img" aria-label="Tu equivalente es ' + numNota(n) + " de " + PREG_EXAMEN + ". Mínimo posible " + CORTE_MINIMO + ", apto seguro desde " + CORTE_SEGURO + '.">' +
+      '<div class="escala-barra"><i class="bajo" style="width:' + c1 + '%"></i><i class="medio" style="width:' + (c2 - c1) + '%"></i><i class="alto" style="width:' + (100 - c2) + '%"></i></div>' +
+      '<span class="escala-marca' + lado + '" style="left:' + pos + '%"><em>Tú, ' + numNota(n) + "</em></span>" +
+      '<div class="escala-nums" aria-hidden="true"><span style="left:0">0</span><span style="left:' + c1 + '%">' + CORTE_MINIMO + '</span><span style="left:' + c2 + '%">' + CORTE_SEGURO + '</span><span style="left:100%">' + PREG_EXAMEN + "</span></div></div>";
+  }
+  function htmlNivel(c) {
+    var hechas = c.a + c.f, n = notaConteo(c);
+    if (n === null) return "";
+    return '<section class="panel nivel"><h2>Tu nivel hoy</h2><p class="nota">Con las ' + plural(hechas, "pregunta", "preguntas") + " que has hecho.</p>" +
+      '<p class="nivel-n"><b>' + numNota(n) + "</b> netas sobre " + PREG_EXAMEN + "</p>" + htmlEscala(n) +
+      '<p class="nota">' + textoZona(n) + " Es una proyección: tu porcentaje de acierto aplicado a " + PREG_EXAMEN + " preguntas." + (hechas < MUESTRA_MIN ? " Con menos de " + MUESTRA_MIN + " preguntas hechas es poco fiable." : "") + "</p></section>";
   }
   function barraConteo(c) {
     if (!c.n) return "";
@@ -416,7 +435,7 @@
       var valido = LONGITUDES.filter(function (l) { return l <= maxN; }).pop();
       if (valido) ajustes.n = valido;
     }
-    var h = '<div class="panel"><fieldset><legend>Temas</legend>';
+    var h = htmlNivel(contar(todas, cx)) + '<div class="panel"><fieldset><legend>Temas</legend>';
     BANCO.forEach(function (t) {
       if (SOLO_SUPUESTOS[t.id]) return;
       var propios = bloquesDe(t);
@@ -427,17 +446,17 @@
       /* Un tema de un solo bloque (las normas anexas) no se despliega: se marca entero desde la cabecera. */
       if (propios.length === 1) {
         h += '<div class="tema"><div class="tema-cab"><input type="checkbox" id="tm-' + t.id + '" data-a="tema" value="' + t.id + '"' + (marcados ? " checked" : "") + ">";
-        h += '<label class="tema-abrir" for="tm-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + total + " preguntas · " + (cT.a + cT.f) + " hechas</small>" + barraConteo(cT) + "</span>" + htmlNota(cT) + "</label></div></div>";
+        h += '<label class="tema-abrir" for="tm-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + total + " preguntas · " + (cT.a + cT.f) + " hechas" + (cT.a + cT.f && cT.a + cT.f < MUESTRA_MIN ? " · poco fiable" : "") + "</small>" + barraConteo(cT) + "</span>" + htmlNota(cT) + "</label></div></div>";
         return;
       }
       h += '<div class="tema"><div class="tema-cab"><input type="checkbox" data-a="tema" value="' + t.id + '" aria-label="Marcar todo: ' + esc(t.nombre) + '"' + (marcados && marcados === propios.length ? " checked" : "") + (marcados && marcados < propios.length ? " data-parcial" : "") + ">";
-      h += '<button type="button" class="tema-abrir" data-a="tema-abrir" data-v="' + t.id + '" aria-expanded="' + !!abierto + '" aria-controls="t-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + marcados + " de " + propios.length + " marcados · " + total + " preguntas · " + (cT.a + cT.f) + " hechas</small>" + barraConteo(cT) + "</span>" + htmlNota(cT) + ICONOS.flecha + "</button></div>";
+      h += '<button type="button" class="tema-abrir" data-a="tema-abrir" data-v="' + t.id + '" aria-expanded="' + !!abierto + '" aria-controls="t-' + t.id + '"><span>' + esc(t.nombre) + "<small>" + marcados + " de " + propios.length + " marcados · " + total + " preguntas · " + (cT.a + cT.f) + " hechas" + (cT.a + cT.f && cT.a + cT.f < MUESTRA_MIN ? " · poco fiable" : "") + "</small>" + barraConteo(cT) + "</span>" + htmlNota(cT) + ICONOS.flecha + "</button></div>";
       h += '<div class="tema-dentro" id="t-' + t.id + '"' + (abierto ? "" : " hidden") + ">";
       t.bloques.forEach(function (b) {
         if (propios.indexOf(b.id) < 0) return;
         var delBloque = todas.filter(function (p) { return p.bloque === b.id && ajustes.origenes.indexOf(p.origen) >= 0; });
         var cuantas = delBloque.length;
-        h += '<label class="check' + (ajustes.bloques.indexOf(b.id) >= 0 ? " marcado" : "") + '"><input type="checkbox" data-a="bloque" value="' + b.id + '"' + (ajustes.bloques.indexOf(b.id) >= 0 ? " checked" : "") + "><span>" + esc(b.nombre) + "<small>" + prefijoNota(contar(delBloque, cx), true) + textoConteo(contar(delBloque, cx)) + "</small></span><b>" + cuantas + "</b></label>";
+        h += '<label class="check' + (ajustes.bloques.indexOf(b.id) >= 0 ? " marcado" : "") + '"><input type="checkbox" data-a="bloque" value="' + b.id + '"' + (ajustes.bloques.indexOf(b.id) >= 0 ? " checked" : "") + "><span>" + esc(b.nombre) + "<small>" + prefijoNota(contar(delBloque, cx)) + textoConteo(contar(delBloque, cx)) + "</small></span><b>" + cuantas + "</b></label>";
       });
       h += "</div></div>";
     });
@@ -467,7 +486,7 @@
     var falladas = poolFalladas().length;
     h += '<button class="btn btn-secundario" data-a="empezar-falladas"' + (falladas ? "" : " disabled") + ">Repasar solo las falladas (" + falladas + ")</button>";
     if (!puede) h += '<p class="pagina-sub">' + (!ajustes.bloques.length ? "Abre un tema y marca lo que quieres incluir." : filtrado.length ? "Ya has hecho todas las preguntas de estos filtros. Repasa las falladas, marca otros temas o reinicia las estadísticas para que vuelvan a salir todas." : "Con estos filtros no hay preguntas. Marca más temas o procedencias.") + "</p>";
-    if (filtrado.length) h += '<p class="pagina-sub">Con estos filtros: ' + prefijoNota(contar(filtrado, cx)) + textoConteo(contar(filtrado, cx)) + ".</p>";
+    if (filtrado.length) h += '<p class="pagina-sub">Con estos filtros: ' + prefijoNota(contar(filtrado, cx), "equivale a ") + textoConteo(contar(filtrado, cx)) + ".</p>";
     h += botonReinicio() + "</div>";
     return h;
   }
@@ -847,10 +866,17 @@
     if (ns.length === 1 && ns[0] === "2") return "Hay dos respuestas, así que cada fallo resta un acierto entero. Las preguntas en blanco no restan.";
     return "Cada fallo resta según las respuestas que tenga la pregunta: un tercio de acierto con cuatro, medio con tres y uno entero con dos. Las preguntas en blanco no restan.";
   }
-  function htmlMarcador(ids) {
+  function htmlMarcador(ids, proyectar) {
     var c = calcular(ids), n = ids.length;
     var h = '<div class="marcador"><div class="dato ok"><b>' + c.a + '</b>Aciertos</div><div class="dato ko"><b>' + c.f + '</b>Fallos</div><div class="dato nu"><b>' + c.b + "</b>En blanco</div></div>";
-    h += '<p class="neta">Puntuación: <b>' + coma(Math.max(c.neta, 0) / n * 10) + '</b> sobre 10</p><p class="nota">' + textoResta(ids) + (ses.seg ? " Tiempo: " + reloj(ses.seg) + "." : "") + "</p>";
+    var neta = Math.max(c.neta, 0), tiempo = ses.seg ? " Tiempo: " + reloj(ses.seg) + "." : "";
+    if (proyectar) {
+      var eq = neta / n * PREG_EXAMEN;
+      h += '<p class="neta"><b>' + numNota(eq) + "</b> netas sobre " + PREG_EXAMEN + "</p>" + htmlEscala(eq);
+      h += '<p class="nota">' + textoZona(eq) + "</p><p class=\"nota\">Son " + numNota(neta) + " netas de " + n + ", proyectadas a " + PREG_EXAMEN + " preguntas. " + textoResta(ids) + tiempo + (n < MUESTRA_MIN ? " Con tan pocas preguntas el resultado se mueve mucho." : "") + "</p>";
+    } else {
+      h += '<p class="neta"><b>' + numNota(neta) + "</b> netas de " + n + '</p><p class="nota">' + textoResta(ids) + tiempo + "</p>";
+    }
     if (ses.agotado) h += '<p class="nota">Se acabó el tiempo. Las preguntas sin responder cuentan como en blanco.</p>';
     return h;
   }
@@ -962,7 +988,7 @@
   function pintarResultados() {
     var h = '<div class="fondo"></div><main class="pagina res-pag sobre-violeta"><div class="res-titulo"><button class="btn-cuadrado" data-a="nuevo" aria-label="Volver al inicio">' + ICONOS.atras + '</button><h1 class="pagina-titulo">Resultados</h1></div><div class="res-cols">';
     h += htmlNavegador(ses.ids, "Nuevo examen") + '<div class="res-contenido">';
-    h += '<section class="panel">' + htmlMarcador(ses.ids) + "</section>";
+    h += '<section class="panel">' + htmlMarcador(ses.ids, true) + "</section>";
     h += '<section class="panel"><h2>Tus respuestas</h2>' + htmlFiltros(ses.ids) + '<div class="lista-res">';
     ses.ids.forEach(function (id, n) { h += htmlResultado(id, n); });
     h += "</div></section>" + htmlEstadistica(ses.ids);

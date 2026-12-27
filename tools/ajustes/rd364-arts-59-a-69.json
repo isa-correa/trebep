@@ -9,7 +9,14 @@
   "razona": [
    "**Dato clave:** pide la que **no** es cierta, así que tres son verdaderas y una falsa.",
    "Contrasta cada una con el **art. 59.1**: definitivo y no singularizado, puesto definitivo, mismo nivel y mismo específico.",
-   "Sobra la del cambio de municipio: el artículo dice justo lo contrario, «sin cambio de municipio»."
+   "Sobra la del cambio de municipio: el artículo dice justo lo contrario, «sin cambio de municipio».",
+   "**Por qué se confunde:** el cambio de municipio sí existe en otras figuras (la reasignación en otro municipio es voluntaria, y el cambio de adscripción lo permite con conformidad del titular). En la redistribución no existe nunca, ni de forma excepcional."
+  ],
+  "justificaciones": [
+   "No. Esto sí es cierto. Solo pueden redistribuirse los funcionarios con puesto **definitivo** y **no singularizado** (**art. 59.1**).",
+   "No. Esto sí es cierto. El puesto nuevo también es definitivo (**art. 59.1**).",
+   "No. Esto sí es cierto. El puesto tiene que ser de la misma naturaleza, con el mismo nivel de complemento de destino y el mismo complemento específico (**art. 59.1**).",
+   "Es esta. Es lo que **no** es cierto. La redistribución se hace **sin cambio de municipio**, ni siquiera de forma excepcional (**art. 59.1**). Si hay cambio de municipio, no es redistribución: se usa otra figura, como el cambio de adscripción (**art. 61**), con conformidad del titular."
   ]
  },
  "au-28-002": {
@@ -18,6 +25,18 @@
   ],
   "truco": [
    "**Dentro de casa, Subsecretario.** Casa = ministerio y sus organismos autónomos. Otro ministerio en servicios centrales, Secretaría de Estado. Dentro de un solo organismo, su presidente o director. Provincia, Delegado."
+  ],
+  "razona": [
+   "**Dato clave:** el funcionario se mueve entre el Departamento y sus Organismos autónomos.",
+   "Pregúntate **dónde** se mueve la persona. Dentro de casa (el ministerio y sus organismos autónomos), decide el **Subsecretario** (**art. 59.2.b**).",
+   "Las otras tres opciones son órganos reales del art. 59.2, pero de otros casos: Secretaría de Estado (distintos Departamentos), Presidente o Director (dentro de un solo organismo) y Delegado (servicios periféricos).",
+   "**Por qué se confunde:** las cuatro opciones existen en el art. 59.2 y cada una vale para un caso. Lo único que cambia es dónde se mueve al funcionario (esquema «Quién decide y cuánto cobras», regla de los órganos)."
+  ],
+  "justificaciones": [
+   "No. La Secretaría de Estado decide cuando la redistribución es entre servicios centrales de **distintos Departamentos** (**art. 59.2.a**). Aquí es dentro de casa: el Departamento y sus organismos autónomos.",
+   "Es esta. Los **Subsecretarios** acuerdan la redistribución dentro de su Departamento y entre el Departamento y sus Organismos autónomos (**art. 59.2.b**).",
+   "No. Los Presidentes o Directores del Organismo autónomo solo deciden sobre los funcionarios que están destinados en su Organismo (**art. 59.2.c**).",
+   "No. Los Delegados del Gobierno actúan en los servicios periféricos, cuando la redistribución es entre servicios de distintos Departamentos (**art. 59.2.d**)."
   ]
  },
  "au-28-003": {
@@ -26,6 +45,18 @@
   ],
   "truco": [
    "Cambio de ministerio en servicios centrales = **Secretaría de Estado de Función Pública**, con informe previo de los Departamentos afectados."
+  ],
+  "razona": [
+   "**Dato clave:** la redistribución es entre servicios centrales de **distintos Departamentos**.",
+   "Al salir del ministerio, ningún subsecretario puede decidir. Por encima, en personal, está la **Secretaría de Estado de Función Pública**, con informe de los Departamentos afectados (**art. 59.2.a**).",
+   "El Delegado del Gobierno es para servicios periféricos, el Subsecretario para dentro de su Departamento, y el Director General de la Función Pública no aparece en el art. 59.2.",
+   "**Por qué se confunde:** el BOE la llama «Secretaría de Estado para la Administración Pública», que es la misma Función Pública con nombre antiguo. Y «Director General» suena a quien manda en personal, pero no decide aquí."
+  ],
+  "justificaciones": [
+   "Es esta. Si la redistribución es en los servicios centrales de **distintos Departamentos**, decide la Secretaría de Estado de Función Pública (en el BOE, «para la Administración Pública»), con informe de los Departamentos afectados (**art. 59.2.a**).",
+   "No. Los Delegados del Gobierno solo deciden en los servicios periféricos (**art. 59.2.d**).",
+   "No. El Subsecretario decide solo dentro de su propio Departamento, y aquí son varios Departamentos (**art. 59.2.b**).",
+   "No. El Director General de la Función Pública no aparece como órgano competente en el **art. 59.2**."
   ]
  },
  "au-28-019": {
@@ -34,6 +65,18 @@
   ],
   "truco": [
    "**Un funcionario, un puesto vacante, mismo municipio** = redistribución. Si se mueve también el puesto, cambio de adscripción. Si lo suprimió un Plan de Empleo, reasignación."
+  ],
+  "razona": [
+   "**Dato clave:** el enunciado casi copia el **art. 59.1**: puesto definitivo, no singularizado, misma naturaleza, mismo nivel y mismo específico.",
+   "Descarta por lo que provoca el cambio: aquí no hay Plan de Empleo (no es reasignación), no se mueve el puesto (no es cambio de adscripción) y no se cubre una vacante temporal (no es comisión de servicios).",
+   "Queda la **redistribución**: por necesidades del servicio, solo se mueve la persona.",
+   "**Por qué se confunde:** la redistribución, la reasignación y el cambio de adscripción dan puesto definitivo. Pregunta qué se mueve: solo la persona (59), la persona porque su puesto se suprime por un Plan de Empleo (60), o el puesto con su titular (61) (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "Es esta. El enunciado copia el **art. 59.1**: quien ocupa un puesto **definitivo no singularizado** puede ser adscrito, por necesidades del servicio, a otro de la **misma naturaleza, mismo nivel de destino y mismo complemento específico**. Eso es la **redistribución de efectivos**.",
+   "No. La reasignación se usa cuando el puesto se suprime por un Plan de Empleo (**art. 60.1**).",
+   "No. En el cambio de adscripción (**art. 61**) se mueven el **puesto y su titular**, y no se exige la misma naturaleza y nivel. Aquí solo se mueve la persona.",
+   "No. La comisión de servicios cubre temporalmente un puesto vacante (**art. 64**)."
   ]
  },
  "of-23-007": {
@@ -42,6 +85,18 @@
   ],
   "truco": [
    "Si la pregunta busca el sistema de provisión que se impone **sin que el funcionario lo pida**, piensa en la redistribución. Concurso y libre designación se piden siempre."
+  ],
+  "razona": [
+   "**Dato clave:** busca el sistema que se impone **sin que el funcionario lo pida**.",
+   "Concurso y libre designación se piden: hace falta convocatoria y presentarse. El «concurso por razón de interés público» no existe, y la excedencia forzosa es una situación, no una forma de provisión.",
+   "Queda la **redistribución**: por necesidades del servicio (**art. 59.1**).",
+   "**Por qué se confunde:** «Forzosa» engaña. La excedencia forzosa suena a provisión forzosa, pero es una situación administrativa (a la que se llega cuando se agota la reasignación)."
+  ],
+  "justificaciones": [
+   "Es esta. La **redistribución de efectivos** se hace por necesidades del servicio (**art. 59.1**).",
+   "No. El concurso por interés público no existe.",
+   "No. La libre designación no es forzosa por necesidades del servicio.",
+   "No. La excedencia forzosa es una situación, no un sistema de provisión."
   ]
  },
  "of-23-017": {
@@ -54,7 +109,14 @@
   "razona": [
    "**Dato clave:** el cambio va de un organismo autónomo a los servicios centrales **del ministerio del que depende**.",
    "Los dos extremos son del mismo Departamento: no hay cambio de ministerio, así que no entra la Secretaría de Estado.",
-   "El cambio no se queda dentro del organismo, así que tampoco decide su presidente. Entre Departamento y organismo autónomo, el **Subsecretario** (**art. 59.2.b**)."
+   "El cambio no se queda dentro del organismo, así que tampoco decide su presidente. Entre Departamento y organismo autónomo, el **Subsecretario** (**art. 59.2.b**).",
+   "**Por qué se confunde:** la sede en Murcia hace pensar en servicios periféricos y en el Delegado del Gobierno. Pero la pregunta pone en juego al Departamento y a su organismo autónomo, y eso lo decide el Subsecretario sin mirar dónde esté la sede."
+  ],
+  "justificaciones": [
+   "No. La Secretaría de Estado decide cuando son servicios centrales de **distintos Departamentos** (**art. 59.2.a**). Aquí el Organismo está adscrito al mismo Ministerio.",
+   "Es esta. El **Subsecretario del Departamento** al que está adscrito el Organismo autónomo (**art. 59.2.b**).",
+   "No. El Presidente del Organismo autónomo solo mueve a los destinados en él.",
+   "No. El Delegado del Gobierno decide en servicios periféricos de distintos Departamentos (**art. 59.2.d**). Que el Organismo esté en Murcia no cambia quién decide."
   ]
  },
  "vo-13-001": {
@@ -63,6 +125,18 @@
   ],
   "truco": [
    "**Ministerio + sus organismos autónomos = Subsecretario.** Es la respuesta más repetida de este artículo."
+  ],
+  "razona": [
+   "**Dato clave:** de servicios centrales de un Ministerio a un Organismo Autónomo **adscrito al mismo**. Es dentro de casa.",
+   "Dentro de casa decide el **Subsecretario** (**art. 59.2.b**). La Secretaría de Estado exige distintos Departamentos, y el Presidente del organismo solo mueve a los destinados en él.",
+   "El Delegado del Gobierno actúa en servicios periféricos, no aquí.",
+   "**Por qué se confunde:** «adscrito al mismo» es la palabra que lo resuelve. Cuando el enunciado dice que el organismo es del mismo ministerio, no se sale de casa y no hace falta Función Pública."
+  ],
+  "justificaciones": [
+   "Es esta. Los **Subsecretarios** acuerdan la redistribución dentro de su Departamento y también entre el Departamento y sus organismos autónomos (**art. 59.2.b**).",
+   "No. El Presidente del organismo solo decide sobre los funcionarios destinados en su propio organismo (**art. 59.2.c**).",
+   "No. Los Delegados del Gobierno actúan en servicios periféricos (**art. 59.2.d**). Aquí son servicios centrales y un organismo del mismo Ministerio.",
+   "No. La Secretaría de Estado actúa cuando es entre servicios centrales de distintos Departamentos (**art. 59.2.a**). Aquí es dentro de un mismo Ministerio."
   ]
  },
  "vo-13-002": {
@@ -75,7 +149,14 @@
   "razona": [
    "**Dato clave:** pide la que **no** es característica de la redistribución.",
    "Tres opciones repiten el **art. 59.1** (mismo municipio, necesidades del servicio, puesto definitivo).",
-   "La que sobra dice «provisional o definitivo» de partida, y el artículo habla solo de funcionarios con puesto **definitivo**."
+   "La que sobra dice «provisional o definitivo» de partida, y el artículo habla solo de funcionarios con puesto **definitivo**.",
+   "**Por qué se confunde:** el funcionario con puesto **provisional** también se mueve, pero por otras vías (adscripción provisional o comisión de servicios). La redistribución solo parte de un puesto definitivo."
+  ],
+  "justificaciones": [
+   "Es esta. Es lo que **no** es cierto. Solo se puede redistribuir a funcionarios con puesto **definitivo** y **no singularizado** (**art. 59.1**).",
+   "No. Esto sí es cierto. Se acuerda por necesidades del servicio (**art. 59.1**).",
+   "No. Esto sí es cierto. No puede haber cambio de municipio (**art. 59.1**).",
+   "No. Esto sí es cierto. El nuevo puesto también es definitivo (**art. 59.1**)."
   ]
  },
  "vo-13-003": {
@@ -84,6 +165,18 @@
   ],
   "truco": [
    "Forzosa por necesidades del servicio: **redistribución** (en los puestos no singularizados y sin cambiar de municipio)."
+  ],
+  "razona": [
+   "**Dato clave:** busca el sistema de provisión **forzoso por necesidades del servicio**.",
+   "La excedencia forzosa es una situación administrativa, el «concurso por razón de interés público» no existe y la libre designación depende de una convocatoria.",
+   "Queda la **redistribución** (**art. 59.1**).",
+   "**Por qué se confunde:** es la misma pregunta que of-23-007 con otro orden de opciones. «Forzosa» te lleva a la excedencia forzosa, que no es un sistema de provisión."
+  ],
+  "justificaciones": [
+   "No. La excedencia forzosa es una situación administrativa, no un sistema de provisión.",
+   "Es esta. La redistribución se acuerda **por necesidades del servicio**, sin pedirlo el funcionario (**art. 59.1**).",
+   "No. No existe un «concurso por razón de interés público» entre los sistemas de provisión.",
+   "No. La libre designación es un sistema de provisión que depende de una convocatoria y de quien se presenta."
   ]
  },
  "vo-15-001": {
@@ -92,6 +185,18 @@
   ],
   "truco": [
    "Pregunta de «impediría»: el único requisito que no admite excepción es el municipio."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta qué circunstancia **impediría** la redistribución, es decir, qué requisito no se cumple.",
+   "Tres opciones repiten requisitos o consecuencias normales del **art. 59.1**: misma naturaleza, mismo nivel y específico, mismo procedimiento, puesto definitivo.",
+   "La única que rompe la regla es la que cambia de **municipio**.",
+   "**Por qué se confunde:** esa opción cumple nivel y específico, y por eso parece que todo encaja. Pero basta un requisito incumplido, y el municipio es el que no admite excepción."
+  ],
+  "justificaciones": [
+   "Es esta. La redistribución se hace **sin cambio de municipio**. Aunque nivel y específico coincidan, si el puesto está en otro municipio no se puede (**art. 59.1**).",
+   "No. Esto no lo impide: es un requisito de la redistribución (misma naturaleza y mismo procedimiento) (**art. 59.1**).",
+   "No. Esto no lo impide: son justo los requisitos (**art. 59.1**).",
+   "No. Esto no lo impide: el nuevo puesto es definitivo y los dos años se cuentan desde el puesto anterior (**art. 59.1**)."
   ]
  },
  "au-28-004": {
@@ -100,6 +205,18 @@
   ],
   "truco": [
    "Fases 1 y 2: **mismo municipio obligatorio**, otro municipio voluntario. Fase 3: misma provincia obligatoria. 6 + 3 meses, y después la expectativa de destino."
+  ],
+  "razona": [
+   "**Dato clave:** pide la **correcta** sobre la reasignación (**art. 60**).",
+   "Fases: la primera dura seis meses y la segunda tres. En las dos primeras, la reasignación es obligatoria en el mismo municipio y voluntaria en otro (**art. 60.3**).",
+   "Dos opciones cambian los plazos de sitio y otra dice que el puesto es provisional, cuando la reasignación da un puesto **definitivo**.",
+   "**Por qué se confunde:** la adscripción provisional (art. 63) sí es provisional y hay que concursarla. La reasignación no: da puesto definitivo. Y los plazos van de más a menos: 6 y luego 3."
+  ],
+  "justificaciones": [
+   "No. La plaza que se obtiene por reasignación es **definitiva**, no provisional (**art. 60.1**).",
+   "Es esta. En las dos primeras fases la reasignación es **obligatoria** si el puesto está en el mismo municipio y **voluntaria** si está en otro (**art. 60.3**).",
+   "No. La segunda fase dura como máximo **tres meses**, no seis (**art. 60.3, 2.ª**).",
+   "No. La primera fase dura como máximo **seis meses**, no tres (**art. 60.3, 1.ª**)."
   ]
  },
  "au-28-005": {
@@ -108,6 +225,18 @@
   ],
   "truco": [
    "**6 meses Subsecretario, 3 meses Secretaría de Estado.** Primera fase en casa, segunda fase en otro ministerio."
+  ],
+  "razona": [
+   "**Dato clave:** no obtuvo puesto en su ministerio y se le busca en **otro Departamento**. Es la **segunda fase**.",
+   "Al salir del ministerio no puede decidir un subsecretario: reasigna la **Secretaría de Estado de Función Pública**, en tres meses como máximo (**art. 60.3, 2.ª**).",
+   "Las opciones con Subsecretario son de la primera fase, y las de seis meses también.",
+   "**Por qué se confunde:** la pregunta te da dos datos a la vez, quién y cuánto tiempo, y las opciones los combinan. Resuélvelo así: 6 meses con el Subsecretario, 3 meses con la Secretaría de Estado."
+  ],
+  "justificaciones": [
+   "No. Reasigna la Secretaría de Estado, no el Subsecretario, y el plazo es de tres meses.",
+   "No. En esta segunda fase ya no reasigna el Subsecretario. Es la Secretaría de Estado.",
+   "No. Es la Secretaría de Estado, pero el plazo es de **tres** meses, no seis. Los seis meses son de la primera fase.",
+   "Es esta. En la segunda fase reasigna la **Secretaría de Estado de Función Pública**, en un máximo de **tres meses**, a un puesto de otro Ministerio (**art. 60.3, 2.ª**)."
   ]
  },
  "au-28-006": {
@@ -116,6 +245,18 @@
   ],
   "truco": [
    "**6 y 3.** Siempre de más a menos: la primera fase es la más larga."
+  ],
+  "razona": [
+   "**Dato clave:** pide el plazo máximo de las **dos primeras fases**.",
+   "Primera fase, 6 meses. Segunda fase, 3 meses (**art. 60.3**). Nueve meses en total.",
+   "Cuatro y cinco meses no salen en ningún sitio, y las otras dos opciones se equivocan en una de las fases.",
+   "**Por qué se confunde:** el error típico es poner seis en las dos fases. Piensa en una línea de tiempo que se va estrechando: 6, 3, y luego la expectativa de destino (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. La primera fase dura **seis** meses, no tres (**art. 60.3, 1.ª**).",
+   "No. Ni cuatro ni cinco meses salen en el artículo.",
+   "No. La primera fase es de seis meses, pero la segunda es de **tres**, no de seis (**art. 60.3, 2.ª**).",
+   "Es esta. **Primera fase, 6 meses; segunda fase, 3 meses** (**art. 60.3**)."
   ]
  },
  "au-28-007": {
@@ -124,6 +265,18 @@
   ],
   "truco": [
    "Reasignación fuera de la AGE: **Secretaría de Estado + convenio**."
+  ],
+  "razona": [
+   "**Dato clave:** reasignar a funcionarios de la AGE **en otras Administraciones Públicas**.",
+   "Al salir de la AGE, lo acuerda la **Secretaría de Estado de Función Pública**, según los convenios que se firmen (**art. 60.4**).",
+   "El Subsecretario reasigna solo en la primera fase, dentro de su Ministerio.",
+   "**Por qué se confunde:** «Director General de la Función Pública» suena a quien lleva el personal, pero no decide aquí. Es la Secretaría de Estado."
+  ],
+  "justificaciones": [
+   "No. El Director General de la Función Pública no es el órgano competente.",
+   "Es esta. La reasignación en otras Administraciones Públicas la acuerda la **Secretaría de Estado de Función Pública**, según los convenios que se firmen con ellas (**art. 60.4**).",
+   "No. El Subsecretario reasigna dentro de su Ministerio (primera fase), no en otras Administraciones.",
+   "No. Los Ministerios no deciden esto. Lo hace la Secretaría de Estado (**art. 60.4**)."
   ]
  },
  "au-28-020": {
@@ -132,6 +285,18 @@
   ],
   "truco": [
    "**Plan de Empleo = reasignación.** Sin Plan de Empleo, no hay reasignación."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta dónde despliega efectos un **Plan de Empleo**.",
+   "Un Plan de Empleo suprime puestos, y los funcionarios afectados se destinan por **reasignación** (**art. 60.1**).",
+   "El Plan también aparece en el art. 61.2 (concursos hacia áreas deficitarias), pero ahí es un apoyo, no su efecto principal.",
+   "**Por qué se confunde:** el Plan de Empleo aparece en dos artículos: en el 60 siempre, y en el 61.2 a veces. En la adscripción provisional del 63 es al revés: el puesto se suprime **sin** Plan de Empleo (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. La redistribución es por necesidades del servicio, no por un Plan de Empleo (**art. 59.1**).",
+   "Es esta. Cuando un Plan de Empleo suprime un puesto, la persona se destina a otro por **reasignación de efectivos** (**art. 60.1**).",
+   "No. La extinción de contratos laborales no es una técnica de este reglamento para el personal funcionario.",
+   "No. El **art. 61.2** también cita los Planes de Empleo, pero para promover concursos dirigidos a centros deficitarios. El efecto principal es la reasignación."
   ]
  },
  "au-28-025": {
@@ -140,6 +305,18 @@
   ],
   "truco": [
    "Fases 1 y 2: **cobra lo del puesto suprimido**. No cobra lo que todavía no tiene."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta qué cobra en las **dos primeras fases**.",
+   "Sigue en su puesto suprimido, con otras funciones, y cobra las **retribuciones del puesto suprimido** (**art. 60.3**).",
+   "No puede cobrar las complementarias de un puesto que todavía no tiene, ni se le quitan los trienios.",
+   "**Por qué se confunde:** en la tercera fase (expectativa de destino) cobras menos. En las dos primeras no: lo mismo que tenías (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. No cobra las complementarias de un puesto que aún no tiene.",
+   "No. Los trienios no se quitan, y lo que cobra es el puesto suprimido.",
+   "No. No hay mezcla de retribuciones básicas de uno y complementarias de otro.",
+   "Es esta. Hasta que se reasigna, sigue cobrando las **retribuciones del puesto suprimido** que desempeñaba (**art. 60.3**)."
   ]
  },
  "of-23-006": {
@@ -148,6 +325,17 @@
   ],
   "truco": [
    "Supresión + Plan de Empleo = **reasignación**. Supresión sin Plan de Empleo = adscripción provisional."
+  ],
+  "razona": [
+   "**Dato clave:** el puesto se suprime **por un Plan de Empleo**. Eso, y solo eso, lleva a la **reasignación** (**art. 60.1**).",
+   "La comisión de servicios cubre una vacante de forma temporal, la redistribución se hace por necesidades del servicio y no por un Plan de Empleo, y el nombramiento provisional no es un procedimiento de este artículo.",
+   "**Por qué se confunde:** una supresión **sin** Plan de Empleo no es reasignación: es adscripción provisional (art. 63). Todo depende de si hay Plan de Empleo (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. La comisión de servicios cubre una vacante de forma temporal. Para el puesto suprimido por un Plan de Empleo se usa la reasignación (**art. 60.1**).",
+   "No. Nombramiento provisional no es el procedimiento.",
+   "No. La redistribución no es por Plan de Empleo.",
+   "Es esta. **Reasignación de efectivos** (**art. 60.1**)."
   ]
  },
  "vo-13-004": {
@@ -156,6 +344,18 @@
   ],
   "truco": [
    "**Orden de la reasignación:** 6 meses, 3 meses, expectativa de destino (un año) y excedencia forzosa. No saltes pasos."
+  ],
+  "razona": [
+   "**Dato clave:** el funcionario ya ha agotado las dos primeras fases (6 y 3 meses) sin puesto.",
+   "El orden es: 6 meses, 3 meses, **expectativa de destino** y, al final, excedencia forzosa. No se saltan pasos (**art. 60.3, 3.ª fase**).",
+   "Sigue en servicio activo solo durante las dos primeras fases.",
+   "**Por qué se confunde:** la excedencia forzosa suena a «lo siguiente», pero es el último paso. Antes está la expectativa de destino, donde cobras menos (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. No existe esa situación para este caso.",
+   "No. La excedencia forzosa viene más tarde, después de la expectativa de destino. No es lo que sigue a las dos primeras fases (**art. 60.3**).",
+   "No. Sigue en activo solo durante las dos primeras fases. Al terminarlas cambia de situación (**art. 60.3**).",
+   "Es esta. Si tras las dos primeras fases no tiene puesto, queda adscrito al Ministerio y pasa a **expectativa de destino** (**art. 60.3, 3.ª fase**)."
   ]
  },
  "vo-13-005": {
@@ -164,6 +364,18 @@
   ],
   "truco": [
    "**Municipio, municipio, provincia.** Los dos primeros ámbitos obligatorios son el municipio; el tercero, la provincia."
+  ],
+  "razona": [
+   "**Dato clave:** busca una afirmación **verdadera** sobre la reasignación.",
+   "En la tercera fase la reasignación es obligatoria si el puesto está en la **misma provincia** y voluntaria en otra (**art. 60.3, 3.ª**).",
+   "Las demás fallan: la primera fase son seis meses y no tres, en otro municipio sí puede haber cambio si el funcionario quiere, y el puesto es definitivo y no provisional.",
+   "**Por qué se confunde:** las dos primeras fases hablan de **municipio** y la tercera de **provincia**. El cerco se abre así: municipio, municipio, provincia."
+  ],
+  "justificaciones": [
+   "No. La primera fase dura **seis meses**, no tres (**art. 60.3.1.ª**).",
+   "Es esta. En la tercera fase la reasignación es **obligatoria en la misma provincia** y voluntaria en otra (**art. 60.3.3.ª**).",
+   "No. En las dos primeras fases es obligatoria en el mismo municipio y voluntaria en otro. Puede haber cambio de municipio si el funcionario quiere (**art. 60.3**).",
+   "No. La adscripción por reasignación es **definitiva**, no provisional (**art. 60.1**)."
   ]
  },
  "vo-13-006": {
@@ -172,6 +384,18 @@
   ],
   "truco": [
    "**Fase 1: Subsecretario. Fases 2 y 3: Secretaría de Estado.** El que decide es el de más arriba cuanto más lejos se busca el puesto."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta **quién** reasigna según la fase.",
+   "Fase 1, el **Subsecretario** del propio ministerio. Fases 2 y 3, la **Secretaría de Estado de Función Pública** (**art. 60.3**).",
+   "Las otras opciones mezclan órgano y fase.",
+   "**Por qué se confunde:** cuanto más lejos se busca el puesto, más arriba se decide. Mientras estés en tu ministerio, el Subsecretario; al salir, Función Pública."
+  ],
+  "justificaciones": [
+   "Es esta. En la **primera fase** (seis meses) reasigna el Subsecretario de su Departamento (**art. 60.3.1.ª**).",
+   "No. La Secretaría de Estado no reasigna en la primera fase: ahí decide el Subsecretario (**art. 60.3, 1.ª**).",
+   "No. El Subsecretario reasigna solo en la primera fase. En la segunda ya se sale del ministerio y decide la Secretaría de Estado (**art. 60.3**).",
+   "No. La Secretaría de Estado reasigna en la segunda y la tercera fase, pero no en la primera (**art. 60.3**)."
   ]
  },
  "vo-15-002": {
@@ -180,6 +404,18 @@
   ],
   "truco": [
    "**Seis meses desde la supresión, puesto similar.** Trampas: «iguales» en lugar de similares y «remoción» o «cese» en lugar de supresión."
+  ],
+  "razona": [
+   "**Dato clave:** habla del **Subsecretario**, así que es la **primera fase** (**art. 60.3, 1.ª**).",
+   "Tres cosas que mirar: plazo (seis meses), causa (supresión) y puesto (de características **similares**).",
+   "Cada opción falla en una: «iguales», «remoción», «cese» o «tres meses».",
+   "**Por qué se confunde:** las cuatro opciones son casi idénticas y solo cambia una palabra. Lee cada una: iguales o similares, supresión o remoción o cese, tres o seis meses."
+  ],
+  "justificaciones": [
+   "No. No «iguales»: la ley dice **similares** características, funciones y retribuciones (**art. 60.3.1.ª**).",
+   "No. La reasignación es por supresión del puesto, no por remoción, y el plazo es de seis meses.",
+   "No. La reasignación es por supresión, no por cese, y el plazo es de seis meses.",
+   "Es esta. En un máximo de **seis meses** desde la supresión, a un puesto de **similares** características, funciones y retribuciones (**art. 60.3.1.ª**)."
   ]
  },
  "au-28-008": {
@@ -192,7 +428,14 @@
   "razona": [
    "**Dato clave:** pide la **incorrecta**, y una de ellas lleva «en ningún caso».",
    "Contrasta con el **art. 61.1**: puestos no singularizados, el titular se mueve con su puesto, conformidad si cambia el municipio.",
-   "El cambio de ministerio sí está previsto: lo lleva a efecto Función Pública. Por eso «en ningún caso» es la falsa."
+   "El cambio de ministerio sí está previsto: lo lleva a efecto Función Pública. Por eso «en ningún caso» es la falsa.",
+   "**Por qué se confunde:** «en ningún caso» es la trampa. Aquí hay dos reglas distintas que se mezclan: si cambia de **ministerio**, lo lleva Función Pública; si cambia de **municipio**, hace falta la conformidad del titular (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. Esto sí es correcto. Si hay cambio de municipio, hace falta la **conformidad** de quien ocupa el puesto (**art. 61.1**).",
+   "No. Esto sí es correcto. Se aplica a puestos **no singularizados** (**art. 61.1**).",
+   "No. Esto sí es correcto. Cambian de adscripción el puesto y la persona que lo ocupa (**art. 61.1**).",
+   "Es esta. Es la **incorrecta**. Sí puede haber cambio de Departamento ministerial: lo lleva a cabo el Ministerio para las Administraciones Públicas (**art. 61.1, último párrafo**)."
   ]
  },
  "of-23-001": {
@@ -201,6 +444,18 @@
   ],
   "truco": [
    "**Se mueven el puesto y el funcionario** = cambio de adscripción. Y sirve cuando en el destino no hay ningún puesto vacante."
+  ],
+  "razona": [
+   "**Dato clave:** se mueven **puestos no singularizados y sus titulares** a un Ministerio nuevo.",
+   "Si se mueven el puesto y la persona juntos, es **cambio de adscripción**. Y si cambia de Departamento, lo lleva a cabo Función Pública (**art. 61.1**).",
+   "La redistribución mueve solo a la persona, la reasignación necesita un Plan de Empleo y el reingreso es para quien vuelve al servicio activo.",
+   "**Por qué se confunde:** las cuatro opciones empiezan por «Sí», así que la trampa es la figura. Busca la pista «puestos y titulares»: eso es el art. 61."
+  ],
+  "justificaciones": [
+   "No. La reasignación se usa cuando un Plan de Empleo suprime el puesto (**art. 60.1**), no para pasar a un Ministerio de nueva creación.",
+   "No. La redistribución mueve solo a la persona, dentro del Departamento y sus organismos, y sin cambio de municipio (**art. 59**).",
+   "Es esta. Es **movilidad por cambio de adscripción**: puede cambiar de Departamento ministerial si lo lleva a cabo el Ministerio de Administraciones Públicas (**art. 61.1**).",
+   "No. El reingreso es para quien vuelve al servicio activo."
   ]
  },
  "of-23-018": {
@@ -213,7 +468,14 @@
   "razona": [
    "**Dato clave:** de Orense a Lugo hay **cambio de municipio** y la funcionaria no está conforme.",
    "Aplica el **art. 61.1**: con cambio de municipio solo se puede con la conformidad del titular.",
-   "Descarta las respuestas que dicen que se puede por motivación o por ser la misma Dirección General, y la que exige puesto vacante, que corresponde a la redistribución."
+   "Descarta las respuestas que dicen que se puede por motivación o por ser la misma Dirección General, y la que exige puesto vacante, que corresponde a la redistribución.",
+   "**Por qué se confunde:** «no está conforme» hace pensar que nunca se puede. Pero su conformidad solo es imprescindible si cambia de **municipio**, y Orense y Lugo lo son. Si fuera el mismo municipio, podrían obligarla (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. Aunque esté motivada, si hay cambio de municipio hace falta la conformidad de la titular (**art. 61.1**).",
+   "Es esta. Hay cambio de municipio, y solo se hace con la **conformidad** de quien ocupa el puesto (**art. 61.1**).",
+   "No. Ser de la misma Dirección General no basta.",
+   "No. El cambio de adscripción no exige que el puesto esté vacante: se adscribe el puesto y quien lo ocupa (**art. 61.1**)."
   ]
  },
  "vo-13-007": {
@@ -222,6 +484,18 @@
   ],
   "truco": [
    "**Otro municipio = su conformidad.** Si no está conforme, no se puede."
+  ],
+  "razona": [
+   "**Dato clave:** de Orense a Lugo hay **cambio de municipio** y la funcionaria no está conforme.",
+   "**Art. 61.1:** con cambio de municipio solo se puede con la conformidad del titular. Sin ella, no.",
+   "Que esté motivada o que sean de la misma Dirección General no cambia nada, y el cambio de adscripción no exige puesto vacante.",
+   "**Por qué se confunde:** el error típico es creer que el cambio de adscripción nunca puede cambiar de municipio. Sí puede, pero con permiso. Con el mismo municipio no haría falta."
+  ],
+  "justificaciones": [
+   "No. Que esté motivada no basta si hay cambio de municipio.",
+   "No. Que sean de la misma Dirección General no importa. Orense y Lugo son municipios distintos.",
+   "No. No se exige que el puesto esté vacante: se trata de cambiar la adscripción de un puesto y su titular.",
+   "Es esta. Si la adscripción supone **cambio de municipio**, solo puede hacerse con la **conformidad del titular** del puesto (**art. 61.1**)."
   ]
  },
  "vo-13-008": {
@@ -230,6 +504,18 @@
   ],
   "truco": [
    "Cambio de adscripción: **no singularizados**, cambio de ministerio con **Función Pública**, otro municipio con **conformidad**."
+  ],
+  "razona": [
+   "**Dato clave:** pide la característica **verdadera** del cambio de adscripción.",
+   "Tres reglas del **art. 61.1**: solo puestos no singularizados, cambio de Departamento lo lleva Función Pública y cambio de municipio solo con conformidad.",
+   "Cada trampa niega una de las tres: habla de singularizados, de provisionales o de «ningún caso» con el municipio.",
+   "**Por qué se confunde:** esta pregunta junta las tres reglas del 61 y cada opción falsa le da la vuelta a una (esquema «Cuadro comparativo de las figuras», fila del cambio de adscripción)."
+  ],
+  "justificaciones": [
+   "Es esta. Si hay cambio de Departamento, lo puede hacer el **Ministerio** competente en Función Pública (**art. 61.1**).",
+   "No. Solo se adscriben puestos no singularizados y a sus titulares. Los provisionales no se mencionan.",
+   "No. Solo se pueden adscribir puestos **no singularizados**, no los singularizados (**art. 61.1**).",
+   "No. Sí puede haber cambio de municipio, pero con la conformidad del titular (**art. 61.1**)."
   ]
  },
  "vo-13-015": {
@@ -238,6 +524,18 @@
   ],
   "truco": [
    "Si pregunta por mover **«los puestos y los funcionarios titulares»**, es el cambio de adscripción."
+  ],
+  "razona": [
+   "**Dato clave:** pasan **puestos no singularizados y sus titulares** de un Ministerio a otro nuevo.",
+   "Se mueven puesto y persona: es el **cambio de adscripción** (**art. 61.1**).",
+   "La redistribución es dentro del Departamento, la reasignación exige Plan de Empleo y el reingreso es para quien está fuera.",
+   "**Por qué se confunde:** es la misma pregunta que of-23-001 con otros ministerios. Cuando oigas «puestos y titulares», piensa en el art. 61."
+  ],
+  "justificaciones": [
+   "No. La redistribución es dentro del Departamento y sus organismos, no entre Ministerios (**art. 59.2**).",
+   "No. La reasignación es para puestos suprimidos por un Plan de Empleo (**art. 60**).",
+   "No. El reingreso al servicio activo es otro supuesto, para quien está fuera.",
+   "Es esta. Pasar puestos no singularizados y sus titulares a otro Departamento es **cambio de adscripción de puestos** (**art. 61.1**)."
   ]
  },
  "vo-15-003": {
@@ -246,6 +544,18 @@
   ],
   "truco": [
    "**Deficitario = falta personal. Excedentario = sobra.** En los Planes de Empleo, de excedentario a deficitario."
+  ],
+  "razona": [
+   "**Dato clave:** pide la **correcta** del art. 61.",
+   "Los Departamentos pueden adscribir a otras unidades puestos **no singularizados** y a sus titulares (**art. 61.1**).",
+   "Dos opciones mezclan municipio y Departamento, y otra invierte excedentario y deficitario.",
+   "**Por qué se confunde:** hay dos confusiones clásicas. Una: cambio de municipio pide conformidad y cambio de ministerio lo lleva Función Pública. Dos: deficitario es donde falta personal y excedentario donde sobra (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. No hace falta conformidad si cambia de Departamento: se necesita si cambia de **municipio** (**art. 61.1**).",
+   "No. El cambio de municipio exige la conformidad del titular, no lo decide el Ministerio solo (**art. 61.1**).",
+   "Es esta. Los Departamentos pueden adscribir a otras unidades puestos **no singularizados** y a sus titulares (**art. 61.1**).",
+   "No. Los concursos de los Planes de Empleo son para centros **deficitarios** con funcionarios de áreas **excedentarias**, al revés de lo que dice (**art. 61.2**)."
   ]
  },
  "au-28-017": {
@@ -258,7 +568,14 @@
   "razona": [
    "**Dato clave:** pide la que **no** puede ser forma de reingreso.",
    "Recuerda el **art. 62**: concurso o libre designación, reasignación para expectativa de destino o excedencia forzosa, y adscripción provisional.",
-   "La comisión de servicios no figura: es una figura provisional de quien ya está en activo."
+   "La comisión de servicios no figura: es una figura provisional de quien ya está en activo.",
+   "**Por qué se confunde:** la comisión de servicios engaña porque se usa para ocupar puestos con carácter provisional. Pero en el reingreso sin reserva las vías son concurso, libre designación, reasignación (expectativa de destino) y adscripción provisional."
+  ],
+  "justificaciones": [
+   "No. Esto sí lo dice el artículo: concurso o libre designación (**art. 62.1**).",
+   "Es esta. Es la **incorrecta**. El **art. 62** no habla de comisiones de servicio para el reingreso sin reserva de puesto.",
+   "No. Esto sí lo dice el artículo, para quien está en expectativa de destino (**art. 62.1**).",
+   "No. Esto sí lo dice el artículo, según las necesidades del servicio (**art. 62.2**)."
   ]
  },
  "au-28-024": {
@@ -267,6 +584,18 @@
   ],
   "truco": [
    "**Un año y obligado a pedirlo.** Si no lo obtienes, otro provisional."
+  ],
+  "razona": [
+   "**Dato clave:** habla de un puesto asignado **con carácter provisional** y de cuándo se convoca.",
+   "Se convoca como máximo en **un año** y el funcionario **tiene que participar**, pidiendo el puesto que ocupa (**art. 62.2**).",
+   "Dos opciones dicen dos años y otras dos quitan la obligación.",
+   "**Por qué se confunde:** se mezclan dos datos, el plazo y la obligación. Resuélvelo con: un año y obligado. Si no lo ganas, te dan otro provisional. Lo mismo ocurre con la adscripción provisional del art. 63."
+  ],
+  "justificaciones": [
+   "Es esta. Se convoca en **un año** como máximo y la persona **tiene que participar**, pidiendo el puesto que ocupa (**art. 62.2**).",
+   "No. El plazo máximo es de **un año**, no de dos (**art. 62.2**).",
+   "No. Sí hay obligación de participar y de pedir el puesto que se ocupa (**art. 62.2**).",
+   "No. El plazo es un año y hay obligación de pedir el puesto."
   ]
  },
  "vo-13-011": {
@@ -275,6 +604,18 @@
   ],
   "truco": [
    "Excedencia voluntaria que vuelve: **concurso, libre designación o adscripción provisional.**"
+  ],
+  "razona": [
+   "**Dato clave:** el excedente voluntario por interés particular **no tiene reserva de puesto**.",
+   "Sin reserva se reingresa por concurso, libre designación o **adscripción provisional** (**art. 62.2**).",
+   "La reasignación es para quien está en expectativa de destino o excedencia forzosa, y la comisión de servicios no es forma de reingreso.",
+   "**Por qué se confunde:** «exclusivamente» cierra una lista que en realidad tiene tres vías. Cuando una opción dice «solo» o «exclusivamente», comprueba si la lista está completa."
+  ],
+  "justificaciones": [
+   "Es esta. Sin reserva de puesto se reingresa por concurso, libre designación o por **adscripción provisional** (**art. 62.2**).",
+   "No. La reasignación es para quien está en expectativa de destino o excedencia forzosa, no para un excedente voluntario (**art. 62.1**).",
+   "No. La comisión de servicios no es forma de reingreso.",
+   "No. No es «exclusivamente» concurso o libre designación: también cabe la adscripción provisional (**art. 62.2**)."
   ]
  },
  "vo-13-016": {
@@ -283,6 +624,18 @@
   ],
   "truco": [
    "**No definitivo + reingreso sin reserva = adscripción provisional.**"
+  ],
+  "razona": [
+   "**Dato clave:** pide una modalidad **no definitiva** para reingresar sin reserva de puesto.",
+   "La libre designación da un puesto definitivo, así que no es. La comisión de servicios y la atribución temporal de funciones son provisionales, pero no sirven para reingresar.",
+   "Queda la **adscripción provisional** (**art. 62.2**).",
+   "**Por qué se confunde:** hay varias figuras provisionales y suenan parecido. La pista es «reingreso sin reserva»: eso solo lleva a la adscripción provisional."
+  ],
+  "justificaciones": [
+   "No. La atribución temporal de funciones no sirve para reingresar (**art. 66**).",
+   "No. La comisión de servicios no es forma de reingreso.",
+   "Es esta. El reingreso sin reserva de puesto puede hacerse por **adscripción provisional** (**art. 62.2**).",
+   "No. La libre designación sí es definitiva y no es la figura que pide la pregunta."
   ]
  },
  "vo-13-045": {
@@ -295,7 +648,14 @@
   "razona": [
    "**Dato clave:** pide la **incorrecta** sobre puestos cubiertos por adscripción provisional.",
    "Tres opciones dicen lo mismo que el **art. 62**: se convoca de forma definitiva y hay obligación de participar.",
-   "La cuarta cambia la cifra: tres años en lugar de **un año**."
+   "La cuarta cambia la cifra: tres años en lugar de **un año**.",
+   "**Por qué se confunde:** los plazos bailan entre artículos. Un año es el de convocar el puesto provisional (art. 62.2). Los dos años de la comisión a petición de una Comunidad son del art. 69. «Tres años» no sale en ningún sitio."
+  ],
+  "justificaciones": [
+   "Es esta. Es la incorrecta. El plazo para convocar el puesto es de **un año**, no de tres (**art. 62.2**).",
+   "No. Esto es cierto: si se cesa a un funcionario de libre designación se le atribuye un puesto provisional (**art. 72.1**).",
+   "No. Esto es cierto: se convocan por los sistemas de las RPT (**art. 72.2**).",
+   "No. Esto es cierto: tienen obligación de participar (**art. 72.2**)."
   ]
  },
  "au-28-023": {
@@ -304,6 +664,18 @@
   ],
   "truco": [
    "**Tres casos: remoción, supresión, reingreso sin reserva.** Con la letra pequeña: concurso o LD, y sin reserva."
+  ],
+  "razona": [
+   "**Dato clave:** pide en qué casos procede la adscripción provisional, y una opción dice «todas son correctas».",
+   "Comprueba cada una con el **art. 63**. La A habla de comisión de servicios, y solo cuentan concurso o libre designación. La C habla de reingreso **con** reserva, y son los que **no** la tienen. La B (supresión del puesto) sí es supuesto.",
+   "Como A y C fallan, «todas son correctas» es falsa.",
+   "**Por qué se confunde:** las trampas cambian una sola palabra: comisión de servicios en lugar de concurso, y «con reserva» en lugar de «sin reserva». Las tres causas son remoción o cese, supresión y reingreso sin reserva."
+  ],
+  "justificaciones": [
+   "No. La adscripción provisional es por remoción o cese en puestos de **concurso o libre designación**. La comisión de servicios no cuenta (**art. 63.a**).",
+   "Es esta. **Supresión del puesto** de trabajo (**art. 63.b**).",
+   "No. El reingreso es para funcionarios **sin** reserva de puesto, no con ella (**art. 63.c**).",
+   "No. No lo son todas: la A habla de comisión de servicios (solo cuentan concurso o libre designación) y la C de funcionarios con reserva de puesto (**art. 63**)."
   ]
  },
  "of-23-008": {
@@ -312,6 +684,18 @@
   ],
   "truco": [
    "Los **tres casos**; todo lo que suene a «urgencia» o «necesidad del servicio» sin más, es trampa."
+  ],
+  "razona": [
+   "**Dato clave:** busca una causa real de adscripción provisional, y son solo tres (**art. 63**).",
+   "Remoción o cese en concurso o libre designación, **supresión** del puesto y reingreso sin reserva.",
+   "Las otras opciones suenan a urgencia o a necesidades del servicio, pero no están en el artículo.",
+   "**Por qué se confunde:** «necesidades del servicio» y «urgencia» te llevan a pensar en la adscripción provisional, pero son vocabulario de la comisión de servicios. La adscripción provisional se cierra en tres supuestos."
+  ],
+  "justificaciones": [
+   "No. Que el superior no autorice una comisión no es causa.",
+   "No. Cubrir un puesto por necesidades del servicio no es causa.",
+   "Es esta. **Supresión del puesto de trabajo** (**art. 63.b**).",
+   "No. Mover a alguien de unidad con rapidez no es causa de adscripción provisional (**art. 63**)."
   ]
  },
  "of-23-011": {
@@ -320,6 +704,18 @@
   ],
   "truco": [
    "Si ves **«con reserva de puesto»** en el reingreso, es falso: son los que **no** tienen reserva."
+  ],
+  "razona": [
+   "**Dato clave:** pide un supuesto real de adscripción provisional.",
+   "La remoción o cese en un puesto de **libre designación** es uno de los tres (**art. 63.a**).",
+   "La opción 1 describe la comisión de servicios voluntaria, la 2 dice «con reserva» (son los que **no** la tienen) y la 3 no es causa.",
+   "**Por qué se confunde:** «urgente e inaplazable necesidad» es la frase de la comisión de servicios voluntaria. Si la ves, no es adscripción provisional."
+  ],
+  "justificaciones": [
+   "No. Eso es la comisión de servicios voluntaria.",
+   "No. El reingreso es de funcionarios **sin** reserva.",
+   "No. Haber pasado dos años en comisión de servicios no es causa de adscripción provisional (**art. 63**).",
+   "Es esta. **Remoción o cese** en un puesto de libre designación (**art. 63.a**)."
   ]
  },
  "of-23-014": {
@@ -328,6 +724,18 @@
   ],
   "truco": [
    "Excedente voluntario que vuelve: **adscripción provisional** (o concurso, o libre designación)."
+  ],
+  "razona": [
+   "**Dato clave:** reingresa un excedente voluntario por interés particular, sin reserva de puesto.",
+   "Las vías son concurso, libre designación o **adscripción provisional** (**art. 62.2**). Entre las opciones solo aparece esta.",
+   "La comisión de servicios y la atribución temporal de funciones no son formas de reingreso.",
+   "**Por qué se confunde:** comisión de servicios y atribución temporal también son provisionales y suenan válidas. Pero no sirven para volver de una excedencia."
+  ],
+  "justificaciones": [
+   "No. La comisión de servicios no es el reingreso previsto.",
+   "Es esta. **Adscripción provisional**, según las necesidades del servicio (**art. 62.2**).",
+   "No. La atribución temporal de funciones es otra figura (**art. 66**).",
+   "No. La redistribución es para quien ya tiene puesto definitivo."
   ]
  },
  "of-23-019": {
@@ -336,6 +744,18 @@
   ],
   "truco": [
    "**Provisional + vuelve sin reserva = adscripción provisional.**"
+  ],
+  "razona": [
+   "**Dato clave:** pide una modalidad provisional para reingresar sin reserva de puesto.",
+   "Es la **adscripción provisional** (**art. 62.2**).",
+   "La comisión de servicios y la atribución temporal no sirven para reingresar, y la expectativa de destino es una situación, no una forma de provisión.",
+   "**Por qué se confunde:** expectativa de destino y excedencia forzosa son situaciones administrativas, no formas de provisión. Si la opción es una situación, no es la respuesta a una pregunta de provisión."
+  ],
+  "justificaciones": [
+   "No. La comisión de servicios no es la modalidad del artículo.",
+   "Es esta. **Adscripción provisional** (**art. 62.2**).",
+   "No. La atribución temporal de funciones es otra figura y no sirve para el reingreso (**art. 66**).",
+   "No. La expectativa de destino es una situación."
   ]
  },
  "of-23-022": {
@@ -344,6 +764,18 @@
   ],
   "truco": [
    "Las opciones largas con **«únicamente»** y los tres casos completos: elige la que enumera los tres."
+  ],
+  "razona": [
+   "**Dato clave:** dice **«únicamente»**: lista cerrada. Hay que elegir la que enumera los tres supuestos completos.",
+   "Remoción o cese en concurso o libre designación, supresión del puesto y reingreso al servicio activo (**art. 63**).",
+   "La opción 2 está incompleta, la 3 añade «movilidad voluntaria» y la 4 añade «cambios de adscripción por Plan de Empleo».",
+   "**Por qué se confunde:** el Plan de Empleo vuelve a engañar. La supresión del art. 63 es la que **no** viene de un Plan de Empleo, y los cambios por Plan de Empleo no son causa de adscripción provisional (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "Es esta. **Remoción o cese** en concurso o libre designación, **supresión** del puesto y **reingreso** (**art. 63**).",
+   "No. Está incompleta: faltan la supresión del puesto y el reingreso (**art. 63**).",
+   "No. La movilidad voluntaria no es causa de adscripción provisional (**art. 63**).",
+   "No. Los cambios de adscripción por Plan de Empleo no son causa de adscripción provisional."
   ]
  },
  "vo-13-009": {
@@ -352,6 +784,18 @@
   ],
   "truco": [
    "Tres casos. Si falta uno o sobra otro, es falsa."
+  ],
+  "razona": [
+   "**Dato clave:** «únicamente»: lista cerrada de tres supuestos (**art. 63**).",
+   "Solo una opción los enumera completos: remoción o cese, supresión y reingreso.",
+   "Las otras faltan o sobran: «exclusivamente» deja fuera dos, «cambios de adscripción» y «movilidad voluntaria» no son causa.",
+   "**Por qué se confunde:** es la misma pregunta que of-23-022. Los señuelos son «cambios de adscripción» y «movilidad voluntaria», que suenan a movilidad pero no son adscripción provisional."
+  ],
+  "justificaciones": [
+   "Es esta. Solo en tres casos: remoción o cese en un puesto por concurso o libre designación, supresión del puesto y reingreso sin reserva de puesto (**art. 63**).",
+   "No. Faltan la supresión del puesto y el reingreso. La lista del art. 63 tiene tres supuestos.",
+   "No. Los cambios de adscripción no son supuesto de adscripción provisional (**art. 63**).",
+   "No. La movilidad voluntaria no es supuesto de adscripción provisional (**art. 63**)."
   ]
  },
  "vo-13-010": {
@@ -360,6 +804,18 @@
   ],
   "truco": [
    "Solo tres supuestos: remoción o cese, supresión, reingreso sin reserva."
+  ],
+  "razona": [
+   "**Dato clave:** «entre otras causas»: busca una de las tres reales.",
+   "La **supresión del puesto** es una de ellas (**art. 63.b**).",
+   "Las otras suenan a urgencia o a necesidades del servicio y no están en el artículo.",
+   "**Por qué se confunde:** es la misma pregunta que of-23-008. Todo lo que suene a «cubrir con rapidez» es vocabulario de comisión de servicios."
+  ],
+  "justificaciones": [
+   "Es esta. La **supresión del puesto** es uno de los tres supuestos (**art. 63.b**).",
+   "No. Las necesidades del servicio no son un supuesto del art. 63.",
+   "No. Moverse rápido de unidad no es un supuesto del art. 63.",
+   "No. No autorizar una comisión de servicios no es un supuesto del art. 63."
   ]
  },
  "vo-15-004": {
@@ -368,6 +824,18 @@
   ],
   "truco": [
    "Comisión de servicios y adscripción provisional se parecen, pero **solo en la comisión conservas tu puesto**."
+  ],
+  "razona": [
+   "**Dato clave:** pide la que **NO** procede. Tres son supuestos del **art. 63** y una no.",
+   "Remoción de concurso, cese en libre designación y reingreso sin reserva sí lo son.",
+   "La comisión de servicios por urgente e inaplazable necesidad es otra figura.",
+   "**Por qué se confunde:** ambas son provisionales, pero en la **comisión de servicios conservas tu puesto de origen** y en la adscripción provisional no tienes puesto. Esa diferencia sirve para distinguirlas."
+  ],
+  "justificaciones": [
+   "No. Sí procede (**art. 63.a**).",
+   "No. Sí procede (**art. 63.c**).",
+   "No. Sí procede (**art. 63.a**).",
+   "Es esta. La comisión de servicios **no** es un supuesto de adscripción provisional (**art. 63**). Son tres: remoción o cese, supresión del puesto y reingreso."
   ]
  },
  "au-28-010": {
@@ -376,6 +844,18 @@
   ],
   "truco": [
    "**Un año + otro año.** Los dos años a secas son del art. 69 (a petición de una Comunidad Autónoma)."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta la duración de las comisiones de servicios.",
+   "Un año, prorrogable por otro si el puesto sigue sin cubrirse con carácter definitivo (**art. 64.3**).",
+   "Quita las que dicen improrrogable y las que dicen dos años.",
+   "**Por qué se confunde:** «dos años» engaña porque sí aparece en la comisión a petición de una Comunidad Autónoma (art. 69). La comisión normal es un año más otro."
+  ],
+  "justificaciones": [
+   "Es esta. Duración máxima de **un año**, prorrogable por **otro** si el puesto no se ha cubierto con carácter definitivo (**art. 64.3**).",
+   "No. Sí se puede prorrogar: un año más si el puesto sigue sin cubrirse con carácter definitivo (**art. 64.3**).",
+   "No. El máximo es de **un año**, no de dos. Lo que se prorroga es otro año (**art. 64.3**).",
+   "No. El máximo es de un año y además sí hay prórroga (**art. 64.3**)."
   ]
  },
  "au-28-011": {
@@ -384,6 +864,18 @@
   ],
   "truco": [
    "**3, 8, 30.** Sin cambio de residencia 3; con cambio 8 si es voluntaria y 30 si es forzosa."
+  ],
+  "razona": [
+   "**Dato clave:** comisión **forzosa** con **cambio de residencia**.",
+   "Plazos de cese y toma de posesión: 3 días sin cambio de residencia; con cambio, 8 días si es voluntaria y **30 días** si es forzosa (**art. 64.4**).",
+   "Veinte días no es plazo de este artículo.",
+   "**Por qué se confunde:** el plazo depende de dos preguntas: ¿hay cambio de residencia? y ¿es voluntaria o forzosa? Con las dos respuestas sale el número (esquema «Cuadro comparativo de las figuras», columna de plazo)."
+  ],
+  "justificaciones": [
+   "Es esta. En las **forzosas** con cambio de residencia, el cese y la toma de posesión son en **30 días** desde la notificación (**art. 64.4**).",
+   "No. Veinte días no es plazo de este artículo.",
+   "No. Ocho días son para las voluntarias con cambio de residencia.",
+   "No. Tres días son para cuando no hay cambio de residencia."
   ]
  },
  "au-28-012": {
@@ -392,6 +884,18 @@
   ],
   "truco": [
    "**Tres, ocho, treinta días**, no «tres hábiles o un mes»."
+  ],
+  "razona": [
+   "**Dato clave:** pide el plazo de toma de posesión en comisión de servicios.",
+   "3 días sin cambio de residencia; con cambio, **8 días** si es voluntaria y 30 si es forzosa (**art. 64.4**).",
+   "Cinco días no existe, y «un mes» es del concurso, no de la comisión.",
+   "**Por qué se confunde:** «un mes» suena parecido a 30 días y por eso tienta. Pero «tres días hábiles o un mes» es el plazo de los concursos. En la comisión: tres, ocho y treinta días."
+  ],
+  "justificaciones": [
+   "No. Sin cambio de residencia son **tres días**, no cinco.",
+   "Es esta. Con cambio de residencia, **ocho días** si la comisión es voluntaria (**art. 64.4**).",
+   "No. En las forzosas con cambio de residencia son **treinta días**, no un mes.",
+   "No. Con cambio de residencia, cinco días no es plazo en ningún caso."
   ]
  },
  "of-23-012": {
@@ -400,6 +904,18 @@
   ],
   "truco": [
    "**3, 8 y 30.** Memoriza la serie."
+  ],
+  "razona": [
+   "**Dato clave:** pide el plazo de toma de posesión completo.",
+   "La respuesta es 3 días sin cambio de residencia; con cambio, 8 en voluntarias y 30 en forzosas (**art. 64.4**).",
+   "Cada opción falsa cambia un solo número: diez, ocho o quince.",
+   "**Por qué se confunde:** las cuatro opciones se parecen mucho. Aprende la serie 3, 8, 30 y descarta cualquiera que cambie un número."
+  ],
+  "justificaciones": [
+   "No. Con cambio de residencia son **ocho** días en voluntarias, no diez (**art. 64.4**).",
+   "Es esta. **Tres días** sin cambio de residencia. Con cambio: **ocho días** en voluntarias y **treinta** en forzosas (**art. 64.4**).",
+   "No. Sin cambio de residencia son tres días, no ocho.",
+   "No. Sin cambio de residencia son **tres** días, no ocho, y las voluntarias con cambio son ocho, no quince (**art. 64.4**)."
   ]
  },
  "of-23-020": {
@@ -408,6 +924,18 @@
   ],
   "truco": [
    "**8 voluntaria, 30 forzosa**, si hay cambio de residencia."
+  ],
+  "razona": [
+   "**Dato clave:** comisión de servicios con **cambio de residencia**.",
+   "Plazo: **8 días** si es voluntaria y **30 días** si es forzosa (**art. 64.4**).",
+   "Las demás cambian una cifra: cinco, diez o veinte.",
+   "**Por qué se confunde:** los números falsos (5, 10, 20) suenan redondos y tientan. Aprende la serie 3, 8, 30 y no hay forma de confundirse."
+  ],
+  "justificaciones": [
+   "No. Con cambio de residencia son **ocho** días en voluntarias, no cinco (**art. 64.4**).",
+   "No. Con cambio de residencia son **ocho** días en voluntarias, no diez (**art. 64.4**).",
+   "No. En las forzosas son **treinta** días, no veinte (**art. 64.4**).",
+   "Es esta. **Ocho días** en voluntarias y **treinta** en forzosas (**art. 64.4**)."
   ]
  },
  "au-28-030": {
@@ -420,7 +948,14 @@
   "razona": [
    "**Dato clave:** comisión **voluntaria** que **cambia de residencia**.",
    "El **art. 64.4** distingue: sin cambio, 3 días; con cambio, 8 si es voluntaria y 30 si es forzosa.",
-   "Descarta treinta y el mes (forzosa y concurso) y los diez días (no existen). Queda **ocho días**."
+   "Descarta treinta y el mes (forzosa y concurso) y los diez días (no existen). Queda **ocho días**.",
+   "**Por qué se confunde:** 30 días es de la forzosa y «un mes» es del concurso. Aquí es voluntaria con cambio de residencia, y la serie es 3, 8 y 30."
+  ],
+  "justificaciones": [
+   "No. Treinta días son para las comisiones **forzosas** con cambio de residencia.",
+   "Es esta. Voluntaria con cambio de residencia: **ocho días** desde la notificación (**art. 64.4**).",
+   "No. Diez días no es plazo del **art. 64.4**: son ocho si la comisión es voluntaria y treinta si es forzosa.",
+   "No. Un mes no es el plazo. Las forzosas son treinta días."
   ]
  },
  "vo-13-012": {
@@ -429,6 +964,18 @@
   ],
   "truco": [
    "**3 sin cambio. 8 voluntaria y 30 forzosa con cambio.**"
+  ],
+  "razona": [
+   "**Dato clave:** comisión con **cambio de residencia**. Solo hay que elegir entre voluntaria y forzosa.",
+   "Con cambio de residencia: **8 días** en voluntaria y **30** en forzosa (**art. 64.4**).",
+   "Tres días es el plazo si no hay cambio de residencia. Cinco y veinte no existen.",
+   "**Por qué se confunde:** la opción de «tres días» tienta porque es un número correcto del artículo, pero de otro caso. Fíjate en si el enunciado dice que hay cambio de residencia."
+  ],
+  "justificaciones": [
+   "No. Son **ocho** días en las voluntarias y **treinta** en las forzosas, no cinco y veinte (**art. 64.4**).",
+   "Es esta. Con cambio de residencia: **ocho días** si es voluntaria y **treinta** si es forzosa (**art. 64.4**).",
+   "No. Tres días es el plazo si **no** hay cambio de residencia (**art. 64.4**).",
+   "No. Cinco días no es plazo del reglamento. Son ocho en las voluntarias (**art. 64.4**)."
   ]
  },
  "vo-15-005": {
@@ -437,6 +984,15 @@
   ],
   "truco": [
    "Comisión: **3, 8, 30 días**. Salud y violencia de género: **3 días hábiles o un mes**."
+  ],
+  "razona": [
+   "**Por qué se confunde:** «un mes» aparece en dos opciones y es el plazo de otras figuras (concursos, movilidad por salud y violencia de género). En la comisión de servicios no existe el mes: son 3, 8 o 30 días."
+  ],
+  "justificaciones": [
+   "Es esta. **Tres días** sin cambio de residencia. Con cambio, **ocho** (voluntaria) o **treinta** (forzosa) (**art. 64.4**).",
+   "No. Con cambio de residencia no es un mes en la comisión: es ocho o treinta días.",
+   "No. Un mes no es plazo en comisiones de servicios.",
+   "No. Son treinta días en las forzosas, no veinte (**art. 64.4**)."
   ]
  },
  "au-28-013": {
@@ -445,6 +1001,18 @@
   ],
   "truco": [
    "**Forzosa = concurso desierto + urgencia.** Sin concurso previo, no hay comisión forzosa."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta cuándo se produce la comisión de servicios **forzosa**.",
+   "Cuando se celebró un concurso, el puesto quedó **desierto** y es **urgente** cubrirlo (**art. 64.2**).",
+   "Existen comisiones voluntarias y forzosas, así que quedan fuera «todas forzosas» y «todas voluntarias».",
+   "**Por qué se confunde:** la urgencia sola no basta. Urgente e inaplazable necesidad es el motivo de la comisión **voluntaria**. La forzosa exige además un concurso previo que quedó desierto."
+  ],
+  "justificaciones": [
+   "Es esta. La comisión forzosa se usa cuando se ha celebrado un concurso, la plaza **queda desierta** y es **urgente** cubrirla (**art. 64.2**).",
+   "No. Hay comisiones voluntarias y forzosas. No todas son forzosas.",
+   "No. La necesidad del servicio y no poder usar la adscripción provisional no son el motivo que da el reglamento.",
+   "No. Sí hay comisiones forzosas (**art. 64.2**)."
   ]
  },
  "of-23-009": {
@@ -453,6 +1021,18 @@
   ],
   "truco": [
    "**Forzosa = concurso desierto + urgente.**"
+  ],
+  "razona": [
+   "**Dato clave:** pregunta cuándo hay comisión **forzosa**.",
+   "Cuando un concurso queda **desierto** y es **urgente** cubrir el puesto (**art. 64.2**).",
+   "Hay comisiones voluntarias y forzosas, así que las otras tres opciones son falsas.",
+   "**Por qué se confunde:** es la misma pregunta que au-28-013. Sin concurso previo desierto, no hay comisión forzosa."
+  ],
+  "justificaciones": [
+   "Es esta. Comisión **forzosa**: concurso desierto y urgencia (**art. 64.2**).",
+   "No. Hay comisiones voluntarias (**art. 64.1**) y forzosas (**art. 64.2**).",
+   "No. La necesidad del servicio sin más no es la causa.",
+   "No. Sí hay comisiones forzosas (**art. 64.2**)."
   ]
  },
  "of-23-013": {
@@ -461,6 +1041,18 @@
   ],
   "truco": [
    "Sin concurso previo **no hay** comisión forzosa."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta cuándo se cubre una vacante con comisión forzosa.",
+   "Hace falta urgencia **y** un concurso previo que quedó desierto (**art. 64.2**).",
+   "Las otras opciones dan solo la urgencia, la Oferta de Empleo Público o el no poder esperar al concurso.",
+   "**Por qué se confunde:** tres opciones suenan a «urgente», que es lo que tienta. Lo que distingue la forzosa es el concurso desierto."
+  ],
+  "justificaciones": [
+   "Es esta. Concurso desierto y urgencia (**art. 64.2**).",
+   "No. La urgencia sola no basta para una comisión forzosa: tiene que haber un concurso que quedó desierto (**art. 64.2**).",
+   "No. La Oferta de Empleo Público no es el motivo.",
+   "No. No es porque no se pueda esperar al concurso."
   ]
  },
  "vo-13-013": {
@@ -469,6 +1061,18 @@
   ],
   "truco": [
    "**Concurso desierto + urgencia.**"
+  ],
+  "razona": [
+   "**Dato clave:** pregunta cuándo se cubre una vacante con comisión **forzosa**.",
+   "Cuando hay urgencia y se celebró un concurso que quedó **desierto** (**art. 64.2**).",
+   "La opción 1 describe la comisión **voluntaria** (urgente e inaplazable necesidad), y las otras dos no son requisito.",
+   "**Por qué se confunde:** la opción 1 es casi la voluntaria del art. 64.1. Voluntaria: urgente e inaplazable necesidad. Forzosa: concurso desierto y urgencia."
+  ],
+  "justificaciones": [
+   "No. La urgencia por sí sola no basta para la forzosa. Es un requisito de la voluntaria (**art. 64.1**).",
+   "Es esta. Se puede cuando se celebró un concurso, la vacante quedó **desierta** y es urgente cubrirla (**art. 64.2**).",
+   "No. La Oferta de Empleo Público no es el requisito para la comisión forzosa.",
+   "No. Que no se pueda esperar a un concurso no es el supuesto. El art. 64.2 exige un concurso desierto."
   ]
  },
  "au-28-028": {
@@ -477,6 +1081,18 @@
   ],
   "truco": [
    "**Periférico (en provincia) = Delegado del Gobierno.** Como en la redistribución, con informe previo del Departamento de procedencia."
+  ],
+  "razona": [
+   "**Dato clave:** comisión en **servicios periféricos** con cambio de Departamento.",
+   "En los servicios periféricos, entre distintos Departamentos, decide el **Delegado del Gobierno** (**art. 64.3.d**).",
+   "El Subsecretario decide dentro de su Departamento, y los Ministros no figuran.",
+   "**Por qué se confunde:** es la misma regla de órganos que en la redistribución: servicios periféricos, Delegado o Subdelegado del Gobierno (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. La Secretaría de Estado decide en servicios periféricos solo si la comisión se produce **fuera del territorio de una Comunidad Autónoma** (**art. 64.3.a**).",
+   "Es esta. Los **Delegados del Gobierno** acuerdan la comisión en su ámbito de competencias cuando es entre servicios de distintos Departamentos, con informe del Departamento de procedencia (**art. 64.3.d**).",
+   "No. Los Subsecretarios deciden dentro de su Departamento, y aquí cambia de Departamento.",
+   "No. Los Ministros no aparecen en el **art. 64.3**."
   ]
  },
  "of-23-003": {
@@ -485,6 +1101,18 @@
   ],
   "truco": [
    "**Mismo ministerio = Subsecretario.**"
+  ],
+  "razona": [
+   "**Dato clave:** los funcionarios proceden **del mismo Ministerio**.",
+   "Mismo Departamento: decide el **Subsecretario** (**art. 64.3.b**).",
+   "El Delegado y la Secretaría de Estado actúan cuando se cambia de Departamento.",
+   "**Por qué se confunde:** Madrid-Barajas hace pensar en servicios periféricos y en el Delegado del Gobierno. Pero el enunciado dice «del mismo Ministerio», y eso manda."
+  ],
+  "justificaciones": [
+   "No. Los Delegados del Gobierno solo si es entre servicios de **distintos Departamentos**.",
+   "Es esta. Si es dentro del mismo Ministerio, el **Subsecretario** (**art. 64.3.b**).",
+   "No. La Dirección General de la Función Pública no aparece en el **art. 64.3**.",
+   "No. La Secretaría de Estado actúa si cambia de Departamento en servicios centrales."
   ]
  },
  "au-28-026": {
@@ -493,6 +1121,18 @@
   ],
   "truco": [
    "Cooperación internacional: **seis meses**. Más de seis meses, servicios especiales."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta el tiempo máximo de la comisión para cooperación internacional.",
+   "Hasta **seis meses**, salvo casos excepcionales (**art. 65.1**).",
+   "Un año prorrogable es de la comisión de servicios normal, y dos años no aparece aquí.",
+   "**Por qué se confunde:** los plazos de comisión de servicios se mezclan: un año más otro (64.3), dos años (69) y seis meses (65). Cooperación internacional es la de **seis meses**."
+  ],
+  "justificaciones": [
+   "No. No es por el tiempo que haga falta. Hay un límite.",
+   "Es esta. Como máximo **seis meses**, salvo casos excepcionales (**art. 65.1**).",
+   "No. No hay prórroga prevista en este artículo.",
+   "No. El límite general es de **seis meses** salvo casos excepcionales, no de dos años (**art. 65.1**)."
   ]
  },
  "of-23-002": {
@@ -505,7 +1145,14 @@
   "razona": [
    "**Dato clave:** tres meses, misión de cooperación internacional, acordada por el Subsecretario.",
    "Hasta **seis meses** el funcionario sigue en servicio activo (**art. 65.1**): no hacen falta servicios especiales.",
-   "La figura es la comisión de servicios, con interés de la Administración según Exteriores."
+   "La figura es la comisión de servicios, con interés de la Administración según Exteriores.",
+   "**Por qué se confunde:** tres meses queda por debajo de los seis, así que sigue en servicio activo. Los servicios especiales solo llegan si la misión pasa de seis meses. Y la comisión de servicios no exige pedir excedencia."
+  ],
+  "justificaciones": [
+   "No. No hace falta declarar servicios especiales: basta una comisión de servicios (**art. 65.1**).",
+   "No. La adscripción provisional no sirve para esto.",
+   "Es esta. **Comisión de servicios** si consta el interés de la Administración, según los criterios del Ministerio de Asuntos Exteriores (**art. 65.1**).",
+   "No. No hay que pedir excedencia: la comisión de servicios no saca a la persona del servicio activo (**art. 65**)."
   ]
  },
  "vo-13-017": {
@@ -514,6 +1161,18 @@
   ],
   "truco": [
    "**Hasta seis meses, comisión de servicios.**"
+  ],
+  "razona": [
+   "**Dato clave:** misión de **tres meses** de cooperación internacional acordada por el Subsecretario.",
+   "Hasta seis meses es **comisión de servicios** si consta el interés de la Administración (**art. 65.1**). No hacen falta servicios especiales ni excedencia.",
+   "La adscripción provisional solo tiene tres supuestos y este no es uno.",
+   "**Por qué se confunde:** es la misma pregunta que of-23-002. Aprende la frontera: hasta seis meses, comisión de servicios; más de seis, servicios especiales."
+  ],
+  "justificaciones": [
+   "No. No hace falta servicios especiales. Se hace en comisión de servicios (**art. 65.1**).",
+   "Es esta. Los Subsecretarios pueden acordar **comisiones de servicios** para misiones de cooperación internacional, si consta el interés de la Administración (**art. 65.1**).",
+   "No. La adscripción provisional solo tiene tres supuestos (**art. 63**).",
+   "No. No hace falta excedencia ni solicitarla. Es comisión de servicios (**art. 65.1**)."
   ]
  },
  "vo-13-022": {
@@ -522,6 +1181,18 @@
   ],
   "truco": [
    "**Seis meses.**"
+  ],
+  "razona": [
+   "**Dato clave:** pide el plazo máximo de las comisiones de cooperación internacional.",
+   "Seis meses, salvo casos excepcionales (**art. 65.1**).",
+   "Un año y dos años no son. «Improrrogables» ignora la excepción.",
+   "**Por qué se confunde:** la excepción es lo que distingue la respuesta de la opción «seis meses improrrogables». Cuando una opción dice «improrrogable», comprueba si el artículo prevé excepciones."
+  ],
+  "justificaciones": [
+   "No. No son improrrogables ni exactamente seis meses sin más: se admite excepción (**art. 65.1**).",
+   "Es esta. Por tiempo que, salvo casos excepcionales, **no será superior a seis meses** (**art. 65.1**).",
+   "No. No es un año.",
+   "No. No son dos años."
   ]
  },
  "vo-15-006": {
@@ -530,6 +1201,18 @@
   ],
   "truco": [
    "Retribución en la misión internacional: **la fija la resolución**, caso por caso."
+  ],
+  "razona": [
+   "**Dato clave:** pide la afirmación **correcta** sobre el art. 65.",
+   "La resolución determina si se cobra la retribución del puesto de **origen o del nuevo** (**art. 65.2**).",
+   "Fallan las demás: acuerdan los **Subsecretarios** y no los Secretarios de Estado, el límite es «no superior a» seis meses (no «inferior»), y 30 días no es plazo de este artículo.",
+   "**Por qué se confunde:** cuidado con la lista de órganos. En la cooperación internacional decide el **Subsecretario**. La Secretaría de Estado de Función Pública aparece en otros casos (cambio de Departamento, fases 2 y 3 de la reasignación)."
+  ],
+  "justificaciones": [
+   "No. Las acuerdan los **Subsecretarios**, no los Secretarios de Estado (**art. 65.1**).",
+   "No. El límite es **no superior a seis meses**, salvo excepciones, no «inferior» (**art. 65.1**).",
+   "Es esta. La resolución determina si se cobra la retribución del puesto de **origen o del que se va a desempeñar** (**art. 65.2**).",
+   "No. El plazo de toma de posesión no es de 30 días en este artículo."
   ]
  },
  "of-23-016": {
@@ -538,6 +1221,18 @@
   ],
   "truco": [
    "**No cambias de puesto**, solo haces tareas temporales (o funciones nuevas que no tiene ningún puesto). No es forma de provisión."
+  ],
+  "razona": [
+   "**Dato clave:** pide qué es la **atribución temporal de funciones** (**art. 66**).",
+   "Es hacer de forma temporal funciones especiales que **no están asignadas a ningún puesto** de la relación de puestos. No cambias de puesto.",
+   "Las otras tres describen figuras que sí dan un puesto: comisión de servicios forzosa, adscripción provisional y puestos de un Plan de Empleo.",
+   "**Por qué se confunde:** las tres opciones falsas son figuras reales de provisión y por eso suenan bien. La atribución temporal no es forma de provisión: tu puesto no cambia, solo haces otras tareas."
+  ],
+  "justificaciones": [
+   "Es esta. Funciones especiales **no asignadas** a los puestos de la relación de puestos (**art. 66.1**).",
+   "No. Eso describe la comisión de servicios forzosa, tras un concurso desierto (**art. 64.2**).",
+   "No. Eso describe la adscripción provisional, que es otra figura (**art. 63**).",
+   "No. Cubrir puestos creados por un Plan de Empleo no es atribución temporal de funciones (**art. 66**)."
   ]
  },
  "au-28-014": {
@@ -546,6 +1241,18 @@
   ],
   "truco": [
    "**Motivo del funcionario = informe de prevención de riesgos laborales.** Si es de un familiar, solo el servicio médico oficial."
+  ],
+  "razona": [
+   "**Dato clave:** la movilidad por **salud o rehabilitación** del propio funcionario.",
+   "Hace falta el **informe del Servicio de prevención de riesgos laborales** del Departamento u organismo (**art. 66 bis.1**).",
+   "Los dos años son de **permanencia** en el puesto nuevo, no de poder concursar. Los diez años de experiencia no aparecen, y tener cónyuge o hijos no es una condición.",
+   "**Por qué se confunde:** hay dos informes. El del servicio médico oficial se pide siempre. El de prevención de riesgos laborales solo si el motivo es del propio funcionario. Si es de su cónyuge o de sus hijos, no se pide."
+  ],
+  "justificaciones": [
+   "No. Lo que se exige es lo contrario: la persona tiene que **quedarse al menos dos años** en el puesto nuevo (**art. 66 bis.2**). No hay que poder concursar a los dos años.",
+   "No. Los diez años de experiencia en puestos parecidos no aparecen en el artículo.",
+   "Es esta. Si la salud es de la propia persona, hace falta el **informe del Servicio de prevención de riesgos laborales** del Departamento u organismo donde trabaja (**art. 66 bis.1**).",
+   "No. La causa puede ser la salud de la persona, de su cónyuge o de sus hijos a cargo, pero tener cónyuge o hijos no es una condición (**art. 66 bis.1**)."
   ]
  },
  "au-28-021": {
@@ -554,6 +1261,18 @@
   ],
   "truco": [
    "**Definitivo con definitivo, provisional con provisional.**"
+  ],
+  "razona": [
+   "**Dato clave:** pregunta con qué carácter ocupa su puesto quien pide la movilidad por salud.",
+   "Vale con puesto **definitivo o provisional**. El puesto nuevo hereda el carácter del de origen (**art. 66 bis.2**).",
+   "Las opciones con «solo definitivo» y «solo temporal» son falsas, y la movilidad por salud sí existe en la AGE.",
+   "**Por qué se confunde:** la redistribución exige puesto definitivo de partida. La movilidad por salud no: sirve para ambos."
+  ],
+  "justificaciones": [
+   "No. No hace falta ocupar el puesto con carácter definitivo.",
+   "No. No hace falta que el puesto sea temporal. Vale el definitivo y el provisional (**art. 66 bis.2**).",
+   "Es esta. Puede hacerse con puesto definitivo o provisional. Si el puesto de origen era definitivo, el nuevo también lo será, y hay que quedarse dos años (**art. 66 bis.2**).",
+   "No. Sí existe esta movilidad en la AGE (**art. 66 bis**)."
   ]
  },
  "of-23-010": {
@@ -562,6 +1281,18 @@
   ],
   "truco": [
    "**Motivo del propio funcionario = informe de prevención de riesgos laborales.**"
+  ],
+  "razona": [
+   "**Dato clave:** el motivo de salud o rehabilitación concurre **en el propio funcionario**.",
+   "Hace falta informe del **Servicio de prevención de riesgos laborales** (**art. 66 bis.1**).",
+   "Fallan los dos años para concursar, los diez años de experiencia y que solo cuente la enfermedad propia.",
+   "**Por qué se confunde:** la opción 4 tienta porque el enunciado habla del propio funcionario. Pero el artículo incluye también al cónyuge y a los hijos a su cargo."
+  ],
+  "justificaciones": [
+   "No. Se exigen dos años de permanencia en el puesto nuevo, no poder concursar.",
+   "No. No se piden diez años de experiencia en puestos parecidos (**art. 66 bis**).",
+   "Es esta. Informe del **Servicio de prevención de riesgos laborales** (**art. 66 bis.1**).",
+   "No. También cuenta la enfermedad del cónyuge o de hijos a cargo."
   ]
  },
  "vo-13-018": {
@@ -570,6 +1301,18 @@
   ],
   "truco": [
    "**Funcionario afectado = informe de prevención.**"
+  ],
+  "razona": [
+   "**Dato clave:** el motivo concurre **directamente en el funcionario**.",
+   "Se exige informe del **Servicio de prevención de riesgos laborales** (**art. 66 bis.1**).",
+   "No vale «solo enfermedad propia», ni poder concursar a los dos años, ni diez años de experiencia.",
+   "**Por qué se confunde:** es la misma pregunta que of-23-010. Si el afectado es el funcionario, informe de prevención. Si es un familiar, no."
+  ],
+  "justificaciones": [
+   "Es esta. Si el motivo de salud es del propio funcionario, se exige informe del **servicio de prevención de riesgos laborales** (**art. 66 bis.1**).",
+   "No. Se admite también la salud del cónyuge o de los hijos a cargo (**art. 66 bis.1**).",
+   "No. No se exige poder concursar en dos años. Lo que se exige es permanecer dos años si la adscripción es definitiva (**art. 66 bis.2**).",
+   "No. No se exige haber desempeñado puestos similares."
   ]
  },
  "of-23-015": {
@@ -578,6 +1321,18 @@
   ],
   "truco": [
    "**«No superior» = igual o inferior.**"
+  ],
+  "razona": [
+   "**Dato clave:** traslado por salud a un puesto vacante dotado presupuestariamente.",
+   "El puesto debe tener nivel de destino y específico **no superiores** a los del puesto de origen (**art. 66 bis.2**).",
+   "Las otras opciones piden «el mismo», «inferior» o «coincidir en todo», y el artículo es más amplio.",
+   "**Por qué se confunde:** «no superior» es igual **o** inferior. Ejemplo: con nivel 17 y 5.000 € de específico vale un 17 con 4.500 €, pero no un 17 con 5.600 € ni un 18 (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "Es esta. Nivel de destino y específico **no superior** al del puesto de origen (**art. 66 bis.2**).",
+   "No. No hace falta el mismo nivel: basta con que no sea superior al del puesto de origen (**art. 66 bis.2**).",
+   "No. No tiene que ser inferior: basta con que no sea superior (**art. 66 bis.2**).",
+   "No. No tiene que coincidir en todo: solo se exige un nivel no superior y los requisitos de la relación de puestos (**art. 66 bis.2**)."
   ]
  },
  "vo-13-019": {
@@ -586,6 +1341,18 @@
   ],
   "truco": [
    "**Igual o inferior, nunca superior.**"
+  ],
+  "razona": [
+   "**Dato clave:** traslado por salud a un puesto vacante de necesaria provisión.",
+   "Nivel y específico **no superiores** a los del puesto de origen (**art. 66 bis.2**).",
+   "Ni «inferior», ni «el mismo», ni «coincidir en todo»: el artículo permite igual o inferior.",
+   "**Por qué se confunde:** es la misma pregunta que of-23-015. «No superior» incluye el igual y el inferior."
+  ],
+  "justificaciones": [
+   "Es esta. El puesto vacante debe tener nivel de complemento de destino y específico **no superior** al del puesto de origen (**art. 66 bis.2**).",
+   "No. No tiene por qué ser inferior: basta con que no sea superior (**art. 66 bis.2**).",
+   "No. No tiene que coincidir en todo, solo no ser superior en nivel y complemento (**art. 66 bis.2**).",
+   "No. No tiene que ser igual: puede ser igual o inferior (**art. 66 bis.2**)."
   ]
  },
  "vo-15-007": {
@@ -594,6 +1361,18 @@
   ],
   "truco": [
    "**Funcionario, cónyuge, hijos a cargo.** Ni familiares hasta segundo grado ni dependencia."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta quién y por qué se puede adscribir a otro puesto (**art. 66 bis.1**).",
+   "Es **previa solicitud**, por motivos de **salud o rehabilitación**, del funcionario, su cónyuge o los hijos a su cargo.",
+   "Cada opción cambia un elemento: familiar hasta segundo grado, de oficio, o dependencia.",
+   "**Por qué se confunde:** los tres señuelos son familiares hasta segundo grado, de oficio y dependencia. Cuenta el cónyuge pero no la pareja de hecho, y el hijo mayor de edad a cargo sí (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. No es de familiar hasta segundo grado: son el funcionario, su **cónyuge** o los **hijos a su cargo** (**art. 66 bis.1**).",
+   "No. Es **previa solicitud**, no de oficio (**art. 66 bis.1**).",
+   "No. Los motivos son de **salud o rehabilitación**, no de dependencia (**art. 66 bis.1**).",
+   "Es esta. **Previa solicitud**, por motivos de **salud o rehabilitación** del funcionario, su cónyuge o los hijos a su cargo (**art. 66 bis.1**)."
   ]
  },
  "au-28-016": {
@@ -602,6 +1381,18 @@
   ],
   "truco": [
    "**3 días hábiles o 1 mes.** Salud y violencia de género, igual que el concurso."
+  ],
+  "razona": [
+   "**Dato clave:** movilidad de funcionaria víctima de violencia de género. Piden el plazo de cese y toma de posesión.",
+   "Son **3 días hábiles** sin cambio de residencia y **1 mes** con cambio (**art. 66 ter.2**).",
+   "Cinco días, dos meses y quince días no salen en el artículo.",
+   "**Por qué se confunde:** no lo mezcles con la comisión de servicios, que usa 3, 8 y 30 días. Salud, violencia de género y concursos usan «tres días hábiles o un mes» (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "Es esta. **Tres días hábiles** si no hay cambio de residencia, o **un mes** si lo hay (**art. 66 ter.2**).",
+   "No. Cinco días y dos meses no son los plazos del artículo.",
+   "No. Quince días no es plazo de este artículo. Con cambio de residencia es un mes.",
+   "No. No son tres días en todo caso. Con cambio de residencia, un mes."
   ]
  },
  "au-28-018": {
@@ -610,6 +1401,15 @@
   ],
   "truco": [
    "Con cambio de residencia, **un mes**, no treinta días."
+  ],
+  "razona": [
+   "**Por qué se confunde:** «treinta días» tienta porque es el de la comisión forzosa con cambio de residencia. En violencia de género con cambio de residencia el plazo es **un mes**, como en los concursos."
+  ],
+  "justificaciones": [
+   "No. Ocho días hábiles no es plazo de este artículo.",
+   "Es esta. Con cambio de residencia, **un mes** (**art. 66 ter.2**). Sin cambio de residencia, tres días hábiles.",
+   "No. Es **un mes**, no treinta días naturales.",
+   "No. Es **un mes**, no treinta días hábiles (**art. 66 ter.2**)."
   ]
  },
  "vo-15-008": {
@@ -618,6 +1418,18 @@
   ],
   "truco": [
    "Violencia de género = **traslado forzoso**, aunque lo pida ella."
+  ],
+  "razona": [
+   "**Dato clave:** pide la afirmación correcta sobre el art. 66 ter.",
+   "Con cambio de residencia, el traslado tiene la consideración de **forzoso** (**art. 66 ter.2**).",
+   "La adscripción no es definitiva «en todo caso»: depende de que el puesto de origen lo fuera. Y los plazos de las opciones 3 y 4 están invertidos.",
+   "**Por qué se confunde:** aunque lo pida ella, el traslado se considera forzoso porque se ha visto obligada. Y el plazo: sin cambio de residencia, tres días hábiles; con cambio, un mes."
+  ],
+  "justificaciones": [
+   "No. Es definitiva solo si ocupaba su puesto de origen con carácter definitivo (**art. 66 ter.2**).",
+   "Es esta. Si hay cambio de residencia, el traslado es **forzoso** (**art. 66 ter.2**).",
+   "No. Con cambio de residencia el plazo es de **un mes**; tres días hábiles es sin cambio (**art. 66 ter.2**).",
+   "No. Sin cambio de residencia el plazo es de **tres días hábiles**, no un mes (**art. 66 ter.2**)."
   ]
  },
  "au-28-022": {
@@ -626,6 +1438,18 @@
   ],
   "truco": [
    "Concurso: **dos años**. Libre designación: **informe favorable** del Departamento, sin plazo de permanencia."
+  ],
+  "razona": [
+   "**Dato clave:** participar en **concursos** de otras Administraciones.",
+   "Para los concursos hace falta haber permanecido **dos años** en el puesto desde el que se participa (**art. 67**).",
+   "El informe favorable del Departamento es para la libre designación, y el del Ministerio del Cuerpo solo si el Cuerpo tiene puestos reservados en exclusiva.",
+   "**Por qué se confunde:** tres de las opciones son requisitos reales, pero de otro caso. Por eso «todas son correctas» tienta. Concurso, dos años. Libre designación, informe favorable."
+  ],
+  "justificaciones": [
+   "No. El informe favorable del Departamento es para la **libre designación**, no para los concursos (**art. 67**).",
+   "No. El informe del Ministerio al que está adscrito el Cuerpo solo hace falta si el Cuerpo tiene puestos **reservados en exclusiva** (**art. 67**).",
+   "Es esta. Para los **concursos**, hay que haber estado **dos años** en el puesto de destino desde el que se participa (**art. 67**).",
+   "No. No todas son ciertas: cada requisito va con un caso distinto."
   ]
  },
  "au-28-027": {
@@ -634,6 +1458,18 @@
   ],
   "truco": [
    "**Concurso = dos años. Libre designación = informe.** Nunca los dos a la vez."
+  ],
+  "razona": [
+   "**Dato clave:** destino en Comunidades Autónomas por **libre designación**.",
+   "Hace falta **informe favorable del Departamento** donde se presta servicio, que se entiende favorable si no se emite en quince días naturales (**art. 67**).",
+   "Los dos años son solo de los concursos, y tres años no aparece.",
+   "**Por qué se confunde:** la opción 4 une los dos requisitos. Nunca van juntos: concurso es dos años, libre designación es informe."
+  ],
+  "justificaciones": [
+   "Es esta. Para la **libre designación** en las Comunidades Autónomas se necesita el **informe favorable del Departamento** donde se trabaja (**art. 67**). Si no se emite en quince días naturales, se entiende favorable.",
+   "No. Los dos años en el puesto son para los **concursos**, no para la libre designación.",
+   "No. En el **art. 67** solo aparecen los dos años, y son para los concursos. Tres años no sale.",
+   "No. Los dos años son solo para los concursos. En la libre designación basta el informe."
   ]
  },
  "vo-15-009": {
@@ -642,6 +1478,18 @@
   ],
   "truco": [
    "Art. 67: concurso 2 años, LD informe. Art. 68: a petición de la CC.AA. Art. 69: hasta 2 años."
+  ],
+  "razona": [
+   "**Dato clave:** pide la **correcta** entre los arts. 67 a 69.",
+   "Art. 68: el Ministro competente en Función Pública puede convocar, a propuesta de las Comunidades Autónomas, concursos para sus puestos (**art. 68.1**).",
+   "Las demás mezclan artículos: 67 en libre designación pide informe y no dos años, el 69 es de hasta dos años, y los seleccionados pasan a servicio en otras Administraciones después de tomar posesión.",
+   "**Por qué se confunde:** los tres artículos se parecen y cada opción mezcla datos de uno con otro. 67: concurso dos años, libre designación informe. 68: el Ministro convoca a propuesta de la Comunidad. 69: comisión de hasta dos años."
+  ],
+  "justificaciones": [
+   "No. En concurso se exigen dos años en el puesto. En libre designación se pide informe favorable (**art. 67**).",
+   "Es esta. El Ministro competente **puede convocar**, a propuesta de las CCAA, concursos para sus puestos (**art. 68.1**).",
+   "No. Las comisiones del art. 69 son de hasta **dos años** y voluntarias, no un año prorrogable.",
+   "No. Los seleccionados pasan a servicio en CCAA **una vez toman posesión**, no antes (**art. 68.3**)."
   ]
  },
  "au-28-015": {
@@ -650,6 +1498,18 @@
   ],
   "truco": [
    "Informe de los ministerios **de los cuerpos que pueden concursar**."
+  ],
+  "razona": [
+   "**Dato clave:** el Ministro convoca concursos para puestos de las Comunidades Autónomas, previo informe de alguien (**art. 68.1**).",
+   "Informan los **Departamentos a los que están adscritos los Cuerpos o Escalas** cuyos miembros pueden participar.",
+   "Las direcciones generales y el Secretario de Estado no aparecen en el artículo.",
+   "**Por qué se confunde:** los nombres de órganos de las opciones son la trampa. Es un artículo obsoleto: recuerda solo que informan los ministerios de los cuerpos que pueden participar."
+  ],
+  "justificaciones": [
+   "No. Ese órgano no aparece en el **art. 68.1**.",
+   "No. La Dirección General de la Función Pública no es quien informa en este artículo.",
+   "Es esta. Antes de convocar, el Ministro puede pedir informe a los **Departamentos a los que están adscritos los Cuerpos o Escalas** que puedan participar (**art. 68.1**).",
+   "No. El Secretario de Estado no aparece en este artículo. Convoca el **Ministro**."
   ]
  },
  "vo-13-023": {
@@ -658,6 +1518,18 @@
   ],
   "truco": [
    "Informe de los **ministerios de los cuerpos participantes**."
+  ],
+  "razona": [
+   "**Dato clave:** el Ministro convoca concursos para puestos de Comunidades Autónomas, previo informe (**art. 68.1**).",
+   "Informan los **Departamentos de los Cuerpos o Escalas** que puedan participar.",
+   "Las dos direcciones generales y el Secretario de Estado no figuran.",
+   "**Por qué se confunde:** es la misma pregunta que au-28-015. Ante nombres de órganos parecidos, recuerda: ministerios de los cuerpos participantes."
+  ],
+  "justificaciones": [
+   "No. La Dirección General de Función Pública no es el órgano que informa en este artículo.",
+   "No. No hay órgano llamado así en el art. 68.1.",
+   "Es esta. Informan, en su caso, los **Departamentos a los que están adscritos los Cuerpos o Escalas** cuyos miembros pueden participar (**art. 68.1**).",
+   "No. El Secretario de Estado no es quien informa aquí (**art. 68.1**)."
   ]
  },
  "of-23-021": {
@@ -666,6 +1538,18 @@
   ],
   "truco": [
    "**Comunidad Autónoma: hasta 2 años, voluntaria.** Estado: 1 año + 1."
+  ],
+  "razona": [
+   "**Dato clave:** comisión de servicios **voluntaria** para obtener destino en una Comunidad Autónoma.",
+   "Sí se puede, a petición de la Comunidad y con autorización del Departamento ministerial, hasta dos años (**art. 69**).",
+   "No hace falta convenio ni transferencia de competencias, y no es cierto que solo se pueda por concurso o libre designación.",
+   "**Por qué se confunde:** convenio y transferencia de competencias suenan a trámite serio y tientan. El art. 69 solo pide petición de la Comunidad y autorización del Departamento. Y son hasta dos años, no un año más otro."
+  ],
+  "justificaciones": [
+   "No. Sí se puede por comisión de servicios voluntaria, de hasta dos años (**art. 69**).",
+   "No. No hace falta convenio: basta la petición de la Comunidad Autónoma y la autorización del Departamento (**art. 69**).",
+   "Es esta. Sí, a petición de las Comunidades Autónomas, con autorización de los **Departamentos ministeriales**, hasta dos años (**art. 69**).",
+   "No. No hace falta transferencia de competencias."
   ]
  },
  "vo-13-021": {
@@ -674,6 +1558,18 @@
   ],
   "truco": [
    "**CC.AA. = hasta 2 años.**"
+  ],
+  "razona": [
+   "**Dato clave:** comisión de servicios **voluntaria** en una Comunidad Autónoma.",
+   "Se puede, a petición de la Comunidad y con autorización del Departamento, hasta **dos años** (**art. 69**).",
+   "Las opciones de un año, o de un año prorrogable, mezclan la comisión normal con la del art. 69.",
+   "**Por qué se confunde:** es la misma pregunta que of-23-021. Si el enunciado habla de Comunidades Autónomas, son dos años. Si no las menciona, un año más otro."
+  ],
+  "justificaciones": [
+   "No. No es un año: llega hasta **dos años** (**art. 69**).",
+   "No. No hay prórroga prevista de ese tipo. El límite es de dos años (**art. 69**).",
+   "Es esta. A petición de las Comunidades Autónomas, los Departamentos pueden **autorizar comisiones voluntarias** de hasta dos años (**art. 69**).",
+   "No. Sí pueden por comisión de servicios, no solo con destinos definitivos (**art. 69**)."
   ]
  },
  "vo-13-014": {
@@ -682,6 +1578,18 @@
   ],
   "truco": [
    "Si la pregunta no menciona CC.AA., **un año + otro**."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta la duración máxima de las comisiones de servicios, sin mencionar Comunidades Autónomas.",
+   "Un año, prorrogable por otro si el puesto no se cubre con carácter definitivo (**art. 64.3**).",
+   "Las de dos años o improrrogables fallan.",
+   "**Por qué se confunde:** «dos años» es el plazo de la comisión a petición de una Comunidad Autónoma (art. 69). Si la pregunta no menciona CC.AA., es un año más otro."
+  ],
+  "justificaciones": [
+   "No. Es prorrogable por otro año, no improrrogable (**art. 64.3**).",
+   "Es esta. Duración máxima de **un año prorrogable por otro** si el puesto no se ha cubierto con carácter definitivo (**art. 64.3**).",
+   "No. Son un año de máximo, no dos improrrogables (**art. 64.3**).",
+   "No. El máximo es un año y la prórroga es de un año, no de tres en total (**art. 64.3**)."
   ]
  },
  "vo-13-020": {
@@ -690,6 +1598,18 @@
   ],
   "truco": [
    "**Mismo ministerio = Subsecretario.** Otro ministerio en servicios centrales, Secretaría de Estado."
+  ],
+  "razona": [
+   "**Dato clave:** los funcionarios proceden **del mismo Departamento**.",
+   "Dentro del mismo Departamento, decide el **Subsecretario** (**art. 64.3.b**).",
+   "La Secretaría de Estado y el Delegado actúan al cambiar de Departamento, y la Dirección General de la Función Pública no figura.",
+   "**Por qué se confunde:** es la misma regla de órganos de la redistribución (esquema «Quién decide y cuánto cobras»). El enunciado dice «mismo Departamento»: es lo que decide quién manda."
+  ],
+  "justificaciones": [
+   "No. Los Delegados del Gobierno acuerdan entre servicios de distintos Departamentos (**art. 64.3.d**).",
+   "Es esta. Dentro del mismo Departamento acuerda el **Subsecretario** (**art. 64.3.b**).",
+   "No. La Secretaría de Estado acuerda cuando hay cambio de Departamento (**art. 64.3.a**).",
+   "No. La Dirección General de la Función Pública no aparece entre los órganos del art. 64.3."
   ]
  },
  "ex-21-001": {
@@ -702,7 +1622,14 @@
   "razona": [
    "**Dato clave:** el funcionario cambia de puesto, el anterior **queda vacante**, y todo es igual (naturaleza, nivel, específico, provisión) en el **mismo municipio**.",
    "Descarta la reasignación: no hay Plan de Empleo. Descarta el cambio de adscripción: aquí no se mueve el puesto con su titular. Descarta la comisión de servicios: es definitiva.",
-   "Queda la **redistribución** (**art. 59.1**)."
+   "Queda la **redistribución** (**art. 59.1**).",
+   "**Por qué se confunde:** la figura con la que más se confunde es el cambio de adscripción. La diferencia: aquí el funcionario pasa a otro puesto y el suyo queda vacante. En el cambio de adscripción, el puesto viaja con su titular (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. La reasignación exige un Plan de Empleo que suprima el puesto, y aquí no se suprime nada (**art. 60.1**).",
+   "Es esta. Pasa a otro puesto de la misma naturaleza, nivel y complemento, en el mismo municipio y por necesidades del servicio, con carácter definitivo (**art. 59.1**).",
+   "No. La comisión de servicios es temporal y no deja vacante el puesto de forma definitiva (**art. 64**).",
+   "No. La movilidad por cambio de adscripción mueve el puesto y a su titular juntos a otro centro. Aquí él pasa a otro puesto vacante, y el suyo queda vacío (**art. 61.1**)."
   ]
  },
  "ex-21-002": {
@@ -715,7 +1642,14 @@
   "razona": [
    "**Dato clave:** Málaga y Torremolinos son municipios **distintos**.",
    "El **art. 59.1** exige que la redistribución no suponga cambio de municipio: ni la conformidad ni la misma provincia lo cambian.",
-   "Descarta «cambio de residencia» como criterio: lo que cuenta es el **municipio**."
+   "Descarta «cambio de residencia» como criterio: lo que cuenta es el **municipio**.",
+   "**Por qué se confunde:** hay dos argumentos que apelan al sentido común: «ella ya vive allí» y «ella da su conformidad». Ninguno cuenta. La redistribución se mide por municipio, no por residencia, provincia ni conformidad. Con conformidad y otro municipio, la figura sería el cambio de adscripción."
+  ],
+  "justificaciones": [
+   "No. La conformidad no basta: la redistribución no puede suponer cambio de municipio (**art. 59.1**).",
+   "No. Cambiar de municipio sí es cambio de residencia, aunque ya viva allí. Lo que cuenta es el municipio del puesto (**art. 59.1**).",
+   "Es esta. Málaga y Torremolinos son municipios distintos, y la redistribución no puede suponer cambio de municipio (**art. 59.1**).",
+   "No. La provincia no importa: el límite es el municipio (**art. 59.1**)."
   ]
  },
  "ex-21-003": {
@@ -728,7 +1662,14 @@
   "razona": [
    "**Dato clave:** lleva **un año** en el puesto anterior y la redistribución no reinicia el plazo.",
    "El puesto nuevo es **definitivo** (**art. 59.1**).",
-   "Los dos años del **art. 41.2** cuentan desde el puesto anterior: dos menos uno, le **resta un año**."
+   "Los dos años del **art. 41.2** cuentan desde el puesto anterior: dos menos uno, le **resta un año**.",
+   "**Por qué se confunde:** tienta pensar que la redistribución reinicia los dos años. No: el cómputo sigue desde el puesto anterior. Y el nuevo puesto es definitivo, no provisional."
+  ],
+  "justificaciones": [
+   "Es esta. El puesto es definitivo, y los dos años del art. 41.2 cuentan desde que accedió al puesto anterior. Lleva uno, le queda uno (**art. 59.1**).",
+   "No. El nuevo destino es definitivo, y el cómputo no se reinicia (**art. 59.1**).",
+   "No. El nuevo puesto no es provisional (**art. 59.1**).",
+   "No. El nuevo puesto no es provisional y aún no ha cumplido los dos años (**art. 59.1 y 41.2**)."
   ]
  },
  "ex-21-004": {
@@ -741,7 +1682,14 @@
   "razona": [
    "**Dato clave:** las dos oficinas son del **mismo organismo autónomo** (el SEPE), y en el mismo municipio.",
    "El cambio no sale del organismo: no hace falta Subsecretario ni Secretaría de Estado, ni interviene el Subdelegado (que actúa en servicios periféricos de distintos Departamentos).",
-   "Decide el **director del organismo** (**art. 59.2.c**)."
+   "Decide el **director del organismo** (**art. 59.2.c**).",
+   "**Por qué se confunde:** «SEPE» suena a ministerio, pero es un organismo autónomo. Mover dentro de un solo organismo lo decide su director. Solo sube al Subsecretario si el movimiento sale del organismo hacia el ministerio (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. El subsecretario actúa en el ámbito de su Departamento y sus organismos, pero respecto a los funcionarios destinados en el organismo decide su director (**art. 59.2**).",
+   "No. La Secretaría de Estado actúa solo entre servicios centrales de distintos Departamentos (**art. 59.2.a**).",
+   "Es esta. Los directores de los organismos autónomos acuerdan la redistribución de sus funcionarios (**art. 59.2.c**).",
+   "No. El subdelegado no es competente (**art. 59.2.d**: delegados y gobernadores, y solo entre servicios de distintos Departamentos)."
   ]
  },
  "ex-21-005": {
@@ -754,7 +1702,14 @@
   "razona": [
    "**Dato clave:** el funcionario está en la **Subsecretaría** del ministerio, no en el organismo, y la pregunta pide la **incorrecta**.",
    "Dentro del ministerio decide el Subsecretario, y al cambiar a otro ministerio en servicios centrales decide la Secretaría de Estado (**art. 59.2**).",
-   "La que falla es la del SEPE: entre el Departamento y su organismo decide el **Subsecretario**, no el director del SEPE."
+   "La que falla es la del SEPE: entre el Departamento y su organismo decide el **Subsecretario**, no el director del SEPE.",
+   "**Por qué se confunde:** dos casos parecidos dan resultados distintos. Si el funcionario ya está destinado **en el organismo**, decide su director. Si está en el ministerio y pasa al organismo, decide el Subsecretario. Lo que cuenta es dónde está y adónde va, no el nombre del organismo."
+  ],
+  "justificaciones": [
+   "No. Es correcta: el subsecretario actúa dentro de su Departamento (**art. 59.2.b**).",
+   "No. Es correcta: entre servicios centrales de distintos Departamentos decide la Secretaría de Estado de Función Pública (**art. 59.2.a**).",
+   "No. Es correcta: dentro de su Departamento decide el subsecretario (**art. 59.2.b**).",
+   "Es esta (la INCORRECTA). El funcionario está en la Subsecretaría del ministerio. Entre el Departamento y sus organismos autónomos decide el subsecretario, no el director del SEPE (**art. 59.2.b**)."
   ]
  },
  "ex-21-006": {
@@ -763,6 +1718,18 @@
   ],
   "truco": [
    "**El puesto y su titular viajan juntos.** Si solo viaja el funcionario, es redistribución."
+  ],
+  "razona": [
+   "**Dato clave:** pide en qué consiste el cambio de adscripción de un puesto no singularizado.",
+   "Se adscribe el **puesto y su titular** a otra unidad o centro (**art. 61.1**).",
+   "Las otras opciones describen la redistribución (solo la persona), el puesto sin su titular, y la reasignación (supresión del puesto).",
+   "**Por qué se confunde:** la clave es qué se mueve. Solo la persona: redistribución (59). La persona porque su puesto se suprime: reasignación (60). El puesto con su titular: cambio de adscripción (61) (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. Eso describe la redistribución de efectivos (**art. 59.1**).",
+   "No. Aquí el titular se va con el puesto, no se queda (**art. 61.1**).",
+   "Es esta. Se adscribe el puesto no singularizado y a su titular a otra unidad o centro (**art. 61.1**).",
+   "No. Eso describe la reasignación por supresión del puesto (**art. 60**)."
   ]
  },
  "ex-21-007": {
@@ -775,7 +1742,14 @@
   "razona": [
    "**Dato clave:** Málaga y Torremolinos son municipios distintos.",
    "El **art. 61.1** exige la conformidad del titular cuando hay cambio de municipio.",
-   "Ni la misma provincia ni el mismo ministerio la sustituyen."
+   "Ni la misma provincia ni el mismo ministerio la sustituyen.",
+   "**Por qué se confunde:** «misma provincia» y «mismo departamento» son los señuelos. El criterio es el municipio. Si Málaga y Torremolinos fueran el mismo municipio, no haría falta su conformidad (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. Cambiar de municipio sí exige conformidad, aunque sea la misma provincia (**art. 61.1**).",
+   "Es esta. Si la adscripción supone cambio de municipio solo puede hacerse con la conformidad del titular (**art. 61.1**).",
+   "No. El departamento no es el criterio: el criterio es el municipio (**art. 61.1**).",
+   "No. Sí es posible, con la conformidad del titular (**art. 61.1**)."
   ]
  },
  "ex-21-008": {
@@ -788,7 +1762,14 @@
   "razona": [
    "**Dato clave:** Interior y Trabajo son **ministerios distintos**; el municipio es el mismo.",
    "Con cambio de Departamento ministerial el **art. 61.1** atribuye el cambio de adscripción al ministerio competente en función pública.",
-   "Ni Interior ni Trabajo ni un acuerdo entre ambos: ninguno de los dos subsecretarios puede."
+   "Ni Interior ni Trabajo ni un acuerdo entre ambos: ninguno de los dos subsecretarios puede.",
+   "**Por qué se confunde:** el municipio es el mismo y tienta pensar que lo decide el Subsecretario. Pero cambia de ministerio. Son dos preguntas distintas: ¿otro ministerio? Función Pública. ¿Otro municipio? Conformidad del titular (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. El Interior no puede hacerlo solo: cambia de Departamento (**art. 61.1**).",
+   "No. Trabajo no puede hacerlo solo: cambia de Departamento (**art. 61.1**).",
+   "No. No es de común acuerdo, lo lleva a efecto el ministerio de función pública (**art. 61.1**).",
+   "Es esta. Si la adscripción supone cambio de Departamento ministerial, la lleva a efecto el ministerio competente en función pública (**art. 61.1**)."
   ]
  },
  "ex-21-009": {
@@ -797,6 +1778,18 @@
   ],
   "truco": [
    "Plan de Empleo: de área **excedentaria** a organismo **deficitario**, y se suprime el puesto de origen **u otro del mismo nivel y específico**."
+  ],
+  "razona": [
+   "**Dato clave:** dentro de un **Plan de Empleo**, funcionaria de área excedentaria obtiene por concurso plaza en un organismo deficitario (**art. 61.2**).",
+   "Consecuencia en la RPT de origen: se suprime el puesto de origen **u otro del mismo nivel de destino y específico**.",
+   "No queda vacante, no basta solo el de origen y el específico también ha de coincidir.",
+   "**Por qué se confunde:** aquí el Plan de Empleo aparece en el art. 61.2 y no en el 60. Y «suprimir» no es lo mismo que dejar vacante (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. Queda suprimido, no vacante (**art. 61.2**).",
+   "No. No basta con suprimir el de origen: puede ser otro del mismo nivel y complemento específico (**art. 61.2**).",
+   "Es esta. Se suprime el puesto de origen u otro del mismo nivel de complemento de destino y complemento específico (**art. 61.2**).",
+   "No. Ha de coincidir también el complemento específico (**art. 61.2**)."
   ]
  },
  "ex-21-010": {
@@ -809,7 +1802,14 @@
   "razona": [
    "**Dato clave:** se suprimen dos puestos, uno por un **Plan de Empleo** (Hipólito) y otro por una reorganización ajena (David).",
    "La reasignación solo corresponde a quien pierde el puesto por un Plan de Empleo (**art. 60.1**) y da puesto **definitivo**.",
-   "David no entra: su caso se resuelve con adscripción provisional."
+   "David no entra: su caso se resuelve con adscripción provisional.",
+   "**Por qué se confunde:** los dos puestos se suprimen, pero la figura depende de la **causa**. Con Plan de Empleo, reasignación y puesto definitivo. Sin Plan de Empleo, adscripción provisional y puesto provisional (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. La reasignación solo se da por supresión derivada de un Plan de Empleo, y el puesto de David se suprimió fuera de él (**art. 60.1**).",
+   "No. Hipólito sí, pero el carácter es definitivo (**art. 60.1**).",
+   "No. David no, y además el carácter es definitivo (**art. 60.1**).",
+   "Es esta. Solo Hipólito (supresión por Plan de Empleo), con carácter definitivo (**art. 60.1**)."
   ]
  },
  "ex-21-011": {
@@ -822,7 +1822,14 @@
   "razona": [
    "**Dato clave:** pide la **incorrecta** sobre la **primera fase**.",
    "Primera fase: seis meses, el Subsecretario reasigna en su ministerio y organismos, y se sigue en servicio activo cobrando lo del puesto suprimido.",
-   "La que falla dice que es obligatorio dentro de la **provincia**: eso es de la tercera fase. Aquí solo es obligatorio en el **mismo municipio**."
+   "La que falla dice que es obligatorio dentro de la **provincia**: eso es de la tercera fase. Aquí solo es obligatorio en el **mismo municipio**.",
+   "**Por qué se confunde:** «provincia» suena razonable y tienta. Pero en las fases 1 y 2 el límite obligatorio es el **municipio**. La provincia es de la fase 3."
+  ],
+  "justificaciones": [
+   "No. Es verdad: seis meses desde la supresión (**art. 60.3, 1.ª fase**).",
+   "No. Es verdad: lo reasigna el subsecretario del departamento, en el propio Departamento y organismos adscritos (**art. 60.3, 1.ª fase**).",
+   "Es esta (la INCORRECTA). Es obligatoria solo en el mismo municipio. En otro municipio es voluntaria, aunque sea de la misma provincia (**art. 60.3**).",
+   "No. Es verdad: continúa en servicio activo con sus retribuciones (**art. 60.3**)."
   ]
  },
  "ex-21-012": {
@@ -835,7 +1842,14 @@
   "razona": [
    "**Dato clave:** pide la **correcta** de la segunda fase.",
    "Descarta seis meses (primera fase), el carácter obligatorio en Coín (otro municipio: voluntario) y la expectativa de destino (empieza en la tercera).",
-   "Queda la Secretaría de Estado reasignando a otro Departamento (**art. 60**)."
+   "Queda la Secretaría de Estado reasignando a otro Departamento (**art. 60**).",
+   "**Por qué se confunde:** hay dos errores típicos: poner seis meses (que es de la primera fase) y la expectativa de destino (que empieza en la tercera). Y Coín es otro municipio aunque sea de la misma provincia."
+  ],
+  "justificaciones": [
+   "No. El plazo máximo de la segunda fase es de tres meses (**art. 60.3, 2.ª fase**).",
+   "Es esta. En la segunda fase la Secretaría de Estado de Función Pública puede reasignarlo a un puesto de otro Departamento (**art. 60.3, 2.ª fase**).",
+   "No. Coín es otro municipio: en las dos primeras fases es voluntaria (**art. 60.3**).",
+   "No. La expectativa de destino llega en la tercera fase, no al iniciar la segunda (**art. 60.3, 3.ª fase**)."
   ]
  },
  "ex-21-013": {
@@ -848,7 +1862,14 @@
   "razona": [
    "**Dato clave:** pide la **correcta** sobre la **tercera** fase.",
    "Descarta seis meses (primera fase), el subsecretario de destino (decide la Secretaría de Estado) y el carácter voluntario en Marbella (en la misma provincia es obligatorio).",
-   "Queda la expectativa de destino al iniciarse esta fase."
+   "Queda la expectativa de destino al iniciarse esta fase.",
+   "**Por qué se confunde:** con Marbella pasa lo contrario que en la fase 2 con Coín: misma provincia, en la tercera fase es obligatorio y en las dos primeras sería voluntario. El mismo destino da respuestas distintas según la fase."
+  ],
+  "justificaciones": [
+   "No. La tercera fase no tiene ese plazo. Los seis meses son de la primera (**art. 60.3**).",
+   "No. Reasigna la Secretaría de Estado de Función Pública, no el subsecretario de destino (**art. 60.3, 3.ª fase**).",
+   "No. Marbella está en la misma provincia, así que en esta fase es obligatoria (**art. 60.3, 3.ª fase**).",
+   "Es esta. Al iniciarse la tercera fase pasa a expectativa de destino (**art. 60.3, 3.ª fase**)."
   ]
  },
  "ex-21-014": {
@@ -857,6 +1878,18 @@
   ],
   "truco": [
    "Fases 1 y 2: **cobras lo del puesto suprimido.**"
+  ],
+  "razona": [
+   "**Dato clave:** pregunta qué cobra en las **dos primeras fases**.",
+   "Las retribuciones del **puesto suprimido** que venía desempeñando (**art. 60.3**).",
+   "No cobra el puesto futuro, ni solo las básicas, ni nada.",
+   "**Por qué se confunde:** en la tercera fase cobras menos (esquema «Quién decide y cuánto cobras»). En las dos primeras no baja: sigues cobrando lo mismo."
+  ],
+  "justificaciones": [
+   "Es esta. Sigue cobrando las retribuciones del puesto suprimido que desempeñaba (**art. 60.3**).",
+   "No. No cobra por el puesto que obtenga después (**art. 60.3**).",
+   "No. No cobra solo las básicas. Cobra el puesto suprimido completo (**art. 60.3**).",
+   "No. Sí cobra: las del puesto suprimido (**art. 60.3**)."
   ]
  },
  "ex-21-015": {
@@ -869,7 +1902,14 @@
   "razona": [
    "**Dato clave:** excedencia **voluntaria por interés particular** y pide la vía que **no** vale.",
    "Concurso y libre designación son la vía normal; la adscripción provisional es la excepción (**art. 62**).",
-   "La reasignación queda para expectativa de destino y excedencia forzosa."
+   "La reasignación queda para expectativa de destino y excedencia forzosa.",
+   "**Por qué se confunde:** «reasignación» suena a «volver a un puesto» y por eso tienta. Pero es para quien está en expectativa de destino o excedencia forzosa. El excedente voluntario no la tiene."
+  ],
+  "justificaciones": [
+   "No. Sí puede, participando en convocatorias de concurso (**art. 62.1**).",
+   "No. Sí puede, participando en convocatorias de libre designación (**art. 62.1**).",
+   "Es esta. La reasignación de efectivos solo vale para quien está en expectativa de destino o en excedencia forzosa, no para una excedencia voluntaria (**art. 62.1**).",
+   "No. Sí puede, por adscripción provisional (**art. 62.2**)."
   ]
  },
  "ex-21-016": {
@@ -882,7 +1922,14 @@
   "razona": [
    "**Dato clave:** pide la **incorrecta**.",
    "Tres afirmaciones salen del **art. 62.2**: necesidades del servicio, requisitos del puesto y convocatoria en un año.",
-   "La falsa confunde el plazo de **convocar** con la **duración** de la adscripción, que dura hasta que obtenga un destino definitivo."
+   "La falsa confunde el plazo de **convocar** con la **duración** de la adscripción, que dura hasta que obtenga un destino definitivo.",
+   "**Por qué se confunde:** «un año» sale dos veces, y en un sitio es verdad. Un año es el plazo para **convocar** el puesto, no la **duración** de la adscripción."
+  ],
+  "justificaciones": [
+   "No. Es verdad: depende de las necesidades del servicio (**art. 62.2**).",
+   "No. Es verdad: debe reunir los requisitos del puesto (**art. 62.2**).",
+   "No. Es verdad: el puesto se convoca en el plazo máximo de un año (**art. 62.2**).",
+   "Es esta (la INCORRECTA). El que tiene el plazo de un año es la convocatoria del puesto, no la adscripción. La adscripción dura hasta que se obtenga un destino definitivo (**art. 62.2**)."
   ]
  },
  "ex-21-017": {
@@ -891,6 +1938,18 @@
   ],
   "truco": [
    "**Provisional = obligado a pedir tu puesto.** Si no lo ganas, otro provisional."
+  ],
+  "razona": [
+   "**Dato clave:** reingresó por adscripción provisional y sale a concurso su puesto.",
+   "Tiene obligación de participar **solicitando el puesto que ocupa** (**art. 62.2**).",
+   "Las demás opciones amplían la obligación: «cualquiera», «en primer lugar» o «todos».",
+   "**Por qué se confunde:** las opciones falsas hacen la obligación más grande de lo que es. La obligación es una sola: pedir el puesto que ocupas. Si no lo ganas, te dan otro provisional."
+  ],
+  "justificaciones": [
+   "No. Debe pedir el puesto que ocupa, no cualquiera (**art. 62.2**).",
+   "Es esta. Debe participar solicitando el puesto que ocupa provisionalmente (**art. 62.2**).",
+   "No. El artículo no exige pedirlo «en primer lugar», solo que lo solicite (**art. 62.2**).",
+   "No. No está obligada a pedir todos los puestos (**art. 62.2**)."
   ]
  },
  "ex-21-018": {
@@ -903,7 +1962,14 @@
   "razona": [
    "**Dato clave:** pide el supuesto que **no** vale para la adscripción provisional.",
    "Los tres del **art. 63**: remoción o cese, supresión del puesto y reingreso sin reserva.",
-   "La urgente e inaplazable necesidad es el supuesto de la comisión de servicios voluntaria (**art. 64.1**)."
+   "La urgente e inaplazable necesidad es el supuesto de la comisión de servicios voluntaria (**art. 64.1**).",
+   "**Por qué se confunde:** «urgente e inaplazable necesidad» suena a algo provisional y por eso tienta con la adscripción provisional. Pero es la causa de la comisión de servicios voluntaria. Cuidado: la pregunta pide la que **no** está prevista."
+  ],
+  "justificaciones": [
+   "Es esta (la que NO está prevista). La urgente e inaplazable necesidad de cubrir una vacante se resuelve con una comisión de servicios, no con adscripción provisional (**art. 64.1**).",
+   "No. Sí está prevista: supresión del puesto (**art. 63.b**).",
+   "No. Sí está prevista: remoción o cese (**art. 63.a**).",
+   "No. Sí está prevista: reingreso sin reserva de puesto (**art. 63.c**)."
   ]
  },
  "ex-21-019": {
@@ -912,6 +1978,18 @@
   ],
   "truco": [
    "**Concurso desierto = forzosa.** No aparece en la voluntaria."
+  ],
+  "razona": [
+   "**Dato clave:** pide la circunstancia que **NO** aparece en el art. 64.1 (comisión voluntaria).",
+   "La voluntaria exige puesto vacante, de urgente e inaplazable necesidad, y funcionario que reúna los requisitos de la RPT.",
+   "El concurso desierto es el supuesto de la comisión **forzosa** (**art. 64.2**).",
+   "**Por qué se confunde:** voluntaria y forzosa comparten el vocabulario de «urgente», y por eso se mezclan. Voluntaria: vacante y necesidad urgente e inaplazable. Forzosa: concurso desierto."
+  ],
+  "justificaciones": [
+   "No. Sí lo exige: que el puesto esté vacante (**art. 64.1**).",
+   "No. Sí lo exige: urgente e inaplazable necesidad (**art. 64.1**).",
+   "No. Sí lo exige: reunir los requisitos de la RPT (**art. 64.1**).",
+   "Es esta (la que NO está). Que el concurso quede desierto es el supuesto de la comisión de servicios forzosa (**art. 64.2**)."
   ]
  },
  "ex-21-020": {
@@ -920,6 +1998,18 @@
   ],
   "truco": [
    "**Un año + otro año.** Dos años a secas es la de las Comunidades Autónomas."
+  ],
+  "razona": [
+   "**Dato clave:** duración máxima de la comisión de servicios y su prórroga.",
+   "Un año, prorrogable por **otro año** si el puesto no se cubre con carácter definitivo (**art. 64.3**).",
+   "Seis meses es de la cooperación internacional, y dos años de la comisión a petición de una Comunidad.",
+   "**Por qué se confunde:** los plazos se parecen mucho entre figuras. Comisión normal: un año más otro. Cooperación internacional: seis meses. Comisión a petición de una Comunidad: dos años (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. Son un año y un año, no seis meses (**art. 64.3**).",
+   "No. Es un año y se prorroga por otro año, no seis meses (**art. 64.3**).",
+   "No. Son un año prorrogable por otro, no dos años (**art. 64.3**).",
+   "Es esta. Un año prorrogable por otro, si el puesto no se cubre con carácter definitivo (**art. 64.3**)."
   ]
  },
  "ex-21-021": {
@@ -932,7 +2022,14 @@
   "razona": [
    "**Dato clave:** Ana está en los servicios centrales del ministerio y la plaza está en un **organismo autónomo adscrito** a ese mismo ministerio.",
    "Hay cambio entre el Departamento y su organismo autónomo: lo acuerda el **Subsecretario** (**art. 64.3.b**).",
-   "No decide el secretario de Estado de Cultura ni el director del ICAA (que actúa si el funcionario ya está destinado en él)."
+   "No decide el secretario de Estado de Cultura ni el director del ICAA (que actúa si el funcionario ya está destinado en él).",
+   "**Por qué se confunde:** «Secretaría de Estado de Cultura» suena a Secretaría de Estado competente, pero es un órgano interno del ministerio y no decide. La que decide al cambiar de Departamento es la de Función Pública (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. El Secretario de Estado de Cultura no está entre los órganos competentes (**art. 64.3**).",
+   "Es esta. Los subsecretarios acuerdan comisiones en su Departamento y entre el Departamento y sus organismos autónomos (**art. 64.3.b**).",
+   "No. El director del ICAA acordaría las de funcionarios destinados en el ICAA. Ana está en servicios centrales (**art. 64.3.c**).",
+   "No. La Secretaría de Estado de Función Pública solo actúa si cambia de Departamento (**art. 64.3.a**)."
   ]
  },
  "ex-21-022": {
@@ -941,6 +2038,18 @@
   ],
   "truco": [
    "**Forzosa = concurso desierto + urgente.** Sin concurso previo, no hay forzosa."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta cuándo se acuerda una comisión **forzosa** (**art. 64.2**).",
+   "Cuando un concurso queda **desierto** y es urgente cubrir la vacante.",
+   "La urgencia sola no basta, y la remoción o la supresión del puesto se resuelven con adscripción provisional o reasignación.",
+   "**Por qué se confunde:** tres opciones describen supuestos de otras figuras: la comisión voluntaria, la adscripción provisional y la reasignación. La forzosa solo existe tras un concurso desierto."
+  ],
+  "justificaciones": [
+   "Es esta. La comisión forzosa procede cuando un concurso queda desierto y es urgente cubrir la vacante (**art. 64.2**).",
+   "No. Para la forzosa hace falta que el concurso haya quedado desierto, no basta la urgencia (**art. 64.2**).",
+   "No. Para quien es removido se usa la adscripción provisional (**art. 63.a**).",
+   "No. Para quien pierde su puesto por supresión se usa la adscripción provisional o la reasignación (**art. 63.b**)."
   ]
  },
  "ex-21-023": {
@@ -953,7 +2062,14 @@
   "razona": [
    "**Dato clave:** comisión **forzosa** en Cultura y todos están en el municipio más próximo.",
    "Primero el mismo departamento: Lucía es de Hacienda, queda fuera. Luego menos cargas familiares: Carmen tiene cargas, queda fuera.",
-   "Quedan Jesús (4 años) y Carlos (8): en igualdad, **menor antigüedad**, Jesús (**art. 64.2**)."
+   "Quedan Jesús (4 años) y Carlos (8): en igualdad, **menor antigüedad**, Jesús (**art. 64.2**).",
+   "**Por qué se confunde:** los criterios van en orden: mismo Departamento, municipio más próximo, menos cargas familiares y, solo al final, menor antigüedad. Cada opción falla en un criterio distinto. Y desempata el **menos** antiguo, no el más veterano."
+  ],
+  "justificaciones": [
+   "No. Lucía es de otro Departamento. La forzosa recae en quien presta servicios en el mismo Departamento (**art. 64.2**).",
+   "Es esta. Entre quienes son del Departamento y no tienen cargas familiares, destinan al de menor antigüedad: Jesús (4 años) frente a Carlos (8) (**art. 64.2**).",
+   "No. Carmen tiene cargas familiares, y se prefiere a quien tiene menos (**art. 64.2**).",
+   "No. Carlos y Jesús no tienen cargas, pero Carlos tiene más antigüedad, y se elige al de menor antigüedad (**art. 64.2**)."
   ]
  },
  "ex-21-024": {
@@ -966,7 +2082,14 @@
   "razona": [
    "**Dato clave:** forzosa **sin cambio de residencia**, notificada el **lunes 8**.",
    "El **art. 64.4** da un único plazo de **tres días** desde la notificación, para cesar y para tomar posesión.",
-   "Contados desde el lunes: martes 9, miércoles 10 y jueves 11. El último día es el **jueves 11**; que haya cesado el miércoles no cambia nada."
+   "Contados desde el lunes: martes 9, miércoles 10 y jueves 11. El último día es el **jueves 11**; que haya cesado el miércoles no cambia nada.",
+   "**Por qué se confunde:** tienta contar desde el cese (viernes o lunes). El plazo corre **desde la notificación**: que haya cesado el miércoles no mueve el último día."
+  ],
+  "justificaciones": [
+   "No. El miércoles 10 es el día del cese, pero el plazo aún no ha terminado (**art. 64.4**).",
+   "Es esta. Tres días contados desde la notificación del lunes 8: martes 9, miércoles 10 y jueves 11 (**art. 64.4**).",
+   "No. El viernes 12 sería contar desde el cese (**art. 64.4**).",
+   "No. El lunes 15 sería contar tres días hábiles desde el cese. El artículo cuenta desde la notificación (**art. 64.4**)."
   ]
  },
  "ex-21-025": {
@@ -979,7 +2102,14 @@
   "razona": [
    "**Dato clave:** las dos comisiones **cambian de residencia**: Eva voluntaria, Juan forzosa.",
    "El **art. 64.4** dice ocho días si es voluntaria y treinta si es forzosa.",
-   "El «un mes» es del concurso, y los tres días son sin cambio de residencia."
+   "El «un mes» es del concurso, y los tres días son sin cambio de residencia.",
+   "**Por qué se confunde:** «un mes» es el plazo de concursos, salud y violencia de género, y suena a treinta días. En la comisión, treinta días. Y «tres días» sobra porque aquí ambas cambian de residencia."
+  ],
+  "justificaciones": [
+   "No. Treinta días es el de la forzosa, pero el de la voluntaria es de ocho días, no de tres (**art. 64.4**).",
+   "No. Ocho días es el de la voluntaria, pero el de la forzosa es de treinta días (el artículo dice «treinta», no «un mes») (**art. 64.4**).",
+   "Es esta. Con cambio de residencia: ocho días en la voluntaria (Eva) y treinta en la forzosa (Juan) (**art. 64.4**).",
+   "No. Tres días es el plazo sin cambio de residencia, y el de Juan es de treinta días, no de ocho (**art. 64.4**)."
   ]
  },
  "ex-21-026": {
@@ -992,7 +2122,14 @@
   "razona": [
    "**Dato clave:** titular de un puesto de nivel 16 que pasa a desempeñar uno de nivel 22 en comisión de servicios.",
    "El puesto de origen se **reserva** (**art. 64.6**).",
-   "Las retribuciones salen del puesto que **realmente desempeña**: el nivel 22."
+   "Las retribuciones salen del puesto que **realmente desempeña**: el nivel 22.",
+   "**Por qué se confunde:** en las cuatro opciones se combinan dos preguntas: ¿se reserva el puesto de origen? y ¿de quién cobra? La respuesta es: se reserva y cobra del puesto que realmente desempeña (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "Es esta. Se le reserva su puesto y cobra con cargo al puesto que realmente desempeña (nivel 22) (**art. 64.6**).",
+   "No. Cobra con cargo al puesto que realmente desempeña, no al de origen (**art. 64.6**).",
+   "No. El puesto de origen sí se reserva (**art. 64.6**).",
+   "No. Sí se reserva el puesto, y las retribuciones son las del puesto que desempeña (**art. 64.6**)."
   ]
  },
  "ex-21-027": {
@@ -1001,6 +2138,18 @@
   ],
   "truco": [
    "**Comisión de servicios: concursar es opcional.** En la adscripción provisional, obligatorio."
+  ],
+  "razona": [
+   "**Dato clave:** comisión de servicios sobre un puesto de concurso. Pregunta la afirmación **correcta** (**art. 64.5**).",
+   "El puesto se incluye, en su caso, en el siguiente concurso, y quien lo ocupa en comisión **no está obligada a solicitarlo**.",
+   "El plazo de un año para convocar es de la adscripción provisional del reingreso (**art. 62.2**), no de este supuesto.",
+   "**Por qué se confunde:** la obligación de pedir tu puesto es de la adscripción provisional (62 y 63), no de la comisión de servicios. En la comisión conservas tu puesto reservado."
+  ],
+  "justificaciones": [
+   "No. No hay plazo de un año en el art. 64.5 ni obligación de solicitarlo (**art. 64.5**).",
+   "No. El puesto se incluye en la siguiente convocatoria, pero el artículo no obliga a quien lo ocupa a solicitarlo (**art. 64.5**).",
+   "No. No hay plazo de un año para convocarlo en este supuesto (**art. 64.5**). Ese plazo es del reingreso por adscripción provisional (**art. 62.2**).",
+   "Es esta. El puesto se incluye, en su caso, en la siguiente convocatoria, y Carmen no está obligada a solicitarlo (**art. 64.5**)."
   ]
  },
  "ex-21-028": {
@@ -1013,7 +2162,14 @@
   "razona": [
    "**Dato clave:** misión de **seis meses** con la ONU y pide la **incorrecta**.",
    "Tres opciones salen del **art. 65**: lo acuerda el Subsecretario, debe constar el interés de la Administración y la resolución fija quién paga.",
-   "La falsa dice que pasa a servicios especiales: eso solo ocurre si la misión es de **más** de seis meses."
+   "La falsa dice que pasa a servicios especiales: eso solo ocurre si la misión es de **más** de seis meses.",
+   "**Por qué se confunde:** la frontera es «más de seis». Seis meses justos es todavía comisión de servicios y servicio activo."
+  ],
+  "justificaciones": [
+   "No. Es correcta: los acuerdan los subsecretarios (**art. 65.1**).",
+   "No. Es correcta: debe constar el interés de la Administración según criterios de Asuntos Exteriores (**art. 65.1**).",
+   "Es esta (la INCORRECTA). Servicios especiales solo si la misión dura más de seis meses. Aquí son seis meses justos, así que sigue en comisión de servicios (**art. 87 TREBEP y art. 65.1**).",
+   "No. Es correcta: la resolución fija si cobra del puesto de origen o del nuevo (**art. 65.2**)."
   ]
  },
  "ex-21-029": {
@@ -1026,7 +2182,14 @@
   "razona": [
    "**Dato clave:** el incremento de pasaportes es coyuntural y pide la **incorrecta**.",
    "El Subsecretario atribuye las tareas, se siguen cobrando las retribuciones del puesto y se mantienen las indemnizaciones por razón del servicio (**art. 66**).",
-   "La falsa dice que Jesús pasa a ocupar un puesto vacante en comisión de servicios: la atribución temporal **no cambia de puesto**."
+   "La falsa dice que Jesús pasa a ocupar un puesto vacante en comisión de servicios: la atribución temporal **no cambia de puesto**.",
+   "**Por qué se confunde:** pasar a «una vacante en la unidad de pasaportes» suena natural. Pero la atribución temporal no cambia de puesto: misma silla, otras tareas (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. Es correcta: lo acuerdan los subsecretarios (**art. 66.1**).",
+   "Es esta (la INCORRECTA). No pasa a un puesto vacante: sigue en el suyo y se le atribuyen temporalmente funciones especiales o tareas extra (**art. 66.1**).",
+   "No. Es correcta: sigue cobrando las retribuciones de su puesto (**art. 66.2**).",
+   "No. Es correcta: puede cobrar indemnizaciones por razón del servicio (**art. 66.2**)."
   ]
  },
  "ex-21-030": {
@@ -1039,7 +2202,14 @@
   "razona": [
    "**Dato clave:** pide el motivo que **no** contempla el art. 66 bis.1.",
    "Valen: el propio funcionario (Andrés), su cónyuge (Patricia) y los hijos a su cargo (Javier).",
-   "Elena alega a su **pareja de hecho**: el artículo dice «cónyuge»."
+   "Elena alega a su **pareja de hecho**: el artículo dice «cónyuge».",
+   "**Por qué se confunde:** la pareja de hecho tienta por cercana y habitual, pero el artículo dice «cónyuge». Y el hijo mayor de edad a cargo sí vale (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. Sí está: salud o rehabilitación del cónyuge (**art. 66 bis.1**).",
+   "No. Sí está: salud de un hijo a su cargo, aunque sea mayor de edad (**art. 66 bis.1**).",
+   "Es esta (la que NO está). El artículo dice cónyuge, no pareja de hecho (**art. 66 bis.1**).",
+   "No. Sí está: motivos de salud del propio funcionario (**art. 66 bis.1**)."
   ]
  },
  "ex-21-031": {
@@ -1052,7 +2222,14 @@
   "razona": [
    "**Dato clave:** Ana alega la salud de su **cónyuge**; Leo, la **suya**.",
    "En ambos casos informe del **servicio médico oficial**.",
-   "El de **prevención de riesgos laborales** solo si los motivos concurren en el propio funcionario: Leo (**art. 66 bis.1**)."
+   "El de **prevención de riesgos laborales** solo si los motivos concurren en el propio funcionario: Leo (**art. 66 bis.1**).",
+   "**Por qué se confunde:** las opciones intercambian los casos. El informe de prevención de riesgos laborales va con el propio funcionario (Leo), no con el cónyuge (Ana)."
+  ],
+  "justificaciones": [
+   "Es esta. Siempre informe del servicio médico oficial, y además del Servicio de Prevención si la causa es la salud del propio funcionario (Leo) (**art. 66 bis.1**).",
+   "No. El de Prevención solo se pide cuando la causa es del propio funcionario, es decir, Leo, no Ana (**art. 66 bis.1**).",
+   "No. El de Prevención no se pide en el caso de Ana, que alega la salud de su cónyuge (**art. 66 bis.1**).",
+   "No. En el caso de Leo hace falta además el de Prevención (**art. 66 bis.1**)."
   ]
  },
  "ex-21-032": {
@@ -1063,9 +2240,16 @@
    "**Ni nivel ni específico por encima del origen.** Vale igual o inferior en los dos."
   ],
   "razona": [
-   "**Dato clave:** origen de **nivel 17** con **5.000 euros** de específico.",
-   "El **art. 66 bis.2** impide que el destino tenga más nivel o más específico.",
-   "Elimina el nivel 18, y el específico de 5.500. Un 16 con 5.500 también sobra por el específico. Vale el nivel 17 con 4.500."
+   "**Dato clave:** origen de nivel 17 y 5.000 € de específico. Hay que mirar **dos números** a la vez.",
+   "Ni el nivel ni el específico pueden ser **superiores** a los del puesto de origen (**art. 66 bis.2**).",
+   "Las otras opciones fallan en uno de los dos: nivel 18, o específico de 5.500 €.",
+   "**Por qué se confunde:** una opción baja el nivel (16) pero sube el específico (5.500 €), y por eso parece aceptable. Hay que cumplir los dos a la vez (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. No puede ser de nivel superior (**art. 66 bis.2**).",
+   "No. Su complemento específico es superior (**art. 66 bis.2**).",
+   "Es esta. Ni el nivel ni el complemento específico pueden ser superiores a los del puesto de origen (17 y 5.000 euros) (**art. 66 bis.2**).",
+   "No. Su complemento específico es superior (**art. 66 bis.2**)."
   ]
  },
  "ex-21-033": {
@@ -1078,7 +2262,14 @@
   "razona": [
    "**Dato clave:** el puesto es de **otra unidad del mismo ministerio** (Sevilla a Almería, con cambio de residencia).",
    "Decide el **Subsecretario**: el Delegado actúa entre servicios periféricos de distintos Departamentos.",
-   "Con cambio de residencia, el plazo es **un mes** (los treinta días son de la comisión de servicios forzosa)."
+   "Con cambio de residencia, el plazo es **un mes** (los treinta días son de la comisión de servicios forzosa).",
+   "**Por qué se confunde:** «treinta días» tienta porque es el plazo de la comisión forzosa con cambio de residencia, y el Delegado tienta porque Sevilla y Almería son provincias distintas. Pero aquí el puesto es del mismo Ministerio: Subsecretario, y en salud el plazo es un mes."
+  ],
+  "justificaciones": [
+   "No. Resuelve el subsecretario de su Departamento, no el delegado del Gobierno, que solo actúa entre servicios de distintos Departamentos (**arts. 66 bis.3 y 64.3**).",
+   "No. El plazo con cambio de residencia es de un mes. Resuelve el subsecretario, pero el artículo dice «un mes», no «treinta días» (**art. 66 bis.2**).",
+   "Es esta. Resuelve el subsecretario, y el plazo para cese y toma de posesión es de un mes si hay cambio de residencia (**art. 66 bis.2 y 3**).",
+   "No. Resuelve el subsecretario, no el delegado del Gobierno (**art. 66 bis.3**)."
   ]
  },
  "ex-21-034": {
@@ -1091,7 +2282,14 @@
   "razona": [
    "**Dato clave:** Laura estaba en un puesto **provisional** tras la supresión del suyo.",
    "El puesto nuevo hereda ese carácter: **provisional**.",
-   "El traslado, aunque lo solicite ella, es **forzoso** (**art. 66 ter**)."
+   "El traslado, aunque lo solicite ella, es **forzoso** (**art. 66 ter**).",
+   "**Por qué se confunde:** «definitivo» y «forzoso» son dos preguntas distintas. El carácter definitivo o provisional lo marca el puesto de origen. El traslado es forzoso siempre, aunque lo pida ella (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. Su puesto anterior era provisional, y el traslado con cambio de residencia es forzoso (**art. 66 ter.2**).",
+   "No. Su puesto de origen era provisional, no definitivo, así que la adscripción también lo es. Y es forzoso, no voluntario (**art. 66 ter.2**).",
+   "No. El traslado es forzoso, pero la adscripción es definitiva solo si ocupaba el puesto de origen con ese carácter. Ella lo tenía provisional (**art. 66 ter.2**).",
+   "Es esta. El puesto de origen era provisional, así que la adscripción lo es. Y los traslados con cambio de residencia son forzosos (**art. 66 ter.2**)."
   ]
  },
  "ex-21-035": {
@@ -1100,6 +2298,18 @@
   ],
   "truco": [
    "**Comunidad Autónoma: hasta dos años.** Estado: un año más otro."
+  ],
+  "razona": [
+   "**Dato clave:** una Comunidad Autónoma pide una comisión **voluntaria** (**art. 69**).",
+   "La autoriza el Departamento y puede ser de hasta **dos años**.",
+   "Seis meses, un año y dieciocho meses son plazos de otras figuras o no existen.",
+   "**Por qué se confunde:** «un año» tienta porque es el plazo de la comisión normal. Cuando interviene una Comunidad Autónoma, son dos años."
+  ],
+  "justificaciones": [
+   "No. Hasta dos años, no seis meses (**art. 69**).",
+   "No. Hasta dos años, no un año (**art. 69**).",
+   "No. Hasta dos años, no dieciocho meses (**art. 69**).",
+   "Es esta. Comisiones de servicios voluntarias de hasta dos años a petición de las Comunidades Autónomas (**art. 69**)."
   ]
  },
  "su-21-002": {
@@ -1112,7 +2322,14 @@
   "razona": [
    "**Dato clave:** Linda reingresó mediante **adscripción provisional**.",
    "Su puesto tiene que convocarse para su provisión definitiva en el plazo máximo de **un año** (**art. 62**).",
-   "La prórroga de «un año más» es de la comisión de servicios (art. 64), no de este caso."
+   "La prórroga de «un año más» es de la comisión de servicios (art. 64), no de este caso.",
+   "**Por qué se confunde:** «prorrogable por otro» es de la comisión de servicios (art. 64.3), no del puesto provisional. Un año, sin más."
+  ],
+  "justificaciones": [
+   "Es esta. El puesto se convoca en el plazo máximo de un año (**art. 62.2**).",
+   "No. Es un año, no dos (**art. 62.2**).",
+   "No. No se prorroga (**art. 62.2**).",
+   "No. Es un año y no se prorroga (**art. 62.2**)."
   ]
  },
  "su-21-003": {
@@ -1125,7 +2342,14 @@
   "razona": [
    "**Dato clave:** los dos están en **adscripción provisional** (ella por reingreso, él por cese).",
    "Los **dos años** de permanencia son para el concurso voluntario de quien tiene destino definitivo; no se aplican a los provisionales.",
-   "Quien tiene un puesto provisional debe participar en la convocatoria solicitando, al menos, **el puesto que ocupa**."
+   "Quien tiene un puesto provisional debe participar en la convocatoria solicitando, al menos, **el puesto que ocupa**.",
+   "**Por qué se confunde:** no confundas la **obligación de concursar** (propia de quien ocupa un puesto provisional) con el requisito de los dos años de permanencia (que es para concursar voluntariamente). Los provisionales no tienen mínimo."
+  ],
+  "justificaciones": [
+   "No. Sí están obligados: quien ocupa un puesto por adscripción provisional debe participar, sin plazo mínimo (**art. 72.2**).",
+   "No. El artículo no obliga a pedir todos los puestos (**arts. 62.2 y 72.2**).",
+   "Es esta. Ambos desempeñan puestos en adscripción provisional (ella por reingreso, él por cese). Están obligados a participar solicitando, al menos, el puesto que ocupan (**arts. 62.2 y 72.2**).",
+   "No. También está obligado Carlitos, que ocupa un puesto en adscripción provisional (**art. 72.2**)."
   ]
  },
  "su-21-005": {
@@ -1138,7 +2362,14 @@
   "razona": [
    "**Dato clave:** se suprime el puesto **por un Plan de Empleo** y tenía puesto definitivo, de concurso.",
    "Descarta la redistribución (mueve a un funcionario a otro puesto vacante, no hay supresión), el cambio de adscripción (el puesto se suprime, no se mueve) y la comisión de servicios (provisional).",
-   "Queda la **reasignación de efectivos** (**art. 60.1**)."
+   "Queda la **reasignación de efectivos** (**art. 60.1**).",
+   "**Por qué se confunde:** el enunciado habla de «movilidad» y eso hace pensar en el cambio de adscripción. La pista real es el **Plan de Empleo** que suprime el puesto: eso es reasignación (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. La redistribución es por necesidades del servicio, sin supresión del puesto (**art. 59.1**).",
+   "Es esta. Se suprime el puesto como consecuencia de un Plan de Empleo, y eso se resuelve por reasignación de efectivos, con carácter definitivo (**art. 60.1**).",
+   "No. La movilidad por cambio de adscripción mueve el puesto con su titular, no responde a una supresión (**art. 61.1**).",
+   "No. La comisión de servicios es temporal, no definitiva (**art. 64**)."
   ]
  },
  "su-21-006": {
@@ -1151,7 +2382,14 @@
   "razona": [
    "**Dato clave:** pide la **incorrecta** sobre la **primera fase**.",
    "Tres indicaciones son ciertas: sigue cobrando el puesto suprimido, pueden darle tareas de su cuerpo o escala y debe aceptar puestos similares en el mismo municipio.",
-   "La falsa dice tres meses: son **seis**."
+   "La falsa dice tres meses: son **seis**.",
+   "**Por qué se confunde:** los plazos de las fases se intercambian en las opciones. La primera es la larga, seis meses. Tres meses son de la segunda."
+  ],
+  "justificaciones": [
+   "Es esta (la INCORRECTA). La primera fase dura como máximo seis meses desde la supresión, no tres (**art. 60.3, 1.ª fase**).",
+   "No. Es verdad: sigue cobrando el puesto suprimido (**art. 60.3**).",
+   "No. Es verdad: pueden encomendársele tareas propias de su Cuerpo (**art. 60.3**).",
+   "No. Es verdad: es obligatoria para puestos del mismo municipio (**art. 60.3**)."
   ]
  },
  "su-21-007": {
@@ -1164,7 +2402,14 @@
   "razona": [
    "**Dato clave:** segunda fase y pide la **incorrecta**.",
    "Son ciertas: tres meses de duración, puesto en otro departamento, y sigue cobrando el suprimido.",
-   "La falsa extiende la obligación a «cualquier municipio de Madrid»: en la segunda fase es obligatoria solo en el **mismo municipio**."
+   "La falsa extiende la obligación a «cualquier municipio de Madrid»: en la segunda fase es obligatoria solo en el **mismo municipio**.",
+   "**Por qué se confunde:** «cualquier municipio de Madrid» suena razonable porque es la misma provincia. Pero en las fases 1 y 2 solo es obligatorio el **mismo municipio**. La provincia es de la fase 3."
+  ],
+  "justificaciones": [
+   "No. Es verdad: la segunda fase dura tres meses como máximo (**art. 60.3, 2.ª fase**).",
+   "No. Es verdad: la Secretaría de Estado puede reasignarlo a otro departamento (**art. 60.3, 2.ª fase**).",
+   "No. Es verdad: sigue cobrando el puesto suprimido (**art. 60.3**).",
+   "Es esta (la INCORRECTA). La reasignación es obligatoria solo en el mismo municipio. Fuera del municipio es voluntaria, aunque siga siendo en Madrid (**art. 60.3**)."
   ]
  },
  "su-21-008": {
@@ -1177,7 +2422,14 @@
   "razona": [
    "**Dato clave:** el nuevo puesto está en **Madrid**, como el anterior.",
    "La reasignación da puesto **definitivo** (**art. 60.1**).",
-   "Como es el mismo municipio, en las dos primeras fases es **obligatoria**."
+   "Como es el mismo municipio, en las dos primeras fases es **obligatoria**.",
+   "**Por qué se confunde:** tienta pensar que, al cambiar de ministerio y de zona de la ciudad, es voluntario. Lo único que cuenta es el **municipio**: Sanchinarro es Madrid, como el puesto anterior."
+  ],
+  "justificaciones": [
+   "Es esta. La reasignación tiene carácter definitivo, y es obligatoria porque el puesto está en el mismo municipio (Madrid) (**art. 60.1 y 60.3**).",
+   "No. Es obligatoria en el mismo municipio (**art. 60.3**).",
+   "No. Es definitivo, no provisional (**art. 60.1**).",
+   "No. Es definitivo y, al ser el mismo municipio, obligatorio (**art. 60.1 y 60.3**)."
   ]
  },
  "su-21-009": {
@@ -1190,7 +2442,14 @@
   "razona": [
    "**Dato clave:** Carlitos pasa del Interior a un organismo del Ministerio de Trabajo, antes de acabar la segunda fase.",
    "Si no se queda en el mismo ministerio no decide ningún subsecretario.",
-   "En la segunda fase reasigna la **Secretaría de Estado de Función Pública** (**art. 60**)."
+   "En la segunda fase reasigna la **Secretaría de Estado de Función Pública** (**art. 60**).",
+   "**Por qué se confunde:** el SEPE es un organismo autónomo de otro ministerio y tienta pensar en su director o en el subsecretario de Trabajo. Pero Carlitos sale de su ministerio de origen: decide la Secretaría de Estado de Función Pública (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "Es esta. En la segunda fase reasigna la Secretaría de Estado de Función Pública, a un puesto de otro Departamento (**art. 60.3, 2.ª fase**).",
+   "No. La subsecretaría de origen solo actúa en la primera fase (**art. 60.3, 1.ª fase**).",
+   "No. El subsecretario de destino no es competente (**art. 60.3**).",
+   "No. El director del SEPE no reasigna a funcionarios de otro ministerio (**art. 60.3**)."
   ]
  },
  "su-21-010": {
@@ -1203,7 +2462,14 @@
   "razona": [
    "**Dato clave:** no obtiene puesto en la segunda fase.",
    "Tras las dos primeras fases viene la **tercera**: expectativa de destino.",
-   "La excedencia forzosa llega **después** de la expectativa, no antes."
+   "La excedencia forzosa llega **después** de la expectativa, no antes.",
+   "**Por qué se confunde:** «excedencia forzosa» suena a lo siguiente, pero llega **después** de la expectativa de destino, que dura un año."
+  ],
+  "justificaciones": [
+   "No. La excedencia forzosa es otra situación distinta (**art. 62.1**).",
+   "Es esta. Tras las dos primeras fases se declara la expectativa de destino (**art. 60.3, 3.ª fase**).",
+   "No. No se pasa a excedencia voluntaria por no obtener puesto (**art. 60.3**).",
+   "No. La excedencia incentivada no es consecuencia de la reasignación (**art. 60.3**)."
   ]
  },
  "su-21-011": {
@@ -1216,7 +2482,14 @@
   "razona": [
    "**Dato clave:** el motivo es la salud de su **abuelo**.",
    "El **art. 66 bis.1** solo admite al propio funcionario, su cónyuge o sus hijos a cargo.",
-   "Que haya informe médico o que lo tenga a su cargo no cambia el círculo de personas."
+   "Que haya informe médico o que lo tenga a su cargo no cambia el círculo de personas.",
+   "**Por qué se confunde:** cuidar de un abuelo suena a motivo sensato, pero el artículo dice cónyuge e hijos a cargo. Abuelos, padres y hermanos no valen, aunque dependan de ti."
+  ],
+  "justificaciones": [
+   "No. Los motivos de salud pueden ser del cónyuge o de los hijos, no solo del funcionario (**art. 66 bis.1**).",
+   "No. Los abuelos no están. Solo el funcionario, su cónyuge o sus hijos a su cargo (**art. 66 bis.1**).",
+   "No. El informe del servicio médico se exige, pero no basta cuando el motivo no es de los previstos (**art. 66 bis.1**).",
+   "Es esta. El artículo solo contempla la salud o rehabilitación del funcionario, de su cónyuge o de sus hijos a su cargo. El abuelo no entra (**art. 66 bis.1**)."
   ]
  },
  "su-21-012": {
@@ -1227,9 +2500,16 @@
    "**Los dos tienen que ser iguales o inferiores.** No se suman ni se compensan."
   ],
   "razona": [
-   "**Dato clave:** destino de nivel 20, con complemento específico **superior** al de origen.",
-   "El **art. 66 bis.2** exige que ni el complemento de destino ni el específico sean superiores.",
-   "El nivel menor no compensa un específico mayor: **no** puede ser adscrito."
+   "**Dato clave:** puesto vacante de nivel 20, **inferior** al de origen, pero con **específico superior**.",
+   "El **art. 66 bis.2** exige que el nivel y el específico no sean superiores al del puesto de origen, cada uno por separado.",
+   "No vale compensar, sumar ni exigir el mismo nivel.",
+   "**Por qué se confunde:** el nivel inferior hace pensar que todo encaja. Pero el específico superior lo impide: no se compensan entre sí (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. El nivel del puesto es inferior, pero el complemento específico es superior, y no puede serlo (**art. 66 bis.2**).",
+   "No. La suma no es el criterio: cada complemento (de destino y específico) debe ser igual o inferior por separado (**art. 66 bis.2**).",
+   "Es esta. El complemento específico no puede ser superior al del puesto de origen (**art. 66 bis.2**).",
+   "No. No hace falta el mismo nivel: basta con que no sea superior (**art. 66 bis.2**)."
   ]
  },
  "su-21-013": {
@@ -1242,7 +2522,14 @@
   "razona": [
    "**Dato clave:** comisión de servicios ordinaria, ofrecida por su organismo.",
    "El **art. 64.3** fija un año, prorrogable por otro año si el puesto no se ha cubierto con carácter definitivo.",
-   "Los dos años son de la comisión a petición de una Comunidad Autónoma, que no es el caso."
+   "Los dos años son de la comisión a petición de una Comunidad Autónoma, que no es el caso.",
+   "**Por qué se confunde:** «dos años» tienta, pero es el plazo de la comisión a petición de una Comunidad Autónoma (art. 69). Esta comisión la ofrece el propio SEPE: un año más otro."
+  ],
+  "justificaciones": [
+   "No. Es un año, pero prorrogable por otro año (**art. 64.3**).",
+   "Es esta. Duración máxima de un año, prorrogable por otro si el puesto no se cubre con carácter definitivo (**art. 64.3**).",
+   "No. Son un año, no dos (**art. 64.3**).",
+   "No. Son un año prorrogable por otro, no dos años (**art. 64.3**)."
   ]
  },
  "su-21-014": {
@@ -1255,7 +2542,14 @@
   "razona": [
    "**Dato clave:** Carlitos sale en comisión de servicios y se pregunta qué pasa con su puesto de nivel 22.",
    "El **art. 64.6** dice que se **reserva** el puesto de origen.",
-   "Se reserva mientras dure la comisión, no durante seis meses o un año."
+   "Se reserva mientras dure la comisión, no durante seis meses o un año.",
+   "**Por qué se confunde:** seis meses y un año aparecen en otras figuras (cooperación internacional, convocatoria del puesto provisional) y por eso suenan bien. En la comisión de servicios no hay límite aparte: el puesto queda reservado mientras dure."
+  ],
+  "justificaciones": [
+   "No. El puesto no queda vacante, se le reserva (**art. 64.6**).",
+   "No. El artículo no limita la reserva a seis meses (**art. 64.6**).",
+   "No. El artículo no limita la reserva a un año (**art. 64.6**).",
+   "Es esta. En comisión de servicios se le reserva el puesto mientras dure (**art. 64.6**)."
   ]
  },
  "su-21-015": {
@@ -1268,7 +2562,14 @@
   "razona": [
    "**Dato clave:** pasa de una oficina del SEPE a otra del SEPE, un mismo organismo.",
    "No cambia de ministerio ni hay cambio entre servicios periféricos de distintos Departamentos.",
-   "Decide el **director del organismo** respecto de los funcionarios destinados en él (**art. 64.3.c**)."
+   "Decide el **director del organismo** respecto de los funcionarios destinados en él (**art. 64.3.c**).",
+   "**Por qué se confunde:** el SEPE es un organismo adscrito al ministerio y tienta pensar en el Subsecretario. Pero Carlitos ya está destinado **en** el SEPE y se mueve dentro de él, así que decide su director. Que sea de Madrid a Cádiz no cambia nada: la regla no mira kilómetros (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. El subsecretario actúa en el Departamento y entre este y sus organismos, pero respecto de los funcionarios del organismo decide su director (**art. 64.3**).",
+   "Es esta. Los directores de los organismos autónomos acuerdan las comisiones de los funcionarios destinados en ellos (**art. 64.3.c**).",
+   "No. La Secretaría de Estado de Función Pública solo actúa si cambia de Departamento (**art. 64.3.a**).",
+   "No. El subdelegado no interviene aquí (**art. 64.3.d**: delegados, solo entre servicios de distintos Departamentos)."
   ]
  },
  "su-21-016": {
@@ -1281,7 +2582,14 @@
   "razona": [
    "**Dato clave:** comisión **voluntaria** (Carlitos la acepta) con cambio de residencia (de Madrid a Tarifa).",
    "El **art. 64.4**: tres días sin cambio, ocho con cambio si es voluntaria y treinta si es forzosa.",
-   "Descarta el «un mes»: es del concurso."
+   "Descarta el «un mes»: es del concurso.",
+   "**Por qué se confunde:** el plazo cambia según sea voluntaria o forzosa. Carlitos la acepta, así que es voluntaria: ocho y no treinta. Y «un mes» es del concurso."
+  ],
+  "justificaciones": [
+   "No. Tres días son los de una comisión sin cambio de residencia (**art. 64.4**).",
+   "Es esta. Con cambio de residencia son ocho días en la comisión voluntaria (**art. 64.4**). Carlitos la acepta voluntariamente.",
+   "No. Treinta días son los de la comisión forzosa (**art. 64.4**).",
+   "No. Un mes no es el plazo de la voluntaria (**art. 64.4**)."
   ]
  },
  "su-21-017": {
@@ -1294,7 +2602,14 @@
   "razona": [
    "**Dato clave:** comisión de servicios en un puesto de **nivel 16**; titular de nivel 22; **grado personal 18**.",
    "Cobra con cargo al puesto que desempeña (Tarifa) (**art. 64.6**).",
-   "El complemento de destino no puede ser menos que el de su **grado personal**: el del nivel 18, no el 16 ni el 22."
+   "El complemento de destino no puede ser menos que el de su **grado personal**: el del nivel 18, no el 16 ni el 22.",
+   "**Por qué se confunde:** hay tres niveles en el enunciado y solo uno manda. El 22 es el puesto reservado y no se cobra. El 16 es el puesto que desempeña. Pero el complemento de destino no baja del grado personal, el 18 (esquema «Quién decide y cuánto cobras»)."
+  ],
+  "justificaciones": [
+   "No. Ese puesto se le reserva, pero no cobra sus retribuciones (**art. 64.6**).",
+   "No. Cobra con cargo al puesto de Tarifa, pero el complemento de destino no baja al nivel 16: su grado personal le garantiza un mínimo (**arts. 64.6 y 70.12**).",
+   "Es esta. Cobra con cargo al puesto de Tarifa (**art. 64.6**), pero el grado personal da derecho como mínimo al complemento de destino de su nivel. Tiene grado 18, así que cobra el del nivel 18 (**art. 70.12**).",
+   "No. El nivel 22 es el de su puesto de Madrid, no el de su grado personal (**arts. 64.6 y 70.12**)."
   ]
  },
  "su-21-018": {
@@ -1307,7 +2622,14 @@
   "razona": [
    "**Dato clave:** de Tarifa a Barbate, ambos en Cádiz, pero **municipios distintos**.",
    "El **art. 59.1** exige que no haya cambio de municipio.",
-   "Ni la misma provincia, ni la conformidad de Carlitos, ni esperar dos años lo arreglan."
+   "Ni la misma provincia, ni la conformidad de Carlitos, ni esperar dos años lo arreglan.",
+   "**Por qué se confunde:** «ambos en Cádiz» y «dos años desde la toma de posesión» son señuelos. En la redistribución solo cuenta el municipio: Tarifa y Barbate son distintos."
+  ],
+  "justificaciones": [
+   "No. La redistribución no es obligatoria para cambiar de municipio (**art. 59.1**).",
+   "No. La conformidad no la hace posible si hay cambio de municipio: la redistribución no puede suponerlo (**art. 59.1**).",
+   "No. Aunque llevara dos años, no podría haber cambio de municipio (**art. 59.1**).",
+   "Es esta. Tarifa y Barbate son municipios distintos y la redistribución no puede suponer cambio de municipio (**art. 59.1**)."
   ]
  },
  "su-21-019": {
@@ -1320,7 +2642,14 @@
   "razona": [
    "**Dato clave:** se adscribe el **puesto no singularizado y su titular** de Tarifa a Barbate: municipios distintos.",
    "El **art. 61.1** permite el cambio de adscripción, pero con cambio de municipio solo con la **conformidad del titular**.",
-   "No es obligatorio para Carlitos ni imposible, y no hace falta la Secretaría de Estado porque no se cambia de ministerio."
+   "No es obligatorio para Carlitos ni imposible, y no hace falta la Secretaría de Estado porque no se cambia de ministerio.",
+   "**Por qué se confunde:** «obligatorio» sería cierto si fuera el mismo municipio. Como cambia de municipio, hace falta su conformidad. Y no hace falta Función Pública porque no se cambia de ministerio (esquema «Cuadro comparativo de las figuras»)."
+  ],
+  "justificaciones": [
+   "No. No hace falta la autorización de Función Pública dentro del mismo Departamento (**art. 61.1**).",
+   "No. No es obligatoria si hay cambio de municipio (**art. 61.1**).",
+   "Es esta. Tarifa y Barbate son municipios distintos, así que solo puede hacerse con la conformidad del titular (**art. 61.1**).",
+   "No. Sí puede hacerse, con la conformidad del titular (**art. 61.1**)."
   ]
  },
  "su-21-020": {
@@ -1333,7 +2662,14 @@
   "razona": [
    "**Dato clave:** la comisión es **a petición de la Junta de Andalucía**.",
    "El **art. 69** la limita a **voluntaria** y a **hasta dos años**.",
-   "Descarta un año y la posibilidad de que sea forzosa."
+   "Descarta un año y la posibilidad de que sea forzosa.",
+   "**Por qué se confunde:** hay dos datos a la vez: plazo y carácter. Las opciones los combinan. Una comisión forzosa nace tras un concurso desierto (art. 64.2), no a petición de otra Administración."
+  ],
+  "justificaciones": [
+   "No. Son dos años, no uno (**art. 69**).",
+   "No. Son dos años y las comisiones a petición de una Comunidad son solo voluntarias (**art. 69**).",
+   "No. Son dos años, no uno, y voluntarias (**art. 69**).",
+   "Es esta. A petición de las Comunidades Autónomas, comisiones de servicios voluntarias de hasta dos años (**art. 69**)."
   ]
  }
 }
