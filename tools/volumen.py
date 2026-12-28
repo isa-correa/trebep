@@ -168,7 +168,7 @@ HOJAS = {
     "22f": ("cifras-6", "Cifras y plazos: arts. 99 y 100, RD 33/1986 y Decreto 315/1964", "", "cierre"),
     "112": ("t19-laboral", "Personal laboral: ingreso y contratación", "RD364 28,RD364 29,RD364 30,RD364 31,RD364 32,RD364 33,RD364 34,RD364 35", "teoria"),
     "113": ("t20-mapa", "Mapa de la provisión de puestos", "RD364 36,RD364 37,RD364 38", "teoria"),
-    "114": ("t20-organigrama", "Organigrama del ministerio: quién es quién", "RD364 39,RD364 40,RD364 51", "teoria"),
+    "114b": ("t20-escalera", "La escalera del ministerio: quién hace qué y cómo se cubre cada puesto", "RD364 51", "teoria"),
     "115": ("t20-convoca", "Quién convoca y quién concursa", "RD364 39,RD364 40,RD364 41", "teoria"),
     "116": ("t20-meritos", "Los cinco méritos y sus límites", "RD364 42,RD364 43,RD364 44", "teoria"),
     "117": ("t20-conciliacion", "Conciliación y convivencia familiar", "RD364 41.3,RD364 44.2", "teoria"),
@@ -223,7 +223,7 @@ BLOQUES = [
     ("17", "17", "RD 33/1986 · Régimen disciplinario", "Cómo se reparten las faltas, las leves y las graves, cuántos años de suspensión y traslado, la extinción de la responsabilidad y el procedimiento.", ["99", "100", "101", "102", "103"]),
     ("18", "18", "Decreto 315/1964", "La permuta y lo que sigue vigente de la Ley articulada de Funcionarios Civiles del Estado: recompensas, licencias y deber de residencia.", ["104", "105"]),
     ("19", "19", "RD 364/1995 · Ingreso (arts. 1 a 35)", "Qué regula el reglamento, los sistemas selectivos, la oferta y quién convoca, el tribunal y la CPS, los plazos del procedimiento, quién nombra a funcionarios de carrera e interinos y el ingreso del personal laboral.", ["106", "107", "108b", "109", "110", "111", "112"]),
-    ("20", "20", "RD 364/1995 · Provisión de puestos (arts. 36 a 58)", "Concurso y libre designación: quién es quién en el ministerio, quién convoca y quién puede concursar, los méritos, la comisión de valoración, los plazos del cese y la toma de posesión, la remoción y la libre designación.", ["113", "114", "115", "116", "117", "118", "119", "120", "121", "122", "123", "123b", "124", "125"]),
+    ("20", "20", "RD 364/1995 · Provisión de puestos (arts. 36 a 58)", "Concurso y libre designación: quién es quién en el ministerio, quién convoca y quién puede concursar, los méritos, la comisión de valoración, los plazos del cese y la toma de posesión, la remoción y la libre designación.", ["113", "114b", "115", "116", "117", "118", "119", "120", "121", "122", "123", "123b", "124", "125"]),
     ("21", "21", "RD 364/1995 · Otras formas de provisión (arts. 59 a 69)", "Redistribución, reasignación y cambio de adscripción, reingreso y adscripción provisional, comisión de servicios, cooperación internacional, atribución temporal, salud y violencia de género, y la provisión en Comunidades Autónomas, con quién decide en cada caso.", ["126", "127", "128", "129", "130", "131", "132", "133", "134", "135", "136", "137"]),
     ("22", "22", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100 y del RD 364/1995 hasta el art. 69. Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "22g", "22h", "23", "23b", "23c", "23d", "23e", "23f", "23g", "70"]),
 ]
