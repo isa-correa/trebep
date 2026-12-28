@@ -431,7 +431,11 @@ i.cuadro{display:block;min-width:0;min-height:0;width:20px;height:20px;flex:none
   width:min(1500px,calc(100vw - 2*var(--e5)));height:calc(100dvh - 2*var(--e5));background:var(--blanco-fondo);color:var(--blanco)}
 .visor[open]{display:flex;flex-direction:column}
 .visor::backdrop{background:color-mix(in srgb,var(--pista) 82%,transparent)}
-.visor-cab{flex:none;display:flex;align-items:center;gap:var(--e3);padding:var(--e3) var(--e4);background:var(--violeta-oscuro)}
+/* Cabecera y pie van dentro de una barra que se pliega: la fila de la rejilla pasa de 1fr a 0fr y el esquema crece. */
+.visor-barra{flex:none;display:grid;grid-template-rows:1fr;opacity:1;transition:grid-template-rows .3s ease,opacity .22s ease}
+.visor-barra-in{min-height:0;overflow:hidden}
+.visor.sin-marco .visor-barra{grid-template-rows:0fr;opacity:0}
+.visor-cab{display:flex;align-items:center;gap:var(--e3);padding:var(--e3) var(--e4);background:var(--violeta-oscuro)}
 .visor-tit{flex:1;min-width:0}
 .visor-tit h2{font-size:var(--t-l);font-weight:600;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .visor-tit p{font-size:var(--t-xs);color:var(--lila-claro)}
@@ -447,6 +451,7 @@ i.cuadro{display:block;min-width:0;min-height:0;width:20px;height:20px;flex:none
 .visor-esc{flex:1;min-height:0;position:relative;overflow:hidden;background:var(--blanco-fondo);touch-action:none;cursor:zoom-in;user-select:none;-webkit-user-select:none}
 .visor-esc.ampliado{cursor:grab}
 .visor-esc.agarrado{cursor:grabbing}
+.visor-pista{position:absolute;inset:0;will-change:transform}
 .visor-lienzo{position:absolute;left:0;top:0;transform-origin:0 0;background:var(--blanco)}
 .visor-img{display:block;width:100%;height:100%;pointer-events:none}
 .visor-pie{flex:none;display:flex;justify-content:flex-start;gap:var(--e2);padding:var(--e2) var(--e4);background:var(--violeta-oscuro);overflow-x:auto;scrollbar-width:thin}
@@ -456,7 +461,13 @@ i.cuadro{display:block;min-width:0;min-height:0;width:20px;height:20px;flex:none
 .visor-ap span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .visor-ap[aria-current]{background:var(--blanco);color:var(--violeta-oscuro);border-color:var(--blanco);font-weight:600}
 .visor-ap[aria-current] b{background:var(--violeta-oscuro);color:var(--blanco)}
-@media (pointer:coarse){.visor-zoom{display:none}}
+@media (pointer:coarse){
+  .visor-zoom{display:none}
+  /* En el móvil todo es más pequeño: las barras ocupan lo mínimo y el esquema se queda con el resto. */
+  .visor-cab{padding:var(--e1) var(--e3);gap:var(--e2)}
+  .visor-tit h2{font-size:var(--t-s)}
+  .visor-pie{padding:var(--e1) var(--e3)}
+}
 /* Móvil de pie: la ventana se gira un cuarto de vuelta para que el esquema apaisado ocupe toda la pantalla. */
 @media (orientation:portrait) and (max-width:820px){
   .visor{--giro:1;position:fixed;inset:0 auto auto 100%;margin:0;width:100dvh;height:100dvw;border-radius:0;transform-origin:0 0;transform:rotate(90deg)}
