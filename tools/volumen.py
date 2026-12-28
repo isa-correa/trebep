@@ -12,7 +12,7 @@ Hace tres cosas:
   2. Escribe data/esquemas.js con tres cosas:
        window.ESQUEMAS  el catálogo (título, imagen, artículos que cubre)
        window.APUNTES   los bloques de la pestaña Apuntes, con su teoría y su práctica
-       window.ESQ_PREG  pregunta -> hasta 5 hojas, las que cubren los artículos de su precepto
+       window.ESQ_PREG  pregunta -> todas las hojas que cubren los artículos de su precepto
   3. Las hojas de entrada, cierre y práctica salen en Apuntes pero no cuelgan de ninguna pregunta.
 
 Para añadir una hoja nueva: ponla en la carpeta, añade una línea a HOJAS y vuelve a ejecutar.
@@ -28,7 +28,7 @@ sys.path.insert(0, os.path.join(RAIZ, "tools"))
 from marcas import citas, _specs, _toca  # artículos que cita un precepto y cómo se comparan
 
 ANCHO = 2400          # píxeles de ancho: suficiente para acercar el zoom sin ver borroso
-MAX_POR_PREGUNTA = 5  # hojas como máximo en el botón de una pregunta
+MAX_POR_PREGUNTA = None  # sin tope: el visor recorre todas las hojas deslizando
 CUADROS = {"t21-cuadro-figuras"}  # hojas que se ofrecen siempre que encajen
 RANGO_MAX = 40        # un precepto con un rango más ancho no apunta a nada concreto
 
