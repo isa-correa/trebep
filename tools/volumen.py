@@ -29,6 +29,7 @@ from marcas import citas, _specs, _toca  # artículos que cita un precepto y có
 
 ANCHO = 2400          # píxeles de ancho: suficiente para acercar el zoom sin ver borroso
 MAX_POR_PREGUNTA = 5  # hojas como máximo en el botón de una pregunta
+CUADROS = {"t21-cuadro-figuras"}  # hojas que se ofrecen siempre que encajen
 RANGO_MAX = 40        # un precepto con un rango más ancho no apunta a nada concreto
 
 # número de hoja -> (id, título, artículos que cubre, tipo)
@@ -342,7 +343,12 @@ def main():
             if e is not None:
                 ok.append((-e, tam, n, eid))
         if ok:
-            por_pregunta[p["id"]] = [eid for *_, eid in sorted(ok)[:MAX_POR_PREGUNTA]]
+            ids = [eid for *_, eid in sorted(ok)]
+            # los cuadros comparativos sirven para muchas preguntas pero abarcan tantos artículos que
+            # quedarían siempre los últimos y fuera del tope: se les reserva sitio, justo tras la hoja más concreta
+            cuadros = [e for e in ids if e in CUADROS]
+            resto = [e for e in ids if e not in CUADROS]
+            por_pregunta[p["id"]] = (resto[:1] + cuadros + resto[1:])[:MAX_POR_PREGUNTA]
 
     with open(os.path.join(RAIZ, "data", "esquemas.js"), "w", encoding="utf-8") as f:
         f.write("window.ESQUEMAS = " + json.dumps(catalogo, ensure_ascii=False) + ";\n")
