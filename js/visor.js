@@ -98,8 +98,10 @@
     // El esquema no se puede soltar fuera: si cabe, va centrado; si no, se queda pegado a los bordes.
     tx = w <= t.w ? (t.w - w) / 2 : Math.min(0, Math.max(t.w - w, tx));
     ty = h <= t.h ? (t.h - h) / 2 : Math.min(0, Math.max(t.h - h, ty));
-    lienzo.style.width = it.w + "px"; lienzo.style.height = it.h + "px";
-    lienzo.style.transform = "translate(" + tx + "px," + ty + "px) scale(" + s + ")";
+    // La imagen se maqueta a su tamaño final en vez de escalar una capa grande: así el navegador la reduce
+    // con su filtro de calidad y el texto se ve nítido. Solo se desplaza con transform.
+    lienzo.style.width = w + "px"; lienzo.style.height = h + "px";
+    lienzo.style.transform = "translate(" + tx + "px," + ty + "px)";
     escenario.classList.toggle("ampliado", z > 1.02);
   }
   function ajustar(sinAviso) {
