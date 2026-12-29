@@ -1,0 +1,127 @@
+{
+ "su-29-001": {"bloque": "ambito", "precepto": "Art. 4.f del TREBEP", "correcta": 1, "justificaciones": [
+  "No. El personal funcionario de las entidades locales **sí** se rige por el TREBEP directamente (**art. 2.1**).",
+  "Es esta. El personal **retribuido por arancel** (notarios, registradores) está en la lista del art. 4: el TREBEP solo se le aplica si su ley específica lo dice (**art. 4.f**).",
+  "No. El personal laboral de las universidades públicas se rige por el TREBEP (**art. 2.1**).",
+  "No. El personal estatutario de los servicios de salud tiene su propio régimen (**art. 2.3**), pero no está en la lista del art. 4."]},
+ "su-29-002": {"bloque": "clases", "precepto": "Art. 9.2 del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. Las potestades públicas son **de los funcionarios** (de carrera **o interinos**). Una interina nombrada para una plaza vacante puede hacerlo (**art. 9.2**).",
+  "No. Un laboral fijo no puede ejercer potestades públicas (**art. 9.2**).",
+  "No. Un directivo con contrato laboral tampoco (**art. 9.2**).",
+  "No. No es exclusivo de los de carrera: los **interinos** también son funcionarios (**art. 9.2**)."]},
+ "su-29-003": {"bloque": "clases", "precepto": "Art. 10.1.d del TREBEP", "correcta": 1, "justificaciones": [
+  "No. Quedan más de cuatro meses (**art. 10.1.d**).",
+  "Es esta. Máximo **nueve meses dentro de dieciocho**. Ya usó cuatro, quedan **cinco** (**art. 10.1.d**).",
+  "No. Seis meses superarían el tope de nueve (**art. 10.1.d**).",
+  "No. No hay que esperar dieciocho meses: se cuenta dentro de ese periodo (**art. 10.1.d**)."]},
+ "su-29-004": {"bloque": "clases", "precepto": "Art. 10.4 del TREBEP", "correcta": 3, "justificaciones": [
+  "No. Pasados tres años, ya no puede ser interino (**art. 10.4**).",
+  "No. Ni el mismo ni otro interino: la vacante solo puede ocupar un **funcionario de carrera** (**art. 10.4**).",
+  "No. No un laboral fijo (**art. 10.4**).",
+  "Es esta. Cumplidos **tres años**, termina la interinidad y la vacante **solo** puede cubrirla un **funcionario de carrera** (**art. 10.4**), salvo que el proceso quede desierto."]},
+ "su-29-005": {"bloque": "clases", "precepto": "Art. 10.4 del TREBEP", "correcta": 3, "justificaciones": [
+  "No. No hay compensación en este caso (**art. 10.4**).",
+  "No. Doce mensualidades no se aplica aquí (**art. 10.4**).",
+  "No. Treinta días tampoco (**art. 10.4**).",
+  "Es esta. La Administración formalizó el cese **sin dilación** al cumplirse los tres años, así que **no hay indemnización**. Solo la hay si se supera el plazo (**art. 10.4**)."]},
+ "su-29-006": {"bloque": "clases", "precepto": "Art. 12.3 del TREBEP", "correcta": 2, "justificaciones": [
+  "No. El cese del ministro no es el que manda (**art. 12.3**).",
+  "No. El cese del Subsecretario tampoco: el que firma el nombramiento no es el que importa (**art. 12.3**).",
+  "Es esta. El cese es **libre**, y **en todo caso** cuando cese la **autoridad a la que asesora** (el Secretario de Estado) (**art. 12.3**).",
+  "No. Solo importa la autoridad a quien presta el servicio (**art. 12.3**)."]},
+ "su-29-007": {"bloque": "derechos", "precepto": "Art. 16.3 del TREBEP", "correcta": 1, "justificaciones": [
+  "No. La carrera horizontal es progresar **sin cambiar de puesto** (**art. 16.3.a**).",
+  "Es esta. Ascender en la estructura de puestos por los procedimientos de provisión (concurso, libre designación) es **carrera vertical** (**art. 16.3.b**).",
+  "No. La promoción interna horizontal es pasar a un cuerpo del mismo grupo (**art. 16.3.d**).",
+  "No. La promoción interna vertical es subir de subgrupo o grupo (**art. 16.3.c**)."]},
+ "su-29-008": {"bloque": "provision", "precepto": "Art. 80.4 del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Confianza o asesoramiento especial es lo del personal **eventual**, no lo de libre designación (**art. 12.1**).",
+  "No. No hay permanencia mínima de dos años impuesta por el TREBEP para la libre designación (**art. 80**).",
+  "Es esta. Los puestos de libre designación se pueden cesar **discrecionalmente** (**art. 80.4**), aunque con motivación.",
+  "No. El puesto de procedencia no se reserva: se les asigna otro puesto conforme a la carrera de cada Administración (**art. 80.4**)."]},
+ "su-29-009": {"bloque": "retribuciones", "precepto": "Art. 23.a del TREBEP", "correcta": 2, "justificaciones": [
+  "No. El sueldo no depende del puesto (**art. 23.a**).",
+  "No. Pueden ser de cuerpos distintos del mismo subgrupo (**art. 23.a**).",
+  "Es esta. El **sueldo** depende del **subgrupo o grupo** de clasificación (**art. 23.a**).",
+  "No. Los años de servicio son los **trienios**, no el sueldo (**art. 23.b**)."]},
+ "su-29-010": {"bloque": "retribuciones", "precepto": "Art. 30.2 del TREBEP", "correcta": 3, "justificaciones": [
+  "No. El derecho de huelga no da derecho a cobrar (**art. 30.2**).",
+  "No. Ni siquiera las complementarias (**art. 30.2**).",
+  "No. Ni las básicas (**art. 30.2**).",
+  "Es esta. Quien ejerce la **huelga** **no devenga ni percibe retribuciones** por ese tiempo, y eso no es una sanción (**art. 30.2**)."]},
+ "su-29-011": {"bloque": "negociacion", "precepto": "Arts. 33 y 36.3 del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. En las Mesas negocian las **organizaciones sindicales legitimadas** (no los órganos de representación) (**art. 33.1**).",
+  "No. Las Juntas de Personal no negocian en la Mesa. Son órganos de representación (**art. 33.1**).",
+  "No. Los Comités de Empresa tampoco (**art. 33.1**).",
+  "No. Ni Juntas ni Comités (**art. 33.1**)."]},
+ "su-29-012": {"bloque": "negociacion", "precepto": "Art. 35.4 del TREBEP", "correcta": 2, "justificaciones": [
+  "No. El máximo es mayor que diez (**art. 35.4**).",
+  "No. Doce no es el límite (**art. 35.4**).",
+  "Es esta. **Ninguna de las partes** puede superar **quince miembros** (**art. 35.4**).",
+  "No. Treinta serían los de las dos partes juntas (15 + 15), pero la pregunta es por **cada parte** (**art. 35.4**)."]},
+ "su-29-013": {"bloque": "negociacion", "precepto": "Art. 45 del TREBEP", "correcta": 1, "justificaciones": [
+  "No. La propuesta del mediador no vincula (**art. 45**).",
+  "Es esta. Si una parte pide mediación, la otra **debe aceptarla**, pero la propuesta del mediador se puede **aceptar o rechazar libremente** (**art. 45**).",
+  "No. La propuesta no vincula a nadie, ni siquiera al que la pidió (**art. 45**).",
+  "No. La mediación solicitada por una parte es **obligatoria** para la otra (**art. 45**)."]},
+ "su-29-014": {"bloque": "negociacion", "precepto": "Art. 38 del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. Si la validez depende de la **aprobación expresa y formal** del Consejo de Ministros (o del órgano de gobierno), es un **Acuerdo** (**art. 38.3**).",
+  "No. El Pacto se aplica **directamente** al personal, sin necesitar aprobación (**art. 38.2**).",
+  "No. Convenio colectivo es del personal laboral (**art. 32**).",
+  "No. Una instrucción no es resultado de una negociación (**art. 38**)."]},
+ "su-29-015": {"bloque": "negociacion", "precepto": "Art. 33.1 del TREBEP", "correcta": 1, "justificaciones": [
+  "No. La obligatoriedad es uno de los principios (**art. 33.1**).",
+  "Es esta. La **igualdad de oportunidades** no está entre los principios de la negociación (**art. 33.1**). Son: legalidad, cobertura presupuestaria, obligatoriedad, buena fe, publicidad y transparencia.",
+  "No. La cobertura presupuestaria es un principio (**art. 33.1**).",
+  "No. La buena fe negocial es un principio (**art. 33.1**)."]},
+ "su-29-016": {"bloque": "representacion", "precepto": "Art. 39.5 del TREBEP", "correcta": 1, "justificaciones": [
+  "No. 21 son los de la franja de 751 a 1.000 (**art. 39.5**).",
+  "Es esta. Con más de 1.000 funcionarios son dos por cada mil o fracción, **máximo 75**. Con 39.280 saldrían 80, así que se queda en **75** (**art. 39.5**).",
+  "No. 97 supera el máximo (**art. 39.5**).",
+  "No. 99 es el resultado de aplicar mal la escala sin el tope (**art. 39.5**)."]},
+ "su-29-017": {"bloque": "representacion", "precepto": "Art. 40.1 del TREBEP y art. 95.2 del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. Hay que informar a la Junta de las sanciones por **faltas muy graves**. Amenazar para impedir la huelga es muy grave (**art. 95.2.l**).",
+  "No. Abusar de la autoridad con un subordinado es falta **grave** (**art. 7.1.b del RD 33/1986**).",
+  "No. Alterar gravemente el funcionamiento no es muy grave en el TREBEP (**art. 95**).",
+  "No. No se informa de todas las sanciones: solo de las de faltas **muy graves** (**art. 40.1**)."]},
+ "su-29-018": {"bloque": "representacion", "precepto": "Art. 40.1 y 39.2 del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Colegiadamente actúa la **Junta de Personal**, no los Delegados (**art. 39.2**).",
+  "No. Tampoco por mayoría absoluta (**art. 39.2**).",
+  "Es esta. Los Delegados de Personal ejercen su representación **conjunta y mancomunadamente** (**art. 39.2**).",
+  "No. Sí tienen legitimación para ejercer acciones legales (**art. 40.1**)."]},
+ "su-29-019": {"bloque": "representacion", "precepto": "Art. 41.1.e del TREBEP", "correcta": 1, "justificaciones": [
+  "No. La garantía dura también después del mandato (**art. 41.1.e**).",
+  "Es esta. Durante el **mandato y el año siguiente** (**art. 41.1.e**), salvo si se extingue por revocación o dimisión.",
+  "No. Dos años es más de lo que dice el artículo (**art. 41.1.e**).",
+  "No. Tres años tampoco (**art. 41.1.e**)."]},
+ "su-29-020": {"bloque": "representacion", "precepto": "Arts. 39.2 y 41.1.d del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Veinte horas es para unidades de 101 a 250 funcionarios (**art. 41.1.d**).",
+  "No. Además las horas sí son retribuidas como trabajo efectivo (**art. 41.1.d**).",
+  "Es esta. Hay delegados en unidades de menos de 50 funcionarios. Hasta 100 funcionarios son **15 horas** mensuales, **dentro de la jornada y retribuidas** (**art. 41.1.d**).",
+  "No. Se puede determinar: los delegados solo existen en unidades de hasta 49 (**art. 39.2**)."]},
+ "su-29-021": {"bloque": "representacion", "precepto": "Arts. 39.2 y 44.c del TREBEP", "correcta": 3, "justificaciones": [
+  "No. Los grupos de electores sí pueden presentar candidaturas (**art. 44.c**).",
+  "No. Con tres delegados el grupo necesita más de tres firmas (**art. 44.c**).",
+  "No. Seis no llega al triple de los tres delegados (**art. 44.c**).",
+  "Es esta. Con 35 funcionarios se eligen **tres Delegados** (**art. 39.2**). El grupo de electores debe ser al menos el **triple** de los miembros a elegir: **nueve** (**art. 44.c**)."]},
+ "su-29-022": {"bloque": "representacion", "precepto": "Art. 44.d del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Listas cerradas y mayoritario no es la combinación de ninguno (**art. 44.d**).",
+  "No. Esa combinación es la de la **Junta de Personal** (**art. 44.d**).",
+  "Es esta. Los **Delegados** se eligen por **listas abiertas** y sistema **mayoritario** (**art. 44.d**). La Junta usa listas cerradas y proporcional corregido.",
+  "No. Listas abiertas y proporcional corregido no existe (**art. 44.d**)."]},
+ "su-29-023": {"bloque": "representacion", "precepto": "Art. 42 del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. **Cuatro años**, con posibilidad de reelección (**art. 42**).",
+  "No. Sí pueden ser reelegidos (**art. 42**).",
+  "No. Son cuatro años, no cinco (**art. 42**).",
+  "No. Ni cinco años ni sin reelección (**art. 42**)."]},
+ "su-29-024": {"bloque": "representacion", "precepto": "Art. 46.1 del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Los propios empleados también pueden convocarla (**art. 46.1.d**).",
+  "No. Tampoco solo los sindicatos (**art. 46.1**).",
+  "Es esta. Los empleados pueden convocar si son al menos el **40 %** del colectivo convocado. De 30, el 40 % son **12** (**art. 46.1.d**).",
+  "No. Quince es el 50 %, más de lo exigido (**art. 46.1.d**)."]},
+ "su-29-025": {"bloque": "representacion", "precepto": "Art. 46.2 del TREBEP", "correcta": 3, "justificaciones": [
+  "No. Sí se puede celebrar en horas de trabajo si hay acuerdo (**art. 46.2**).",
+  "No. Está al revés: la regla es fuera de horas, y con acuerdo se puede dentro (**art. 46.2**).",
+  "No. No siempre fuera de horas: se puede acordar lo contrario (**art. 46.2**).",
+  "Es esta. Con carácter **general**, las reuniones en el centro de trabajo se autorizan **fuera de las horas de trabajo**, salvo acuerdo con el órgano de personal (**art. 46.2**)."]}
+}

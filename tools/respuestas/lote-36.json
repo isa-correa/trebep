@@ -1,0 +1,217 @@
+{
+ "su-31-001": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Servicios especiales es para altos cargos, Gobierno, misiones internacionales... no para cambiar de Administración (**art. 87**).",
+   "No. Esa excedencia es para quien pasa a otro puesto del sector público sin ser destino por concurso de otra Administración (**art. 89.1**).",
+   "Es esta. Quien obtiene destino en **otra Administración** por **concurso, libre designación o transferencia** queda en **servicio en otras Administraciones Públicas** (**art. 88.1**).",
+   "No. La excedencia por interés particular es voluntaria y pedida por el funcionario, no se declara así (**art. 89.2**)."
+  ]
+ },
+ "su-31-002": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En **expectativa de destino** no hay puesto reservado: se espera a que se le dé uno (**RD 365/1995**).",
+   "No. La **agrupación familiar** no da reserva de puesto (**art. 89.3**).",
+   "No. En servicio en otras Administraciones no se habla de reserva de puesto (**art. 88**).",
+   "Es esta. La excedencia por **cuidado de familiares** da **reserva de puesto**: dos años del mismo puesto y después uno equivalente (**art. 89.4**)."
+  ]
+ },
+ "su-31-003": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.a del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Un puesto de Subdirector General Adjunto es un puesto administrativo normal (servicio activo) (**art. 87.1**).",
+   "No. Subdirector General es un puesto de la Administración: servicio activo (**art. 87.1**).",
+   "No. Secretario de una Secretaría de Estado es un puesto de la Administración: servicio activo (**art. 87.1**).",
+   "Es esta. Ser nombrado **miembro del gobierno de una comunidad autónoma** (consejero) lleva a **servicios especiales** (**art. 87.1.a y art. 4.c del RD 365/1995**)."
+  ]
+ },
+ "su-31-004": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.g del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Obtener por concurso un puesto en el Tribunal de Cuentas no lleva a servicios especiales: sigue en **servicio activo** (**art. 87.1.d**).",
+   "Es esta. Ser designado para el **Consejo de Justicia** de una comunidad autónoma es causa de **servicios especiales** (**art. 87.1.g**).",
+   "No. La misión internacional debe ser **superior a seis meses**, y la de Elena dura seis (**art. 87.1.b**).",
+   "No. Un puesto directivo por libre designación en un ministerio sigue siendo servicio activo (**art. 87.1**)."
+  ]
+ },
+ "su-31-005": {
+  "bloque": "situaciones",
+  "precepto": "Art. 88.1 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quien **ingresa por proceso selectivo en un cuerpo propio** de otra Administración queda en **excedencia voluntaria por prestación de servicios en el sector público** (**art. 89.1**), no en servicio en otras Administraciones (**art. 88.1**).",
+   "No. Obtener destino por concurso en otra Administración sí es servicio en otras Administraciones (**art. 88.1**).",
+   "No. Por libre designación también (**art. 88.1**).",
+   "No. Por transferencia también (**art. 88.1**)."
+  ]
+ },
+ "su-31-006": {
+  "bloque": "rd365",
+  "precepto": "Art. 14.3 del RD 365/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Debe pedir el reingreso **antes de que termine** la excedencia. Si no lo hace, se le declara de oficio en **excedencia voluntaria por interés particular** (**art. 14.3**).",
+   "No. No se exige pedirlo con un mes de antelación (**art. 14.3**).",
+   "No. Si espera a que acabe, ya es tarde (**art. 14.3**).",
+   "No. Dentro del mes siguiente es tarde (**art. 14.3**)."
+  ]
+ },
+ "su-31-007": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1.i del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Pasa a servicios especiales por defecto, no a servicio activo (**art. 87.1.i**).",
+   "No. Está invertido: la regla es servicios especiales (**art. 87.1.i**).",
+   "Es esta. Designado **personal eventual**, pasa a **servicios especiales**, salvo que opte por **permanecer en servicio activo** (**art. 87.1.i**).",
+   "No. No es continuar en servicios especiales: viene de servicio activo (**art. 87.1.i**)."
+  ]
+ },
+ "su-31-008": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.5 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Seis meses son solo el primer tramo (**art. 89.5**).",
+   "No. Doce meses no es el máximo (**art. 89.5**).",
+   "Es esta. **Seis meses** de reserva, prorrogables de **tres en tres** por actuaciones judiciales, hasta un máximo de **dieciocho** (**art. 89.5**).",
+   "No. Veinticuatro supera el máximo (**art. 89.5**)."
+  ]
+ },
+ "su-31-009": {
+  "bloque": "situaciones",
+  "precepto": "Art. 89.4 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La excedencia por cuidado de hijo dura **hasta tres años desde el nacimiento**, no desde que se pide. Nació el 18-8-2025: hasta el **17-8-2028** (**art. 89.4**).",
+   "No. Dos años no es el máximo (**art. 89.4**).",
+   "No. Se cuenta desde el nacimiento, no desde el 3 de febrero de 2026 (**art. 89.4**).",
+   "No. Tres años desde el inicio de la excedencia sería contar mal el origen (**art. 89.4**)."
+  ]
+ },
+ "su-31-010": {
+  "bloque": "situaciones",
+  "precepto": "Art. 87.1 del TREBEP y art. 3 del RD 365/1995",
+  "correcta": 2,
+  "justificaciones": [
+   "No. En **adscripción provisional** se sigue en servicio activo (**art. 3 del RD 365/1995**).",
+   "No. Tras la primera fase de **reasignación de efectivos** se sigue en servicio activo (**art. 3 del RD 365/1995**).",
+   "Es esta. El **reservista voluntario** activado para servir en las Fuerzas Armadas está en **servicios especiales** (**art. 87.1.l**).",
+   "No. El concejal con **dedicación no exclusiva** sigue en servicio activo (**art. 3 del RD 365/1995**)."
+  ]
+ },
+ "su-32-001": {
+  "bloque": "disciplina",
+  "precepto": "Art. 7.1.f del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las muy graves son otras, y romper el escáner no está entre ellas (**art. 6 del RD 33/1986**).",
+   "Es esta. **Causar daños graves** en locales, material o documentos del servicio es falta **grave** (**art. 7.1.f del RD 33/1986**).",
+   "No. Los daños son graves, así que no es leve (**art. 8 del RD 33/1986**)."
+  ]
+ },
+ "su-32-002": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La **separación** es solo para faltas muy graves (**art. 15**).",
+   "Es esta. Para una falta **grave**: **suspensión de funciones hasta tres años** o **traslado** con cambio de residencia (un año) (**art. 16**). Dos años cabe.",
+   "No. Tres años de traslado es de las muy graves (**art. 15**).",
+   "No. El apercibimiento es solo para las **leves** (**art. 17**)."
+  ]
+ },
+ "su-32-003": {
+  "bloque": "rd33",
+  "precepto": "Art. 8.a y 7.1.l del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No llega a muy grave (**art. 6**).",
+   "No. Para ser **grave**, el incumplimiento del horario debe llegar a **diez horas al mes** y ella solo acumula ocho (**art. 7.1.l**).",
+   "Es esta. Incumplir el horario sin llegar a diez horas al mes es falta **leve** (**art. 8.a**)."
+  ]
+ },
+ "su-32-004": {
+  "bloque": "rd33",
+  "precepto": "Arts. 14.e y 17 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La separación es para faltas muy graves (**art. 15**).",
+   "No. La suspensión de funciones es para graves y muy graves (**art. 16**).",
+   "No. El traslado es para graves y muy graves (**art. 16**).",
+   "Es esta. Las faltas **leves** solo se sancionan con **apercibimiento** (**art. 17 y art. 14.e**). Las ocho horas no hechas se descuentan de la nómina, pero eso no es sanción (**art. 30.1 del TREBEP**)."
+  ]
+ },
+ "su-32-005": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.f del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **negligencia en la custodia de secretos oficiales** que provoca su difusión es falta **muy grave**, aunque no haya intención (**art. 95.2.f**).",
+   "No. No es solo grave (**art. 95.2.f**).",
+   "No. No es leve (**art. 95.2.f**)."
+  ]
+ },
+ "su-32-006": {
+  "bloque": "rd33",
+  "precepto": "Arts. 15 y 16 del RD 33/1986",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El despido disciplinario es del personal **laboral**, no del funcionario (**art. 96 del TREBEP**).",
+   "No. La suspensión de funciones en las muy graves es de **tres a seis años**, no de dos (**art. 16**).",
+   "Es esta. Entre las sanciones por falta **muy grave** está el **traslado** con cambio de residencia, sin poder volver a la localidad de origen en **tres años** (**art. 15**).",
+   "No. La sanción se llama **suspensión de funciones**, no 'de empleo y sueldo' (**art. 16**)."
+  ]
+ },
+ "su-32-007": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2.d del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Adoptar acuerdos manifiestamente ilegales** que causen perjuicio grave es falta **muy grave** (**art. 95.2.d**).",
+   "No. Supera lo grave: perjuicio muy grave (**art. 95.2.d**).",
+   "No. No es leve (**art. 95.2.d**)."
+  ]
+ },
+ "su-32-008": {
+  "bloque": "rd33",
+  "precepto": "Arts. 15 y 16 del RD 33/1986",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El despido disciplinario es del personal laboral (**art. 96 del TREBEP**).",
+   "No. Dos años de suspensión es menos que el mínimo de las muy graves (tres) (**art. 16**).",
+   "No. El traslado de un año es sanción de **faltas graves** (**art. 16**).",
+   "Es esta. Para faltas **muy graves** la suspensión de funciones va de **tres a seis años**, y cuatro está en ese tramo (**art. 16**)."
+  ]
+ },
+ "su-32-009": {
+  "bloque": "rd33",
+  "precepto": "Art. 7.1.g del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es muy grave (**art. 6**).",
+   "Es esta. **Intervenir en un procedimiento** cuando concurre una causa de **abstención** (aquí, parentesco) es falta **grave** (**art. 7.1.g**).",
+   "No. No es leve (**art. 8**)."
+  ]
+ },
+ "su-32-010": {
+  "bloque": "rd33",
+  "precepto": "Art. 16 del RD 33/1986",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La separación del servicio es solo para las muy graves (**art. 15**).",
+   "Es esta. Para una falta **grave**: suspensión de funciones **hasta tres años** o traslado de un año (**art. 16**). Dos años es válido.",
+   "No. Tres años de traslado es de las muy graves (**art. 15**).",
+   "No. El apercibimiento es solo para las leves (**art. 17**)."
+  ]
+ }
+}

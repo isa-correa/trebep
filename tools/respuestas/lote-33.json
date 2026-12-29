@@ -1,0 +1,161 @@
+{
+ "su-24-001": {"bloque": "rd364", "precepto": "Art. 70.2 y 70.3 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. El 14 no es de este cuerpo y el mínimo del intervalo no se regala. El grado **se consolida con el tiempo** (**art. 70.2**).",
+  "No. El 16 es el mínimo del intervalo del C1, pero eso no da ningún grado por sí solo (**art. 70.2**).",
+  "No. El 17 será su grado **inicial**, pero solo cuando pasen **dos años** en el puesto. El primer día todavía no lo tiene (**art. 70.2 y 70.3**).",
+  "Es esta. El día que toma posesión **empieza a consolidar**, pero **todavía no tiene ninguno**. Hacen falta dos años seguidos o tres con interrupciones (**art. 70.2**)."]},
+ "su-24-002": {"bloque": "rd364", "precepto": "Art. 70.3 del RD 364/1995", "correcta": 1, "justificaciones": [
+  "No. El 16 sería si hubiera pasado a un puesto de **nivel 16 por su voluntad**. Aquí sube a uno mejor (**art. 70.3**).",
+  "Es esta. El grado inicial es **necesariamente** el nivel del primer puesto (17), salvo que se baje voluntariamente a otro menor (**art. 70.3**). Marcos sube al 20, así que sigue siendo el 17.",
+  "No. El 18 no es su primer puesto (**art. 70.3**).",
+  "No. El 20 es el nivel del segundo puesto. El inicial es el del **primero** (**art. 70.3**)."]},
+ "su-24-003": {"bloque": "rd364", "precepto": "Art. 70.2 del RD 364/1995", "correcta": 1, "justificaciones": [
+  "No. El día de la toma de posesión solo empieza el cómputo (**art. 70.2**).",
+  "Es esta. Dos años desde el **1 de febrero de 2017**. El cambio de puesto de mayo no interrumpe nada, y el tiempo en el nivel 20 también cuenta para el 17 (**art. 70.2 y 70.5**).",
+  "No. Un año de más: son dos años, no tres (**art. 70.2**).",
+  "No. El cómputo empieza con el **primer** puesto, no con el segundo (**art. 70.2**)."]},
+ "su-24-004": {"bloque": "rd364", "precepto": "Art. 70.2 del RD 364/1995", "correcta": 2, "justificaciones": [
+  "No. El 17 ya lo tiene. Ahora toca el siguiente (**art. 70.2**).",
+  "No. Se sube de **dos en dos**, y desde el 17 dos niveles son el 19, no el 18 (**art. 70.2**).",
+  "Es esta. Está en un puesto de nivel 20, tres niveles más. **Máximo dos niveles cada dos años**: pasa al **19** (**art. 70.2**), aunque nunca haya ocupado un puesto 19.",
+  "No. No puede saltar tres niveles de golpe (**art. 70.2**)."]},
+ "su-24-005": {"bloque": "rd364", "precepto": "Art. 70.2 del RD 364/1995", "correcta": 1, "justificaciones": [
+  "No. Esa fecha es la del **grado inicial**, el 17 (**art. 70.2**).",
+  "Es esta. Consolida el 17 el 1-2-2019. Desde esa fecha cuenta **otros dos años**, así que el 19 llega el **1-2-2021** (**art. 70.2**).",
+  "No. Dos años desde el cambio al puesto 20 (2-5-2017) no sirven: ese tiempo ya se gastó en el grado inicial. El siguiente escalón se cuenta desde que se consolida el anterior (**art. 70.2**).",
+  "No. El cómputo no se reinicia con el cambio de puesto: son dos años desde el 1-2-2019 (**art. 70.2**)."]},
+ "su-24-006": {"bloque": "rd364", "precepto": "Art. 70.2 del RD 364/1995", "correcta": 1, "justificaciones": [
+  "No. Puede llegar al 20, que es el nivel de su puesto (**art. 70.2**).",
+  "Es esta. Dos techos: el nivel del **puesto que desempeña** (20) y el **intervalo del cuerpo** (hasta el 22). Manda el más bajo: el **20** (**art. 70.2**).",
+  "No. El 21 está por encima del puesto (**art. 70.2**).",
+  "No. El 22 es el techo del cuerpo, pero su puesto es de nivel 20. Para el 22 necesita un puesto 22 (**art. 70.2**)."]},
+ "su-24-007": {"bloque": "rd364", "precepto": "Art. 70.2 del RD 364/1995", "correcta": 2, "justificaciones": [
+  "No. En esa fecha consolida el **19**, no el 20 (**art. 70.2**).",
+  "No. Antes de esa fecha pasa un año de menos: hacen falta dos años (**art. 70.2**).",
+  "Es esta. Consolida el 19 el 1-2-2021. Aunque solo le falte **un nivel**, tiene que esperar **otros dos años**: el 20 el **1-2-2023** (**art. 70.2**).",
+  "No. El 2 de mayo de 2019 no es ninguna fecha de consolidación (**art. 70.2**)."]},
+ "su-24-008": {"bloque": "rd364", "precepto": "Art. 70.4 del RD 364/1995", "correcta": 0, "justificaciones": [
+  "Es esta. Si cambia el nivel del puesto mientras se ocupa, el tiempo se cuenta con el **nivel más alto** en que haya estado clasificado (**art. 70.4**).",
+  "No. Es al revés: se usa el más **alto**, no el más bajo (**art. 70.4**).",
+  "No. No se cuenta cada tramo con su nivel: se cuenta todo con el **más alto** (**art. 70.4**).",
+  "No. Sí se puede modificar el nivel de un puesto que se está desempeñando (**art. 70.4**)."]},
+ "su-24-009": {"bloque": "rd364", "precepto": "Art. 70.4 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. No se empieza a contar desde la reclasificación (**art. 70.4**).",
+  "No. No hay que esperar otros dos años desde la reclasificación (**art. 70.4**).",
+  "No. El 1-2-2023 es cuando consolidó el 20, no el 22 (**art. 70.2**).",
+  "Es esta. Todo el tiempo en ese puesto (desde mayo de 2017) se cuenta ya como nivel 22. Sube de dos en dos: 17 el 1-2-2019, 19 el 1-2-2021, 21 el 1-2-2023 y 22 el **1-2-2025** (**arts. 70.2 y 70.4**)."]},
+ "su-24-010": {"bloque": "rd364", "precepto": "Art. 70.11 del RD 364/1995", "correcta": 1, "justificaciones": [
+  "No. El Secretario de Estado no lo reconoce (**art. 70.11**).",
+  "Es esta. Lo reconoce el **Subsecretario del Departamento** donde presta servicios (**art. 70.11**), por resolución, que comunica al Registro Central de Personal en **tres días hábiles**.",
+  "No. Función Pública no lo reconoce, solo se le comunica por el Registro Central (**art. 70.11**).",
+  "No. El Director General de la Función Pública no es el competente (**art. 70.11**)."]},
+
+ "su-25-001": {"bloque": "rd364", "precepto": "Art. 70.2 y 70.3 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. El 16 no es el nivel de su puesto. Ni siquiera tiene un grado consolidado todavía (**art. 70.2**).",
+  "No. El 18 se consolida con el tiempo, no por tomar posesión (**art. 70.2**).",
+  "No. El 15 no pertenece al intervalo del C1 (16 a 22) (**art. 71**).",
+  "Es esta. El día de toma de posesión **empieza a consolidar** y todavía no tiene grado alguno (**art. 70.2**)."]},
+ "su-25-002": {"bloque": "rd364", "precepto": "Art. 70.3 del RD 364/1995", "correcta": 0, "justificaciones": [
+  "Es esta. Baja **voluntariamente** del 18 al 16 por concurso antes de consolidar el inicial: su grado inicial es el **16** (**art. 70.3**).",
+  "No. El 17 no es el nivel de ninguno de sus puestos (**art. 70.3**).",
+  "No. El 18 sería si no hubiera bajado voluntariamente a otro puesto (**art. 70.3**).",
+  "No. El 20 es mucho más alto que cualquiera de sus puestos de ingreso (**art. 70.3**)."]},
+ "su-25-003": {"bloque": "rd364", "precepto": "Art. 70.2 y 70.5 del RD 364/1995", "correcta": 1, "justificaciones": [
+  "No. Ese es el día de toma de posesión: aún no han pasado dos años (**art. 70.2**).",
+  "Es esta. Cuentan **dos años desde el primer puesto** (10-9-2016). El tiempo en el nivel 18 también sirve para el grado 16, así que lo consolida el **10-9-2018** (**art. 70.2 y 70.5**).",
+  "No. Esa fecha es la del segundo puesto. No reinicia el cómputo (**art. 70.2**).",
+  "No. No cuenta dos años desde el concurso (**art. 70.2**)."]},
+ "su-25-004": {"bloque": "rd364", "precepto": "Art. 70.2 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. Conserva el 16, que es el que ya tiene, pero no consolida uno nuevo (**art. 70.2**).",
+  "No. El 18 no es el nivel de su puesto (nivel 16) (**art. 70.2**).",
+  "No. El 20 está por encima del nivel de su puesto (**art. 70.2**).",
+  "Es esta. Su puesto es de nivel 16 y su grado ya es 16. El **techo** es el nivel del puesto: no puede consolidar más (**art. 70.2**)."]},
+ "su-25-005": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. El 16 ya lo tiene. No es un grado nuevo (**art. 70.6**).",
+  "No. En comisión de servicios **no se consolida nada** (**art. 70.6**).",
+  "No. Aunque lleve dos años en el nivel 18, durante la comisión no consolida (**art. 70.6**).",
+  "Es esta. Una vez consolidado el grado inicial, la **comisión no consolida por sí sola**. Solo cuenta después, si obtiene ese puesto o uno de nivel igual o superior con carácter **definitivo** (**art. 70.6**)."]},
+ "su-25-006": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 1, "justificaciones": [
+  "No. En ese momento solo llevaba **un año** en comisión (desde 18-8-2024) (**art. 70.6**).",
+  "Es esta. Al obtener ese mismo puesto por concurso, el año en comisión **cuenta**. Falta otro año: el **18-8-2026** consolida el 18 (**art. 70.6**).",
+  "No. Contando el año de comisión, no hacen falta dos años más (**art. 70.6**).",
+  "No. El 10-9-2018 es cuando consolidó el 16, no el 18 (**art. 70.2**)."]},
+ "su-25-007": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 1, "justificaciones": [
+  "No. El puesto definitivo es de nivel 17, inferior al 18 de la comisión: sirve para el 17, no para el 18 (**art. 70.6**).",
+  "Es esta. Definitivo 17: **inferior** al de la comisión (18), pero **superior** a su grado (16). El tiempo de comisión cuenta para el **17** (**art. 70.6**).",
+  "No. Sí cuenta, porque el 17 supera su grado consolidado (**art. 70.6**).",
+  "No. No es solo para el grado inicial: también se aplica una vez consolidado (**art. 70.6**)."]},
+ "su-25-008": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. Aunque obtuviera luego ese puesto, la pregunta es por lo que ocurre al volver al 16 (**art. 70.6**).",
+  "No. La condición es de nivel igual o superior y siempre **superior al grado consolidado** (**art. 70.6**).",
+  "No. El 'u otro de igual o superior nivel' vale, pero ella retorna a un puesto de nivel 16 (**art. 70.6**).",
+  "Es esta. Vuelve a su puesto de nivel 16, **igual que su grado**. No obtiene un definitivo mejor, así que la comisión **no cuenta** (**art. 70.6**)."]},
+
+ "su-26-001": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. En comisión de servicios no se consolida (**art. 70.6**).",
+  "No. Dos años en comisión no bastan para consolidar el 20 (**art. 70.6**).",
+  "No. Ni siquiera el 19: sin puesto definitivo no se consolida nada (**art. 70.6**).",
+  "Es esta. Ya tiene el 18 consolidado. Sigue en **comisión**: no consolida nada hasta obtener un puesto definitivo de nivel superior a su grado (**art. 70.6**)."]},
+ "su-26-002": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 2, "justificaciones": [
+  "No. El 21 es el nivel del puesto, pero no consolida de golpe (**art. 70.2**).",
+  "No. El 21 no es el siguiente escalón y la fecha tampoco (**art. 70.2**).",
+  "Es esta. Definitivo de nivel 21, **superior** al de la comisión (20): el tiempo de comisión cuenta para el **20**. Con grado 18 y dos años desde el 15-8-2021, lo consolida el **15-8-2023** (**art. 70.2 y 70.6**).",
+  "No. Los dos años se cuentan desde el 15-8-2021, no desde que obtiene el puesto (**art. 70.6**)."]},
+ "su-26-003": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 0, "justificaciones": [
+  "Es esta. Libre designación nivel 19: **inferior** al de la comisión (20) y **superior** al grado (18). El tiempo cuenta para el **19**, desde el 15-8-2023 (**art. 70.6**).",
+  "No. Los dos años se cuentan desde el inicio de la comisión (15-8-2021), no desde el cambio (**art. 70.6**).",
+  "No. El 20 no se consolida: el puesto definitivo es de nivel 19 (**art. 70.6**).",
+  "No. Ni el grado ni la fecha son esos (**art. 70.6**)."]},
+ "su-26-004": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. Sin puesto definitivo, la comisión no se cuenta (**art. 70.6**).",
+  "No. Tampoco el 19 (**art. 70.6**).",
+  "No. Ya tiene el 18: no es un grado nuevo (**art. 70.6**).",
+  "Es esta. Vuelve al nivel 18, **igual que su grado**. No hay puesto definitivo superior, así que **no consolida nada** (**art. 70.6**)."]},
+
+ "su-27-001": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 0, "justificaciones": [
+  "Es esta. Definitivo de nivel 20, **superior** al de la comisión (18): el tiempo cuenta para el **18**. Dos años desde el 15-5-2023: lo consolida el **15-5-2025** (**art. 70.6**).",
+  "No. Los dos años se cuentan desde el inicio de la comisión (**art. 70.6**).",
+  "No. El 20 no se consolida de golpe: máximo dos niveles cada dos años, y de la comisión sale el 18 (**art. 70.2**).",
+  "No. Ni el grado ni la fecha son esos (**art. 70.6**)."]},
+ "su-27-002": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. No consolida el 18 por la comisión (**art. 70.6**).",
+  "No. Ya tiene el 16: no es un grado nuevo (**art. 70.6**).",
+  "No. No hay interrupción que retrase fechas: simplemente la comisión no cuenta (**art. 70.6**).",
+  "Es esta. Vuelve a su puesto de nivel 16, **igual que su grado**. Sin definitivo superior, **no consolida nada** (**art. 70.6**)."]},
+ "su-27-003": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 0, "justificaciones": [
+  "Es esta. Concurso nivel 17: **inferior** al de la comisión (18) y **superior** al grado (16). El tiempo cuenta para el **17**, desde el **15-5-2025** (**art. 70.6**).",
+  "No. El 18 solo si el definitivo fuera de nivel 18 o más (**art. 70.6**).",
+  "No. No se empieza a contar desde el concurso (**art. 70.6**).",
+  "No. Los dos años se cuentan desde el inicio de la comisión (**art. 70.6**)."]},
+ "su-27-004": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. Su grado es el 16, no cambia (**art. 70.6**).",
+  "No. En comisión no consolida: ni el 18 (**art. 70.6**).",
+  "No. Ni siquiera el 19 (**art. 70.6**).",
+  "Es esta. Sigue en comisión: **no consolida nada**, aunque lleve dos años en un puesto de nivel 19 (**art. 70.6**)."]},
+
+ "su-28-001": {"bloque": "rd364", "precepto": "Art. 70.2 y 70.3 del RD 364/1995", "correcta": 0, "justificaciones": [
+  "Es esta. El 16 el **7-3-2019** (inicial, a los dos años). El tiempo en el nivel 18 ya se gastó en el inicial. Desde esa fecha cuenta otros dos años: el 18 el **7-3-2021** (**art. 70.2 y 70.3**).",
+  "No. El 18 no puede consolidarse el 4-1-2020: dos años después del 7-3-2019 son el 7-3-2021 (**art. 70.2**).",
+  "No. El 18 no puede ser el 7-3-2020 (**art. 70.2**).",
+  "No. Empieza por el 16, no por el 18 (**art. 70.3**)."]},
+ "su-28-002": {"bloque": "rd364", "precepto": "Art. 70.6 del RD 364/1995", "correcta": 0, "justificaciones": [
+  "Es esta. Para el **grado inicial** cuenta igual el tiempo provisional que el definitivo. El 16 el **7-3-2026**, aunque esté en comisión (**art. 70.6**).",
+  "No. El grado inicial es el del primer puesto (16) (**art. 70.3**).",
+  "No. El 18 no se consolida por la comisión (**art. 70.6**).",
+  "No. Para el grado inicial no hace falta ser definitivo (**art. 70.6**)."]},
+ "su-28-003": {"bloque": "rd364", "precepto": "Art. 70.2 del RD 364/1995", "correcta": 3, "justificaciones": [
+  "No. Tres años no alcanzan: 2 + 2 + 2 hacen falta (**art. 70.2**).",
+  "No. Cuatro años dan el 18, no el 19 (**art. 70.2**).",
+  "No. Cinco años no son un múltiplo de dos años (**art. 70.2**).",
+  "Es esta. 2 años: el **16** (inicial). 4 años: el **18**. 6 años: el **19**. De dos en dos como máximo, y el último escalón también espera dos años (**art. 70.2**)."]},
+ "su-28-004": {"bloque": "rd364", "precepto": "Art. 70.10 del RD 364/1995 y art. 89.4 del TREBEP", "correcta": 3, "justificaciones": [
+  "No. La excedencia por cuidado de familiares **no interrumpe** la consolidación (**art. 70.10**).",
+  "No. No hay que reingresar para consolidar (**art. 70.10**).",
+  "No. No hace falta esperar a reingresar (**art. 70.10**).",
+  "Es esta. La excedencia por cuidado de familiares **cuenta** como servicio. Le faltaban seis meses para los dos años y se cumplen durante la excedencia (**art. 70.10 y art. 89.4 TREBEP**)."]},
+ "su-28-005": {"bloque": "rd364", "precepto": "Art. 70.3 del RD 364/1995", "correcta": 0, "justificaciones": [
+  "Es esta. Tomó posesión en el 18 el 7-3-2023 y a los dos años (**7-3-2025**) consolida el 18. Después baja voluntariamente al 16, pero **conserva** el 18 (**art. 70.3**).",
+  "No. El grado inicial es el 18, no el 16 (**art. 70.3**).",
+  "No. La fecha es a los dos años del primer puesto, no del concurso (**art. 70.2**).",
+  "No. El 16 no es su grado: el inicial es el 18 (**art. 70.3**)."]}
+}
