@@ -333,7 +333,7 @@ def main():
         if len(pdfs) != 1:
             sys.exit("Falta la hoja %s (o hay más de una) en %s" % (n, carpeta))
         w, h = convertir(pdfs[0], os.path.join(salida, eid + "-1.webp"))
-        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=16" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
+        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=17" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
         if rd(arts):
             catalogo[eid]["rd"] = compactar(rd(arts))
         for clave, pre in (("rd33", "RD33:"), ("rd364", "RD364:"), ("rd364da", "RD364:DA:"), ("d315", "DEC315:"), ("da", "DA:")):
