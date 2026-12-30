@@ -30,6 +30,15 @@ from marcas import citas, _specs, _toca  # artículos que cita un precepto y có
 ANCHO = 2400          # píxeles de ancho: suficiente para acercar el zoom sin ver borroso
 MAX_POR_PREGUNTA = None  # sin tope: el visor recorre todas las hojas deslizando
 CUADROS = {"t21-cuadro-figuras"}  # hojas que se ofrecen siempre que encajen
+CUADRO_FIGURAS = "t21-cuadro-figuras"
+# Las figuras del cuadro: redistribución, reasignación, cambio de adscripción, reingreso, adscripción provisional,
+# comisión de servicios, cooperación internacional, atribución temporal, movilidad por salud o violencia de género.
+FIGURAS = re.compile(r"redistribuci|reasignaci|cambio de adscripci|adscripci[oó]n provisional|adscrit\w* provisionalmente|"
+                     r"comisi[oó]n de servicios|cooperaci[oó]n internacional|atribuci[oó]n temporal|movilidad por (?:causa de )?salud|"
+                     r"rehabilitaci[oó]n de la salud", re.I)
+# «Reingreso» y «violencia de género» también salen en las situaciones administrativas y en los permisos del TREBEP:
+# solo cuentan cuando la pregunta es del RD 364/1995.
+FIGURAS_RD364 = re.compile(r"reingres|violencia de g[eé]nero", re.I)
 RANGO_MAX = 40        # un precepto con un rango más ancho no apunta a nada concreto
 
 # número de hoja -> (id, título, artículos que cubre, tipo)
@@ -376,6 +385,15 @@ def main():
             cuadros = [e for e in ids if e in CUADROS]
             resto = [e for e in ids if e not in CUADROS]
             por_pregunta[p["id"]] = (resto[:1] + cuadros + resto[1:])[:MAX_POR_PREGUNTA]
+
+    # El cuadro de las figuras (hoja 136) se añade, al final y sin quitar nada, a toda pregunta que hable de alguna de ellas,
+    # aunque su precepto cite otro artículo (por ejemplo el 41.2 con una adscripción provisional en el enunciado).
+    for p in preguntas:
+        txt = " ".join([p.get("enunciado", ""), p.get("precepto", "")] + p.get("opciones", []))
+        if FIGURAS.search(txt) or ("364/1995" in txt and FIGURAS_RD364.search(txt)):
+            ids = por_pregunta.setdefault(p["id"], [])
+            if CUADRO_FIGURAS not in ids:
+                ids.append(CUADRO_FIGURAS)
 
     with open(os.path.join(RAIZ, "data", "esquemas.js"), "w", encoding="utf-8") as f:
         f.write("window.ESQUEMAS = " + json.dumps(catalogo, ensure_ascii=False) + ";\n")
