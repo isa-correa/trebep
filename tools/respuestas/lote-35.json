@@ -1,0 +1,277 @@
+{
+ "su-30-001": {
+  "bloque": "provision",
+  "precepto": "Art. 75.2 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los cuerpos y escalas de la Administración General del Estado se crean, modifican y suprimen por **ley de las Cortes Generales** (**art. 75.2**).",
+   "No. Un real decreto no crea cuerpos de la AGE (**art. 75.2**).",
+   "No. Una orden del Ministro de Hacienda no basta (**art. 75.2**).",
+   "No. Una orden del Ministro de Función Pública tampoco (**art. 75.2**)."
+  ]
+ },
+ "su-30-002": {
+  "bloque": "acceso",
+  "precepto": "Art. 55.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La publicidad es un principio del **art. 55.2**, no un principio constitucional.",
+   "No. La transparencia también es del **art. 55.2**.",
+   "Es esta. Los principios **constitucionales** son **igualdad, mérito y capacidad** (**art. 55.1**).",
+   "No. La objetividad no es un principio constitucional de acceso: viene en el **art. 55.2**."
+  ]
+ },
+ "su-30-003": {
+  "bloque": "provision",
+  "precepto": "Art. 76 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La titulación es lo que separa los **grupos** entre sí, pero el A1 y el A2 tienen la misma titulación (**art. 76**).",
+   "Es esta. Dentro del grupo A se distingue por el **nivel de responsabilidad** de las funciones y por las **características de las pruebas** de acceso (**art. 76**).",
+   "No. El número de aspirantes no cuenta (**art. 76**).",
+   "No. El sistema selectivo no es el criterio (**art. 76**)."
+  ]
+ },
+ "su-30-004": {
+  "bloque": "provision",
+  "precepto": "Art. 76 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se pide un máster (**art. 76**).",
+   "No. Licenciatura no: el título que se exige hoy es de **Grado** (**art. 76**).",
+   "No. Técnico Superior es el título del **Grupo B** (**art. 76**).",
+   "Es esta. Para el Grupo A (A1 y A2) se exige el **título universitario de Grado** (**art. 76**)."
+  ]
+ },
+ "su-30-005": {
+  "bloque": "acceso",
+  "precepto": "Art. 61.6 del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **concurso-oposición** se admite, pero la valoración de méritos **no puede decidir por sí sola** el resultado (**art. 61.6**).",
+   "No. No es solo para promoción interna (**art. 61.6**).",
+   "No. No es excepcional ni necesita una ley (**art. 61.6**).",
+   "No. La oposición no es el único sistema: están también el concurso-oposición y el concurso (**art. 61.6**)."
+  ]
+ },
+ "su-30-006": {
+  "bloque": "acceso",
+  "precepto": "Art. 60.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los **funcionarios interinos** no pueden formar parte del tribunal (**art. 60.2**).",
+   "Es esta. Una funcionaria de carrera que ocupa un puesto de **Subdirectora General Adjunta** puede, porque no es un cargo de designación política (**art. 60.2**).",
+   "No. El **personal eventual** no puede (**art. 60.2**).",
+   "No. El personal de **designación política** no puede, y el Director General lo es (**art. 60.2**)."
+  ]
+ },
+ "su-30-007": {
+  "bloque": "acceso",
+  "precepto": "Art. 57 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es **nacional de un país de la UE**: puede acceder (**art. 57.1**).",
+   "No. Está casada con un ciudadano de la UE y la **separación de hecho** no la excluye: solo cuenta la separación **de derecho** (**art. 57.2**).",
+   "Es esta. El art. 57.2 habla del **cónyuge**, no de la **pareja de hecho**. La residencia legal sirve para ser laboral, no funcionaria (**art. 57.2 y 57.4**).",
+   "No. Es descendiente del cónyuge de una española, menor de 21 años: puede (**art. 57.2**)."
+  ]
+ },
+ "su-30-008": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 64.3 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Puede volver a presentarse al mismo cuerpo (**art. 64.3**).",
+   "No. No hace falta rehabilitación: puede presentarse de nuevo (**art. 64.3**).",
+   "Es esta. La **renuncia** no inhabilita para volver a ingresar por el procedimiento normal (**art. 64.3**).",
+   "No. No existe un plazo de cinco años (**art. 64.3**)."
+  ]
+ },
+ "su-30-009": {
+  "bloque": "acceso",
+  "precepto": "Arts. 56.1.d y 63.d del TREBEP",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Ser **separado del servicio** por expediente disciplinario es causa de pérdida y **impide** presentarse, aunque pasen años: no cumple el requisito general (**art. 56.1.d**).",
+   "No. La rehabilitación no está prevista para quien fue separado del servicio (**art. 68**).",
+   "No. Tampoco 'podría ser concedida' (**art. 68**).",
+   "No. La separación **sí** inhabilita (**art. 56.1.d**)."
+  ]
+ },
+ "su-30-010": {
+  "bloque": "disciplina",
+  "precepto": "Art. 95.2 y 96.1.a del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No guardar sigilo no está en la lista de faltas muy graves del TREBEP con ese texto (**art. 95.2**).",
+   "Es esta. **Publicar o utilizar indebidamente** documentación a la que se tiene acceso por el cargo es falta **muy grave**, y la **separación** solo se impone por faltas muy graves (**art. 95.2.e y 96.1.a**).",
+   "No. Intervenir con causa de abstención es falta **grave** (**art. 7.1.g del RD 33/1986**).",
+   "No. No figura entre las faltas muy graves del TREBEP (**art. 95.2**), que son las que permiten la separación."
+  ]
+ },
+ "su-30-011": {
+  "bloque": "adquisicion",
+  "precepto": "Art. 68 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se concede por derecho: es **excepcional** y depende de las circunstancias y de la entidad del delito (**art. 68.2**).",
+   "No. Tiene que **solicitarla** (**art. 68**).",
+   "No. No hay silencio positivo en esta rehabilitación excepcional (**art. 68.2**).",
+   "Es esta. Tras una condena de inhabilitación, la rehabilitación es **excepcional**: a petición del interesado, según las **circunstancias y entidad del delito**, y puede o no concederse (**art. 68.2**)."
+  ]
+ },
+ "su-30-012": {
+  "bloque": "acceso",
+  "precepto": "Art. 61.8 del TREBEP",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí hay excepciones (**art. 61.8**).",
+   "No. Las renuncias son otra regla distinta: se pueden cubrir si se propuso igual número que plazas (**art. 61.8**).",
+   "No. El tribunal no decide por sí solo (**art. 61.8**).",
+   "Es esta. Regla general: **no más aprobados que plazas**, salvo que **lo prevea la convocatoria** (**art. 61.8**)."
+  ]
+ },
+ "su-30-013": {
+  "bloque": "acceso",
+  "precepto": "Art. 62.1 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El nombramiento es el **segundo** requisito, no el último (**art. 62.1**).",
+   "No. El acatamiento es el **tercero** (**art. 62.1**).",
+   "Es esta. El orden es: **proceso selectivo, nombramiento, acatamiento y toma de posesión**. La toma de posesión es lo último (**art. 62.1**).",
+   "No. La incorporación al puesto no es un requisito del art. 62 (**art. 62.1**)."
+  ]
+ },
+ "su-30-014": {
+  "bloque": "rd364",
+  "precepto": "Art. 71 del RD 364/1995 (con la DT 6.ª del RDL 6/2023)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Para el subgrupo **A2**, el intervalo es de **20 a 26** (**DT 6.ª del RDL 6/2023**).",
+   "No. De 22 a 28 no es el intervalo de ningún subgrupo (**DT 6.ª**).",
+   "No. De 18 a 26 mezcla datos (**DT 6.ª**).",
+   "No. De 22 a 26 no es el A2 (**DT 6.ª**)."
+  ]
+ },
+ "su-30-015": {
+  "bloque": "rd364",
+  "precepto": "Disposición adicional 5.ª del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sí tiene permiso, aunque no cambie de residencia (**DA 5.ª**).",
+   "Es esta. Quien en servicio activo accede a **otro cuerpo** tiene **tres días hábiles retribuidos** (si no cambia de residencia) o **un mes** (si cambia) (**DA 5.ª**).",
+   "No. No son quince días sin retribución (**DA 5.ª**).",
+   "No. Vale también para el turno libre (**DA 5.ª**)."
+  ]
+ },
+ "su-30-016": {
+  "bloque": "derechos",
+  "precepto": "Art. 18.2 y DT 3.ª del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Desde el C2 no se promociona directamente al A2: la promoción interna es desde el **subgrupo inferior** (**art. 18.2**).",
+   "Es esta. Al A2 se asciende desde el **Grupo B** (el subgrupo inferior) y, por la **DT 3.ª**, también desde el **C1** con la titulación exigida (**art. 18.2 y DT 3.ª**).",
+   "No. También puede desde el C1 (**DT 3.ª**).",
+   "No. También puede desde el Grupo B (**art. 18.2**)."
+  ]
+ },
+ "su-30-017": {
+  "bloque": "derechos",
+  "precepto": "Art. 18.2 del TREBEP",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un año es poco (**art. 18.2**).",
+   "Es esta. **Dos años** de servicio activo en el subgrupo inferior (**art. 18.2**).",
+   "No. Tres años no (**art. 18.2**).",
+   "No. Diez años o cinco con curso era la regla de la DA 9.ª del RD 364 para el Grupo D (**DA 9.ª**)."
+  ]
+ },
+ "su-30-018": {
+  "bloque": "provision",
+  "precepto": "Art. 78.2 del TREBEP",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La oposición es para ingresar (**art. 78.2**).",
+   "No. La libre designación es el sistema **excepcional** (**art. 78.2**).",
+   "Es esta. El **concurso** es el procedimiento **normal** (**art. 78.2**).",
+   "No. El procedimiento normal es solo el concurso (**art. 78.2**)."
+  ]
+ },
+ "su-30-019": {
+  "bloque": "rd364",
+  "precepto": "Arts. 39 y 40 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Ministro no convoca el concurso de su departamento (**art. 40**).",
+   "No. El Secretario de Estado de Función Pública **autoriza**, pero no convoca (**art. 39**).",
+   "No. El Director General de Función Pública tampoco (**art. 39**).",
+   "Es esta. Convoca el **Subsecretario** del Departamento, **previa autorización** de la Secretaría de Estado de Función Pública (**art. 39 del RD 364/1995 y art. 63.1.n de la Ley 40/2015**)."
+  ]
+ },
+ "su-30-020": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.1 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En excedencia voluntaria por interés particular hacen falta **dos años** continuados y solo lleva 18 meses (**art. 41.1 del RD 364/1995 y RD 365/1995**).",
+   "Es esta. En **expectativa de destino** se puede participar (e incluso hay obligación) (**art. 41.1**).",
+   "No. En agrupación familiar también hacen falta **dos años** y solo lleva 20 meses (**art. 17.1 del RD 365/1995**).",
+   "No. Los **suspensos en firme** no pueden participar mientras dure la suspensión (**art. 41.1**)."
+  ]
+ },
+ "su-30-021": {
+  "bloque": "rd364",
+  "precepto": "Art. 41.2 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Hay un mínimo de permanencia (**art. 41.2**).",
+   "No. Un año no basta (**art. 41.2**).",
+   "No. Un año tampoco, ni a fecha de fin de plazo (**art. 41.2**).",
+   "Es esta. Hacen falta **dos años** en el destino definitivo, a la **fecha en que termina el plazo** de presentación (**art. 41.2**). Aquí la plaza es de **otra Secretaría de Estado**."
+  ]
+ },
+ "su-30-022": {
+  "bloque": "rd364",
+  "precepto": "Art. 42.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El 16 de febrero serían solo diez días hábiles (**art. 42.2**).",
+   "Es esta. **Quince días hábiles** desde el **día siguiente** a la publicación. Publicada el 2 de febrero (lunes), el plazo acaba el **23 de febrero** (**art. 42.2**).",
+   "No. El 28 de febrero se pasa del plazo: son 15 días **hábiles**, no naturales (**art. 42.2**).",
+   "No. El 2 de marzo se pasa del plazo (**art. 42.2**)."
+  ]
+ },
+ "su-30-023": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.1 del RD 364/1995",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si el concurso comporta **reingreso al servicio activo**, el plazo es **un mes**, y se cuenta desde la publicación (**art. 48.1**).",
+   "No. Treinta días hábiles no es el plazo (**art. 48.1**).",
+   "No. Ocho días no es ningún plazo posesorio (**art. 48.1**).",
+   "No. Está incompleta: aquí no importa la residencia, porque el **reingreso** da siempre un mes (**art. 48.1**)."
+  ]
+ },
+ "su-30-024": {
+  "bloque": "rd364",
+  "precepto": "Art. 48.4 del RD 364/1995",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No cuenta a todos los efectos cuando se reingresa de excedencia voluntaria (**art. 48.4**).",
+   "No. No cuenta solo a efectos administrativos (**art. 48.4**).",
+   "No. Tampoco solo a efectos económicos (**art. 48.4**).",
+   "Es esta. El plazo posesorio es servicio activo **a todos los efectos, excepto** cuando se reingresa desde **excedencia voluntaria** (**art. 48.4**)."
+  ]
+ },
+ "su-30-025": {
+  "bloque": "rd364",
+  "precepto": "Art. 51.2 del RD 364/1995",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los **Subdirectores generales** sí se cubren por libre designación (**art. 51.2**).",
+   "Es esta. Un **Secretario General** es un alto cargo, no está en la lista de puestos de libre designación (**art. 51.2**).",
+   "No. Las **secretarías de altos cargos** sí se pueden cubrir así (**art. 51.2**).",
+   "No. También se puede (**art. 51.2**)."
+  ]
+ }
+}

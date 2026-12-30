@@ -1,0 +1,178 @@
+{
+ "su-22-001": {"bloque": "jornada", "precepto": "Art. 48.a bis del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Tres días hábiles son para familiares de **primer grado de afinidad** (suegros, yerno, nuera) o de **segundo grado**, cuando el fallecimiento es en la misma localidad (**art. 48.a bis**). El padre es de **consanguinidad**.",
+  "No. Cinco días hábiles son para afinidad de primer grado o segundo grado cuando el fallecimiento es en **otra localidad** (**art. 48.a bis**). El padre es de consanguinidad.",
+  "Es esta. El padre es familiar de **primer grado de consanguinidad**: diez días hábiles, esté donde esté el fallecimiento (**art. 48.a bis**). Que haya sido en Sevilla no cambia nada.",
+  "No. El permiso se cuenta en días **hábiles**, no naturales (**art. 48.a bis**)."]},
+ "su-22-002": {"bloque": "jornada", "precepto": "Art. 48.a bis del TREBEP", "correcta": 1, "justificaciones": [
+  "No. Dos días no es ninguna de las cifras del artículo: son tres, cinco o diez (**art. 48.a bis**).",
+  "Es esta. El suegro es de **primer grado de afinidad** y el fallecimiento es en la **misma localidad**: tres días hábiles (**art. 48.a bis**).",
+  "No. Cinco días serían si el fallecimiento hubiera sido en **otra localidad** (**art. 48.a bis**).",
+  "No. Diez días son solo para cónyuge, pareja de hecho o familiar de primer grado de **consanguinidad** (**art. 48.a bis**). El suegro es de afinidad."]},
+ "su-22-003": {"bloque": "jornada", "precepto": "Art. 48.a bis del TREBEP", "correcta": 3, "justificaciones": [
+  "No. Dos días no existe en este permiso (**art. 48.a bis**).",
+  "No. Tres días serían si el fallecimiento fuera en la **misma localidad** (**art. 48.a bis**). Aquí la hermana murió en Córdoba y Vicente vive en Málaga.",
+  "No. Cuatro días hábiles es la cifra de la **enfermedad grave** o el accidente de un hermano (**art. 48.a**), no del fallecimiento.",
+  "Es esta. La hermana es de **segundo grado de consanguinidad** y el fallecimiento es en **otra localidad**: cinco días hábiles (**art. 48.a bis**)."]},
+ "su-22-004": {"bloque": "jornada", "precepto": "Art. 48.a bis del TREBEP", "correcta": 2, "justificaciones": [
+  "No. No hay que empezar el mismo día: se puede elegir el momento (**art. 48.a bis**).",
+  "No. No hay que empezar al día siguiente: se puede elegir el momento (**art. 48.a bis**).",
+  "Es esta. Puede empezar cuando quiera **dentro de las cuatro semanas siguientes** al fallecimiento (**art. 48.a bis**). Cuatro semanas son 28 días.",
+  "No. El plazo es de **cuatro semanas**, no de un mes. Un mes puede durar más de 28 días (**art. 48.a bis**)."]},
+ "su-22-005": {"bloque": "jornada", "precepto": "Art. 48.a bis del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. El permiso puede disfrutarse **de forma discontinua** siempre que lo permita el servicio. Lo que sí se exige es **empezar** dentro de las cuatro semanas (**art. 48.a bis**).",
+  "No. No es automático por ser familiar de primer grado: depende de las **necesidades del servicio** (**art. 48.a bis**).",
+  "No. La discontinuidad no depende de la localidad del fallecimiento. La localidad solo cambia el número de días (**art. 48.a bis**).",
+  "No. No es obligatorio disfrutarlo seguido: se puede repartir si el servicio lo permite (**art. 48.a bis**)."]},
+ "su-22-006": {"bloque": "jornada", "precepto": "Art. 48.a del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Tres días en la misma localidad son los del **fallecimiento** del suegro (**art. 48.a bis**), no los del accidente grave.",
+  "No. Cuatro días hábiles son para familiares de **segundo grado** (hermano, abuelo, nieto), no para el suegro (**art. 48.a**).",
+  "Es esta. Accidente grave u hospitalización de un familiar de **primer grado** (también por afinidad): cinco días hábiles, **sea cual sea la localidad** (**art. 48.a**).",
+  "No. Diez días son solo para el **fallecimiento** de cónyuge, pareja de hecho o familiar de primer grado de consanguinidad (**art. 48.a bis**)."]},
+ "su-22-007": {"bloque": "jornada", "precepto": "Art. 48.a del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Dos días no es la cifra de este permiso (**art. 48.a**).",
+  "No. Tres días son del fallecimiento en la misma localidad (**art. 48.a bis**). Aquí es una enfermedad grave.",
+  "Es esta. El hermano es de **segundo grado**: cuatro días hábiles por enfermedad grave, **estén donde estén** (**art. 48.a**). La localidad no suma días.",
+  "No. Cinco días son para familiares de **primer grado** en enfermedad grave (**art. 48.a**). Un hermano es de segundo."]},
+ "su-22-008": {"bloque": "jornada", "precepto": "Arts. 48.f y 49.1.a del TREBEP", "correcta": 1, "justificaciones": [
+  "No. No basta con las seis semanas obligatorias: hay que haber agotado también las **once** del segundo periodo (**art. 48.f**).",
+  "Es esta. Para acumular la lactancia hay que haber terminado los **dos primeros periodos** (6 + 11 = 17 semanas) con sus ampliaciones. Las tres de cuidado hasta los 8 años pueden quedar pendientes (**arts. 48.f y 49.1.a**).",
+  "No. No hace falta agotar las veinte: las tres del último periodo se pueden reservar (**art. 48.f**).",
+  "No. No hace falta reincorporarse antes (**art. 48.f**)."]},
+ "su-22-009": {"bloque": "jornada", "precepto": "Art. 48.n del TREBEP", "correcta": 3, "justificaciones": [
+  "No. No se pide parentesco: basta que la persona la haya **designado** (**art. 48.n**).",
+  "No. Tampoco se pide convivencia (**art. 48.n**).",
+  "No. El permiso no es por horas: cubre **todo el día** de la prestación, aunque el acompañamiento dure menos (**art. 48.n**).",
+  "Es esta. Quien acompaña a la persona que va a recibir la **ayuda para morir** tiene permiso **el día** en que se practique (**art. 48.n**), sin parentesco ni convivencia."]},
+ "su-22-010": {"bloque": "jornada", "precepto": "Art. 48.h del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. Los familiares consanguíneos de la **pareja de hecho** cuentan hasta el **segundo grado**. Se puede reducir la jornada por cuidados paliativos, con la **disminución de retribuciones** que corresponda (**art. 48.h**).",
+  "No. La reducción de **hasta el 50 %, retribuida y de un mes** es otro permiso, el de cuidado de un familiar de primer grado con enfermedad muy grave (**art. 48.i**).",
+  "No. El segundo grado sí está incluido en este permiso (**art. 48.h**).",
+  "No. Los consanguíneos de la pareja de hecho **sí** cuentan (**art. 48.h**)."]},
+
+ "su-23-001": {"bloque": "jornada", "precepto": "Art. 49.1.a del TREBEP", "correcta": 3, "justificaciones": [
+  "No. Dieciséis semanas era la cifra antigua. Ahora son veinte (**art. 49.1.a**).",
+  "No. Diecisiete semanas no es la duración de este permiso (**art. 49.1.a**).",
+  "No. Diecinueve eran las semanas antes de la reforma de 2026. Ahora son veinte (**art. 49.1.a**).",
+  "Es esta. **Veinte semanas para cada progenitor**, de forma individual (**art. 49.1.a**, según el RDL 42/2026)."]},
+ "su-23-002": {"bloque": "jornada", "precepto": "Art. 49.1.a del TREBEP", "correcta": 1, "justificaciones": [
+  "No. La tercera parte ahora es de **tres** semanas, no de dos (**art. 49.1.a**).",
+  "Es esta. **6 + 11 + 3 = 20**: seis obligatorias, once de libre disposición y tres de cuidado hasta los 8 años (**art. 49.1.a**).",
+  "No. Las obligatorias son **seis**, no ocho (**art. 49.1.a**).",
+  "No. Las obligatorias son **seis** y las libres once, no ocho y nueve (**art. 49.1.a**)."]},
+ "su-23-003": {"bloque": "jornada", "precepto": "Arts. 49.1.a y 49.2 del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Las seis obligatorias no pueden hacerse a tiempo parcial: son siempre a **jornada completa** (**art. 49.2**).",
+  "No. Eso describe el segundo periodo (once semanas libres hasta los 12 meses). Las seis primeras son seguidas y pegadas al parto (**art. 49.1.a**).",
+  "Es esta. Las seis primeras semanas son **ininterrumpidas, a jornada completa e inmediatamente después del parto** (**arts. 49.1.a y 49.2**).",
+  "No. No pueden aplazarse ni hacerse a tiempo parcial (**art. 49.2**)."]},
+ "su-23-004": {"bloque": "jornada", "precepto": "Art. 49.1.a del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. El segundo periodo (11 semanas) se disfruta **por semanas** hasta que el hijo cumpla **doce meses** (**art. 49.1.a**). Las seis obligatorias ya cuentan dentro de ese año.",
+  "No. El plazo no son doce meses desde que acaba el descanso obligatorio: se cuenta desde el **nacimiento** (**art. 49.1.a**).",
+  "No. No se puede por días sueltos: va **por semanas completas** (**art. 49.2**).",
+  "No. Hasta los ocho años es el plazo del **tercer** periodo, el de cuidado (**art. 49.1.a**)."]},
+ "su-23-005": {"bloque": "jornada", "precepto": "Art. 49.1.a del TREBEP", "correcta": 2, "justificaciones": [
+  "No. No es solo acumulado: puede hacerlo **seguido o por separado** (**art. 49.1.a**).",
+  "No. El límite no son seis años (**art. 49.1.a**).",
+  "Es esta. Las tres semanas de cuidado se disfrutan **seguidas o por periodos semanales** hasta que el hijo cumpla **ocho años** (**art. 49.1.a**).",
+  "No. Doce años no es ningún plazo de este permiso (**art. 49.1.a**)."]},
+ "su-23-006": {"bloque": "jornada", "precepto": "Art. 49.2 del TREBEP", "correcta": 1, "justificaciones": [
+  "No. Solo las **seis primeras** semanas son obligatoriamente a jornada completa (**art. 49.2**).",
+  "Es esta. Los periodos segundo y tercero pueden hacerse a **jornada completa o a tiempo parcial**, si el servicio lo permite (**art. 49.2**).",
+  "No. También el tercer periodo admite tiempo parcial (**art. 49.2**).",
+  "No. También el segundo periodo admite tiempo parcial (**art. 49.2**)."]},
+ "su-23-007": {"bloque": "jornada", "precepto": "Art. 49.2 del TREBEP", "correcta": 3, "justificaciones": [
+  "No. El preaviso es de **quince** días, no de diez (**art. 49.2**).",
+  "No. El aviso hay que darlo para **cada** periodo de disfrute, no solo el primero (**art. 49.2**).",
+  "No. No se puede por días sueltos: va **por semanas completas** (**art. 49.2**).",
+  "Es esta. **Quince días de preaviso para cada periodo y por semanas completas** (**art. 49.2**)."]},
+ "su-23-008": {"bloque": "jornada", "precepto": "Art. 49.1.a del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. Es un **derecho individual e intransferible** de cada progenitor. Aunque estén de acuerdo, no se puede ceder (**art. 49.1.a**).",
+  "No. No se puede ceder en ningún momento (**art. 49.1.a**).",
+  "No. El acuerdo de ambos y el servicio no cambian que es intransferible (**art. 49.1.a**).",
+  "No. Tampoco las semanas de cuidado se pueden ceder (**art. 49.1.a**)."]},
+ "su-23-009": {"bloque": "jornada", "precepto": "Art. 49.2 del TREBEP", "correcta": 2, "justificaciones": [
+  "No. No se puede denegar a uno de los dos. Solo se puede **aplazar** (**art. 49.2**).",
+  "No. Antes de aplazar hay que ofrecer una **alternativa más flexible** (**art. 49.2**).",
+  "Es esta. Si los dos trabajan en la misma unidad y el servicio se resiente, se puede **aplazar por un tiempo razonable**, **por escrito** y tras **ofrecer una alternativa más flexible** (**art. 49.2**).",
+  "No. Falta la justificación **por escrito** (**art. 49.2**)."]},
+ "su-23-010": {"bloque": "jornada", "precepto": "Art. 49.2 del TREBEP", "correcta": 1, "justificaciones": [
+  "No. Son más: hay que sumar el segundo y tercer hijo y la discapacidad (**art. 49.2**).",
+  "Es esta. Trillizos: **una semana por cada hijo desde el segundo** (dos) y **una por la discapacidad**. Total tres semanas más por progenitor (**art. 49.2**).",
+  "No. Con dos semanas por los trillizos y una por la discapacidad son tres, no cuatro (**art. 49.2**).",
+  "No. Seis sería si se contaran las semanas de los dos progenitores juntos, pero se cuentan por persona (**art. 49.2**)."]},
+ "su-23-011": {"bloque": "jornada", "precepto": "Art. 49.1.a del TREBEP", "correcta": 3, "justificaciones": [
+  "No. La ampliación no se acota a nueve semanas (**art. 49.1.a**).",
+  "No. No hay un tope de doce (**art. 49.1.a**).",
+  "No. Quince son las que duró el ingreso, pero hay un **tope** (**art. 49.1.a**).",
+  "Es esta. Se amplía tantos días como dure la hospitalización, con un **máximo de trece semanas** (**art. 49.1.a**). Como duró quince, se aplica el tope."]},
+ "su-23-012": {"bloque": "jornada", "precepto": "Art. 48.f del TREBEP", "correcta": 2, "justificaciones": [
+  "No. No hace falta agotar todo el permiso por nacimiento. Las semanas de cuidado hasta los 8 años pueden quedar para después (**art. 48.f**).",
+  "No. No basta con las seis obligatorias (**art. 48.f**).",
+  "Es esta. Hay que haber terminado el **descanso obligatorio y el acumulado o interrumpido**, con sus ampliaciones (**art. 48.f**).",
+  "No. Sí hay que haber **disfrutado** esos dos periodos, no solo haber llegado a su fecha (**art. 48.f**)."]},
+ "su-23-013": {"bloque": "jornada", "precepto": "Art. 49.2 del TREBEP", "correcta": 1, "justificaciones": [
+  "No. Durante las seis semanas obligatorias no se puede (**art. 49.2**).",
+  "Es esta. Puede hacer cursos **una vez terminado el descanso obligatorio**, sin esperar a reincorporarse (**art. 49.2**).",
+  "No. No hay que esperar a que terminen también los otros periodos (**art. 49.2**).",
+  "No. No hace falta reincorporarse para asistir a los cursos (**art. 49.2**)."]},
+ "su-23-014": {"bloque": "jornada", "precepto": "Art. 49.1.b del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Son hasta **cuatro semanas** para adelantar el inicio del permiso, pero el desplazamiento es otro permiso: dos meses (**art. 49.1.b**).",
+  "No. Ocho semanas no es la cifra del desplazamiento (**art. 49.1.b**).",
+  "Es esta. Adopción internacional: **hasta dos meses** adicionales para viajar al país de origen, con solo las **retribuciones básicas** (**art. 49.1.b**).",
+  "No. Tres meses no es la cifra legal (**art. 49.1.b**)."]},
+ "su-23-015": {"bloque": "jornada", "precepto": "Art. 49.1.b del TREBEP", "correcta": 1, "justificaciones": [
+  "No. No se cobra todo (**art. 49.1.b**).",
+  "Es esta. Durante el desplazamiento al país de origen solo se cobran las **retribuciones básicas** (**art. 49.1.b**).",
+  "No. El complemento de destino queda fuera (**art. 49.1.b**).",
+  "No. Sí se cobran las básicas (**art. 49.1.b**)."]},
+ "su-23-016": {"bloque": "jornada", "precepto": "Art. 49.1.b del TREBEP", "correcta": 3, "justificaciones": [
+  "No. Se puede adelantar el inicio (**art. 49.1.b**).",
+  "No. Dos meses es el permiso extra de desplazamiento, no el adelanto (**art. 49.1.b**).",
+  "No. Seis semanas es el periodo obligatorio, no el adelanto (**art. 49.1.b**).",
+  "Es esta. Se puede empezar **hasta cuatro semanas antes** de la resolución judicial (**art. 49.1.b**)."]},
+ "su-23-017": {"bloque": "jornada", "precepto": "Art. 49.1.b del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Veinte es la cifra de dos progenitores (**art. 49.1.b**). Cristina es la única adoptante.",
+  "No. Treinta y dos eran las semanas antes de la reforma. Ahora son 34 (**art. 49.1.b**).",
+  "Es esta. Familia **monoparental**: **34 semanas** (6 + 22 + 6) (**art. 49.1.b**).",
+  "No. Cuarenta no es la cifra del permiso (**art. 49.1.b**)."]},
+ "su-23-018": {"bloque": "jornada", "precepto": "Art. 49.1.b del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. Monoparental: **6 + 22 + 6 = 34**. Las obligatorias siguen siendo seis; se duplican el libre y el de cuidado (**art. 49.1.b**).",
+  "No. La última parte son seis semanas, no cuatro (cuatro era antes de la reforma) (**art. 49.1.b**).",
+  "No. Las obligatorias siguen siendo **seis** (**art. 49.1.b**).",
+  "No. Las obligatorias son seis y las libres son veintidós (**art. 49.1.b**)."]},
+ "su-23-019": {"bloque": "jornada", "precepto": "Art. 49.1.b del TREBEP", "correcta": 1, "justificaciones": [
+  "No. No cuenta la llegada a España (**art. 49.1.b**).",
+  "Es esta. Las seis obligatorias empiezan **inmediatamente después de la resolución** judicial que constituye la adopción (**art. 49.1.b**).",
+  "No. La inscripción en el Registro Civil no marca el inicio (**art. 49.1.b**).",
+  "No. Las obligatorias no son flexibles: van seguidas y pegadas a la resolución (**art. 49.1.b**)."]},
+ "su-23-020": {"bloque": "jornada", "precepto": "Art. 49.1.b del TREBEP", "correcta": 3, "justificaciones": [
+  "No. En la adopción no se cuenta desde el nacimiento (**art. 49.1.b**).",
+  "No. Los doce meses no se cuentan desde que acaba el descanso obligatorio (**art. 49.1.b**).",
+  "No. La llegada a España no cuenta (**art. 49.1.b**).",
+  "Es esta. Los doce meses se cuentan desde la **resolución judicial** de la adopción (14 de junio de 2027) (**art. 49.1.b**)."]},
+ "su-23-021": {"bloque": "jornada", "precepto": "Art. 49.2 del TREBEP", "correcta": 2, "justificaciones": [
+  "No. La ampliación por discapacidad vale también para adopción, guarda y acogimiento (**art. 49.2**).",
+  "No. Una semana por progenitor es lo que corresponde si son dos. Cristina es la única (**art. 49.2**).",
+  "Es esta. Discapacidad del menor: **dos semanas** (una por progenitor). Si es **monoparental**, se queda con las dos (**art. 49.2**).",
+  "No. Cuatro no es la cifra (**art. 49.2**)."]},
+ "su-23-022": {"bloque": "jornada", "precepto": "Art. 49.1.b del TREBEP", "correcta": 0, "justificaciones": [
+  "Es esta. Las semanas de cuidado se pueden disfrutar **hasta que el menor cumpla ocho años**, aunque ya tuviera tres al adoptarlo (**art. 49.1.b**).",
+  "No. No son ocho años desde la resolución, sino hasta que el **menor cumpla** ocho (**art. 49.1.b**).",
+  "No. Doce meses es el plazo del segundo periodo (**art. 49.1.b**).",
+  "No. El tope es de ocho años de edad, no doce (**art. 49.1.b**)."]},
+ "su-23-023": {"bloque": "jornada", "precepto": "Art. 49.2 del TREBEP", "correcta": 3, "justificaciones": [
+  "No. No se limita a las retribuciones básicas. Eso solo es del viaje previo (**art. 49.2**).",
+  "No. Cuenta para **todo**, no solo para la antigüedad (**art. 49.2**).",
+  "No. Ni solo antigüedad ni solo básicas (**art. 49.2**).",
+  "Es esta. Servicio efectivo **a todos los efectos**, con **plenitud de derechos económicos** (**art. 49.2**)."]},
+ "su-23-024": {"bloque": "jornada", "precepto": "Art. 49.2 del TREBEP", "correcta": 1, "justificaciones": [
+  "No. No se vuelve solo a las mismas condiciones: se tiene derecho a **las mejoras** (**art. 49.2**).",
+  "Es esta. Al volver tiene derecho a **cualquier mejora** de las condiciones de trabajo que le hubiera correspondido durante la ausencia (**art. 49.2**).",
+  "No. No solo las retributivas (**art. 49.2**).",
+  "No. No solo las de jornada y horario (**art. 49.2**)."]},
+ "su-23-025": {"bloque": "jornada", "precepto": "Art. 49.2 del TREBEP", "correcta": 2, "justificaciones": [
+  "No. Si fallece un progenitor, el otro **sí** puede usar lo que quedaba (**art. 49.2**).",
+  "No. No todo el permiso: solo lo que quedara por disfrutar (**art. 49.2**).",
+  "Es esta. El superviviente puede usar **la parte que le quedara** por disfrutar al fallecido (**art. 49.2**).",
+  "No. No solo las semanas de cuidado (**art. 49.2**)."]}
+}

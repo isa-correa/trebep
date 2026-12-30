@@ -216,6 +216,19 @@ CLASES = [
         ("ex-21", "Cuestionario teórico 3 · Otras formas de provisión (arts. 59 a 69)"),
         ("caso-21", "Supuesto práctico 3 · Otras formas de provisión (arts. 59 a 69)"),
     ]),
+    ("Clase práctica nº 7 · Permisos, grado personal y repaso (arts. 48, 49 y 70 a 72)", [
+        ("caso-22", "Mini supuesto 15 · Permisos (art. 48)"),
+        ("caso-23", "Supuesto práctico 8 · Permisos por nacimiento y adopción (art. 49)"),
+        ("caso-24", "Mini supuesto 16 · Grado personal (1)"),
+        ("caso-25", "Mini supuesto 17 · Grado personal (2)"),
+        ("caso-26", "Mini supuesto 18 · Grado personal (3)"),
+        ("caso-27", "Mini supuesto 19 · Grado personal (4)"),
+        ("caso-28", "Mini supuesto 20 · Grado personal (5)"),
+        ("caso-29", "Supuesto práctico 9 · Repaso del TREBEP"),
+        ("caso-30", "Supuesto práctico 10 · TREBEP y RD 364/1995"),
+        ("caso-31", "Mini supuesto 21 · Situaciones administrativas"),
+        ("caso-32", "Mini supuesto 22 · Régimen disciplinario"),
+    ]),
 ]
 porcaso = {c["id"]: c for c in casos}
 for i, (_, items) in enumerate(CLASES):

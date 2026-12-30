@@ -1,0 +1,1710 @@
+{
+ "origen": "Clase práctica nº 7 · aula Alejandro Hernández Ayala · recogido 2026-12-29",
+ "nota": "Bruto del aula: letra correcta y explicación del aula sin verificar contra el BOE ni contra los apuntes.",
+ "ejercicios": [
+  {
+   "id_aula": 693201,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Mini supuesto 15 · Permisos (art. 48))",
+   "caso": "D.ª Beatriz Medina López, funcionaria de carrera del Cuerpo General Administrativo de la Administración del Estado, presta servicios en la Subdirección General de Recursos Humanos de un departamento ministerial, donde tiene encomendada, entre otras funciones, la tramitación de las solicitudes de permisos del personal funcionario destinado en dicho departamento.\nEn el ejercicio de sus funciones, se le plantean las siguientes cuestiones:",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "D. Ricardo Salgado, funcionario que reside y presta servicios en Madrid, solicita un permiso por el fallecimiento de su padre, ocurrido en Sevilla. ¿Qué duración tendrá el permiso que le corresponde por este motivo?",
+     "opciones": [
+      "Tres días hábiles.",
+      "Cinco días hábiles.",
+      "Diez días hábiles.",
+      "Diez días naturales."
+     ],
+     "correcta": "c",
+     "razon_aula": "El padre de Ricardo es familiar de primer grado de consanguinidad. Por su fallecimiento, el artículo 48.a bis) del TREBEP concede diez días hábiles con independencia de la localidad. La duración sería la misma si hubiera fallecido en Madrid."
+    },
+    {
+     "n": 2,
+     "enunciado": "D.ª Eva Gil solicita un permiso por el fallecimiento de su suegro, ocurrido en la misma localidad en la que reside y presta servicios. ¿Cuántos días de permiso le corresponden?",
+     "opciones": [
+      "Dos días hábiles.",
+      "Tres días hábiles.",
+      "Cinco días hábiles.",
+      "Diez días hábiles."
+     ],
+     "correcta": "b",
+     "razon_aula": "El suegro de Eva es familiar de primer grado de afinidad. En este caso, el artículo 48.a bis) del TREBEP distingue entre tres días hábiles si el fallecimiento ocurre en la misma localidad y cinco si ocurre en otra. A Eva le corresponden tres."
+    },
+    {
+     "n": 3,
+     "enunciado": "D. Vicente, funcionario que reside y presta servicios en Málaga, comunica el fallecimiento de su hermana en la localidad de Córdoba. ¿Qué permiso le corresponde por este motivo?",
+     "opciones": [
+      "Dos días hábiles.",
+      "Tres días hábiles.",
+      "Cuatro días hábiles.",
+      "Cinco días hábiles."
+     ],
+     "correcta": "d",
+     "razon_aula": "La hermana de Vicente es familiar de segundo grado de consanguinidad. Vicente reside y trabaja en Málaga y el fallecimiento se produce en Córdoba. Al tratarse de distinta localidad, el artículo 48.a bis) del TREBEP le concede cinco días hábiles."
+    },
+    {
+     "n": 4,
+     "enunciado": "D.ª Alicia Romero, tras el fallecimiento de su madre, consulta a D.ª Beatriz cuándo podrá iniciar el disfrute del permiso que le corresponde por este motivo. ¿Qué deberá indicarle?",
+     "opciones": [
+      "Necesariamente el mismo día del fallecimiento.",
+      "El primer día hábil siguiente al fallecimiento.",
+      "En cualquier momento dentro de las cuatro semanas posteriores a la fecha del fallecimiento.",
+      "En cualquier momento dentro del mes siguiente a la fecha del fallecimiento."
+     ],
+     "correcta": "c",
+     "razon_aula": "El artículo 48.a bis) del TREBEP permite a Alicia elegir cuándo iniciar el permiso dentro de las cuatro semanas posteriores al fallecimiento. Son 28 días, mientras que un mes puede durar más."
+    },
+    {
+     "n": 5,
+     "enunciado": "D.ª Alicia Romero manifiesta, asimismo, su intención de disfrutar del permiso por fallecimiento de su madre de forma discontinua. ¿Podrá hacerlo?",
+     "opciones": [
+      "Sí, siempre que las necesidades del servicio lo permitan.",
+      "Sí, en todo caso, al tratarse de un familiar de primer grado de consanguinidad.",
+      "Únicamente cuando el fallecimiento se haya producido en distinta localidad.",
+      "No, el disfrute de este permiso deberá realizarse necesariamente de forma ininterrumpida."
+     ],
+     "correcta": "a",
+     "razon_aula": "Alicia puede repartir los días de permiso siempre que las necesidades del servicio lo permitan. El artículo 48.a bis) del TREBEP le exige iniciar el permiso dentro de las cuatro semanas posteriores al fallecimiento, sin exigir que agote todos los días en ese plazo."
+    },
+    {
+     "n": 6,
+     "enunciado": "D.ª Patricia solicita un permiso por el accidente grave sufrido por su suegro en la misma localidad en la que reside y presta servicios. ¿Cuántos días de permiso le corresponden?",
+     "opciones": [
+      "Tres días hábiles.",
+      "Cuatro días hábiles.",
+      "Cinco días hábiles.",
+      "Diez días hábiles."
+     ],
+     "correcta": "c",
+     "razon_aula": "El suegro de Patricia es familiar de primer grado de afinidad. Por accidente grave, el artículo 48.a) del TREBEP le concede cinco días hábiles, sea cual sea la localidad. Los tres días en la misma localidad corresponderían al fallecimiento del suegro."
+    },
+    {
+     "n": 7,
+     "enunciado": "D.ª Elena Navarro, funcionaria que reside y presta servicios en Madrid, solicita un permiso por enfermedad grave de su hermano, residente en Toledo. ¿Qué duración tendrá dicho permiso?",
+     "opciones": [
+      "Dos días hábiles.",
+      "Tres días hábiles.",
+      "Cuatro días hábiles.",
+      "Cinco días hábiles."
+     ],
+     "correcta": "c",
+     "razon_aula": "El hermano de Elena es familiar de segundo grado de consanguinidad. El artículo 48.a) del TREBEP concede cuatro días hábiles por enfermedad grave, con independencia de la localidad. Que su hermano resida en Toledo y Elena en Madrid no amplía el permiso."
+    },
+    {
+     "n": 8,
+     "enunciado": "D.ª Laura Medina, madre de un niño de cinco meses, ha disfrutado de 17 de las 20 semanas que le corresponden por nacimiento y desea reservar las tres restantes para cuando su hijo cumpla dos años. ¿Podrá iniciar en este momento el disfrute del permiso de lactancia acumulado en jornadas completas?",
+     "opciones": [
+      "Sí, puesto que basta con haber disfrutado de las seis semanas de descanso obligatorio.",
+      "Sí, puesto que ha disfrutado de los dos primeros períodos del permiso por nacimiento.",
+      "No, deberá haber disfrutado previamente de las veinte semanas del permiso por nacimiento.",
+      "No, deberá reincorporarse previamente a su puesto de trabajo."
+     ],
+     "correcta": "b",
+     "razon_aula": "El hijo de Laura tiene cinco meses, por lo que aún es menor de doce meses. Los artículos 48.f) y 49.1.a) del TREBEP exigen haber agotado los dos primeros períodos y, en su caso, sus ampliaciones. Laura ya ha disfrutado de las 17 semanas (6 + 11). Puede reservar las tres restantes para cuando su hijo tenga dos años, pues el tercer período puede disfrutarse hasta que cumpla ocho."
+    },
+    {
+     "n": 9,
+     "enunciado": "D.ª Isabel Montes ha sido designada por una amiga, con la que no convive, para acompañarla en el momento en que se le practique la prestación de ayuda para morir. ¿Tiene derecho D.ª Isabel a algún permiso por este motivo?",
+     "opciones": [
+      "No, por no existir vínculo de parentesco entre ambas.",
+      "No, al no convivir ambas en el mismo domicilio.",
+      "Sí, únicamente por el tiempo indispensable para el acompañamiento.",
+      "Sí, el día en que se practique la prestación de ayuda para morir."
+     ],
+     "correcta": "d",
+     "razon_aula": "Isabel tiene derecho al permiso porque su amiga la ha designado para acompañarla. El artículo 48.n) del TREBEP no exige parentesco ni convivencia. El permiso abarca todo el día de la prestación, aunque el acompañamiento dure solo unas horas."
+    },
+    {
+     "n": 10,
+     "enunciado": "D.ª Carmen Robles solicita una reducción de jornada para encargarse del cuidado directo del hermano de su pareja de hecho, que requiere cuidados paliativos y no desempeña actividad retribuida. ¿Tiene derecho a la reducción solicitada?",
+     "opciones": [
+      "Sí, con la disminución de sus retribuciones que corresponda.",
+      "Sí, hasta un máximo del 50 % de la jornada laboral, con carácter retribuido y por un plazo máximo de un mes.",
+      "No, por tratarse de un familiar de segundo grado.",
+      "No, por tratarse de un familiar consanguíneo de su pareja de hecho."
+     ],
+     "correcta": "a",
+     "razon_aula": "El artículo 48.h) del TREBEP incluye a los familiares consanguíneos de la pareja de hecho hasta el segundo grado. El hermano de la pareja de Carmen está en ese grado y requiere cuidados paliativos. Carmen puede reducir su jornada con disminución de retribuciones. La reducción retribuida del artículo 48.i) exige enfermedad muy grave de un familiar de primer grado."
+    }
+   ]
+  },
+  {
+   "id_aula": 693202,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Supuesto 8 · Permiso de nacimiento (art. 49))",
+   "caso": "D.ª Patricia Romero López y D. Alejandro Martín Sánchez, casados entre sí, son funcionarios de carrera del Cuerpo General Administrativo de la Administración del Estado y prestan servicios en la misma unidad administrativa de la Subdirección General de Gestión Económica de un departamento ministerial.\nEn el mes de abril de 2027, D.ª Patricia, que se encuentra en avanzado estado de gestación, tiene previsto dar a luz durante el mes de mayo. Ante la proximidad del parto, ambos se dirigen a la Subdirección General de Recursos Humanos del departamento para realizar diversas consultas acerca de los permisos que les corresponden y las posibilidades de disfrute de los mismos.\nPor su parte, D.ª Cristina Salgado Ruiz, compañera de los anteriores y funcionaria de carrera del mismo cuerpo, se encuentra tramitando la adopción internacional de un menor de tres años, del que será la única persona adoptante. Para completar los trámites de la adopción, deberá desplazarse previamente al país de origen del menor.\nEn relación con los hechos expuestos, se plantean las siguientes cuestiones:",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Conforme al TREBEP, ¿qué duración tendrá, sin tener en cuenta posibles ampliaciones, el permiso por nacimiento que corresponde a D.ª Patricia y a D. Alejandro?",
+     "opciones": [
+      "Dieciséis semanas para cada uno.",
+      "Diecisiete semanas para cada uno.",
+      "Diecinueve semanas para cada uno.",
+      "Veinte semanas para cada uno."
+     ],
+     "correcta": "d",
+     "razon_aula": "El artículo 49.1.a) del TREBEP reconoce 20 semanas a cada progenitor. Patricia y Alejandro disponen de ese tiempo individualmente. Las posibles ampliaciones se calculan aparte."
+    },
+    {
+     "n": 2,
+     "enunciado": "D.ª Patricia y D. Alejandro desean conocer cómo se distribuye el permiso por nacimiento que les corresponde con carácter general. ¿Qué duración tiene cada uno de los tres períodos en que se distribuye dicho permiso, siguiendo el orden establecido en el TREBEP?",
+     "opciones": [
+      "Seis, once y dos semanas, respectivamente.",
+      "Seis, once y tres semanas, respectivamente.",
+      "Ocho, nueve y dos semanas, respectivamente.",
+      "Ocho, nueve y tres semanas, respectivamente."
+     ],
+     "correcta": "b",
+     "razon_aula": "El artículo 49.1.a) del TREBEP distribuye las 20 semanas ordinarias en tres períodos. Corresponden 6 semanas de descanso obligatorio, 11 de descanso acumulado o interrumpido y 3 de cuidado del menor."
+    },
+    {
+     "n": 3,
+     "enunciado": "El 12 de mayo de 2027 se produce el parto. ¿Cómo deberán disfrutar ambos progenitores del período de descanso obligatorio del permiso por nacimiento?",
+     "opciones": [
+      "De forma ininterrumpida, inmediatamente después del parto, a jornada completa o a tiempo parcial.",
+      "De forma acumulada o interrumpida, dentro de los doce meses siguientes al parto y a jornada completa.",
+      "De forma ininterrumpida, inmediatamente después del parto y a jornada completa.",
+      "De forma ininterrumpida, dentro de los doce meses siguientes al parto, a jornada completa o a tiempo parcial."
+     ],
+     "correcta": "c",
+     "razon_aula": "El ordinal 1.º del artículo 49.1.a) y la regla 2.ª del artículo 49.2 del TREBEP obligan a ambos progenitores a disfrutar de las seis primeras semanas seguidas, a jornada completa e inmediatamente después del parto. Ninguno puede aplazarlas."
+    },
+    {
+     "n": 4,
+     "enunciado": "D. Alejandro tiene intención de reincorporarse a su puesto de trabajo una vez finalizado el período de descanso obligatorio y disfrutar posteriormente del período de descanso acumulado o interrumpido. ¿Cómo podrá distribuir este segundo período del permiso por nacimiento?",
+     "opciones": [
+      "Por períodos semanales, hasta que sus hijos cumplan doce meses.",
+      "Por períodos semanales, dentro de los doce meses siguientes a la finalización del descanso obligatorio.",
+      "Por días sueltos, hasta que sus hijos cumplan doce meses.",
+      "Por períodos semanales, hasta que sus hijos cumplan ocho años."
+     ],
+     "correcta": "a",
+     "razon_aula": "Alejandro puede reincorporarse y retomar el segundo período por semanas. El límite es el día en que sus hijos cumplan doce meses. Las seis semanas obligatorias ya están comprendidas en ese primer año de vida, según el ordinal 2.º del artículo 49.1.a) del TREBEP."
+    },
+    {
+     "n": 5,
+     "enunciado": "D.ª Patricia, por su parte, desea reservar las semanas correspondientes al período de cuidado del menor de su permiso por nacimiento para hacerlas coincidir con las vacaciones escolares de sus hijos. ¿De qué forma y hasta cuándo podrá disfrutar de este tercer período?",
+     "opciones": [
+      "Exclusivamente de forma acumulada, hasta que sus hijos cumplan ocho años.",
+      "De forma acumulada o interrumpida, por períodos semanales, hasta que sus hijos cumplan seis años.",
+      "De forma acumulada o interrumpida, por períodos semanales, hasta que sus hijos cumplan ocho años.",
+      "De forma acumulada o interrumpida, por períodos semanales, hasta que sus hijos cumplan doce años."
+     ],
+     "correcta": "c",
+     "razon_aula": "El ordinal 3.º del artículo 49.1.a) del TREBEP permite a Patricia disfrutar de las tres semanas de cuidado del menor juntas o por separado, por semanas completas. Puede hacerlas coincidir con las vacaciones escolares hasta que sus hijos cumplan ocho años."
+    },
+    {
+     "n": 6,
+     "enunciado": "D. Alejandro consulta a la Subdirección General de Recursos Humanos en qué régimen de jornada podrá disfrutar de los períodos de descanso acumulado o interrumpido y de cuidado del menor. ¿Qué deberá indicársele?",
+     "opciones": [
+      "Ambos períodos deberán disfrutarse necesariamente a jornada completa.",
+      "Ambos períodos podrán disfrutarse a jornada completa o a tiempo parcial.",
+      "Únicamente el período de descanso acumulado o interrumpido podrá disfrutarse a tiempo parcial.",
+      "Únicamente el período de cuidado del menor podrá disfrutarse a tiempo parcial."
+     ],
+     "correcta": "b",
+     "razon_aula": "La regla 2.ª del artículo 49.2 del TREBEP permite el disfrute a jornada completa o a tiempo parcial tanto en el segundo período como en el tercero, si lo permiten las necesidades del servicio y en los términos que fije el reglamento. Las seis semanas iniciales exigen jornada completa."
+    },
+    {
+     "n": 7,
+     "enunciado": "D.ª Patricia manifiesta su intención de disfrutar de forma interrumpida de los períodos de descanso acumulado o interrumpido y de cuidado del menor. ¿Qué requisitos deberá cumplir en cuanto al preaviso y a los períodos de disfrute?",
+     "opciones": [
+      "Un preaviso de al menos diez días para cada período de disfrute y por semanas completas.",
+      "Un preaviso de al menos quince días únicamente para el primer período de disfrute y por semanas completas.",
+      "Un preaviso de al menos quince días para cada período de disfrute, pudiendo realizarse por días sueltos.",
+      "Un preaviso de al menos quince días para cada período de disfrute y por semanas completas."
+     ],
+     "correcta": "d",
+     "razon_aula": "Patricia debe avisar con al menos quince días de antelación para cada período y disfrutarlo por semanas completas. El aviso del primer período no cubre los sucesivos, conforme a la regla 3.ª del artículo 49.2 del TREBEP."
+    },
+    {
+     "n": 8,
+     "enunciado": "D. Alejandro se plantea ceder a D.ª Patricia dos de las semanas correspondientes a su período de descanso acumulado o interrumpido, con el fin de que esta pueda prolongar su permiso por nacimiento. ¿Es posible dicha cesión?",
+     "opciones": [
+      "No, el permiso por nacimiento constituye un derecho individual de cada progenitor, sin que pueda transferirse su ejercicio.",
+      "Sí, siempre que haya finalizado el período de descanso obligatorio de ambos progenitores.",
+      "Sí, siempre que ambos progenitores estén de acuerdo y las necesidades del servicio lo permitan.",
+      "No, puesto que únicamente podrán ser objeto de cesión las semanas correspondientes al período de cuidado del menor."
+     ],
+     "correcta": "a",
+     "razon_aula": "El artículo 49.1.a) del TREBEP reconoce a cada progenitor un derecho individual e intransferible. Aunque Patricia y Alejandro estén de acuerdo, él no puede cederle dos semanas de su permiso."
+    },
+    {
+     "n": 9,
+     "enunciado": "D.ª Patricia y D. Alejandro solicitan disfrutar de las semanas correspondientes al período de cuidado del menor en las mismas fechas, coincidiendo con las vacaciones escolares de sus hijos. Si el período solicitado por ambos progenitores alterase seriamente el correcto funcionamiento de la unidad administrativa en la que ambos prestan servicios, ¿qué podrá hacer la Administración?",
+     "opciones": [
+      "Denegar la concesión del permiso a quien lo hubiera solicitado en segundo lugar, justificándolo por escrito.",
+      "Aplazar la concesión del permiso por un período razonable, justificándolo por escrito, sin necesidad de ofrecer una alternativa de disfrute más flexible.",
+      "Aplazar la concesión del permiso por un período razonable, justificándolo por escrito y después de haber ofrecido una alternativa de disfrute más flexible.",
+      "Aplazar la concesión del permiso por un período razonable, después de haber ofrecido una alternativa de disfrute más flexible, sin necesidad de justificarlo por escrito."
+     ],
+     "correcta": "c",
+     "razon_aula": "La coincidencia de las fechas por los mismos hijos altera seriamente el funcionamiento de la unidad. La regla 4.ª del artículo 49.2 del TREBEP permite un aplazamiento razonable. La Administración debe ofrecer antes una alternativa más flexible y justificar por escrito el aplazamiento."
+    },
+    {
+     "n": 10,
+     "enunciado": "D.ª Patricia ha dado a luz a trillizos, uno de ellos con discapacidad. Atendiendo exclusivamente a estas dos circunstancias, ¿en cuántas semanas se ampliará el permiso por nacimiento de cada uno de los progenitores?",
+     "opciones": [
+      "Dos semanas.",
+      "Tres semanas.",
+      "Cuatro semanas.",
+      "Seis semanas."
+     ],
+     "correcta": "b",
+     "razon_aula": "Conforme a la regla 1.ª del artículo 49.2 del TREBEP, Patricia y Alejandro reciben cada uno una semana por el segundo hijo, otra por el tercero y una más por la discapacidad de uno de ellos. En total, tres semanas adicionales para cada progenitor."
+    },
+    {
+     "n": 11,
+     "enunciado": "Además, el hijo de D.ª Patricia y D. Alejandro que nació con discapacidad tuvo que permanecer hospitalizado durante quince semanas ininterrumpidas a continuación del parto. ¿En cuánto tiempo se ampliará, por esta circunstancia, el permiso por nacimiento de cada uno de los progenitores?",
+     "opciones": [
+      "En nueve semanas.",
+      "En doce semanas.",
+      "En quince semanas.",
+      "En trece semanas."
+     ],
+     "correcta": "d",
+     "razon_aula": "El artículo 49.1.a) del TREBEP añade al permiso tantos días como dure la hospitalización del recién nacido a continuación del parto, con un máximo de trece semanas. Como el ingreso duró quince, ambos progenitores alcanzan ese máximo."
+    },
+    {
+     "n": 12,
+     "enunciado": "D. Alejandro consulta a la Subdirección General de Recursos Humanos si puede disfrutar del permiso por lactancia acumulado en jornadas completas. ¿Qué deberá indicársele?",
+     "opciones": [
+      "Que para ello deberá haber agotado la totalidad del permiso por nacimiento.",
+      "Que para ello bastará con que haya finalizado el período de descanso obligatorio.",
+      "Que para ello deberá haber finalizado los períodos de descanso obligatorio y de descanso acumulado o interrumpido, incluidas, en su caso, sus ampliaciones.",
+      "Que para ello bastará con que haya finalizado los períodos de descanso obligatorio y de descanso acumulado o interrumpido, sin necesidad de haber disfrutado de sus ampliaciones."
+     ],
+     "correcta": "c",
+     "razon_aula": "El artículo 48.f) del TREBEP exige que Alejandro haya agotado los dos primeros períodos, incluidas sus ampliaciones. Son el descanso obligatorio y el descanso acumulado o interrumpido del artículo 49.1.a), ordinales 1.º y 2.º. Puede reservar para más adelante las semanas de cuidado del menor del tercer período."
+    },
+    {
+     "n": 13,
+     "enunciado": "D. Alejandro está interesado en participar en los cursos de formación que convoque su departamento ministerial durante el disfrute de su permiso por nacimiento. ¿A partir de qué momento podrá participar en dichos cursos?",
+     "opciones": [
+      "Desde el inicio del permiso por nacimiento.",
+      "Una vez finalizado el período de descanso obligatorio.",
+      "Una vez finalizados los períodos de descanso obligatorio y de descanso acumulado o interrumpido.",
+      "Únicamente cuando se haya reincorporado a su puesto de trabajo."
+     ],
+     "correcta": "b",
+     "razon_aula": "La regla 5.ª del artículo 49.2 del TREBEP permite a Alejandro participar en los cursos convocados por la Administración una vez terminado el descanso obligatorio. Puede asistir durante el resto del permiso, sin esperar a reincorporarse."
+    },
+    {
+     "n": 14,
+     "enunciado": "D.ª Cristina Salgado Ruiz, para completar los trámites de la adopción internacional, debe desplazarse al país de origen del menor. Con independencia del permiso por adopción, ¿cuál es la duración máxima del permiso que le corresponde por este desplazamiento?",
+     "opciones": [
+      "Cuatro semanas.",
+      "Ocho semanas.",
+      "Dos meses.",
+      "Tres meses."
+     ],
+     "correcta": "c",
+     "razon_aula": "Como Cristina necesita desplazarse previamente al país de origen del menor, el artículo 49.1.b) del TREBEP le concede un permiso adicional de hasta dos meses. Este período es independiente del permiso por adopción."
+    },
+    {
+     "n": 15,
+     "enunciado": "¿Qué retribuciones tendrá derecho a percibir D.ª Cristina durante el disfrute del permiso concedido para desplazarse al país de origen del menor?",
+     "opciones": [
+      "La totalidad de sus retribuciones.",
+      "Exclusivamente las retribuciones básicas.",
+      "Las retribuciones básicas y el complemento de destino.",
+      "No percibirá retribución alguna."
+     ],
+     "correcta": "b",
+     "razon_aula": "Durante el desplazamiento previo, el artículo 49.1.b) del TREBEP reconoce a Cristina únicamente las retribuciones básicas. El complemento de destino queda excluido. El permiso por adopción tiene un régimen retributivo distinto."
+    },
+    {
+     "n": 16,
+     "enunciado": "Con independencia del permiso concedido para desplazarse al país de origen del menor, D.ª Cristina desea iniciar el disfrute del permiso por adopción antes de que se dicte la resolución judicial por la que se constituya la adopción. ¿Podrá hacerlo?",
+     "opciones": [
+      "No, deberá iniciarlo necesariamente a partir de la fecha de la resolución judicial.",
+      "Sí, con una antelación máxima de dos meses.",
+      "Sí, con una antelación máxima de seis semanas.",
+      "Sí, con una antelación máxima de cuatro semanas."
+     ],
+     "correcta": "d",
+     "razon_aula": "El artículo 49.1.b) del TREBEP permite a Cristina anticipar el inicio del permiso por adopción hasta cuatro semanas respecto de la resolución judicial. Los dos meses corresponden al permiso adicional por desplazamiento previo."
+    },
+    {
+     "n": 17,
+     "enunciado": "Finalmente, el 14 de junio de 2027 se dicta la resolución judicial por la que se constituye la adopción del menor de tres años. Atendiendo a las circunstancias familiares de D.ª Cristina, ¿qué duración tendrá su permiso por adopción?",
+     "opciones": [
+      "Veinte semanas.",
+      "Treinta y dos semanas.",
+      "Treinta y cuatro semanas.",
+      "Cuarenta semanas."
+     ],
+     "correcta": "c",
+     "razon_aula": "Cristina es la única persona adoptante. Por ello, el artículo 49.1.b) del TREBEP le reconoce 34 semanas por monoparentalidad. El permiso por desplazamiento previo se computa aparte."
+    },
+    {
+     "n": 18,
+     "enunciado": "D.ª Cristina desea conocer cómo se distribuye el permiso por adopción que le corresponde. ¿Cuál es la duración de cada uno de los tres períodos en que se distribuye dicho permiso, siguiendo el orden establecido en el TREBEP?",
+     "opciones": [
+      "Seis, veintidós y seis semanas, respectivamente.",
+      "Seis, veintidós y cuatro semanas, respectivamente.",
+      "Doce, veintidós y seis semanas, respectivamente.",
+      "Ocho, veinte y seis semanas, respectivamente."
+     ],
+     "correcta": "a",
+     "razon_aula": "De acuerdo con el artículo 49.1.b) del TREBEP, Cristina dispone de 6 semanas de descanso obligatorio, 22 de descanso acumulado o interrumpido y 6 de cuidado del menor. En caso de monoparentalidad, el primer período sigue siendo de seis semanas."
+    },
+    {
+     "n": 19,
+     "enunciado": "D.ª Cristina, que finalmente no ha hecho uso de la posibilidad de anticipar el disfrute del permiso por adopción, regresa a España con el menor el 28 de junio de 2027. ¿Cuándo deberá iniciarse el período de descanso obligatorio de dicho permiso?",
+     "opciones": [
+      "Inmediatamente después de la llegada del menor a España.",
+      "Inmediatamente después de la resolución judicial por la que se constituye la adopción.",
+      "Inmediatamente después de la inscripción de la adopción en el Registro Civil.",
+      "En cualquier momento dentro de los doce meses siguientes a la resolución judicial por la que se constituye la adopción."
+     ],
+     "correcta": "b",
+     "razon_aula": "Cristina no ha anticipado el permiso. El ordinal 1.º del artículo 49.1.b) del TREBEP sitúa el descanso obligatorio inmediatamente después de la resolución judicial que constituye la adopción. El regreso a España el 28 de junio no retrasa su inicio."
+    },
+    {
+     "n": 20,
+     "enunciado": "D.ª Cristina desea distribuir en varios períodos las semanas correspondientes al descanso acumulado o interrumpido. ¿Desde qué fecha se computará el plazo de doce meses dentro del cual deberá disfrutar de dichas semanas?",
+     "opciones": [
+      "Desde la fecha de nacimiento del menor.",
+      "Desde la fecha de finalización del período de descanso obligatorio.",
+      "Desde el 28 de junio de 2027, fecha en la que regresa a España con el menor.",
+      "Desde el 14 de junio de 2027, fecha de la resolución judicial por la que se constituye la adopción."
+     ],
+     "correcta": "d",
+     "razon_aula": "Según el ordinal 2.º del artículo 49.1.b) del TREBEP, los doce meses se cuentan desde la resolución judicial de 14 de junio de 2027. Las seis semanas de descanso obligatorio transcurren dentro de ese plazo. Al terminarlas, Cristina puede empezar a disfrutar del segundo período."
+    },
+    {
+     "n": 21,
+     "enunciado": "En el supuesto de que el menor adoptado hubiera tenido reconocida una discapacidad en el momento de constituirse la adopción, ¿habría tenido derecho D.ª Cristina a una ampliación de su permiso por adopción?",
+     "opciones": [
+      "No, puesto que la ampliación por discapacidad únicamente está prevista para el permiso por nacimiento.",
+      "Sí, a una semana adicional.",
+      "Sí, a dos semanas adicionales.",
+      "Sí, a cuatro semanas adicionales."
+     ],
+     "correcta": "c",
+     "razon_aula": "La regla 1.ª del artículo 49.2 del TREBEP prevé dos semanas de ampliación por discapacidad. Con dos adoptantes correspondería una semana a cada uno. Al ser la única adoptante, Cristina podría disfrutar de las dos semanas completas."
+    },
+    {
+     "n": 22,
+     "enunciado": "D.ª Cristina desea reservar las semanas correspondientes al período de cuidado del menor para disfrutarlas más adelante. Teniendo en cuenta que el menor tenía tres años en el momento de constituirse la adopción, ¿hasta cuándo podrá disfrutar de dichas semanas?",
+     "opciones": [
+      "Hasta que el menor cumpla ocho años.",
+      "Hasta que transcurran ocho años desde la fecha de la resolución judicial por la que se constituye la adopción.",
+      "Hasta que transcurran doce meses desde la fecha de la resolución judicial por la que se constituye la adopción.",
+      "Hasta que el menor cumpla doce años."
+     ],
+     "correcta": "a",
+     "razon_aula": "El límite del tercer período depende de la edad del menor. Aunque el niño ya tenía tres años al constituirse la adopción, Cristina puede disfrutar de esas semanas hasta que cumpla ocho años, según el ordinal 3.º del artículo 49.1.b) del TREBEP."
+    },
+    {
+     "n": 23,
+     "enunciado": "D.ª Cristina consulta a la Subdirección General de Recursos Humanos qué efectos tendrá el disfrute de su permiso por adopción sobre el cómputo de los servicios prestados y sus derechos económicos. De acuerdo con lo previsto en el TREBEP, deberán indicarle que dicho período se computará como de servicio efectivo:",
+     "opciones": [
+      "A todos los efectos, percibiendo exclusivamente las retribuciones básicas.",
+      "Únicamente a efectos de antigüedad, garantizándose la plenitud de sus derechos económicos.",
+      "Únicamente a efectos de antigüedad, percibiendo exclusivamente las retribuciones básicas.",
+      "A todos los efectos, garantizándose la plenitud de sus derechos económicos."
+     ],
+     "correcta": "d",
+     "razon_aula": "Durante el permiso por adopción, Cristina conserva todos sus derechos económicos y el tiempo cuenta como servicio efectivo a todos los efectos, según la regla 7.ª del artículo 49.2 del TREBEP. La limitación a las retribuciones básicas corresponde al desplazamiento previo."
+    },
+    {
+     "n": 24,
+     "enunciado": "Durante el disfrute del permiso por adopción de D.ª Cristina se han introducido diversas mejoras en las condiciones de trabajo del personal de su unidad administrativa. Una vez finalizado el permiso, ¿tendrá derecho D.ª Cristina a beneficiarse de estas mejoras?",
+     "opciones": [
+      "No, puesto que únicamente tendrá derecho a reincorporarse en las mismas condiciones que tenía al inicio del permiso.",
+      "Sí, tendrá derecho a cualquier mejora en las condiciones de trabajo a la que hubiera podido tener derecho durante su ausencia.",
+      "Sí, pero exclusivamente de aquellas mejoras que tengan carácter retributivo.",
+      "Sí, pero exclusivamente de aquellas mejoras que afecten a la jornada y al horario de trabajo."
+     ],
+     "correcta": "b",
+     "razon_aula": "La regla 8.ª del artículo 49.2 del TREBEP protege las condiciones de reincorporación de Cristina. Tiene derecho a todas las mejoras que le habrían correspondido durante su ausencia, incluidas las que afecten a aspectos distintos del salario o del horario."
+    },
+    {
+     "n": 25,
+     "enunciado": "En el supuesto de que D. Alejandro hubiera fallecido tras haber disfrutado únicamente del período de descanso obligatorio, ¿qué derecho habría correspondido a D.ª Patricia respecto del permiso por nacimiento de su esposo?",
+     "opciones": [
+      "No habría podido hacer uso del permiso de D. Alejandro, dado su carácter individual e intransferible.",
+      "Habría podido hacer uso de la totalidad del permiso de D. Alejandro, con independencia del período que este hubiera disfrutado.",
+      "Habría podido hacer uso de la parte del permiso que le quedase por disfrutar a D. Alejandro.",
+      "Habría podido hacer uso exclusivamente de las semanas correspondientes al período de cuidado del menor."
+     ],
+     "correcta": "c",
+     "razon_aula": "La regla 6.ª del artículo 49.2 del TREBEP permite al progenitor superviviente disfrutar de la parte del permiso que quedara pendiente. Como Alejandro ya habría disfrutado del descanso obligatorio, Patricia podría hacer uso del tiempo restante."
+    }
+   ]
+  },
+  {
+   "id_aula": 693203,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Mini supuesto 16 · Grado personal (1))",
+   "caso": "Tras superar las pruebas selectivas al Cuerpo General Administrativo, Marcos Rasa tomó posesión el 1 de febrero de 2017 en un puesto de trabajo de nivel 17 en la Subsecretaría del Ministerio de Defensa.\nEl 2 de mayo de 2017, Marcos Rasa tomó posesión en un puesto de nivel 20, adjudicado por concurso, en la Secretaría de Estado de Defensa.\nResponda a las siguientes cuestiones relativas al grado personal de Marcos Rasa.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "¿Qué grado personal tenía consolidado Marcos Rasa el 1 de febrero de 2017, fecha en la que tomó posesión de su destino inicial?",
+     "opciones": [
+      "Grado personal 14, el mínimo del intervalo de niveles correspondientes al Subgrupo C1.",
+      "Grado personal 16, el mínimo del intervalo de niveles correspondientes al Subgrupo C1.",
+      "Grado personal 17, el correspondiente al nivel del puesto inicialmente adjudicado.",
+      "A fecha 1 de febrero de 2017, Marcos Rasa no tenía consolidado grado personal alguno."
+     ],
+     "correcta": "d",
+     "razon_aula": "El 17 es el nivel del puesto que ocupa Marcos. El día de la toma de posesión empieza a consolidar su grado personal. Todavía no tiene ninguno consolidado en el Cuerpo General Administrativo."
+    },
+    {
+     "n": 2,
+     "enunciado": "¿Qué grado personal inicial debió consolidar Marcos Rasa?",
+     "opciones": [
+      "El grado 16.",
+      "El grado 17.",
+      "El grado 18.",
+      "El grado 20."
+     ],
+     "correcta": "b",
+     "razon_aula": "El grado inicial corresponde al nivel del puesto adjudicado al ingresar, salvo que el funcionario pase voluntariamente a otro de nivel inferior. Marcos pasa del 17 al 20, por lo que sigue consolidando el 17."
+    },
+    {
+     "n": 3,
+     "enunciado": "¿En qué fecha consolidó Marcos Rasa su grado personal inicial?",
+     "opciones": [
+      "El 1 de febrero de 2017.",
+      "El 1 de febrero de 2019.",
+      "El 1 de febrero de 2020.",
+      "El 2 de mayo de 2019."
+     ],
+     "correcta": "b",
+     "razon_aula": "Contamos dos años desde el 1 de febrero de 2017. El tiempo que Marcos trabaja en el puesto de nivel 20 también cuenta para consolidar el 17. El cambio de puesto en mayo no interrumpe el cómputo."
+    },
+    {
+     "n": 4,
+     "enunciado": "Una vez consolidado su grado personal inicial, ¿cuál fue el siguiente grado personal que debió consolidar Marcos Rasa?",
+     "opciones": [
+      "El grado 17.",
+      "El grado 18.",
+      "El grado 19.",
+      "El grado 20."
+     ],
+     "correcta": "c",
+     "razon_aula": "Del grado 17 al nivel 20 hay tres niveles de diferencia. Como puede avanzar un máximo de dos niveles cada dos años, el siguiente grado es el 19, aunque Marcos nunca haya ocupado un puesto de ese nivel."
+    },
+    {
+     "n": 5,
+     "enunciado": "¿En qué fecha debió consolidar Marcos Rasa por primera vez un grado personal superior al inicial?",
+     "opciones": [
+      "El 1 de febrero de 2019.",
+      "El 1 de febrero de 2021.",
+      "El 2 de mayo de 2019.",
+      "El 2 de mayo de 2021."
+     ],
+     "correcta": "b",
+     "razon_aula": "El 1 de febrero de 2019 Marcos consolida el 17 y ya ocupa un puesto de nivel 20. Desde esa fecha contamos otros dos años. El tiempo anterior en el puesto de nivel 20 ya le sirvió para consolidar el grado inicial."
+    },
+    {
+     "n": 6,
+     "enunciado": "Mientras Marcos Rasa permanezca en el puesto obtenido por concurso, ¿cuál será el grado personal máximo que podrá consolidar?",
+     "opciones": [
+      "El grado 19.",
+      "El grado 20.",
+      "El grado 21.",
+      "El grado 22."
+     ],
+     "correcta": "b",
+     "razon_aula": "El intervalo de su cuerpo llega al 22, pero Marcos también tiene como límite el nivel del puesto que desempeña. Mientras el puesto siga clasificado en el nivel 20, desde el grado 19 solo podrá avanzar un nivel."
+    },
+    {
+     "n": 7,
+     "enunciado": "¿En qué fecha debió consolidar Marcos Rasa el grado personal máximo correspondiente al puesto obtenido por concurso?",
+     "opciones": [
+      "El 1 de febrero de 2021.",
+      "El 1 de febrero de 2022.",
+      "El 1 de febrero de 2023.",
+      "El 2 de mayo de 2019."
+     ],
+     "correcta": "c",
+     "razon_aula": "Marcos consolida el 19 el 1 de febrero de 2021. Aunque solo le falte un nivel para alcanzar el 20, también tiene que esperar dos años. Por eso consolida el 20 el 1 de febrero de 2023."
+    },
+    {
+     "n": 8,
+     "enunciado": "Con fecha 2 de enero de 2025 se modificó el nivel del puesto desempeñado por Marcos Rasa en la Secretaría de Estado de Defensa. ¿Cómo se computará el tiempo de desempeño de dicho puesto a efectos de consolidación del grado personal?",
+     "opciones": [
+      "Con el nivel más alto en que dicho puesto hubiera estado clasificado.",
+      "Con el nivel más bajo en que dicho puesto hubiera estado clasificado.",
+      "Con el nivel en que dicho puesto hubiera estado clasificado en cada momento.",
+      "Durante el tiempo en que el funcionario desempeña un puesto no es posible modificar el nivel del mismo."
+     ],
+     "correcta": "a",
+     "razon_aula": "Marcos continúa en el mismo puesto. Lo que cambia es su nivel. Tanto si sube como si baja, para consolidar el grado se computa todo el tiempo de desempeño por el nivel más alto que haya tenido ese puesto."
+    },
+    {
+     "n": 9,
+     "enunciado": "Con fecha 2 de enero de 2025, el puesto que desempeña Marcos Rasa pasa del nivel 20 al 22. ¿Desde qué fecha debería entenderse consolidado el grado personal 22?",
+     "opciones": [
+      "Desde el 2 de enero de 2025.",
+      "Desde el 2 de enero de 2027.",
+      "Desde el 1 de febrero de 2023.",
+      "Desde el 1 de febrero de 2025."
+     ],
+     "correcta": "d",
+     "razon_aula": "Marcos continúa desempeñando el mismo puesto desde el 2 de mayo de 2017.\n\n \n\nAl reclasificarse al nivel 22, todo el tiempo de desempeño de dicho puesto se computa por el nivel más alto que ha tenido.\n\n \n\nEl 1 de febrero de 2025 ya reúne el tiempo necesario para tener consolidado el grado 22."
+    },
+    {
+     "n": 10,
+     "enunciado": "De acuerdo con el Real Decreto 364/1995, ¿a quién corresponde el reconocimiento del grado personal de Marcos Rasa?",
+     "opciones": [
+      "Al secretario de Estado de Defensa.",
+      "Al subsecretario del Ministerio de Defensa.",
+      "Al secretario de Estado de Función Pública.",
+      "Al director general de la Función Pública."
+     ],
+     "correcta": "b",
+     "razon_aula": "La competencia corresponde al subsecretario del ministerio en el que presta servicios el funcionario. Marcos está destinado en el Ministerio de Defensa, aunque su puesto dependa de la Secretaría de Estado."
+    }
+   ]
+  },
+  {
+   "id_aula": 693204,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Mini supuesto 17 · Grado personal (2))",
+   "caso": "Tras superar las pruebas selectivas al Cuerpo General Administrativo, Carla Plaza se incorporó el 10 de septiembre de 2016 a un puesto de trabajo de nivel 18 adscrito a la Secretaría General Técnica del Ministerio de Defensa (Madrid).\nEl 20 de marzo de 2017, Carla Plaza tomó posesión de un puesto de nivel 16 como jefa de negociado en la Base Aérea de Málaga, obtenido por concurso y del que es titular.\nEl 18 de agosto de 2024, Carla Plaza pasó a desempeñar, en comisión de servicios, un puesto de nivel 18 como jefa de sección en la Subdelegación de Defensa en Málaga.\nResponda a las siguientes cuestiones relativas al grado personal de Carla Plaza.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "¿Qué grado personal poseía Carla Plaza el 10 de septiembre de 2016, fecha en la que tomó posesión en su destino inicial en un puesto de trabajo de nivel 18 en la Secretaría General Técnica del Ministerio de Defensa (Madrid)?",
+     "opciones": [
+      "Grado personal 16.",
+      "Grado personal 18.",
+      "Grado personal 15.",
+      "Ninguno."
+     ],
+     "correcta": "d",
+     "razon_aula": "El 18 es el nivel del puesto que ocupa Carla. El día en que toma posesión de su primer destino empieza a consolidar su grado personal.\n\n \n\nEn ese momento todavía no tiene ninguno consolidado en el Cuerpo General Administrativo."
+    },
+    {
+     "n": 2,
+     "enunciado": "¿Qué grado personal inicial debió consolidar Carla Plaza?",
+     "opciones": [
+      "Grado personal 16.",
+      "Grado personal 17.",
+      "Grado personal 18.",
+      "Grado personal 20."
+     ],
+     "correcta": "a",
+     "razon_aula": "Carla estaba consolidando el 18 cuando obtuvo por concurso el puesto de nivel 16.\n\n  \n\nAl pasar voluntariamente a un puesto de nivel inferior antes de consolidar el grado inicial, el primer grado que consolida es el 16."
+    },
+    {
+     "n": 3,
+     "enunciado": "¿En qué fecha consolidó Carla Plaza su grado personal inicial?",
+     "opciones": [
+      "El 10 de septiembre de 2016.",
+      "El 10 de septiembre de 2018.",
+      "El 20 de marzo de 2017.",
+      "El 20 de marzo de 2019."
+     ],
+     "correcta": "b",
+     "razon_aula": "Carla tomó posesión de su primer destino el 10 de septiembre de 2016.\n\n \n\nAunque posteriormente pasó voluntariamente a desempeñar un puesto de nivel inferior, el tiempo trabajado en el puesto de nivel 18 se ha computado para consolidar el grado 16.\n\n \n\nPor tanto, los dos años necesarios se cumplen el 10 de septiembre de 2018."
+    },
+    {
+     "n": 4,
+     "enunciado": "¿Qué grado personal consolidó Carla Plaza dos años después de adquirir su grado personal inicial?",
+     "opciones": [
+      "Grado personal 16.",
+      "Grado personal 18.",
+      "Grado personal 20.",
+      "Ninguno."
+     ],
+     "correcta": "d",
+     "razon_aula": "Carla ya tenía consolidado el grado 16 y seguía en un puesto de ese mismo nivel.\n\n \n\nAunque transcurran otros dos años, ese puesto no le permite consolidar un grado superior. Conserva el 16 y no adquiere ningún grado nuevo."
+    },
+    {
+     "n": 5,
+     "enunciado": "¿Qué grado personal consolidaría Carla Plaza al cumplir dos años en comisión de servicios en el puesto de nivel 18?",
+     "opciones": [
+      "Grado personal 16.",
+      "Grado personal 17.",
+      "Grado personal 18.",
+      "Ninguno."
+     ],
+     "correcta": "d",
+     "razon_aula": "Carla conserva el grado 16.\n\n \n\nUna vez consolidado el grado inicial, cumplir dos años en comisión de servicios no basta para consolidar otro grado.\n\n \n\nHay que comprobar qué destino definitivo ocupa al finalizar la comisión."
+    },
+    {
+     "n": 6,
+     "enunciado": "Si el 18 de agosto de 2025 Carla Plaza tomara posesión por concurso del puesto que venía desempeñando en comisión de servicios, ¿en qué fecha consolidaría el grado personal 18?",
+     "opciones": [
+      "El 18 de agosto de 2025.",
+      "El 18 de agosto de 2026.",
+      "El 18 de agosto de 2027.",
+      "Carla Plaza ya habría consolidado el grado personal 18 el 10 de septiembre de 2018."
+     ],
+     "correcta": "b",
+     "razon_aula": "Al obtener por concurso el mismo puesto, Carla puede contar el año que ya llevaba en comisión de servicios. Solo le falta un año más.\n\n \n\nEl 18 de agosto de 2026 completa los dos años y consolida el 18."
+    },
+    {
+     "n": 7,
+     "enunciado": "Si al finalizar la comisión de servicios Carla Plaza tomara posesión por concurso de un puesto de nivel 17, ¿sería computable a efectos de consolidación de grado el tiempo prestado en comisión de servicios en el puesto de nivel 18?",
+     "opciones": [
+      "Sí, para consolidar el grado personal 18.",
+      "Sí, para consolidar el grado personal 17.",
+      "No, dado que el puesto obtenido con carácter definitivo es de nivel inferior al desempeñado en comisión de servicios.",
+      "No, el tiempo desempeñado en comisión de servicios solo computa para la consolidación del grado inicial."
+     ],
+     "correcta": "b",
+     "razon_aula": "El puesto definitivo de nivel 17 supera el grado 16 que Carla ya tiene consolidado y es inferior al nivel 18 de la comisión.\n\n \n\nPor eso, el tiempo trabajado en el nivel 18 le sirve para consolidar el 17.\n\n \n\nEl tiempo trabajado en el 17 no le sirve para consolidar el 18."
+    },
+    {
+     "n": 8,
+     "enunciado": "Si Carla Plaza no obtuviera por concurso el puesto de trabajo que desempeña en comisión de servicios y retornara al puesto de nivel 16 del que es titular, ¿sería computable a efectos de consolidación de grado el tiempo prestado en comisión de servicios?",
+     "opciones": [
+      "No, salvo que con posterioridad obtenga con carácter definitivo dicho puesto.",
+      "No, salvo que con posterioridad obtenga con carácter definitivo dicho puesto u otro de igual nivel.",
+      "No, salvo que con posterioridad obtenga con carácter definitivo dicho puesto u otro de igual o superior nivel.",
+      "No, ya que al finalizar la comisión no habría obtenido un puesto definitivo de nivel superior a su grado personal consolidado."
+     ],
+     "correcta": "d",
+     "razon_aula": "Carla Plaza retorna a su puesto de nivel 16, coincidente con el grado personal que ya tiene consolidado.\n\n \n\nPara aprovechar el tiempo prestado en comisión de servicios debería haber accedido, sin interrupción, a un puesto definitivo de nivel superior a su grado consolidado."
+    }
+   ]
+  },
+  {
+   "id_aula": 693205,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Mini supuesto 18 · Grado personal (3))",
+   "caso": "Lola, con grado personal 18, ocupa en comisión de servicios un puesto de nivel 20 desde el 15 de agosto de 2021.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "El 15 de agosto de 2023 continúa en comisión de servicios en dicho puesto. ¿Qué grado personal consolidará en esa fecha?",
+     "opciones": [
+      "Grado 18.",
+      "Grado 20.",
+      "Grado 19.",
+      "No consolidará grado alguno."
+     ],
+     "correcta": "d",
+     "razon_aula": "Aunque Lola lleva dos años desempeñando un puesto de nivel 20, continúa en comisión de servicios.\n\n \n\nPara que ese tiempo pueda computarse a efectos de consolidación de un nuevo grado, deberá obtener posteriormente, con carácter definitivo, un puesto de nivel superior al grado que ya tiene consolidado.\n\n \n\nPor tanto, el 15 de agosto de 2023 conserva su grado personal 18 y no consolida ningún grado nuevo."
+    },
+    {
+     "n": 2,
+     "enunciado": "El 13 de agosto de 2022, al finalizar la comisión de servicios, toma posesión de un puesto de nivel 21 obtenido por concurso. ¿Cuál será el siguiente grado personal que consolidará y en qué fecha?",
+     "opciones": [
+      "Grado 21, con efectos del 15 de agosto de 2023.",
+      "Grado 21, con efectos del 13 de agosto de 2024.",
+      "Grado 20, con efectos del 15 de agosto de 2023.",
+      "Grado 20, con efectos del 13 de agosto de 2024."
+     ],
+     "correcta": "c",
+     "razon_aula": "Al obtener con carácter definitivo un puesto de nivel superior al desempeñado en comisión de servicios, el tiempo prestado en comisión computa para consolidar el grado 20.\n\n \n\nComo Lola tiene consolidado el grado 18, podrá consolidar, cada dos años de servicios continuados, un grado superior en dos niveles.\n\n \n\nPor tanto, el 15 de agosto de 2023 consolidará el grado 20, al cumplirse dos años desde el inicio de la comisión de servicios."
+    },
+    {
+     "n": 3,
+     "enunciado": "El 13 de agosto de 2022, al finalizar la comisión de servicios, toma posesión de un puesto de nivel 19 obtenido por libre designación. ¿Cuál será el siguiente grado personal que consolidará y en qué fecha?",
+     "opciones": [
+      "Grado 19, con efectos del 15 de agosto de 2023.",
+      "Grado 19, con efectos del 13 de agosto de 2024.",
+      "Grado 20, con efectos del 15 de agosto de 2023.",
+      "Grado 20, con efectos del 13 de agosto de 2024."
+     ],
+     "correcta": "a",
+     "razon_aula": "Lola obtiene por libre designación un puesto definitivo de nivel 19, inferior al desempeñado en comisión de servicios (20), pero superior al grado que ya tenía consolidado (18).\n\n \n\nEn este caso, el tiempo prestado en comisión de servicios computa para consolidar el grado correspondiente al nivel del puesto obtenido con carácter definitivo.\n\n \n\nPor tanto, el 15 de agosto de 2023 consolidará el grado 19, al cumplirse dos años desde el inicio de la comisión de servicios."
+    },
+    {
+     "n": 4,
+     "enunciado": "Al finalizar los dos años de comisión de servicios, el puesto de nivel 20 se adjudica por concurso a otro funcionario y Lola se reincorpora a su puesto de nivel 18. ¿Qué grado personal consolidará en ese momento?",
+     "opciones": [
+      "Grado 20.",
+      "Grado 19.",
+      "Grado 18.",
+      "No consolidará grado alguno."
+     ],
+     "correcta": "d",
+     "razon_aula": "Al finalizar la comisión de servicios, Lola se reincorpora a su puesto de nivel 18, que coincide con el grado personal que ya tenía consolidado.\n\n \n\nComo no ha obtenido con carácter definitivo un puesto de nivel superior a su grado consolidado, los dos años prestados en comisión de servicios no le permiten consolidar un grado superior.\n\n \n\nPor tanto, conserva el grado 18 y no consolida ningún grado nuevo."
+    }
+   ]
+  },
+  {
+   "id_aula": 693206,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Mini supuesto 19 · Grado personal (4))",
+   "caso": "",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Genaro, con grado personal 16, ocupa en comisión de servicios un puesto de nivel 18 desde el 15 de mayo de 2023.\nEl 1 de septiembre de 2024, tras finalizar la comisión de servicios, toma posesión de un puesto de nivel 20 obtenido por concurso. ¿Cuál será el siguiente grado personal que consolidará y en qué fecha?",
+     "opciones": [
+      "Grado 18, con efectos del 15 de mayo de 2025.",
+      "Grado 18, con efectos del 1 de septiembre de 2026.",
+      "Grado 20, con efectos del 15 de mayo de 2025.",
+      "Grado 20, con efectos del 1 de septiembre de 2026."
+     ],
+     "correcta": "a",
+     "razon_aula": "Al obtener con carácter definitivo un puesto de nivel superior al desempeñado en comisión de servicios, el tiempo prestado en comisión computa para consolidar el grado 18.\n\n \n\nComo Genaro tiene consolidado el grado 16, podrá consolidar, cada dos años de servicios continuados, un grado superior en dos niveles.\n\n \n\nPor tanto, el 15 de mayo de 2025 consolidará el grado 18, al cumplirse dos años desde el inicio de la comisión de servicios."
+    },
+    {
+     "n": 2,
+     "enunciado": "Genaro, con grado personal 16, ocupa en comisión de servicios un puesto de nivel 18 desde el 15 de mayo de 2023.\nEl 1 de septiembre de 2024, dicho puesto se adjudica por concurso a otro funcionario y Genaro se reincorpora a su puesto nivel 16. ¿Qué grado personal consolidará si permanece en dicho puesto?",
+     "opciones": [
+      "Grado 18, con efectos del 15 de mayo de 2025.",
+      "Grado 16, con efectos del 1 de septiembre de 2026.",
+      "Grado 18, con efectos del 15 de mayo de 2026, al haberse producido una interrupción en la consolidación del grado.",
+      "No consolidará grado alguno."
+     ],
+     "correcta": "d",
+     "razon_aula": "Al finalizar la comisión de servicios, Genaro se reincorpora a su puesto de nivel 16, que coincide con el grado personal que ya tenía consolidado.\n\n \n\nComo no ha obtenido con carácter definitivo un puesto de nivel superior a su grado consolidado, el tiempo prestado en comisión de servicios no le permite consolidar un grado superior.\n\n \n\nPor tanto, conservará el grado 16 y, mientras permanezca en ese puesto, no consolidará ningún grado nuevo."
+    },
+    {
+     "n": 3,
+     "enunciado": "Benito, con grado personal 16, ocupa en comisión de servicios un puesto de nivel 18 desde el 15 de mayo de 2023.\nEl 1 de septiembre de 2024, tras finalizar la comisión de servicios, toma posesión de un puesto de nivel 17 obtenido por concurso. ¿Cuál será el siguiente grado personal que consolidará y en qué fecha?",
+     "opciones": [
+      "Grado 17, con efectos del 15 de mayo de 2025.",
+      "Grado 18, con efectos del 15 de mayo de 2025.",
+      "Grado 18, con efectos del 1 de septiembre de 2026.",
+      "Grado 17, con efectos del 1 de septiembre de 2026."
+     ],
+     "correcta": "a",
+     "razon_aula": "Benito obtiene por concurso un puesto definitivo de nivel 17, inferior al desempeñado en comisión de servicios (18), pero superior al grado que ya tenía consolidado (16).\n\n \n\nEn este caso, el tiempo prestado en comisión de servicios computa para consolidar el grado correspondiente al nivel del puesto obtenido con carácter definitivo.\n\n \n\nPor tanto, el 15 de mayo de 2025 consolidará el grado 17, al cumplirse dos años desde el inicio de la comisión de servicios."
+    },
+    {
+     "n": 4,
+     "enunciado": "Martina, con grado personal 16, ocupa en comisión de servicios un puesto de nivel 19 desde el 15 de mayo de 2023.\nEl 15 de mayo de 2025 continúa en comisión de servicios en dicho puesto. ¿Qué grado personal consolidará en esa fecha?",
+     "opciones": [
+      "Grado 16.",
+      "Grado 18.",
+      "Grado 19.",
+      "No consolidará grado alguno."
+     ],
+     "correcta": "d",
+     "razon_aula": "Aunque Martina lleva dos años desempeñando un puesto de nivel 19, continúa en comisión de servicios.\n\n \n\nPara que ese tiempo pueda computarse a efectos de consolidación de un nuevo grado, deberá obtener posteriormente, con carácter definitivo, un puesto de nivel superior al grado que ya tiene consolidado.\n\n \n\nEsta exigencia se aplica una vez consolidado el grado personal inicial. Para la consolidación del grado inicial, el tiempo prestado en comisión de servicios en un puesto de nivel superior sí computa, sin necesidad de obtener posteriormente un puesto definitivo.\n\n \n\nPor tanto, el 15 de mayo de 2025, Martina conserva su grado personal 16 y no consolida ningún grado nuevo."
+    }
+   ]
+  },
+  {
+   "id_aula": 693207,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Mini supuesto 20 · Grado personal (5))",
+   "caso": "",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Un funcionario de nuevo ingreso toma posesión el 7 de marzo de 2017 de un puesto de nivel 16. El 4 de enero de 2018 toma posesión de un puesto de nivel 18 obtenido por concurso en su misma Secretaría de Estado.\nSeñale la respuesta correcta.",
+     "opciones": [
+      "Adquirirá el grado 16 con efectos del 7 de marzo de 2019 y, posteriormente, el grado 18 con efectos del 7 de marzo de 2021.",
+      "Adquirirá el grado 16 con efectos del 7 de marzo de 2019 y, posteriormente, el grado 18 con efectos del 4 de enero de 2020.",
+      "Adquirirá el grado 16 con efectos del 7 de marzo de 2019 y, posteriormente, el grado 18 con efectos del 7 de marzo de 2020.",
+      "Adquirirá el grado 18 con efectos del 7 de marzo de 2019."
+     ],
+     "correcta": "a",
+     "razon_aula": "El funcionario consolidará el grado personal inicial 16 el 7 de marzo de 2019, al cumplirse dos años desde su ingreso, aunque durante ese periodo haya pasado a desempeñar un puesto de nivel superior.\n\n \n\nEl tiempo trabajado en el puesto de nivel 18 hasta esa fecha se utiliza para consolidar el grado inicial 16.\n\n \n\nUna vez consolidado este, comienza a computarse el plazo de dos años para consolidar el grado personal 18, que adquirirá el 7 de marzo de 2021."
+    },
+    {
+     "n": 2,
+     "enunciado": "Un funcionario de nuevo ingreso toma posesión el 7 de marzo de 2024 de un puesto de nivel 16.\nDesde el 4 de julio de 2025 ocupa en comisión de servicios un puesto de nivel 18.\n¿Qué grado personal inicial consolidará y en qué fecha?",
+     "opciones": [
+      "Consolidará el grado 16 el 7 de marzo de 2026.",
+      "Consolidará el grado 18 el 7 de marzo de 2026.",
+      "Consolidará el grado 18 el 4 de julio de 2027.",
+      "No consolidará ningún grado hasta que vuelva a desempeñar un puesto con carácter definitivo."
+     ],
+     "correcta": "a",
+     "razon_aula": "El funcionario consolidará el grado personal inicial 16 el 7 de marzo de 2026, al cumplirse dos años desde su ingreso, aunque en esa fecha esté desempeñando en comisión de servicios un puesto de nivel 18.\n\n \n\nEl tiempo prestado en comisión de servicios sí computa para consolidar el grado inicial.\n\n \n\nLa exigencia de obtener posteriormente un puesto con carácter definitivo se aplica una vez consolidado el grado personal inicial."
+    },
+    {
+     "n": 3,
+     "enunciado": "Un funcionario de nuevo ingreso tomó posesión de un puesto de nivel 16. Un año después pasó a desempeñar con carácter definitivo un puesto de nivel 19.\n¿Cuánto tiempo transcurrió desde la toma de posesión de su primer destino hasta que consolidó el grado personal 19?",
+     "opciones": [
+      "3 años.",
+      "4 años.",
+      "5 años.",
+      "6 años."
+     ],
+     "correcta": "d",
+     "razon_aula": "Aunque al año de ingresar pasó a desempeñar un puesto de nivel 19, deberá consolidar primero el grado correspondiente a su destino inicial.\n\n \n\n - A los 2 años, consolida el grado inicial 16.\n\n \n\n - A los 4 años, consolida el grado 18, dos niveles más que el que tenía consolidado.\n\n \n\n - A los 6 años, consolida el grado 19, alcanzando el nivel del puesto que desempeña.\n\n \n\nPor tanto, necesitará seis años desde la toma de posesión de su primer destino para consolidar el grado personal 19."
+    },
+    {
+     "n": 4,
+     "enunciado": "Una funcionaria de nuevo ingreso toma posesión de un puesto de jefa de negociado de nivel 18. Un año y medio después pasa a la situación administrativa de excedencia por cuidado de familiares.\n¿Cuándo consolidará el grado personal 18?",
+     "opciones": [
+      "Al haberse interrumpido el proceso de consolidación del grado personal, cuando complete tres años de servicios computables.",
+      "Seis meses después de su reingreso al servicio activo.",
+      "En el momento en que reingrese al servicio activo.",
+      "Cuando se cumplan dos años desde su toma de posesión."
+     ],
+     "correcta": "d",
+     "razon_aula": "El tiempo de permanencia en excedencia por cuidado de familiares computa a efectos de consolidación del grado personal, por lo que no se interrumpe el proceso de consolidación.\n\n \n\nComo la funcionaria ya llevaba un año y medio desempeñando su puesto de nivel 18, consolidará dicho grado seis meses después de iniciar la excedencia, sin necesidad de reingresar al servicio activo."
+    },
+    {
+     "n": 5,
+     "enunciado": "Un funcionario de nuevo ingreso toma posesión el 7 de marzo de 2023 de un puesto de nivel 18. El 4 de abril de 2025 toma posesión de un puesto de nivel 16 obtenido por concurso.\nSeñale la respuesta correcta:",
+     "opciones": [
+      "Consolidará el grado 18 el 7 de marzo de 2025.",
+      "Consolidará el grado 16 el 4 de abril de 2027.",
+      "Consolidará el grado 18 el 4 de abril de 2027.",
+      "Consolidará el grado 16 el 7 de marzo de 2025."
+     ],
+     "correcta": "a",
+     "razon_aula": "El funcionario consolida el grado personal inicial 18 al cumplirse dos años desde su toma de posesión en el puesto de dicho nivel.\n\n \n\nCuando el 4 de abril de 2025 pasa a desempeñar voluntariamente un puesto de nivel 16, ya tenía consolidado el grado 18, por lo que conservará dicho grado pese a ocupar un puesto de nivel inferior."
+    }
+   ]
+  },
+  {
+   "id_aula": 693208,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Supuesto 9 · Bloque IV (TREBEP))",
+   "caso": "Usted presta servicios en la Subsecretaría del Ministerio para la Transformación Digital y de la Función Pública, en el Servicio de Recursos Humanos. En el desempeño de sus funciones, debe informar diversas cuestiones relativas al empleo público y la gestión de personal del Departamento, de conformidad con el Texto Refundido del Estatuto Básico del Empleado Público y la normativa de desarrollo aplicable.\nEn las últimas semanas, y por la concurrencia de distintas circunstancias organizativas, se han planteado múltiples consultas y actuaciones internas en materia de personal.\nEn relación con el supuesto, se formulan las siguientes preguntas:",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "En el Servicio de Recursos Humanos se tramita la incorporación temporal de personal a un grupo de trabajo interministerial. ¿A cuál de los siguientes colectivos de personal sólo se le aplicarán directamente las disposiciones del Texto Refundido del Estatuto Básico del Empleado Público (en adelante, TREBEP) cuando así lo disponga su legislación específica?",
+     "opciones": [
+      "Al personal funcionario de las entidades locales.",
+      "Al personal retribuido por arancel.",
+      "Al personal laboral de las Universidades Públicas.",
+      "Al personal estatutario de los Servicios de Salud."
+     ],
+     "correcta": "b",
+     "razon_aula": "El personal retribuido por arancel se encuentra entre los colectivos con legislación específica propia a los que únicamente se aplicarán directamente las disposiciones del TREBEP cuando así lo establezca dicha legislación.\n\n \n\n¿Por qué son incorrectas las demás respuestas?\n\n \n\na) Personal funcionario de las entidades locales. Está incluido expresamente en el ámbito de aplicación del TREBEP.\n\n \n\nc) Personal laboral de las universidades públicas. También está incluido en su ámbito de aplicación, si bien se le aplicará en lo que proceda.\n\n \n\nd) Personal estatutario de los servicios de salud. Se rige tanto por su legislación específica como por el TREBEP, con determinadas excepciones."
+    },
+    {
+     "n": 2,
+     "enunciado": "En una Dirección General se debe designar a la persona que, en el ejercicio de las potestades públicas, instruya y firme la propuesta de resolución de un procedimiento de reintegro de una subvención. Conforme al TREBEP, ¿quién podría desempeñar esta función?",
+     "opciones": [
+      "Una funcionaria interina nombrada para cubrir una plaza vacante en el servicio responsable de la tramitación.",
+      "Un técnico de gestión, personal laboral fijo destinado en la Dirección General que tramita el procedimiento de reintegro.",
+      "Un directivo profesional adscrito a la citada Dirección General, vinculado mediante contrato laboral.",
+      "Exclusivamente un funcionario de carrera que desempeñe sus funciones en el servicio responsable de la tramitación."
+     ],
+     "correcta": "a",
+     "razon_aula": "El TREBEP establece que las funciones que impliquen la participación directa o indirecta en el ejercicio de potestades públicas corresponden exclusivamente a los funcionarios públicos.\n\n \n\nAhora bien, ¿tienen que ser necesariamente funcionarios de carrera?\n\n \n\nNo. Los funcionarios interinos son nombrados precisamente para desempeñar, con carácter temporal, funciones propias de los funcionarios de carrera.\n\n \n\nPor tanto, la funcionaria interina podrá instruir el procedimiento de reintegro y firmar la correspondiente propuesta de resolución.\n\n \n\n \n\n¿Por qué son incorrectas las demás respuestas?\n\n \n\nb) y c) En ambos casos existe una relación de naturaleza laboral.\n\n \n\nd) Un funcionario de carrera también podría desempeñar estas funciones, pero la palabra «exclusivamente» convierte la respuesta en incorrecta."
+    },
+    {
+     "n": 3,
+     "enunciado": "Se está tramitando un nombramiento de funcionario interino por acumulación de tareas. En la memoria justificativa se hace constar que, por esta misma causa, a lo largo de 2025 un funcionario interino prestó servicios durante 4 meses. Si se pretende que el interino desempeñe estas funciones durante el primer semestre de 2026, ¿cuál es la duración máxima adicional que podría autorizarse?",
+     "opciones": [
+      "4 meses.",
+      "5 meses.",
+      "6 meses.",
+      "No es posible un nuevo nombramiento de funcionario interino hasta que transcurran dieciocho meses desde el cese del anterior."
+     ],
+     "correcta": "b",
+     "razon_aula": "El TREBEP permite el nombramiento de funcionarios interinos por exceso o acumulación de tareas durante un plazo máximo de 9 meses dentro de un período de 18 meses.\n\n \n\nEn nuestro supuesto, desde el 1 de enero de 2025 hasta el 30 de junio de 2026 transcurren exactamente 18 meses.\n\n \n\nDentro de ese período:\n\n \n\n - Durante 2025 ya se han prestado servicios por esta misma causa durante 4 meses.\n\n \n\n - Durante el primer semestre de 2026 podrán autorizarse, como máximo, otros 5 meses.\n\n \n\nDe esta forma se alcanzaría el límite máximo de 9 meses dentro del período de 18 meses."
+    },
+    {
+     "n": 4,
+     "enunciado": "Una plaza vacante ha estado ocupada por un funcionario interino. Transcurridos tres años desde su nombramiento se formaliza su cese sin dilación, a pesar de no haberse publicado aún la convocatoria para la cobertura definitiva de la plaza. Si se mantiene la necesidad de cobertura, ¿quién podría ocupar la plaza mientras se convoca y se resuelve el correspondiente proceso selectivo?",
+     "opciones": [
+      "Únicamente un funcionario interino.",
+      "Un funcionario de carrera o un funcionario interino distinto del cesado.",
+      "Un funcionario de carrera o un laboral fijo.",
+      "Únicamente un funcionario de carrera."
+     ],
+     "correcta": "d",
+     "razon_aula": "Con carácter general, transcurridos tres años desde el nombramiento de un funcionario interino para ocupar una plaza vacante, finalizará la relación de interinidad y dicha plaza únicamente podrá ser ocupada por un funcionario de carrera.\n\n \n\nAhora bien, debemos recordar dos circunstancias excepcionales:\n\n \n\n - Si se hubiera publicado la convocatoria dentro de los tres años siguientes al nombramiento, el funcionario interino podría permanecer en la plaza hasta la resolución de dicha convocatoria, siempre que se respeten los plazos legalmente establecidos.\n\n \n\n - Si el correspondiente proceso selectivo quedara desierto, podría efectuarse un nuevo nombramiento de funcionario interino.\n\n \n\nEn nuestro supuesto, han transcurrido los tres años sin que siquiera se haya publicado la convocatoria, por lo que no concurre ninguna de estas dos circunstancias.\n\n \n\n \n\n¡Atención!\n\n \n\nEl hecho de que persista la necesidad de cubrir la plaza no permite nombrar a otro funcionario interino distinto del cesado.\n\n \n\nLa vacante únicamente podrá ser ocupada por un funcionario de carrera."
+    },
+    {
+     "n": 5,
+     "enunciado": "Continuando con la pregunta anterior, ¿qué compensación económica le corresponde al funcionario interino cesado?",
+     "opciones": [
+      "Veinte días de sus retribuciones fijas por año de servicio, hasta un máximo de dieciocho mensualidades.",
+      "Veinte días de sus retribuciones fijas por año de servicio, hasta un máximo de doce mensualidades.",
+      "Treinta días de sus retribuciones fijas por año de servicio, hasta un máximo de dieciocho mensualidades.",
+      "No le corresponde compensación económica alguna."
+     ],
+     "correcta": "d",
+     "razon_aula": "La clave de esta pregunta se encuentra en un detalle del enunciado anterior, donde se indica que, transcurridos tres años desde su nombramiento, se formaliza su cese sin dilación.\n\n \n\nPor tanto, la Administración ha respetado el plazo máximo de permanencia del funcionario interino y su cese no genera derecho a compensación económica alguna.\n\n \n\nAhora bien, ¿qué habría ocurrido si la Administración hubiera incumplido dicho plazo máximo de permanencia?\n\n \n\nEn ese caso, el funcionario interino tendría derecho a una compensación económica equivalente a 20 días de sus retribuciones fijas por año de servicio, prorrateándose por meses los períodos inferiores a un año, hasta un máximo de 12 mensualidades."
+    },
+    {
+     "n": 6,
+     "enunciado": "Por Resolución del Subsecretario del Ministerio, de fecha 3 de febrero de 2026, se nombra a D.ª Laura Rivas como personal eventual, con el puesto de “Asesora del Gabinete”, para prestar funciones de confianza o asesoramiento al Secretario de Estado de Digitalización e Inteligencia Artificial. Conforme al TREBEP, el cese de D.ª Laura Rivas tendrá lugar, en todo caso:",
+     "opciones": [
+      "Cuando se produzca el cese del titular del Departamento ministerial.",
+      "Cuando se produzca el cese del Subsecretario.",
+      "Cuando se produzca el cese del Secretario de Estado de Digitalización e Inteligencia Artificial.",
+      "Cuando se produzca el cese del Subsecretario o el del Secretario de Estado de Digitalización e Inteligencia Artificial."
+     ],
+     "correcta": "c",
+     "razon_aula": "El nombramiento y el cese del personal eventual son libres. No obstante, su cese tendrá lugar, en todo caso, cuando se produzca el de la autoridad a la que preste sus funciones de confianza o asesoramiento.\n\n \n\nEn nuestro supuesto debemos distinguir dos cuestiones:\n\n \n\n - ¿Quién ha nombrado a Laura Rivas? El subsecretario del Ministerio.\n\n \n\n - ¿A quién presta sus funciones de confianza o asesoramiento? Al secretario de Estado de Digitalización e Inteligencia Artificial.\n\n \n\nPor tanto, aunque Laura haya sido nombrada por el subsecretario, deberá cesar, en todo caso, cuando cese el secretario de Estado."
+    },
+    {
+     "n": 7,
+     "enunciado": "La Subsecretaría ha convocado un procedimiento de provisión de puestos de trabajo mediante el sistema de libre designación. Conforme al TREBEP, ¿qué modalidad de carrera profesional se está fomentando?",
+     "opciones": [
+      "La carrera horizontal.",
+      "La carrera vertical.",
+      "La promoción interna horizontal.",
+      "La promoción interna vertical."
+     ],
+     "correcta": "b",
+     "razon_aula": "La carrera vertical consiste en el ascenso dentro de la estructura de puestos de trabajo mediante los procedimientos de provisión previstos en el TREBEP, entre los que se encuentran el concurso y la libre designación con convocatoria pública.\n\n \n\nAsí, por ejemplo, un funcionario que desempeña un puesto de nivel 24 y obtiene mediante libre designación un puesto de nivel 26 está progresando en su carrera vertical.\n\n \n\nRecordemos las cuatro modalidades de carrera profesional:\n\n \n\n - Carrera horizontal. Progresión sin necesidad de cambiar de puesto de trabajo.\n\n \n\n - Carrera vertical. Ascenso dentro de la estructura de puestos de trabajo.\n\n \n\n - Promoción interna horizontal. Acceso a otro cuerpo o escala del mismo subgrupo.\n\n \n\n - Promoción interna vertical. Acceso a otro cuerpo o escala de un subgrupo superior."
+    },
+    {
+     "n": 8,
+     "enunciado": "Conforme al TREBEP, ¿cuál de las siguientes afirmaciones es aplicable a los funcionarios de carrera que resulten adjudicatarios de los puestos convocados a través del procedimiento de provisión al que se refiere la pregunta anterior?",
+     "opciones": [
+      "Les corresponderá desempeñar funciones expresamente calificadas como de confianza o asesoramiento especial.",
+      "Deberán permanecer un mínimo de dos años en el puesto obtenido para poder participar en otros procedimientos de provisión.",
+      "Podrán ser cesados discrecionalmente.",
+      "En caso de cese, regresarán al puesto de procedencia, que les será reservado."
+     ],
+     "correcta": "c",
+     "razon_aula": "Los funcionarios de carrera que hayan obtenido un puesto de trabajo mediante el procedimiento de libre designación con convocatoria pública podrán ser cesados discrecionalmente, si bien la decisión deberá estar motivada.\n\n \n\n¿Por qué son incorrectas las demás respuestas?\n\n \n\n a) El desempeño de funciones expresamente calificadas como de confianza o asesoramiento especial es característico del personal eventual.\n\n \n\nb) La exigencia de permanecer un mínimo de dos años en un puesto de destino definitivo se establece, con determinadas excepciones, para participar en concursos de provisión. No se exige para participar en procedimientos de libre designación.\n\n \n\nd) La obtención de un puesto mediante libre designación no conlleva la reserva del puesto de procedencia. En caso de cese, se les adjudicará provisionalmente otro puesto de trabajo con las garantías legalmente establecidas."
+    },
+    {
+     "n": 9,
+     "enunciado": "Varios funcionarios de la Subsecretaría aprecian, al comparar sus nóminas, que perciben la misma cuantía en concepto de sueldo. Conforme al TREBEP, podemos afirmar que todos ellos:",
+     "opciones": [
+      "Desempeñan puestos de trabajo de la misma naturaleza.",
+      "Pertenecen al mismo cuerpo o escala.",
+      "Pertenecen al mismo Subgrupo o Grupo de clasificación profesional.",
+      "Acreditan el mismo número de años de servicio."
+     ],
+     "correcta": "c",
+     "razon_aula": "El sueldo es una retribución básica cuya cuantía viene determinada por el subgrupo de clasificación profesional al que pertenece el funcionario o por el grupo, cuando este no tenga subgrupo.\n\n \n\nAsí, por ejemplo, un funcionario del Cuerpo General Administrativo del Estado y otro del Cuerpo de Técnicos Auxiliares de Informática del Estado percibirán la misma cuantía en concepto de sueldo, puesto que ambos pertenecen al subgrupo C1, aunque pertenezcan a cuerpos distintos, desempeñen puestos de diferente naturaleza y tengan distinta antigüedad."
+    },
+    {
+     "n": 10,
+     "enunciado": "Algunos funcionarios del Ministerio que han ejercido su derecho de huelga consultan cómo afecta a sus retribuciones el ejercicio de dicho derecho. De acuerdo con el TREBEP, ¿qué retribuciones devengan los funcionarios que se encuentran en situación de huelga?",
+     "opciones": [
+      "Sus retribuciones íntegras, al tratarse de un derecho fundamental constitucionalmente protegido.",
+      "Únicamente las retribuciones complementarias.",
+      "Únicamente las retribuciones básicas.",
+      "Mientras permanezcan en situación de huelga, los funcionarios no devengan retribuciones."
+     ],
+     "correcta": "d",
+     "razon_aula": "Los funcionarios que ejerzan el derecho de huelga no devengarán ni percibirán las retribuciones correspondientes al tiempo durante el cual hayan permanecido en dicha situación.\n\n \n\nEsta deducción afecta tanto a las retribuciones básicas como a las complementarias.\n\n \n\n \n\nAhora bien, debemos recordar dos cuestiones importantes:\n\n \n\n - La deducción de haberes no tiene carácter de sanción.\n\n \n\n - Tampoco afecta al régimen de sus prestaciones sociales."
+    },
+    {
+     "n": 11,
+     "enunciado": "Ante la necesidad de unificar criterios en materia de teletrabajo, el Ministerio eleva una propuesta para que se negocien las condiciones de su desempeño en el seno de la Mesa General de Negociación de la Administración General del Estado prevista en el artículo 36.3 del TREBEP. ¿Quién está legitimado para negociar en representación de los empleados públicos?",
+     "opciones": [
+      "Las organizaciones sindicales legitimadas en el ámbito específico de la Mesa Negociadora.",
+      "Las Juntas de Personal constituidas en la Administración General del Estado.",
+      "Los Comités de Empresa constituidos en la Administración General del Estado.",
+      "Las Juntas de Personal y los Comités de Empresa constituidos en la Administración General del Estado."
+     ],
+     "correcta": "a",
+     "razon_aula": "La Mesa General de Negociación de la Administración General del Estado prevista en el artículo 36.3 del TREBEP tiene por objeto negociar aquellas materias y condiciones de trabajo comunes al personal funcionario, estatutario y laboral.\n\n \n\nEn dicha Mesa, la representación de los empleados públicos corresponde a las organizaciones sindicales legitimadas."
+    },
+    {
+     "n": 12,
+     "enunciado": "Continuando con la pregunta anterior, conforme al artículo 35 del TREBEP, ¿cuál es el número máximo de miembros que puede designar cada parte negociadora en la composición de la Mesa de Negociación?",
+     "opciones": [
+      "10 miembros.",
+      "12 miembros.",
+      "15 miembros.",
+      "30 miembros."
+     ],
+     "correcta": "c",
+     "razon_aula": "El TREBEP establece que las normas de desarrollo determinarán la composición numérica de las Mesas de Negociación, sin que ninguna de las partes pueda superar los 15 miembros.\n\n \n\nPor tanto, en nuestro supuesto:\n\n \n\n- Representación de la Administración General del Estado: un máximo de 15 miembros.\n\n \n\n - Representación del conjunto de las organizaciones sindicales legitimadas: un máximo de 15 miembros.\n\n \n\nEn consecuencia, la Mesa de Negociación podrá estar integrada por un máximo de 30 miembros en total.\n\n \n\n \n\n¡Atención! La pregunta se refiere al número máximo de miembros que puede designar cada parte negociadora, de ahí que la respuesta correcta sea 15 y no 30."
+    },
+    {
+     "n": 13,
+     "enunciado": "Ante la falta de acuerdo en la negociación y al quedar bloqueadas las posiciones de las partes, una de ellas solicita la mediación. Conforme al TREBEP, la mediación solicitada por una de las partes:",
+     "opciones": [
+      "Es obligatoria y la solución que ofrezca el mediador es vinculante para las partes.",
+      "Es obligatoria, pero la propuesta de solución que ofrezca el mediador podrá ser libremente aceptada o rechazada por las partes.",
+      "Es obligatoria, pero la propuesta de solución que ofrezca el mediador solo vincula a la parte que instó la mediación.",
+      "Es voluntaria, pero en caso de ser aceptada, la solución que ofrezca el mediador será vinculante para las partes."
+     ],
+     "correcta": "b",
+     "razon_aula": "Cuando una de las partes solicita la mediación, la otra está obligada a someterse a dicho procedimiento.\n\n \n\nAhora bien, ¿están obligadas las partes a aceptar la solución propuesta por el mediador?\n\n \n\nNo. Ambas partes podrán aceptarla o rechazarla libremente, incluida aquella que solicitó la mediación."
+    },
+    {
+     "n": 14,
+     "enunciado": "Finalmente, la Mesa Negociadora logra consensuar un texto sobre las condiciones de teletrabajo aplicables al personal funcionario. Teniendo en cuenta que la validez y eficacia del texto queda condicionada a la aprobación expresa y formal del Consejo de Ministros, el citado instrumento tendrá la consideración de:",
+     "opciones": [
+      "Acuerdo.",
+      "Pacto.",
+      "Convenio Colectivo.",
+      "Instrucción."
+     ],
+     "correcta": "a",
+     "razon_aula": "La clave para resolver esta pregunta está en que la validez y eficacia del texto negociado queda condicionada a la aprobación expresa y formal del Consejo de Ministros.\n\n \n\nRecordemos la diferencia entre Pactos y Acuerdos:\n\n \n\n - Pactos. Versan sobre materias que son competencia del órgano administrativo que los suscribe y se aplican directamente al personal de su ámbito.\n\n \n\n - Acuerdos. Versan sobre materias que son competencia de los órganos de gobierno de las Administraciones Públicas y requieren, para su validez y eficacia, la aprobación expresa y formal de estos.\n\n \n\nPor tanto, estamos ante un Acuerdo."
+    },
+    {
+     "n": 15,
+     "enunciado": "Conforme al artículo 33 del TREBEP, ¿cuál de los siguientes NO es uno de los principios a los que se sujeta la negociación colectiva de las condiciones de trabajo de los funcionarios públicos?",
+     "opciones": [
+      "Obligatoriedad.",
+      "Igualdad de oportunidades.",
+      "Cobertura presupuestaria.",
+      "Buena fe negocial."
+     ],
+     "correcta": "b",
+     "razon_aula": "El artículo 33 del TREBEP establece expresamente seis principios a los que se sujeta la negociación colectiva de las condiciones de trabajo de los funcionarios públicos:\n\n \n\n - Legalidad.\n\n \n\n - Cobertura presupuestaria.\n\n \n\n - Obligatoriedad.\n\n \n\n - Buena fe negocial.\n\n \n\n - Publicidad.\n\n \n\n - Transparencia.\n\n \n\nLa igualdad de oportunidades no figura entre los principios expresamente enumerados en dicho artículo."
+    },
+    {
+     "n": 16,
+     "enunciado": "Con ocasión de la convocatoria de elecciones a órganos de representación del personal funcionario en los servicios centrales del Departamento, se constituye una unidad electoral con un censo de 39.280 funcionarios. Conforme al artículo 39 del TREBEP, ¿cuántos representantes integrarán la Junta de Personal?",
+     "opciones": [
+      "21 representantes.",
+      "75 representantes.",
+      "97 representantes.",
+      "99 representantes."
+     ],
+     "correcta": "b",
+     "razon_aula": "El TREBEP establece un máximo de 75 representantes por Junta de Personal. \n\n \n\nLa respuesta D sería el resultado de aplicar correctamente la escala olvidando el límite máximo legalmente establecido.\n\n \n\nPor tanto, la Junta de Personal estará integrada por 75 representantes."
+    },
+    {
+     "n": 17,
+     "enunciado": "En los servicios centrales del Departamento se han impuesto distintas sanciones disciplinarias por la comisión de diversas faltas. Según el TREBEP, ¿de cuál de las sanciones impuestas a funcionarios de la unidad electoral debe informarse a la Junta de Personal?",
+     "opciones": [
+      "De la impuesta a un jefe de servicio que amenazó a empleados a su cargo para impedir que ejercieran su derecho de huelga.",
+      "De la impuesta a un jefe de sección que abusó de su autoridad frente a un subordinado.",
+      "De la impuesta a un empleado cuya actuación alteró gravemente el normal funcionamiento de la unidad.",
+      "La Junta de Personal debe ser informada de todas las sanciones impuestas en el ámbito de su unidad electoral."
+     ],
+     "correcta": "a",
+     "razon_aula": "Las Juntas de Personal y los Delegados de Personal tienen derecho a ser informados de todas las sanciones impuestas por la comisión de faltas muy graves.\n\n \n\nPor tanto, para resolver esta pregunta debemos determinar la calificación disciplinaria de cada una de las conductas descritas:\n\n \n\n \n\na) Coartar el libre ejercicio del derecho de huelga. Falta muy grave.\n\n \n\nb) Abuso de autoridad en el ejercicio del cargo. Falta grave.\n\n \n\nc) Grave perturbación del servicio. Falta grave."
+    },
+    {
+     "n": 18,
+     "enunciado": "En una unidad periférica del Departamento, los Delegados de Personal detectan una serie de incumplimientos en materia de prevención de riesgos laborales, por lo que pretenden ejercer las acciones legales oportunas ante los organismos competentes. Conforme al TREBEP, dicha actuación debe ejercerse:",
+     "opciones": [
+      "Colegiadamente, por decisión mayoritaria.",
+      "Colegiadamente, por mayoritaria absoluta.",
+      "Mancomunadamente.",
+      "Los Delegados de Personal carecen de legitimación para promover acciones legales."
+     ],
+     "correcta": "c",
+     "razon_aula": "Tanto las Juntas de Personal como los Delegados de Personal tienen entre sus funciones vigilar el cumplimiento de la normativa en materia de prevención de riesgos laborales y ejercer, en su caso, las acciones legales oportunas ante los organismos competentes.\n\n \n\nAhora bien, debemos distinguir la forma en que actúa cada uno de estos órganos de representación:\n\n \n\n - Juntas de Personal. Colegiadamente, por decisión mayoritaria de sus miembros.\n\n \n\n - Delegados de Personal. Mancomunadamente, es decir, de forma conjunta. \n\n \n\nEn nuestro supuesto, puesto que son los Delegados de Personal quienes pretenden ejercer las acciones legales, deberán hacerlo mancomunadamente."
+    },
+    {
+     "n": 19,
+     "enunciado": "Por temor a represalias, los Delegados de Personal dudan si promover las acciones legales a las que se refiere la pregunta anterior. Sin embargo, entre las garantías de su función representativa se encuentra el derecho a no ser trasladados ni sancionados por causas relacionadas con el ejercicio del mandato representativo durante:",
+     "opciones": [
+      "La vigencia del mandato, exclusivamente.",
+      "La vigencia del mandato y el año siguiente a su extinción.",
+      "La vigencia del mandato y los dos años siguientes a su extinción.",
+      "La vigencia del mandato y los tres años siguientes a su extinción."
+     ],
+     "correcta": "b",
+     "razon_aula": "De conformidad con el artículo 41.1.e) del TREBEP, tanto los miembros de las Juntas de Personal como los Delegados de Personal tienen derecho a no ser trasladados ni sancionados por causas relacionadas con el ejercicio de su mandato representativo.\n\n \n\nEsta garantía se extiende a dos períodos:\n\n \n\n - Durante toda la vigencia del mandato.\n\n \n\n - Durante el año siguiente a su extinción.\n\n \n\nExcepción: Si el mandato se extingue por revocación o dimisión, la protección no se prolongará durante el año siguiente."
+    },
+    {
+     "n": 20,
+     "enunciado": "En relación con los Delegados de Personal a los que se refieren las preguntas anteriores, se plantea cuál es el crédito horario mensual del que disponen para el ejercicio de su función representativa. Conforme al TREBEP, dicho crédito horario es de:",
+     "opciones": [
+      "20 horas mensuales, dentro de la jornada de trabajo y retribuidas como de trabajo efectivo.",
+      "20 horas mensuales, dentro de la jornada de trabajo, pero no retribuidas como de trabajo efectivo.",
+      "15 horas mensuales, dentro de la jornada de trabajo y retribuidas como de trabajo efectivo.",
+      "No es posible determinar el crédito horario mensual sin conocer el número exacto de funcionarios de la unidad electoral."
+     ],
+     "correcta": "c",
+     "razon_aula": "Para resolver esta pregunta debemos relacionar dos artículos del TREBEP.\n\n \n\nPor un lado, el artículo 39.2 establece que la representación corresponderá a los Delegados de Personal en aquellas unidades electorales que cuenten con entre 6 y 49 funcionarios.\n\n \n\nPor otro lado, el artículo 41.1.d) establece que, en las unidades electorales de hasta 100 funcionarios, corresponde a sus representantes un crédito de 15 horas mensuales, dentro de la jornada de trabajo y retribuidas como de trabajo efectivo.\n\n \n\nLa clave de la pregunta es que, aunque el supuesto no indica el número exacto de funcionarios de la unidad electoral, el hecho de que existan Delegados de Personal nos permite deducir que, necesariamente, cuenta con menos de 50 funcionarios.\n\n \n\nPor tanto, los Delegados de Personal estarán siempre comprendidos en el primer tramo de la escala, correspondiéndoles 15 horas mensuales a cada uno de ellos."
+    },
+    {
+     "n": 21,
+     "enunciado": "En una unidad electoral del Departamento con un censo de 35 funcionarios, finalizado el mandato representativo, se promueven nuevas elecciones. Un grupo de funcionarios en servicio activo de la unidad electoral, no adscritos a ninguna organización sindical, quiere presentar su candidatura. Conforme al TREBEP, ¿es posible?",
+     "opciones": [
+      "No, solo pueden presentar candidaturas las organizaciones sindicales legalmente constituidas o las coaliciones de éstas.",
+      "Sí, siempre que el grupo de electores esté formado, al menos, por 3 funcionarios.",
+      "Sí, siempre que el grupo de electores esté formado, al menos, por 6 funcionarios.",
+      "Sí, siempre que el grupo de electores esté formado, al menos, por 9 funcionarios."
+     ],
+     "correcta": "d",
+     "razon_aula": "Para resolver esta pregunta debemos relacionar dos artículos del TREBEP.\n\n \n\nPor un lado, el artículo 39.2 establece que en las unidades electorales que cuenten con entre 31 y 49 funcionarios se elegirán tres Delegados de Personal.\n\n \n\nPor otro lado, el artículo 44.c) permite presentar candidaturas tanto a las organizaciones sindicales legalmente constituidas y sus coaliciones como a los grupos de electores de una misma unidad electoral, siempre que estos últimos estén integrados por un número de electores equivalente, al menos, al triple de los miembros que deban elegirse. \n\n \n\nEn el supuesto planteado, al contar la unidad electoral con 35 funcionarios, corresponde elegir a tres Delegados de Personal.\n\n \n\nPor tanto, el grupo de electores deberá estar integrado, como mínimo, por 9 funcionarios (3 × 3 = 9) para poder presentar su candidatura."
+    },
+    {
+     "n": 22,
+     "enunciado": "En relación con la unidad electoral a la que se refiere la pregunta anterior, ¿cómo se elegirán sus representantes de personal?",
+     "opciones": [
+      "Mediante listas cerradas y sistema mayoritario.",
+      "Mediante listas cerradas y sistema proporcional corregido.",
+      "Mediante listas abiertas y sistema mayoritario.",
+      "Mediante listas abiertas y sistema proporcional corregido."
+     ],
+     "correcta": "c",
+     "razon_aula": "El artículo 44.d) del TREBEP establece dos sistemas de elección diferentes en función del órgano de representación de que se trate.\n\n \n\n - Juntas de Personal: mediante listas cerradas y sistema proporcional corregido.\n\n \n\n- Delegados de Personal: mediante listas abiertas y sistema mayoritario.\n\n \n\nEn el supuesto planteado, al contar la unidad electoral con 35 funcionarios, corresponde elegir a tres Delegados de Personal, de conformidad con el artículo 39.2 del TREBEP.\n\n \n\nPor tanto, la elección se realizará mediante listas abiertas y sistema mayoritario, lo que significa que cada elector podrá votar individualmente a un máximo de tres candidatos, aunque pertenezcan a distintas candidaturas, y resultarán elegidos los tres que obtengan mayor número de votos."
+    },
+    {
+     "n": 23,
+     "enunciado": "Una vez elegidos los representantes de personal, ¿qué duración tendrá su mandato representativo según el TREBEP?",
+     "opciones": [
+      "Cuatro años, pudiendo ser reelegidos.",
+      "Cuatro años, sin posibilidad de reelección.",
+      "Cinco años, pudiendo ser reelegidos.",
+      "Cinco años, sin posibilidad de reelección."
+     ],
+     "correcta": "a",
+     "razon_aula": "De conformidad con el artículo 42 del TREBEP, el mandato de los miembros de las Juntas de Personal y de los Delegados de Personal tendrá una duración de cuatro años, pudiendo ser reelegidos.\n\n \n\nAsimismo, si una vez finalizado dicho período no se hubiesen promovido nuevas elecciones, el mandato se entenderá automáticamente prorrogado."
+    },
+    {
+     "n": 24,
+     "enunciado": "En una Dirección General del Ministerio se pretende celebrar una reunión informativa dirigida a los 30 empleados públicos que desempeñan puestos de atención al ciudadano. Conforme al TREBEP, ¿pueden convocarla los propios empleados públicos?",
+     "opciones": [
+      "No; solo pueden convocarla las organizaciones sindicales o los representantes del personal.",
+      "No; únicamente pueden convocarla las organizaciones sindicales.",
+      "Sí, siempre que lo soliciten al menos 12 empleados públicos.",
+      "Sí, siempre que lo soliciten al menos 15 empleados públicos."
+     ],
+     "correcta": "c",
+     "razon_aula": "El artículo 46.1 del TREBEP establece que están legitimados para convocar una reunión:\n\n \n\n- Las organizaciones sindicales, directamente o a través de los Delegados Sindicales.\n\n \n\n- Los Delegados de Personal.\n\n \n\n - Las Juntas de Personal.\n\n \n\n - Los Comités de Empresa.\n\n \n\n - Los propios empleados públicos, siempre que representen, al menos, el 40 % del colectivo convocado. \n\n \n\nEn el supuesto planteado, la reunión se dirige a los 30 empleados públicos que desempeñan puestos de atención al ciudadano.\n\n \n\nPor tanto, el número mínimo de empleados públicos necesarios para convocarla será de 12 empleados públicos (40 % de 30 = 12)."
+    },
+    {
+     "n": 25,
+     "enunciado": "En relación con la reunión informativa prevista en la Dirección General, los convocantes plantean si puede celebrarse fuera de la jornada de trabajo. Conforme al TREBEP, las reuniones en el centro de trabajo:",
+     "opciones": [
+      "No podrán autorizarse, en ningún caso, fuera de las horas de trabajo.",
+      "Salvo acuerdo con el órgano competente en materia de personal, no podrán autorizarse fuera de las horas de trabajo.",
+      "Se autorizarán, en todo caso, fuera de las horas de trabajo.",
+      "Se autorizarán, con carácter general, fuera de las horas de trabajo."
+     ],
+     "correcta": "d",
+     "razon_aula": "El artículo 46.2 del TREBEP establece que, con carácter general, las reuniones que se celebren en el centro de trabajo se autorizarán fuera de las horas de trabajo.\n\n \n\nNo obstante, se contempla la posibilidad de celebrarlas dentro de la jornada de trabajo, siempre que exista acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocarlas."
+    }
+   ]
+  },
+  {
+   "id_aula": 693209,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Supuesto 10 · Bloque IV (TREBEP y RD 364/95))",
+   "caso": "Verónica presta servicios en la Secretaría General Técnica del Ministerio de Hacienda, en tareas de apoyo jurídico en cuestiones de personal. En el desempeño de su puesto participa en la tramitación de actuaciones relacionadas con el ingreso y la provisión de puestos de trabajo, conforme al TREBEP y la normativa de desarrollo aplicable.\nActualmente se preparan, entre otros, los borradores de la convocatoria de ingreso en el Cuerpo Técnico de Gestión Catastral (Subgrupo A2), del concurso de provisión de puestos de trabajo del Departamento y de una convocatoria de puestos de libre designación. \nEn relación con el supuesto, se formulan las siguientes preguntas:",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "En la Secretaría General Técnica se trabaja en el borrador de la convocatoria de ingreso en el Cuerpo Técnico de Gestión Catastral. Conforme al artículo 75.2 del TREBEP, ¿mediante qué instrumento normativo se creó dicho Cuerpo?",
+     "opciones": [
+      "Ley de las Cortes Generales.",
+      "Real Decreto del Consejo de Ministros.",
+      "Orden del Ministro de Hacienda.",
+      "Orden del Ministro competente en materia de Función Pública."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 75.2 del TREBEP establece que la creación, modificación y supresión de los cuerpos y escalas de funcionarios se realizará mediante:\n\n \n\n - Ley de las Cortes Generales, en el ámbito estatal.\n\n \n\n - Ley de las Asambleas Legislativas de las comunidades autónomas, en el ámbito autonómico. \n\n \n\n \n\nEn el supuesto planteado, el Cuerpo Técnico de Gestión Catastral pertenece a la Administración General del Estado, por lo que su creación corresponde a las Cortes Generales mediante ley."
+    },
+    {
+     "n": 2,
+     "enunciado": "Verónica está revisando el borrador de la convocatoria y debe comprobar que se ajusta a los principios de acceso al empleo público que recoge el artículo 55 del TREBEP. De los siguientes, ¿cuál es un principio constitucional en materia de acceso al empleo público?",
+     "opciones": [
+      "Publicidad.",
+      "Transparencia.",
+      "Capacidad.",
+      "Objetividad."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 55.1 del TREBEP reconoce el derecho de todos los ciudadanos a acceder al empleo público de acuerdo con los principios constitucionales de igualdad, mérito y capacidad.\n\n \n\nEstos principios encuentran su fundamento en dos preceptos de la Constitución española:\n\n \n\n - Artículo 23.2 de la CE. Reconoce el derecho a acceder en condiciones de igualdad a las funciones y cargos públicos.\n\n \n\n - Artículo 103.3 de la CE. Establece que el acceso a la función pública se realizará de acuerdo con los principios de mérito y capacidad."
+    },
+    {
+     "n": 3,
+     "enunciado": "El Cuerpo Técnico de Gestión Catastral está clasificado en el Subgrupo A2. De conformidad con el artículo 76 del TREBEP, ¿cuál de los siguientes es uno de los criterios utilizados para clasificar los cuerpos del Grupo A en los Subgrupos A1 y A2?",
+     "opciones": [
+      "La titulación exigida para el acceso.",
+      "El nivel de responsabilidad de las funciones a desempeñar.",
+      "El número de aspirantes presentados.",
+      "El sistema selectivo utilizado."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 76 del TREBEP establece que los cuerpos y escalas de funcionarios se clasifican en diferentes grupos atendiendo a la titulación exigida para el acceso a los mismos.\n\n \n\nAhora bien, dentro del Grupo A, tanto para el acceso al Subgrupo A1 como al Subgrupo A2, se exige, con carácter general, estar en posesión del título universitario de Grado.\n\n \n\nPor ello, la clasificación de los cuerpos y escalas en uno u otro subgrupo se realiza atendiendo a dos criterios:\n\n \n\n - El nivel de responsabilidad de las funciones a desempeñar.\n\n \n\n- Las características de las pruebas de acceso."
+    },
+    {
+     "n": 4,
+     "enunciado": "El borrador de la convocatoria de ingreso en el Cuerpo Técnico de Gestión Catastral incluye un apartado de requisitos de titulación. De acuerdo con el artículo 76 del TREBEP, ¿qué titulación se exigirá para el acceso a este Cuerpo?",
+     "opciones": [
+      "Máster Universitario.",
+      "Licenciatura.",
+      "Título de Técnico Superior.",
+      "Título universitario de Grado."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 76 del TREBEP establece que para el acceso a los cuerpos y escalas del Grupo A, tanto del Subgrupo A1 como del Subgrupo A2, se exigirá estar en posesión del título universitario de Grado.\n\nNo obstante, cuando una ley exija otro título universitario, será este último el que se tenga en cuenta. boe.es\n\nEn el supuesto planteado, al estar clasificado el Cuerpo Técnico de Gestión Catastral en el Subgrupo A2, la titulación exigida con carácter general será el título universitario de Grado."
+    },
+    {
+     "n": 5,
+     "enunciado": "En el borrador de la convocatoria del Cuerpo Técnico de Gestión Catastral se prevé como sistema de acceso el concurso-oposición. Conforme al TREBEP, ¿es posible utilizar dicho sistema selectivo?",
+     "opciones": [
+      "Sí, pero la valoración otorgada a los méritos no podrá determinar por sí misma el resultado del proceso selectivo.",
+      "Sí, pero solo para la cobertura de las plazas incluidas en la convocatoria que hayan sido reservadas a la promoción interna.",
+      "Sí, pero solo puede aplicarse con carácter excepcional y mediante norma con rango de ley.",
+      "No, el único sistema selectivo de funcionarios de carrera es la oposición."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 61.6 del TREBEP contempla tres sistemas selectivos para el acceso a la condición de funcionario de carrera:\n\n \n\n- Oposición. Consiste en la superación de una o varias pruebas de capacidad.\n\n \n\n- Concurso-oposición. Combina la realización de pruebas de capacidad con la valoración de los méritos de los aspirantes.\n\n \n\n - Concurso. Consiste exclusivamente en la valoración de méritos y únicamente podrá aplicarse con carácter excepcional y en virtud de ley.\n\n \n\n \n\nPor su parte, el artículo 61.3 del TREBEP establece dos limitaciones respecto a la valoración de los méritos en el sistema de concurso-oposición:\n\n \n\n- La puntuación otorgada a los méritos deberá ser proporcionada.\n\n \n\n - La valoración de los méritos no podrá determinar, por sí misma, el resultado del proceso selectivo.\n\n \n\nEn el supuesto planteado, resulta perfectamente posible utilizar el sistema de concurso-oposición para el ingreso en el Cuerpo Técnico de Gestión Catastral, sin que su utilización esté reservada exclusivamente a la promoción interna ni requiera una habilitación legal excepcional."
+    },
+    {
+     "n": 6,
+     "enunciado": "En relación con la composición del tribunal calificador del proceso selectivo, se propone designar, entre otras, las siguientes personas. Conforme al TREBEP, ¿cuál de ellas podría formar parte del órgano de selección?",
+     "opciones": [
+      "Lucía, funcionaria interina adscrita al Cuerpo Superior de Gestión Catastral.",
+      "María, funcionaria de carrera que ocupa un puesto de Subdirectora General Adjunta.",
+      "Sergio, funcionario de carrera, designado como personal eventual.",
+      "Álvaro, funcionario de carrera, que ostenta el cargo de Director General del Catastro."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 60.2 del TREBEP establece expresamente que no podrán formar parte de los órganos de selección:\n\n \n\n- El personal de elección o de designación política.\n\n \n\n - Los funcionarios interinos.\n\n \n\n - El personal eventual.\n\n \n\n \n\nAplicando estas prohibiciones al supuesto planteado:\n\n \n\n - Lucía. No podrá formar parte del tribunal por su condición de funcionaria interina, con independencia del subgrupo al que pertenezca.\n\n \n\n - María. Sí podrá formar parte del tribunal, puesto que es funcionaria de carrera y el puesto de Subdirectora General Adjunta carece de la consideración de alto cargo.\n\n \n\n - Sergio. No podrá formar parte del tribunal porque, aunque es funcionario de carrera, actualmente desempeña funciones como personal eventual.\n\n \n\n - Álvaro. No podrá formar parte del tribunal porque, aunque es funcionario de carrera, desempeña un cargo de designación política como Director General del Catastro."
+    },
+    {
+     "n": 7,
+     "enunciado": "En el borrador de la convocatoria se hace constar que las funciones a desarrollar no implican participación directa o indirecta en el ejercicio de potestades públicas ni en la salvaguardia de los intereses generales del Estado o de las Administraciones Públicas. Conforme al TREBEP, ¿cuál de estos candidatos NO reúne el requisito de nacionalidad para participar en el proceso selectivo?",
+     "opciones": [
+      "Giulia, de nacionalidad italiana, con residencia en Nápoles.",
+      "Yuki, de nacionalidad japonesa, casada con un ciudadano italiano, aunque en la actualidad se encuentran separados de hecho.",
+      "Camila, brasileña con residencia legal en España, inscrita como pareja de hecho con un ciudadano español.",
+      "Irina, rusa de 20 años, hija de Dmitri, de nacionalidad rusa, casado con una ciudadana española."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 57 del TREBEP permite a los nacionales de otros Estados miembros de la Unión Europea acceder a la condición de funcionario en igualdad de condiciones que los españoles, salvo que las funciones impliquen el ejercicio del poder público o la salvaguardia de los intereses del Estado o de las Administraciones Públicas.\n\n \n\nEsta posibilidad se extiende, bajo determinadas condiciones, a sus familiares y a los de los ciudadanos españoles, cualquiera que sea su nacionalidad. \n\n \n\nAnalicemos individualmente cada candidatura:\n\n \n\n- Giulia. Sí reúne el requisito de nacionalidad, puesto que Italia es un Estado miembro de la Unión Europea y no se exige que resida en España.\n\n \n\n \n\n - Yuki. Sí reúne el requisito, ya que está casada con un ciudadano comunitario.\n\n \n\nEl TREBEP exige que los cónyuges no estén separados de derecho, por lo que la separación de hecho no impide su participación.\n\n \n\n \n\n - Camila. No reúne el requisito conforme al artículo 57.2 del TREBEP, que contempla expresamente al cónyuge, sin incluir a las parejas de hecho.\n\n \n\nAdemás, su residencia legal en España, por sí sola, le permitiría acceder como personal laboral, conforme al artículo 57.4, pero no como funcionaria.\n\n \n\n \n\nIrina. Sí reúne el requisito, puesto que es descendiente del cónyuge de una ciudadana española y tiene menos de 21 años. Por tanto, no necesita acreditar dependencia económica."
+    },
+    {
+     "n": 8,
+     "enunciado": "Anaís, que hace un año renunció voluntariamente a su condición de funcionaria de carrera del Cuerpo Técnico de Gestión Catastral, se plantea participar de nuevo en el proceso selectivo para el ingreso en ese mismo Cuerpo. Conforme al TREBEP, ¿es posible?",
+     "opciones": [
+      "No, por tratarse del mismo Cuerpo en el que renunció a su condición de funcionaria.",
+      "Sí, aunque podría solicitar la rehabilitación de su condición de funcionaria, que le sería concedida.",
+      "Sí, la renuncia no le inhabilita para ingresar de nuevo a través del procedimiento de selección establecido.",
+      "No, por no haber transcurrido cinco años desde su renuncia voluntaria."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 63.a) del TREBEP establece que la renuncia constituye una de las causas de pérdida de la condición de funcionario de carrera.\n\n \n\nNo obstante, el artículo 64.3 del TREBEP dispone expresamente que la renuncia no inhabilita para ingresar nuevamente en la Administración Pública mediante el correspondiente procedimiento selectivo. \n\n \n\nPor tanto, Anaís podrá participar nuevamente en el proceso selectivo, incluso para acceder al mismo cuerpo al que pertenecía, sin que se exija el transcurso de ningún plazo mínimo desde su renuncia.\n\n \n\n \n\nPor otro lado, tampoco podrá recuperar su condición de funcionaria mediante la rehabilitación, puesto que el artículo 68 del TREBEP únicamente contempla esta posibilidad en los siguientes supuestos:\n\n \n\n- Pérdida de la nacionalidad.\n\n \n\n - Jubilación por incapacidad permanente para el servicio.\n\n \n\n- Condena a pena principal o accesoria de inhabilitación, con carácter excepcional."
+    },
+    {
+     "n": 9,
+     "enunciado": "Daniel Ros, que ostentaba la condición de funcionario de carrera del Cuerpo Técnico de Gestión Catastral, fue separado del servicio, tras la tramitación del correspondiente expediente disciplinario. Transcurridos veinticinco años desde que la sanción fue ejecutada, se plantea participar en el proceso selectivo para el ingreso en dicho Cuerpo. Conforme al TREBEP, ¿es posible?",
+     "opciones": [
+      "No, por no reunir uno de los requisitos generales para poder participar en procesos selectivos.",
+      "Sí, pudiendo optar alternativamente por solicitar la rehabilitación de su condición de funcionario, que le será concedida.",
+      "Sí, pudiendo optar alternativamente por solicitar la rehabilitación de su condición de funcionario, que le podría ser concedida.",
+      "Sí, la separación del servicio no le inhabilita para ingresar de nuevo a través del procedimiento de selección establecido."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 63.d) del TREBEP establece que la sanción disciplinaria de separación del servicio, cuando tenga carácter firme, constituye una causa de pérdida de la condición de funcionario de carrera.\n\n \n\nPor su parte, el artículo 56.1.d) del TREBEP exige, como requisito general para participar en los procesos selectivos, no haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas.\n\n \n\nEn el supuesto planteado, Daniel incumple este requisito, siendo irrelevante que hayan transcurrido veinticinco años desde la ejecución de la sanción, puesto que el TREBEP no establece ningún límite temporal a dicha prohibición.\n\n \n\nAsimismo, tampoco podrá recuperar su condición de funcionario mediante la rehabilitación, ya que el artículo 68 del TREBEP no contempla esta posibilidad para quienes hayan sido separados del servicio mediante sanción disciplinaria. \n\n \n\nLa clave de la pregunta es distinguir las consecuencias de dos causas de pérdida de la condición de funcionario de carrera:\n\n \n\n- Renuncia voluntaria. Permite volver a ingresar en la Administración Pública mediante la superación de un nuevo proceso selectivo.\n\n \n\n - Separación del servicio. Impide participar en nuevos procesos selectivos, con independencia del tiempo transcurrido desde la ejecución de la sanción."
+    },
+    {
+     "n": 10,
+     "enunciado": "Conforme al TREBEP, ¿en cuál de las siguientes conductas pudo haber incurrido Daniel Ros para que se le impusiera la sanción de separación del servicio?",
+     "opciones": [
+      "No guardar sigilo respecto a asuntos que conocía por razón de su cargo, causando perjuicio a la Administración.",
+      "Publicar o utilizar indebidamente documentación a la que tenía acceso por razón de su cargo.",
+      "Intervenir en un procedimiento administrativo concurriendo alguna causa de abstención.",
+      "Atentar gravemente a la dignidad de la Administración."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 96.1.a) del TREBEP establece que la sanción de separación del servicio únicamente podrá imponerse por la comisión de faltas muy graves.\n\n \n\nPor tanto, para resolver esta pregunta debemos identificar cuál de las cuatro conductas está tipificada como falta muy grave.\n\n \n\n - Opción A. Falta grave. No guardar el debido sigilo respecto a los asuntos conocidos por razón del cargo, cuando se cause perjuicio a la Administración o se utilicen en provecho propio.\n\n \n\n - Opción B. Falta muy grave. La publicación o utilización indebida de documentación o información a la que se tenga o se haya tenido acceso por razón del cargo o función.\n\n \n\n - Opción C. Falta grave. Intervenir en un procedimiento administrativo cuando concurra alguna de las causas de abstención legalmente establecidas.\n\n \n\n - Opción D. Falta grave. El atentado grave contra la dignidad de los funcionarios o de la Administración.\n\n \n\n \n\nEn consecuencia, únicamente la conducta descrita en la opción B podría justificar la imposición a Daniel de la sanción de separación del servicio."
+    },
+    {
+     "n": 11,
+     "enunciado": "Luis Vega, que ostentó la condición de funcionario de carrera del Cuerpo Técnico de Gestión Catastral, fue condenado por sentencia firme por un delito de prevaricación administrativa, imponiéndosele pena de inhabilitación absoluta para empleo o cargo público durante nueve años, pena que ya ha cumplido. En lugar de presentarse de nuevo a un proceso selectivo, Luis solicita la rehabilitación de su condición de funcionario. Conforme al artículo 68 TREBEP, dicha rehabilitación:",
+     "opciones": [
+      "Le será concedida, al haber cumplido la pena de inhabilitación.",
+      "No requiere de solicitud, ya que se produce de forma automática por el mero transcurso del tiempo de condena.",
+      "Se entenderá concedida si transcurridos seis meses no se hubiera dictado resolución de forma expresa.",
+      "Podrá ser concedida con carácter excepcional, a petición del interesado, atendiendo a las circunstancias y entidad del delito."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 68 del TREBEP distingue dos modalidades de rehabilitación de la condición de funcionario de carrera:\n\n \n\n1. Rehabilitación de carácter reglado.\n\n \n\nProcede cuando la pérdida de la condición de funcionario se haya producido por alguna de las siguientes causas:\n\n \n\n - Pérdida de la nacionalidad.\n\n \n\n - Jubilación por incapacidad permanente para el servicio.\n\nEn ambos supuestos, una vez desaparecida la causa que motivó dicha pérdida, el interesado podrá solicitar la rehabilitación, que le será concedida.\n\n \n\n \n\n2. Rehabilitación de carácter excepcional y discrecional.\n\n \n\nProcede cuando la pérdida de la condición de funcionario se haya producido como consecuencia de una condena a pena principal o accesoria de inhabilitación.\n\n \n\nEn este supuesto, los órganos de gobierno de las Administraciones Públicas podrán conceder la rehabilitación, previa solicitud del interesado, atendiendo a las circunstancias y entidad del delito cometido.\n\n \n\nAdemás, si transcurre el plazo para resolver sin que se haya dictado resolución expresa, la solicitud se entenderá desestimada por silencio administrativo. \n\n \n\n \n\nEn consecuencia, el hecho de que Luis haya cumplido íntegramente la pena de inhabilitación le permite solicitar la rehabilitación, pero no le garantiza su concesión."
+    },
+    {
+     "n": 12,
+     "enunciado": "Según el TREBEP, ¿podría el Tribunal calificador del proceso selectivo proponer el acceso a la condición de funcionario de un número superior de aprobados al de plazas convocadas?",
+     "opciones": [
+      "No, en ningún caso.",
+      "Solo cuando se produzcan renuncias expresas de las personas seleccionadas antes de su nombramiento o toma de posesión.",
+      "Sí, cuando lo considere necesario para asegurar la cobertura de la totalidad de plazas convocadas.",
+      "No, excepto cuando así lo prevea la propia convocatoria."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación \n\n \n\nEl artículo 61.8 del TREBEP establece una regla general y una excepción respecto al número de aspirantes que pueden ser propuestos para acceder a la condición de funcionario.\n\n \n\n- Regla general. Los órganos de selección no podrán proponer un número de aprobados superior al de plazas convocadas.\n\n \n\n - Excepción. Podrán hacerlo cuando así lo prevea expresamente la propia convocatoria.\n\n \n\n \n\nPor otro lado, el mismo artículo contempla la posibilidad de solicitar una relación complementaria de aspirantes cuando concurran las siguientes circunstancias:\n\n \n\n - Que el órgano de selección haya propuesto tantos aspirantes como plazas convocadas.\n\n \n\n - Que se produzcan renuncias de los aspirantes seleccionados antes de su nombramiento o toma de posesión.\n\n \n\n - Que se pretenda asegurar la cobertura de las plazas convocadas.\n\n \n\nEn estos casos, el órgano convocante podrá requerir al órgano de selección una relación complementaria de los aspirantes que sigan a los inicialmente propuestos para su posible nombramiento como funcionarios de carrera."
+    },
+    {
+     "n": 13,
+     "enunciado": "De acuerdo con el artículo 62 del TREBEP, para adquirir la condición de funcionario de carrera, los aspirantes que superen el proceso selectivo para el ingreso en el Cuerpo Técnico de Gestión Catastral deberán cumplir, sucesivamente, varios requisitos. ¿Cuál es el último requisito que debe cumplirse?",
+     "opciones": [
+      "El nombramiento por el órgano o autoridad competente, publicado en el Boletín Oficial del Estado.",
+      "El acto de acatamiento de la Constitución y del resto del Ordenamiento Jurídico.",
+      "La toma de posesión dentro del plazo que se establezca.",
+      "La incorporación efectiva al puesto adjudicado tras la superación del proceso selectivo."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 62.1 del TREBEP establece que la condición de funcionario de carrera se adquiere mediante el cumplimiento sucesivo de cuatro requisitos, en el siguiente orden:\n\n \n\n1.- Superación del proceso selectivo.\n\n \n\n2.- Nombramiento por el órgano o autoridad competente, que deberá publicarse en el diario oficial correspondiente.\n\n \n\n3.- Acto de acatamiento de la Constitución y, en su caso, del Estatuto de Autonomía correspondiente y del resto del ordenamiento jurídico.\n\n \n\n4.- Toma de posesión dentro del plazo establecido. \n\n \n\n \n\nEn el supuesto planteado, los aspirantes que hayan superado el proceso selectivo para el ingreso en el Cuerpo Técnico de Gestión Catastral adquirirán la condición de funcionarios de carrera cuando, cumplidos los tres requisitos anteriores, tomen posesión dentro del plazo establecido."
+    },
+    {
+     "n": 14,
+     "enunciado": "De acuerdo con la disposición transitoria sexta del Real Decreto-ley 6/2023, ¿qué nivel puede tener el puesto de trabajo inicialmente adjudicado a los aspirantes que, tras superar el proceso selectivo, ingresen en el Cuerpo Técnico de Gestión Catastral?",
+     "opciones": [
+      "Mínimo 20, máximo 26.",
+      "Mínimo 22, máximo 28.",
+      "Mínimo 18, máximo 26.",
+      "Mínimo 22, máximo 26."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nLa disposición transitoria sexta del Real Decreto-ley 6/2023, de 19 de diciembre, establece, hasta que se apruebe la correspondiente normativa reglamentaria, los siguientes intervalos de niveles para cada grupo o subgrupo de clasificación profesional:\n\n \n\n-  Subgrupo A1. Niveles 24 a 30.\n\n \n\n - Subgrupo A2. Niveles 20 a 26.\n\n \n\n - Grupo B. Niveles 18 a 24.\n\n \n\n - Subgrupo C1. Niveles 16 a 22.\n\n \n\n - Subgrupo C2. Niveles 14 a 18. \n\n \n\n \n\nEn el supuesto planteado, el Cuerpo Técnico de Gestión Catastral pertenece al Subgrupo A2, por lo que el puesto de trabajo inicialmente adjudicado deberá estar comprendido entre los niveles 20 y 26, ambos inclusive."
+    },
+    {
+     "n": 15,
+     "enunciado": "Uno de los funcionarios de nuevo ingreso en el Cuerpo Técnico de Gestión Catastral es Alejandro Montalvo, que ya ostentaba la condición de funcionario de carrera de la Administración General del Estado y se encontraba en situación de servicio activo. Sabiendo que accedió al nuevo Cuerpo por turno libre y que el destino inicialmente adjudicado no le supuso cambio de residencia, ¿le corresponderá algún permiso a partir de la toma de posesión en el mismo?",
+     "opciones": [
+      "No, ya que el destino adjudicado no implica cambio de residencia.",
+      "Sí, un permiso retribuido de tres días hábiles.",
+      "Sí, un permiso de quince días hábiles, sin derecho a retribución.",
+      "No, solo le correspondería si el acceso al nuevo Cuerpo se hubiera producido mediante promoción interna."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nLa disposición adicional quinta del Real Decreto 364/1995, de 10 de marzo, reconoce a los funcionarios de carrera que se encuentren en situación de servicio activo o asimilada y accedan a un nuevo Cuerpo o Escala el derecho a disfrutar, a partir de la toma de posesión, de un permiso retribuido cuya duración dependerá de las siguientes circunstancias:\n\n \n\n - Sin cambio de residencia: tres días hábiles.\n\n \n\n - Con cambio de residencia: un mes.\n\n \n\n \n\nEn el supuesto planteado, Alejandro Montalvo ya ostentaba la condición de funcionario de carrera, se encontraba en servicio activo y ha accedido a un nuevo Cuerpo sin que el destino adjudicado implique un cambio de residencia.\n\n \n\nPor tanto, tendrá derecho a disfrutar de un permiso retribuido de tres días hábiles.\n\n \n\n \n\nLa clave de la pregunta es que la normativa no condiciona el disfrute de este permiso al sistema de acceso al nuevo Cuerpo o Escala, por lo que resultará igualmente aplicable tanto si se accede por turno libre como por promoción interna."
+    },
+    {
+     "n": 16,
+     "enunciado": "En la convocatoria de ingreso en el Cuerpo Técnico de Gestión Catastral (Subgrupo A2) se prevé un turno de promoción interna. Conforme al TREBEP, ¿desde qué grupo o subgrupo puede accederse por promoción interna vertical a dicho Subgrupo A2?",
+     "opciones": [
+      "Desde los Subgrupos C1 y C2.",
+      "Desde el Grupo B y desde el Subgrupo C1.",
+      "Únicamente desde el Grupo B.",
+      "Únicamente desde el Subgrupo C1."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 18.2 del TREBEP establece que, para acceder mediante promoción interna, los funcionarios deberán cumplir los siguientes requisitos:\n\n \n\n - Poseer los requisitos exigidos para el ingreso.\n\n \n\n - Tener una antigüedad de, al menos, dos años de servicio activo en el subgrupo inferior o grupo de clasificación profesional, cuando este no tenga subgrupo.\n\n \n\n - Superar las correspondientes pruebas selectivas. \n\n \n\nAplicando la regla general, al Subgrupo A2 podrá accederse mediante promoción interna desde el Grupo B.\n\n \n\n \n\nNo obstante, la disposición transitoria tercera, apartado 3, del TREBEP establece una excepción que permite a los funcionarios del Subgrupo C1 que reúnan la titulación exigida promocionar al Grupo A sin necesidad de pasar previamente por el nuevo Grupo B. \n\n \n\n \n\nPor tanto, al Cuerpo Técnico de Gestión Catastral (Subgrupo A2) podrá accederse mediante promoción interna desde dos grupos de procedencia:\n\n \n\n - Grupo B, en aplicación de la regla general.\n\n \n\n - Subgrupo C1, en aplicación de la excepción prevista en la disposición transitoria tercera."
+    },
+    {
+     "n": 17,
+     "enunciado": "Según el artículo 18 del TREBEP, para concurrir por el turno de promoción interna al Subgrupo A2, además de reunir los requisitos exigidos para el ingreso, ¿qué antigüedad mínima de servicio activo debe acreditarse en el grupo o subgrupo de procedencia?",
+     "opciones": [
+      "Un año.",
+      "Dos años.",
+      "Tres años.",
+      "Diez años, o cinco años y la superación de un curso específico."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 18.2 del TREBEP establece que los funcionarios que pretendan acceder mediante promoción interna deberán reunir los siguientes requisitos:\n\n \n\n - Poseer los requisitos exigidos para el ingreso.\n\n \n\n - Tener una antigüedad de, al menos, dos años de servicio activo en el subgrupo inferior o grupo de clasificación profesional, cuando este no tenga subgrupo.\n\n \n\n - Superar las correspondientes pruebas selectivas. \n\n \n\n \n\nEn el supuesto planteado, los aspirantes que pretendan acceder por promoción interna al Cuerpo Técnico de Gestión Catastral (Subgrupo A2) deberán acreditar una antigüedad mínima de dos años de servicio activo en el Grupo B o en el Subgrupo C1.\n\n \n\n \n\n \n\nEspecial atención a la opción D.\n\n \n\nLa antigüedad de diez años, o de cinco años y la superación de un curso específico de formación, constituye una alternativa al requisito de titulación para determinados supuestos de promoción interna del Subgrupo C2 al Subgrupo C1, conforme a la disposición adicional novena del Real Decreto 364/1995."
+    },
+    {
+     "n": 18,
+     "enunciado": "En la Secretaría General Técnica se tramita, además, la provisión de varios puestos de trabajo vacantes. Conforme al TREBEP, ¿cuál es el procedimiento normal de provisión de puestos de trabajo del personal funcionario de carrera?",
+     "opciones": [
+      "La oposición.",
+      "La libre designación con convocatoria pública.",
+      "El concurso.",
+      "El concurso y la libre designación con convocatoria pública."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 78.2 del TREBEP contempla dos procedimientos de provisión de puestos de trabajo del personal funcionario de carrera:\n\n \n\n - El concurso.\n\n \n\n - La libre designación con convocatoria pública.\n\n \n\nSin embargo, el artículo 79.1 del TREBEP atribuye expresamente al concurso la consideración de procedimiento normal de provisión de puestos de trabajo. \n\n \n\nEspecial atención a la doble naturaleza del concurso, dependiendo de si nos encontramos ante un procedimiento de selección o de provisión:\n\n \n\n- Como sistema de selección de funcionarios de carrera\n\n \n\nTiene carácter excepcional y únicamente podrá utilizarse en virtud de ley.\n\n \n\n - Como procedimiento de provisión de puestos de trabajo.\n\n \n\nEs el sistema normal."
+    },
+    {
+     "n": 19,
+     "enunciado": "En relación con el concurso de provisión de puestos de trabajo del Departamento, la Secretaría General Técnica ya tiene ultimadas las bases y se dispone a remitir el expediente para su convocatoria. Conforme a la normativa aplicable, ¿qué órgano es competente para convocar el concurso de personal funcionario del Ministerio de Hacienda?",
+     "opciones": [
+      "El Ministro de Hacienda.",
+      "El Secretario de Estado de Función Pública.",
+      "El Director General de Función Pública.",
+      "El Subsecretario de Hacienda, previa autorización del Secretario de Estado de Función Pública."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación\n\n \n\nPara resolver esta pregunta debemos relacionar dos disposiciones normativas:\n\n \n\n - El artículo 63.1.n) de la Ley 40/2015, de Régimen Jurídico del Sector Público, atribuye a los Subsecretarios la competencia para convocar y resolver los concursos de personal funcionario.\n\n \n\nEl artículo 39 del Real Decreto 364/1995 atribuye a la Secretaría de Estado de Función Pública la competencia para autorizar las convocatorias de los concursos, a iniciativa de los departamentos ministeriales."
+    },
+    {
+     "n": 20,
+     "enunciado": "De acuerdo con la normativa vigente, y atendiendo a su situación administrativa, ¿cuál de los siguientes funcionarios podría participar en el concurso de provisión de puestos de trabajo del Departamento?",
+     "opciones": [
+      "Juan, en excedencia voluntaria por interés particular desde hace 18 meses.",
+      "Marta, en expectativa de destino desde hace 3 meses.",
+      "Rodrigo, en excedencia voluntaria por agrupación familiar desde hace 20 meses.",
+      "Óscar, en suspensión firme, mientras dure la suspensión."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 41.1 del Real Decreto 364/1995 establece que los funcionarios podrán participar en los concursos de provisión de puestos de trabajo cualquiera que sea su situación administrativa, excepto los suspensos en firme mientras dure la suspensión, siempre que reúnan los requisitos y condiciones exigidos en la convocatoria. \n\n \n\n \n\nAnalicemos individualmente cada supuesto:\n\n \n\n -  Juan. No podrá participar, puesto que la excedencia voluntaria por interés particular exige una permanencia mínima de dos años continuados y únicamente lleva 18 meses en dicha situación.\n\n \n\n -  Marta. Sí podrá participar. Además, estará obligada a participar en aquellos concursos que le sean notificados para la provisión de puestos adecuados a su Cuerpo, Escala o Categoría, situados en la provincia donde estaba destinada.\n\n \n\n -  Rodrigo. No podrá participar, puesto que la excedencia voluntaria por agrupación familiar también exige una permanencia mínima de dos años y únicamente lleva 20 meses en dicha situación (artículo 17.1 del Real Decreto 365/1995).\n\n \n\n -  Óscar. No podrá participar mientras dure la suspensión firme, por prohibición expresa del artículo 41.1 del Real Decreto 364/1995."
+    },
+    {
+     "n": 21,
+     "enunciado": "Una de las plazas incluidas en la convocatoria del concurso se encuentra adscrita a la Secretaría General Técnica del Departamento. Un funcionario destinado en una Secretaría de Estado del mismo Ministerio, con destino obtenido por concurso, plantea solicitarla. Conforme a la normativa vigente, ¿podría hacerlo?",
+     "opciones": [
+      "Sí, con independencia del tiempo transcurrido desde que tomó posesión.",
+      "Solo si a fecha de publicación de la convocatoria hubiera transcurrido un año desde que tomó posesión.",
+      "Solo si a fecha de finalización del plazo de presentación de solicitudes hubiera transcurrido un año desde que tomó posesión.",
+      "Solo si a fecha de finalización del plazo de presentación de solicitudes hubieran transcurrido dos años desde que tomó posesión."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 41.2 del Real Decreto 364/1995 establece, como regla general, una permanencia mínima de dos años en cada puesto de destino definitivo para poder participar en los concursos de provisión, salvo en el ámbito de una misma Secretaría de Estado o de un Departamento ministerial, en defecto de aquella.\n\n \n\n \n\nEn el supuesto planteado, aunque ambos puestos pertenecen al mismo Ministerio, la Secretaría General Técnica depende directamente de la Subsecretaría, por lo que el funcionario pretende concursar a un puesto situado fuera del ámbito de su Secretaría de Estado.\n\n \n\n \n\nEn consecuencia, deberá acreditar los dos años de permanencia en su puesto de destino definitivo a la fecha de finalización del plazo de presentación de solicitudes."
+    },
+    {
+     "n": 22,
+     "enunciado": "Si la convocatoria del concurso se publicó en el BOE de 2 de febrero de 2026, ¿cuál es el último día para presentar solicitudes?",
+     "opciones": [
+      "El 16 de febrero de 2026.",
+      "El 23 de febrero de 2026.",
+      "El 28 de febrero de 2026.",
+      "El 2 de marzo de 2026."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 42.2 del Real Decreto 364/1995 establece que el plazo de presentación de solicitudes será de quince días hábiles, contados a partir del día siguiente al de la publicación de la convocatoria en el Boletín Oficial del Estado. \n\n \n\n \n\nEn el supuesto planteado, al publicarse la convocatoria el lunes 2 de febrero de 2026, el cómputo comienza el martes 3 de febrero.\n\n \n\n \n\nExcluidos los sábados, domingos y festivos, de conformidad con el artículo 30.2 de la Ley 39/2015, el decimoquinto día hábil y, por tanto, el último día para presentar solicitudes será el lunes 23 de febrero de 2026."
+    },
+    {
+     "n": 23,
+     "enunciado": "Margarita Salas, funcionaria de carrera en excedencia voluntaria por agrupación familiar, ha resultado adjudicataria de un puesto en el concurso de provisión convocado por el Departamento. Conforme a la normativa aplicable al concurso, ¿de qué plazo dispone para tomar posesión del puesto, contado a partir de la publicación de la resolución del concurso en el Boletín Oficial del Estado?",
+     "opciones": [
+      "Un mes.",
+      "Tres días hábiles si no implica cambio de residencia, o treinta días hábiles si comporta cambio de residencia.",
+      "Tres días si no implica cambio de residencia, u ocho días si comporta cambio de residencia.",
+      "Tres días hábiles si no implica cambio de residencia, o un mes si comporta cambio de residencia."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 48.1 del Real Decreto 364/1995 establece que el plazo para tomar posesión será de tres días hábiles si no implica cambio de residencia del funcionario, o de un mes si comporta cambio de residencia o el reingreso al servicio activo.\n\n \n\nEn el supuesto planteado, Margarita se encuentra en situación de excedencia voluntaria por agrupación familiar, por lo que la adjudicación del puesto supone su reingreso al servicio activo.\n\n \n\n \n\nEn consecuencia, dispondrá de un mes para tomar posesión, con independencia de que exista o no cambio de residencia, computado desde la publicación de la resolución del concurso en el BOE."
+    },
+    {
+     "n": 24,
+     "enunciado": "Una vez efectuada la toma de posesión de Margarita Salas en el puesto adjudicado en el concurso de provisión del Departamento, conforme a la normativa aplicable, ¿se considerará el plazo posesorio como de servicio activo?",
+     "opciones": [
+      "Sí, a todos los efectos.",
+      "Sí, pero únicamente a efectos administrativos.",
+      "Sí, pero únicamente a efectos económicos.",
+      "No, ya que Margarita Salas reingresa desde la situación de excedencia voluntaria."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 48.4 del Real Decreto 364/1995 establece que, una vez efectuada la toma de posesión, el plazo posesorio se considerará como de servicio activo a todos los efectos, excepto en los siguientes supuestos:\n\n \n\n-  Reingreso desde la situación de excedencia voluntaria.\n\n \n\n - Reingreso desde la situación de excedencia por cuidado de hijos una vez transcurrido el primer año.\n\n \n\n \n\nEn el supuesto planteado, Margarita reingresa desde la situación de excedencia voluntaria por agrupación familiar, por lo que su plazo posesorio no se considerará como de servicio activo."
+    },
+    {
+     "n": 25,
+     "enunciado": "En la Secretaría General Técnica del Ministerio de Hacienda se está ultimando, además, el borrador de una convocatoria para la provisión de determinados puestos por libre designación. Conforme al artículo 51 del Real Decreto 364/1995, ¿cuál de los siguientes puestos de trabajo NO puede incluirse en dicha convocatoria?",
+     "opciones": [
+      "Subdirector General de Tributos.",
+      "Secretario General de Fondos Europeos.",
+      "Secretario del Director General del Patrimonio del Estado.",
+      "Secretario del Secretario General Técnico."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\n \n\nEl artículo 51.2 del Real Decreto 364/1995 establece que podrán cubrirse mediante el sistema de libre designación, entre otros, los puestos de Subdirector General y las Secretarías de Altos Cargos de la Administración. \n\n \n\n \n\nTanto el Director General como el Secretario General Técnico tienen la condición de alto cargo, por lo que los puestos de sus respectivos secretarios pueden cubrirse mediante libre designación.\n\n \n\n \n\nPor su parte, los Secretarios Generales, con categoría de Subsecretario, son nombrados y separados mediante Real Decreto del Consejo de Ministros, a propuesta del titular del Ministerio o del Presidente del Gobierno, conforme al artículo 64.3 de la Ley 40/2015."
+    }
+   ]
+  },
+  {
+   "id_aula": 693210,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Mini supuesto 21 · Situaciones administrativas)",
+   "caso": "Alonso Vega presta servicios en la Subdirección General de Recursos Humanos del Ministerio para la Transformación Digital y de la Función Pública. En las últimas semanas se han planteado consultas relativas a las situaciones administrativas de personal funcionario de carrera de la Administración General del Estado, a las que debe dar respuesta conforme al TREBEP y su normativa de desarrollo.\nTeniendo en cuenta la información planteada, responda las siguientes preguntas:",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Nerea Martín desea regresar a su tierra natal y, tras consultar el Boletín Oficial de la Junta de Andalucía, presenta solicitud de participación en un concurso para optar a una plaza de Técnica de Gestión en la Consejería de Salud y Consumo de la Junta de Andalucía. Tras tomar posesión en dicha plaza, ¿en qué situación administrativa le corresponde quedar en la Administración General del Estado?",
+     "opciones": [
+      "Servicios especiales.",
+      "Excedencia voluntaria por prestación de servicios en el sector público.",
+      "Servicio en otras Administraciones Públicas",
+      "Excedencia voluntaria por interés particular."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 88.1 del TREBEP establece que los funcionarios de carrera que obtengan destino en otra Administración Pública, como consecuencia de un proceso de transferencias o mediante un procedimiento de provisión de puestos de trabajo, serán declarados en la situación de servicio en otras Administraciones Públicas.\n\n \n\nEn el supuesto planteado, Nerea obtiene un puesto de trabajo en la Junta de Andalucía mediante concurso, por lo que quedará en situación de servicio activo en la Administración autonómica y de servicio en otras Administraciones Públicas en la Administración General del Estado."
+    },
+    {
+     "n": 2,
+     "enunciado": "María Egea está en una situación administrativa que conlleva el derecho a la reserva de puesto de trabajo. Indique cuál de las siguientes es:",
+     "opciones": [
+      "Expectativa de destino.",
+      "Excedencia voluntaria por agrupación familiar.",
+      "Servicio en otras Administraciones Públicas.",
+      "Excedencia por cuidado de familiares."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 89.4 del TREBEP establece que los funcionarios de carrera en situación de excedencia por cuidado de familiares tendrán derecho a la reserva de puesto de trabajo en los siguientes términos:\n\n \n\n -  Durante al menos los dos primeros años, se reservará el mismo puesto de trabajo que venían desempeñando.\n\n \n\n -  Transcurrido dicho período, la reserva será de un puesto de trabajo en la misma localidad y de igual retribución.\n\n \n\n \n\nPor tanto, de las situaciones administrativas planteadas, únicamente la excedencia por cuidado de familiares conlleva el derecho a la reserva de puesto de trabajo."
+    },
+    {
+     "n": 3,
+     "enunciado": "Diego Santamaría ha sido declarado en la situación de servicios especiales. Dicha declaración puede obedecer a su nombramiento como:",
+     "opciones": [
+      "Subdirector General Adjunto de la Secretaría General del instituto Social de las Fuerzas Armadas.",
+      "Subdirector General de Tributos.",
+      "Secretario de la Secretaria de Estado de Digitalización e Inteligencia Artificial.",
+      "Consejero de Sanidad del Gobierno de Aragón."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación\n\n \n\nDe conformidad con el artículo 87.1.a) del TREBEP y el artículo 4.c) del Real Decreto 365/1995, los funcionarios de carrera serán declarados en situación de servicios especiales cuando sean nombrados miembros del Gobierno o de los órganos de gobierno de las comunidades autónomas.\n\n \n\n \n\nEn el supuesto planteado, el nombramiento de Diego como consejero del Gobierno de Aragón implica su incorporación al órgano de gobierno de una comunidad autónoma, por lo que procede declararlo en situación de servicios especiales."
+    },
+    {
+     "n": 4,
+     "enunciado": "Cuatro funcionarios de la Administración General del Estado comunican a Recursos Humanos un cambio reciente en su situación profesional y solicitan que se determine si procede su declaración en la situación administrativa de servicios especiales. Según el artículo 87 del TREBEP, ¿cuál de estos funcionarios debe ser declarado en situación de servicios especiales?",
+     "opciones": [
+      "Sergio, que ha obtenido por concurso un puesto en el Tribunal de Cuentas.",
+      "Almudena, que ha sido designada para formar parte del Consejo de Justicia de Cataluña.",
+      "Elena, que ha sido autorizada para realizar una misión en un organismo internacional por un período de seis meses.",
+      "Irene, que ha obtenido por libre designación un puesto directivo en el Ministerio de Justicia."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 87.1.g) del TREBEP establece que los funcionarios de carrera serán declarados en situación de servicios especiales cuando sean designados para formar parte del Consejo General del Poder Judicial o de los consejos de justicia de las comunidades autónomas.\n\nEn cuanto a las restantes opciones:\n\n \n\n - Sergio permanecerá en servicio activo, al haber accedido al Tribunal de Cuentas mediante concurso. Si hubiera accedido por libre designación, procedería su declaración en servicios especiales, conforme al artículo 93.3 de la Ley 7/1988.\n\n \n\nElena debería realizar una misión de duración superior a seis meses para pasar a servicios especiales.\n\n \n\nIrene permanecerá en servicio activo, puesto que la obtención de un puesto directivo por libre designación no implica por sí misma el nombramiento como alto cargo."
+    },
+    {
+     "n": 5,
+     "enunciado": "Cuatro funcionarios en situación de servicio activo han obtenido destino en puestos de trabajo de la Junta de Extremadura. ¿Cuál de ellos NO quedará en la Administración General del Estado en la situación administrativa de servicios en otras Administraciones Públicas?",
+     "opciones": [
+      "Ana, que ha ingresado en la Junta de Extremadura tras superar un proceso selectivo de acceso a un Cuerpo propio de la misma.",
+      "Carmen, que ha obtenido destino en la Junta de Extremadura a través de un procedimiento de concurso.",
+      "Óscar, que ha obtenido destino en la Junta de Extremadura a través de un procedimiento de libre designación.",
+      "Marcos, que en virtud de un proceso de transferencias, ha obtenido destino en la Junta de Extremadura."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 88.1 del TREBEP establece que los funcionarios de carrera quedarán en situación de servicio en otras Administraciones Públicas cuando obtengan destino en una Administración distinta mediante:\n\n \n\n - Un proceso de transferencias.\n\n \n\n - Un procedimiento de provisión de puestos de trabajo, como el concurso o la libre designación. \n\n \n\n \n\nEn el supuesto planteado, Ana ha accedido a un Cuerpo propio de la Junta de Extremadura mediante la superación de un proceso selectivo.\n\n \n\nPor tanto, conforme al artículo 15.1 del Real Decreto 365/1995, quedará en la Administración General del Estado en situación de excedencia voluntaria por prestación de servicios en el sector público, salvo que hubiera obtenido la correspondiente compatibilidad."
+    },
+    {
+     "n": 6,
+     "enunciado": "Lucas Haro se encuentra en excedencia por cuidado de hijos. Conforme al RD 365/1995, ¿cuándo debe solicitar el reingreso al servicio activo para evitar ser declarado de oficio en excedencia voluntaria por interés particular?",
+     "opciones": [
+      "Antes de la finalización del período de excedencia.",
+      "Con un mes de antelación a la finalización del período de excedencia.",
+      "En el plazo de quince días, desde el siguiente al de la finalización del período de excedencia.",
+      "Dentro del mes siguiente al de la finalización del período de excedencia."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 14.3 del Real Decreto 365/1995 establece que, si el funcionario no solicita el reingreso al servicio activo antes de la finalización del período de excedencia por cuidado de hijos, será declarado de oficio en situación de excedencia voluntaria por interés particular.\n\n \n\nPor tanto, Lucas deberá solicitar el reingreso antes de que finalice el período de excedencia, sin que se exija una antelación mínima determinada."
+    },
+    {
+     "n": 7,
+     "enunciado": "Marta, que ocupaba un puesto obtenido por libre designación, ha sido nombrada personal eventual en el Gabinete del Ministro de Defensa. ¿En qué situación administrativa deberá ser declarada?",
+     "opciones": [
+      "Servicio activo, salvo que opte por pasar a la situación de servicios especiales.",
+      "Servicio activo, salvo que opte por permanecer en la situación de servicios especiales.",
+      "Servicios especiales, salvo que opte por permanecer en la situación de servicio activo.",
+      "Deberá continuar en servicios especiales."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 87.1.i) del TREBEP establece que los funcionarios de carrera serán declarados en situación de servicios especiales cuando sean designados como personal eventual para desempeñar funciones de confianza o asesoramiento político, salvo que opten por permanecer en la situación de servicio activo.\n\n \n\n \n\nPor tanto, Marta pasará a la situación de servicios especiales, salvo que opte por permanecer en servicio activo, con independencia de que su anterior puesto hubiera sido obtenido por libre designación."
+    },
+    {
+     "n": 8,
+     "enunciado": "Una funcionaria víctima de violencia sexual solicita una excedencia por esta causa. ¿Durante cuántos meses tiene derecho a reserva de puesto, incluidas, en su caso, las prórrogas por actuaciones judiciales?",
+     "opciones": [
+      "Seis meses.",
+      "Doce meses.",
+      "Dieciocho meses.",
+      "Veinticuatro meses."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 89.5 del TREBEP establece que las funcionarias víctimas de violencia de género o de violencia sexual tendrán derecho a la reserva del puesto de trabajo que desempeñaran durante los seis primeros meses de excedencia.\n\n \n\nCuando las actuaciones judiciales lo exigieran, este período podrá prorrogarse por períodos de tres meses, hasta un máximo de dieciocho meses, a fin de garantizar la efectividad del derecho de protección de la víctima.\n\n \n\nPor tanto, el período máximo de reserva del puesto comprende los seis meses iniciales y hasta cuatro prórrogas de tres meses cada una."
+    },
+    {
+     "n": 9,
+     "enunciado": "Sofía Valdivia, funcionaria de carrera de la Administración General del Estado, dio a luz a su hijo el 18 de agosto de 2025. Tras disfrutar el permiso por nacimiento para la madre biológica y, a continuación, el permiso por lactancia en modalidad acumulada, el 3 de febrero de 2026 pasa a la situación de excedencia por cuidado de hijo. Conforme al TREBEP, ¿hasta qué fecha máxima podrá mantenerse en dicha situación?",
+     "opciones": [
+      "Hasta el 17 de agosto de 2028.",
+      "Hasta el 17 de agosto de 2027.",
+      "Hasta el 2 de febrero de 2028.",
+      "Hasta el 2 de febrero de 2029."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 89.4 del TREBEP establece que la excedencia por cuidado de hijo tendrá una duración máxima de tres años a contar desde la fecha de nacimiento. \n\n \n\nEn este supuesto, aunque Sofía inicia la excedencia el 3 de febrero de 2026, el plazo máximo se computa desde el nacimiento de su hijo, el 18 de agosto de 2025, por lo que podrá permanecer en dicha situación hasta el 17 de agosto de 2028.\n\n \n\nEl disfrute previo de los permisos por nacimiento y lactancia acumulada no amplía dicho plazo."
+    },
+    {
+     "n": 10,
+     "enunciado": "Indique cuál de los siguientes funcionarios NO se encuentra en la situación administrativa de servicio activo:",
+     "opciones": [
+      "Elena, adscrita provisionalmente a un puesto de trabajo tras ser cesada en un puesto de libre designación.",
+      "Carlos, que tras la primera fase del procedimiento de reasignación de efectivos no ha obtenido destino definitivo.",
+      "Marcos, activado como reservista voluntario para prestar servicios en las Fuerzas Armadas.",
+      "Miguel, concejal de una corporación local en régimen de dedicación no exclusiva."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nConforme al artículo 87.1.l) del TREBEP, los funcionarios de carrera activados como reservistas voluntarios para prestar servicios en las Fuerzas Armadas serán declarados en la situación de servicios especiales. \n\n \n\nPor su parte, conforme al artículo 3 del Real Decreto 365/1995, permanecen en servicio activo los funcionarios que:\n\n \n\n- Desempeñen un puesto en adscripción provisional.\n\n \n\n - Se encuentren en las dos primeras fases de reasignación de efectivos.\n\n \n\n - Sean miembros de corporaciones locales, salvo que desempeñen un cargo retribuido y de dedicación exclusiva."
+    }
+   ]
+  },
+  {
+   "id_aula": 693211,
+   "test": "TREBEP y RD 364/1995 (Clase 7 · Mini supuesto 22 · Régimen disciplinario)",
+   "caso": "En la Subdirección General de Recursos Humanos del Ministerio para la Transformación Digital y de la Función Pública, la Unidad de Régimen Interior tramita varios expedientes disciplinarios contra funcionarios de carrera destinados en el Departamento.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas:\n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado.\nConducta\nD. Javier Molina, tras una discusión en la oficina, pierde los nervios y, causando daños graves, rompe a golpes el escáner de la unidad.",
+     "opciones": [
+      "Falta muy grave.",
+      "Falta grave.",
+      "Falta leve."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 7.1.f) del Real Decreto 33/1986 tipifica como falta grave \"causar daños graves en los locales, material o documentos de los servicios\". \n\n \n\nEn este supuesto, Javier Molina, al romper a golpes el escáner de la unidad, ocasiona daños graves en el material del servicio, incurriendo en dicha infracción disciplinaria."
+    },
+    {
+     "n": 2,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas:\n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado.\nSanción\nEn la propuesta de resolución notificada a D. Javier Molina, la unidad instructora propone la imposición de una sanción de:",
+     "opciones": [
+      "Separación del servicio.",
+      "Suspensión de funciones por dos años.",
+      "Traslado con cambio de residencia por tres años.",
+      "Apercibimiento."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nConforme al artículo 16 del Real Decreto 33/1986, por la comisión de una falta grave podrán imponerse las siguientes sanciones:\n\n \n\n-  Suspensión de funciones, con una duración máxima de tres años.\n\n \n\n - Traslado con cambio de residencia, sin posibilidad de obtener un nuevo destino en la localidad de origen durante un año.\n\n \n\n \n\nLa separación del servicio se reserva exclusivamente para las faltas muy graves y el apercibimiento corresponde a las faltas leves. \n\n \n\n \n\nPor tanto, la suspensión de funciones por dos años se encuentra dentro de los límites establecidos para la infracción cometida por Javier Molina."
+    },
+    {
+     "n": 3,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas:\n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado.\nConducta\nDña. Laura Ríos, sin causa justificada, entra tarde y se marcha antes de finalizar su turno de forma reiterada y, como resultado, acumula un incumplimiento injustificado de la jornada de trabajo de 8 horas en un mismo mes.",
+     "opciones": [
+      "Falta muy grave.",
+      "Falta grave.",
+      "Falta leve."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 8.a) del Real Decreto 33/1986 tipifica como falta leve el incumplimiento injustificado del horario de trabajo cuando no suponga falta grave.\n\n \n\n \n\nPor su parte, el artículo 7.1.l) exige, para su calificación como falta grave, que el incumplimiento injustificado de la jornada de trabajo acumule un mínimo de diez horas al mes. \n\n \n\n \n\nEn este supuesto, Laura Ríos acumula únicamente ocho horas de incumplimiento injustificado en un mismo mes, por lo que incurre en una falta leve."
+    },
+    {
+     "n": 4,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas:\n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado.\nSanción\nEn la propuesta de resolución notificada a Dña. Laura Ríos, la unidad instructora propone la imposición de una sanción de:",
+     "opciones": [
+      "Separación del servicio.",
+      "Suspensión de funciones por un año.",
+      "Traslado con cambio de residencia por un año.",
+      "Apercibimiento."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación\n\n \n\nConforme al artículo 17 del Real Decreto 33/1986, en relación con su artículo 14.e), las faltas leves únicamente podrán sancionarse con apercibimiento, al haber sido derogada la letra d) de este último artículo. \n\n \n\nAsimismo, de acuerdo con el artículo 30.1 del TREBEP, las ocho horas de jornada no realizadas darán lugar a la deducción proporcional de haberes, que carece de carácter sancionador y es compatible con la sanción disciplinaria correspondiente."
+    },
+    {
+     "n": 5,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas:\n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado.\nConducta\nD. Carlos Paredes, con acceso a secretos oficiales, se lleva una carpeta con documentación clasificada y la deja en su coche. Tras un robo, esa documentación desaparece y, pocos días después, parte de su contenido aparece publicado en prensa y redes, pasando a ser de conocimiento general, apreciándose negligencia en la custodia de secretos oficiales.",
+     "opciones": [
+      "Falta muy grave.",
+      "Falta grave.",
+      "Falta leve."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 95.2.f) del TREBEP tipifica como falta muy grave la negligencia en la custodia de secretos oficiales cuando provoque su publicación, difusión o conocimiento indebido. \n\n \n\nEn este supuesto, Carlos Paredes incurre en dicha infracción al dejar documentación clasificada en su vehículo, propiciando su sustracción y posterior difusión pública.\n\n \n\nNo se exige una conducta intencionada, siendo suficiente la negligencia en la custodia que produzca alguno de los resultados indicados."
+    },
+    {
+     "n": 6,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas:\n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado\nSanción\nEn la propuesta de resolución notificada a D. Carlos Paredes, la unidad instructora propone la imposición de una sanción de:",
+     "opciones": [
+      "Despido disciplinario.",
+      "Suspensión de funciones por dos años.",
+      "Traslado con cambio de residencia por tres años.",
+      "Suspensión de empleo y sueldo por cuatro años."
+     ],
+     "correcta": "c",
+     "razon_aula": "Justificación\n\n \n\nConforme a los artículos 15 y 16 del Real Decreto 33/1986, por la comisión de una falta muy grave podrán imponerse las siguientes sanciones:\n\n \n\n - Separación del servicio.\n\n \n\n - Suspensión de funciones, de tres a seis años.\n\n \n\n - Traslado con cambio de residencia, sin posibilidad de obtener un nuevo destino en la localidad de origen durante tres años. \n\n \n\n \n\nEl despido disciplinario y la suspensión de empleo y sueldo son sanciones propias del personal laboral, conforme al artículo 96.1 del TREBEP."
+    },
+    {
+     "n": 7,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas:\n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado\nConducta\nD. Álvaro Roldán, jefe de servicio de contratación, dicta un acuerdo manifiestamente ilegal por el que adjudica un contrato millonario sin procedimiento y sin los informes preceptivos, pese a advertencias previas. Como consecuencia, la Administración sufre un perjuicio grave.",
+     "opciones": [
+      "Falta muy grave.",
+      "Falta grave.",
+      "Falta leve."
+     ],
+     "correcta": "a",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 95.2.d) del TREBEP tipifica como falta muy grave la adopción de acuerdos manifiestamente ilegales que causen perjuicio grave a la Administración o a los ciudadanos."
+    },
+    {
+     "n": 8,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas:\n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado\nSanción\nEn la propuesta de resolución notificada a D. Álvaro Roldán, la unidad instructora propone la imposición de una sanción de:",
+     "opciones": [
+      "Despido disciplinario.",
+      "Suspensión de funciones por dos años.",
+      "Traslado con cambio de residencia por un año.",
+      "Suspensión de funciones por cuatro años."
+     ],
+     "correcta": "d",
+     "razon_aula": "Justificación\n\n \n\nConforme a los artículos 15 y 16 del Real Decreto 33/1986, por la comisión de una falta muy grave podrán imponerse las siguientes sanciones:\n\n \n\n -  Separación del servicio.\n\n \n\n -  Suspensión de funciones, de tres a seis años.\n\n \n\n -  Traslado con cambio de residencia, sin posibilidad de obtener un nuevo destino en la localidad de origen durante tres años. \n\n \n\n \n\nPor tanto, la suspensión de funciones por cuatro años se encuentra dentro de los límites establecidos para la infracción cometida por Álvaro Roldán."
+    },
+    {
+     "n": 9,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas: \n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado.\nConducta\nDña. Nuria Beltrán, instructora de un expediente sancionador, firma la propuesta de resolución en un procedimiento en el que la presunta infractora es su hermana. Pese a esa relación, no se aparta del asunto y continúa tramitándolo hasta elevar la propuesta.",
+     "opciones": [
+      "Falta muy grave.",
+      "Falta grave.",
+      "Falta leve."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nEl artículo 7.1.g) del Real Decreto 33/1986 tipifica como falta grave intervenir en un procedimiento administrativo cuando concurra alguna de las causas de abstención legalmente establecidas. \n\n \n\n \n\nPor su parte, el artículo 23.2.b) de la Ley 40/2015 establece como motivo de abstención el parentesco de consanguinidad dentro del cuarto grado o de afinidad dentro del segundo con cualquiera de los interesados. \n\n \n\n \n\nEn este supuesto, Nuria Beltrán debió abstenerse de intervenir en el procedimiento, al ser la presunta infractora su hermana (segundo grado de consanguinidad)."
+    },
+    {
+     "n": 10,
+     "enunciado": "En este contexto, se alternan dos tipos de preguntas:\n1.  Calificar la conducta imputada como falta muy grave, grave o leve.2.  Determinar la sanción aplicable, en los términos recogidos en la propuesta de resolución notificada al interesado.\nResponda en cada caso lo solicitado.\nSanción\nEn la propuesta de resolución notificada a Dña Nuria Beltrán, la unidad instructora propone la imposición de una sanción de:",
+     "opciones": [
+      "Separación del servicio.",
+      "Suspensión de funciones por dos años.",
+      "Traslado con cambio de residencia por tres años.",
+      "Apercibimiento."
+     ],
+     "correcta": "b",
+     "razon_aula": "Justificación\n\n \n\nConforme al artículo 16 del Real Decreto 33/1986, por la comisión de una falta grave podrán imponerse las siguientes sanciones:\n\n \n\n -  Suspensión de funciones, con una duración máxima de tres años.\n\n \n\n -  Traslado con cambio de residencia, sin posibilidad de obtener un nuevo destino en la localidad de origen durante un año. \n\n \n\nPor tanto, la suspensión de funciones por dos años se encuentra dentro de los límites establecidos para la infracción cometida por Nuria Beltrán al incumplir su deber de abstención."
+    }
+   ]
+  }
+ ]
+}
