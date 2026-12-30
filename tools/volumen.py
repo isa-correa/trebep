@@ -198,6 +198,31 @@ HOJAS = {
     "137": ("t21-decide-cobras", "Quién decide y cuánto cobras", "RD364 59,RD364 60,RD364 61,RD364 63,RD364 64,RD364 65,RD364 66,RD364 69", "teoria"),
     "22h": ("cifras-8", "Cifras y plazos: arts. 59 a 69, RD 364/1995", "", "cierre"),
     "23g": ("decide-7", "Quién decide: arts. 59 a 69, RD 364/1995", "", "cierre"),
+    "138": ("t21-matriz", "Matriz de sí o no de las figuras", "RD364 59,RD364 60,RD364 61,RD364 62,RD364 63,RD364 64,RD364 65,RD364 66,RD364 69", "teoria"),
+    # Bloque 22. RD 364/1995, arts. 70 a 72 (grado personal y garantías).
+    "139": ("t22-intervalos", "Intervalos de niveles", "RD364 71", "teoria"),
+    "140": ("t22-escalera", "La escalera del grado", "RD364 70.1,RD364 70.2", "teoria"),
+    "141": ("t22-inicial", "Grado personal inicial", "RD364 70.3", "teoria"),
+    "142": ("t22-comision", "Cuenta la comisión de servicios", "RD364 70.6", "teoria"),
+    "143": ("t22-lineas", "Casos de comisión en líneas del tiempo", "RD364 70.6", "teoria"),
+    "144": ("t22-subir-bajar", "Subir y bajar de puesto", "RD364 70.4,RD364 70.5", "teoria"),
+    "145": ("t22-culpa", "El termómetro de la culpa", "RD364 70.7,RD364 70.8,RD364 70.9", "teoria"),
+    "146": ("t22-reconoce", "Quién reconoce el grado y qué da", "RD364 70.10,RD364 70.11,RD364 70.12", "teoria"),
+    "147": ("t22-garantias", "Garantías del puesto de trabajo", "RD364 72", "teoria"),
+    "22i": ("cifras-9", "Cifras y plazos: arts. 70 a 72, RD 364/1995", "", "cierre"),
+    "23h": ("decide-8", "Quién decide: arts. 70 a 72, RD 364/1995", "", "cierre"),
+    # Bloque 23. RD 364/1995, arts. 73 a 80 y disposiciones adicionales 2.ª, 5.ª y 9.ª ("RD364 DA 5" es la DA del reglamento).
+    "148": ("t23-mapa", "Mapa de la promoción interna", "RD364 73,RD364 74", "teoria"),
+    "149": ("t23-convocatorias", "Convocatorias y plazas", "RD364 74,RD364 75,RD364 79", "teoria"),
+    "150": ("t23-dos-anos", "Los dos años de antigüedad", "RD364 76", "teoria"),
+    "151": ("t23-vertical-horizontal", "Vertical frente a horizontal", "RD364 77,RD364 80", "teoria"),
+    "152": ("t23-preferencia-destino", "Preferencia y mismo destino", "RD364 78.1,RD364 78.2", "teoria"),
+    "153": ("t23-grado", "Grado conservado", "RD364 78.3", "teoria"),
+    "154": ("t23-da2", "DA 2.ª: funcionarios en puestos de personal eventual", "RD364 DA 2,RD364 71", "teoria"),
+    "155": ("t23-da5", "DA 5.ª: permiso retribuido al acceder a otro cuerpo", "RD364 DA 5", "teoria"),
+    "156": ("t23-da9", "DA 9.ª: promoción interna del C2 al C1", "RD364 DA 9", "teoria"),
+    "22j": ("cifras-10", "Cifras y plazos: arts. 73 a 80, RD 364/1995", "", "cierre"),
+    "23i": ("decide-9", "Quién decide: arts. 73 a 80, RD 364/1995", "", "cierre"),
     "23e": ("decide-5", "Quién decide: arts. 99 y 100, RD 33/1986 y Decreto 315/1964", "", "cierre"),
 }
 
@@ -224,8 +249,10 @@ BLOQUES = [
     ("18", "18", "Decreto 315/1964", "La permuta y lo que sigue vigente de la Ley articulada de Funcionarios Civiles del Estado: recompensas, licencias y deber de residencia.", ["104", "105"]),
     ("19", "19", "RD 364/1995 · Ingreso (arts. 1 a 35)", "Qué regula el reglamento, los sistemas selectivos, la oferta y quién convoca, el tribunal y la CPS, los plazos del procedimiento, quién nombra a funcionarios de carrera e interinos y el ingreso del personal laboral.", ["106", "107", "108b", "109", "110", "111", "112"]),
     ("20", "20", "RD 364/1995 · Provisión de puestos (arts. 36 a 58)", "Concurso y libre designación: quién es quién en el ministerio, quién convoca y quién puede concursar, los méritos, la comisión de valoración, los plazos del cese y la toma de posesión, la remoción y la libre designación.", ["113", "114b", "115", "116", "117", "118", "119", "120", "121", "122", "123", "123b", "124", "125"]),
-    ("21", "21", "RD 364/1995 · Otras formas de provisión (arts. 59 a 69)", "Redistribución, reasignación y cambio de adscripción, reingreso y adscripción provisional, comisión de servicios, cooperación internacional, atribución temporal, salud y violencia de género, y la provisión en Comunidades Autónomas, con quién decide en cada caso.", ["126", "127", "128", "129", "130", "131", "132", "133", "134", "135", "136", "137"]),
-    ("22", "22", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100 y del RD 364/1995 hasta el art. 69. Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "22g", "22h", "23", "23b", "23c", "23d", "23e", "23f", "23g", "70"]),
+    ("21", "21", "RD 364/1995 · Otras formas de provisión (arts. 59 a 69)", "Redistribución, reasignación y cambio de adscripción, reingreso y adscripción provisional, comisión de servicios, cooperación internacional, atribución temporal, salud y violencia de género, y la provisión en Comunidades Autónomas, con quién decide en cada caso.", ["126", "127", "128", "129", "130", "131", "132", "133", "134", "135", "136", "137", "138"]),
+    ("gr", "22", "RD 364/1995 · Grado personal (arts. 70 a 72)", "Los intervalos de niveles, cómo se consolida el grado, qué cuenta la comisión de servicios, quién reconoce el grado y las garantías del puesto de trabajo.", ["139", "140", "141", "142", "143", "144", "145", "146", "147"]),
+    ("pi", "23", "RD 364/1995 · Promoción interna (arts. 73 a 80) y DA", "Sistemas y convocatorias, los dos años de antigüedad, vertical frente a horizontal, los tres derechos del art. 78, y las DA 2.ª (personal eventual), 5.ª (permiso al cambiar de cuerpo) y 9.ª (del C2 al C1).", ["148", "149", "150", "151", "152", "153", "154", "155", "156"]),
+    ("22", "24", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100 y del RD 364/1995 (arts. 1 a 80). Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "22g", "22h", "22i", "22j", "23", "23b", "23c", "23d", "23e", "23f", "23g", "23h", "23i", "70"]),
 ]
 
 
@@ -241,7 +268,7 @@ def rd(spec):
 
 def con_prefijo(spec, pre):
     """'RD33 7,RD33 8,DA 8' con pre 'RD33:' -> [7, 8]"""
-    return sorted({int(a[len(pre):]) for a, _ in _specs(spec) if a.startswith(pre)})
+    return sorted({int(a[len(pre):]) for a, _ in _specs(spec) if a.startswith(pre) and a[len(pre):].isdigit()})
 
 
 def compactar(nums):
@@ -300,7 +327,7 @@ def main():
         catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=16" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
         if rd(arts):
             catalogo[eid]["rd"] = compactar(rd(arts))
-        for clave, pre in (("rd33", "RD33:"), ("rd364", "RD364:"), ("d315", "DEC315:"), ("da", "DA:")):
+        for clave, pre in (("rd33", "RD33:"), ("rd364", "RD364:"), ("rd364da", "RD364:DA:"), ("d315", "DEC315:"), ("da", "DA:")):
             if con_prefijo(arts, pre):
                 catalogo[eid][clave] = compactar(con_prefijo(arts, pre))
 
