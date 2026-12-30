@@ -193,6 +193,16 @@ MARCAS = [
     ("clave", "RD364 70.12", "Pregunta de examen: el grado garantiza, como mínimo, el complemento de destino de su nivel, aunque se ocupe un puesto inferior (con grado 25 y un puesto provisional de nivel 23 se cobra el del 25)."),
     ("clave", "RD364 71", "Usa los intervalos vigentes de la DT 6.ª del RDL 6/2023 (C1 de 16 a 22, como dice el profesor): A1 de 24 a 30, A2 de 20 a 26, B de 18 a 24, C1 de 16 a 22 y C2 de 14 a 18. Nadie puede ocupar puestos fuera del intervalo de su grupo."),
     ("clave", "RD364 72", "Garantías del puesto: el desempeño provisional lo atribuyen los Subsecretarios, los Presidentes o Directores de OO.AA. y los Delegados del Gobierno; el puesto es del cuerpo, del mismo municipio y no inferior en más de dos niveles al grado. Quien cese por supresión o alteración del puesto sigue cobrando las complementarias del anterior un máximo de tres meses."),
+
+    # ---------- RD 364/1995, arts. 73 a 80 y disposiciones (clase 8, promoción interna) ----------
+    ("clave", "RD364 76", "«Muy importante hacerlo en un práctico»: los dos años de antigüedad se tienen que cumplir en el cuerpo desde el que se promociona (no en otro cuerpo ni en otra Administración) el día en que termina el plazo de presentación de solicitudes, no al salir la convocatoria. Ese mismo día hay que tener la titulación del cuerpo al que se aspira (grado para el A2)."),
+    ("clave", "RD364 78.1", "«Algo clave, esa sí que es una pregunta de examen»: primer derecho de quien asciende por promoción interna, la preferencia para cubrir las vacantes de la convocatoria sobre los del turno libre. En la práctica no se usa, porque la promoción interna se convoca aparte."),
+    ("clave", "RD364 78.2", "Segundo derecho, y el que sí se usa: quedarse en el mismo puesto u otro del mismo Ministerio y municipio. Lo autoriza el Ministerio de Función Pública, a propuesta del Ministerio donde se está destinado y a solicitud de la persona, y se queda fuera de la adjudicación por orden de puntuación. No es un derecho absoluto: la convocatoria puede excluirlo."),
+    ("clave", "RD364 78.3", "Tercer derecho: conservar el grado consolidado en el cuerpo de origen, a petición propia y solo si está en el intervalo del nuevo cuerpo (grado 20 en el A2, que va de 20 a 26). Quien llega por turno libre no lo tiene: consolida como inicial el nivel de su primer puesto. Si el grado no cabe, el tiempo de servicio en el cuerpo de origen puede aplicarse, a su solicitud, para consolidar el grado en el nuevo."),
+    ("clave", "RD364 DA 2", "El profesor la explica porque conecta con el art. 71.2: un funcionario designado personal eventual pasa a servicios especiales, salvo que opte por seguir en servicio activo, y solo puede optar si el nivel del puesto eventual cabe en el intervalo de su grupo (C1: de 16 a 22, así que con un 26 o un 28 no puede)."),
+    ("clave", "RD364 DA 5", "«Esta sí que la han preguntado en un examen»: permiso retribuido de tres días hábiles (sin cambio de residencia) o de un mes (con cambio) a partir de la toma de posesión. Vale por turno libre y por promoción interna: no es un derecho de la promoción interna. No lo tiene quien va a reingresar al servicio activo, como el de excedencia voluntaria por interés particular."),
+    ("clave", "RD364 DA 9", "Se preguntaba muchísimo: del C2 al C1 la titulación se sustituye por diez años en el C2, o por cinco años más un curso específico de formación. Los dos años del art. 76 se exigen igualmente."),
+    ("poco", "RD364 77", "El profesor avisa de que no es una típica pregunta de examen: la exención de pruebas ya acreditadas en el ingreso al cuerpo de origen es una posibilidad («podrá»), y en la práctica de Administrativo a Gestión no se exime casi nada."),
 ]
 
 
@@ -202,7 +212,7 @@ def _specs(texto):
     for parte in texto.split(","):
         parte = parte.strip()
         pre = ""
-        for corto, largo in (("RD365 ", "RD365:"), ("RD364 ", "RD364:"), ("RD33 ", "RD33:"), ("DEC315 ", "DEC315:"), ("DA ", "DA:")):
+        for corto, largo in (("RD364 DA ", "RD364:DA:"), ("RD365 ", "RD365:"), ("RD364 ", "RD364:"), ("RD33 ", "RD33:"), ("DEC315 ", "DEC315:"), ("DA ", "DA:")):
             if parte.startswith(corto):
                 pre, parte = largo, parte[len(corto):].strip()
                 break
@@ -229,6 +239,8 @@ def _disposiciones(trozo):
     for m in re.finditer(r"[Dd]isposici[oó]n adicional\s+(\w+)", trozo):
         if m.group(1).lower() in ORDINALES_DA:
             res.add(ORDINALES_DA[m.group(1).lower()])
+    for m in re.finditer(r"[Dd]isposici[oó]n adicional\s+(\d+)\s*\.?\s*[ªº]", trozo):  # «Disposición adicional 5.ª»
+        res.add(int(m.group(1)))
     return res
 
 
@@ -237,7 +249,9 @@ def citas(precepto):
     El RD 33/1986 lleva 'RD33:', el Decreto 315/1964 'DEC315:' y las disposiciones adicionales ('DA 13.ª') 'DA:'."""
     res = set()
     for trozo in re.split(r";|\s+y\s+(?=arts?\b)|,\s*(?=arts?\b)", precepto, flags=re.I):
-        res.update(("DA:" + str(n), "") for n in _disposiciones(trozo))
+        # Las disposiciones adicionales del RD 364/1995 no son las del TREBEP: llevan su propio prefijo.
+        pre_da = "RD364:DA:" if "364/1995" in trozo else "DA:"
+        res.update((pre_da + str(n), "") for n in _disposiciones(trozo))
         m = re.search(r"\barts?\b\.?\s*(.*)", trozo, re.I)
         if not m:
             continue

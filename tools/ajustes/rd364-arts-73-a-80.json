@@ -1,0 +1,590 @@
+{
+ "au-30-011": {
+  "en_clase": [
+   "La promoción interna es **cambiar de cuerpo**, no solo de puesto: en la carrera se sigue en el mismo cuerpo y en la promoción interna no. Si el cuerpo nuevo es del grupo **inmediato superior** es **vertical**; si es otro cuerpo del **mismo grupo** es **horizontal**. Ejemplo del profesor: de Administrativo (C1) a Gestión de la Administración Civil del Estado (A2)."
+  ],
+  "truco": [
+   "**Cambio de cuerpo = promoción interna. Mismo cuerpo = carrera.** Luego mira el grupo: superior es vertical, el mismo es horizontal."
+  ],
+  "razona": [
+   "**Dato clave:** el enunciado habla de ascender a un cuerpo de un subgrupo o grupo superior.",
+   "Hay **cambio de cuerpo**, así que es promoción interna y no carrera.",
+   "Como el cuerpo nuevo es de un grupo superior, es **vertical**.",
+   "**Por qué se confunde:** carrera vertical y promoción interna vertical suenan igual, pero la carrera no cambia de cuerpo."
+  ],
+  "justificaciones": [
+   "No. La carrera horizontal es progresar de grado o escalón sin cambiar de puesto ni de cuerpo (**art. 16.3 del TREBEP**).",
+   "No. La carrera vertical es subir de puesto dentro del mismo cuerpo (**art. 16.3 del TREBEP**). No hay cambio de cuerpo.",
+   "Es esta. **Promoción interna vertical**: se cambia de cuerpo a un subgrupo o grupo superior (**art. 73** del RD y **art. 18.2** del TREBEP).",
+   "No. La promoción interna horizontal es el acceso a cuerpos del **mismo** subgrupo, no a uno superior."
+  ]
+ },
+ "au-30-012": {
+  "en_clase": [
+   "La promoción interna es **cambiar de cuerpo**, no solo de puesto: en la carrera se sigue en el mismo cuerpo y en la promoción interna no. Si el cuerpo nuevo es del grupo **inmediato superior** es **vertical**; si es otro cuerpo del **mismo grupo** es **horizontal**. Ejemplo del profesor: de Administrativo (C1) a Gestión de la Administración Civil del Estado (A2)."
+  ],
+  "truco": [
+   "**Cambio de cuerpo = promoción interna. Mismo cuerpo = carrera.** Luego mira el grupo: superior es vertical, el mismo es horizontal."
+  ],
+  "razona": [
+   "**Dato clave:** el enunciado habla de acceder a cuerpos del **mismo** subgrupo.",
+   "Hay cambio de cuerpo, así que es promoción interna, y como el subgrupo no cambia es **horizontal**.",
+   "**Por qué se confunde:** «carrera horizontal» y «promoción interna horizontal» comparten palabra, pero solo la segunda cambia de cuerpo."
+  ],
+  "justificaciones": [
+   "No. La carrera horizontal no cambia de cuerpo (**art. 16.3 del TREBEP**).",
+   "No. La carrera vertical no cambia de cuerpo: es subir de puesto en el mismo (**art. 16.3 del TREBEP**).",
+   "No. La promoción interna **vertical** sube de subgrupo o grupo; aquí el subgrupo es el mismo.",
+   "Es esta. **Promoción interna horizontal**: acceso a cuerpos del **mismo** subgrupo (**art. 73** del RD y **art. 18.2** del TREBEP)."
+  ]
+ },
+ "vo-14-001": {
+  "en_clase": [
+   "La promoción interna es **cambiar de cuerpo**, no solo de puesto: en la carrera se sigue en el mismo cuerpo y en la promoción interna no. Si el cuerpo nuevo es del grupo **inmediato superior** es **vertical**; si es otro cuerpo del **mismo grupo** es **horizontal**. Ejemplo del profesor: de Administrativo (C1) a Gestión de la Administración Civil del Estado (A2).",
+   "Los sistemas son **oposición** y **concurso-oposición**: los dos llevan examen, porque se cambia de cuerpo y hay que demostrar los conocimientos del cuerpo nuevo. El **concurso solo** no vale. Todo bajo los principios de **igualdad, mérito, capacidad y publicidad**."
+  ],
+  "truco": [
+   "**Cambio de cuerpo = promoción interna. Mismo cuerpo = carrera.** Luego mira el grupo: superior es vertical, el mismo es horizontal.",
+   "**Examen siempre.** Concurso solo, libre designación o adscripción provisional son trampa: son de provisión de puestos."
+  ],
+  "razona": [
+   "**Dato clave:** pide la afirmación verdadera sobre la promoción interna.",
+   "Se hace por **procesos selectivos** con igualdad, mérito y capacidad (**art. 74.1**), y es para funcionarios **de carrera** que cambian de cuerpo (**art. 73**).",
+   "**Por qué se confunde:** las demás la mezclan con el personal eventual o interino, con la evaluación del desempeño o con la carrera horizontal."
+  ],
+  "justificaciones": [
+   "Es esta. Es un proceso selectivo con **igualdad, mérito y capacidad**, con examen (**art. 74.1**).",
+   "No. No es para personal eventual o interino: es para **funcionarios de carrera** que cambian de cuerpo (**art. 73**).",
+   "No. No se hace por la evaluación del superior jerárquico: hay **examen**, oposición o concurso-oposición (**art. 74.1**).",
+   "No. No es carrera horizontal: la promoción interna **cambia de cuerpo**, la carrera horizontal no (**art. 73**)."
+  ]
+ },
+ "au-30-004": {
+  "en_clase": [
+   "Los sistemas son **oposición** y **concurso-oposición**: los dos llevan examen, porque se cambia de cuerpo y hay que demostrar los conocimientos del cuerpo nuevo. El **concurso solo** no vale. Todo bajo los principios de **igualdad, mérito, capacidad y publicidad**."
+  ],
+  "truco": [
+   "**Examen siempre.** Concurso solo, libre designación o adscripción provisional son trampa: son de provisión de puestos."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta por el sistema selectivo de la promoción interna.",
+   "El **art. 74.1** dice **oposición o concurso-oposición**: los dos llevan examen.",
+   "**Por qué se confunde:** la libre designación y la adscripción provisional son sistemas de provisión de puestos, no de acceso a un cuerpo."
+  ],
+  "justificaciones": [
+   "No. La libre designación es un sistema de **provisión de puestos**, no un sistema selectivo (**art. 74.1**).",
+   "No. La libre designación y la adscripción provisional son de **provisión de puestos**, no sirven para cambiar de cuerpo.",
+   "Es esta. **Oposición o concurso-oposición** (**art. 74.1**).",
+   "No. El concurso-oposición sí vale, pero la libre designación no es un sistema selectivo (**art. 74.1**)."
+  ]
+ },
+ "au-30-013": {
+  "en_clase": [
+   "Los sistemas son **oposición** y **concurso-oposición**: los dos llevan examen, porque se cambia de cuerpo y hay que demostrar los conocimientos del cuerpo nuevo. El **concurso solo** no vale. Todo bajo los principios de **igualdad, mérito, capacidad y publicidad**."
+  ],
+  "truco": [
+   "**Examen siempre.** Concurso solo, libre designación o adscripción provisional son trampa: son de provisión de puestos."
+  ],
+  "razona": [
+   "**Dato clave:** pide el que **no** es sistema selectivo de promoción interna.",
+   "Valen la **oposición** y el **concurso-oposición** (**art. 74.1**), los dos con examen.",
+   "Por tanto el que no vale es el **concurso solo**, y «todos los anteriores» cae porque hay uno que no lo es.",
+   "**Por qué se confunde:** el concurso sí sirve para provisión de puestos, pero aquí se cambia de cuerpo y hay que demostrar conocimientos."
+  ],
+  "justificaciones": [
+   "No. La oposición **sí** es sistema de promoción interna, así que no es la que se pide (**art. 74.1**).",
+   "Es esta. El **concurso solo** no es sistema de promoción interna: hay que hacer examen (**art. 74.1**).",
+   "No. El concurso-oposición **sí** es sistema válido, porque tiene fase de examen (**art. 74.1**).",
+   "No. Como el concurso solo no vale, no todos son sistemas de promoción interna (**art. 74.1**)."
+  ]
+ },
+ "vo-14-002": {
+  "en_clase": [
+   "Los sistemas son **oposición** y **concurso-oposición**: los dos llevan examen, porque se cambia de cuerpo y hay que demostrar los conocimientos del cuerpo nuevo. El **concurso solo** no vale. Todo bajo los principios de **igualdad, mérito, capacidad y publicidad**."
+  ],
+  "truco": [
+   "**Examen siempre.** Concurso solo, libre designación o adscripción provisional son trampa: son de provisión de puestos."
+  ],
+  "razona": [
+   "**Dato clave:** pide el sistema o sistemas de la promoción interna según el art. 74.",
+   "Son **oposición o concurso-oposición**, sin sistema preferente ni excepcional (**art. 74.1**).",
+   "**Por qué se confunde:** las demás opciones añaden un «excepcionalmente» o un «en todo caso» que el artículo no tiene."
+  ],
+  "justificaciones": [
+   "No. El concurso no entra ni siquiera «excepcionalmente»: la regla es oposición o concurso-oposición (**art. 74.1**).",
+   "No. No hay un sistema preferente ni excepcional: valen la oposición y el concurso-oposición (**art. 74.1**).",
+   "Es esta. Por **oposición o concurso-oposición** (**art. 74.1**).",
+   "No. No es «en todo caso» el concurso-oposición: también vale la oposición (**art. 74.1**)."
+  ]
+ },
+ "au-30-009": {
+  "en_clase": [
+   "En el concurso-oposición la convocatoria **puede** fijar una puntuación mínima en la fase de concurso para pasar a la oposición (quien no llegue, por ejemplo a 10 puntos, no hace el examen). Lo que **no puede** ocurrir es que esos puntos sirvan para **superar** los ejercicios: por muchos cursos y mucha antigüedad que se tengan, el examen hay que aprobarlo."
+  ],
+  "truco": [
+   "**El concurso puede cerrar la puerta del examen, nunca ayudar a aprobarlo.**"
+  ],
+  "razona": [
+   "**Dato clave:** habla de la fase de concurso dentro del concurso-oposición.",
+   "El **art. 74.2** dice dos cosas: la convocatoria **puede** fijar una puntuación mínima para pasar a la oposición, y la puntuación del concurso **no** puede aplicarse para superar los ejercicios.",
+   "Solo es cierta la opción que niega esa aplicación. **Por qué se confunde:** «podrá aplicarse» suena a ventaja, pero es justo lo que está prohibido."
+  ],
+  "justificaciones": [
+   "No. Justo al revés: la puntuación del concurso **no** puede aplicarse para superar la oposición (**art. 74.2**).",
+   "No. Las convocatorias **pueden** fijar una puntuación mínima en el concurso para pasar a la oposición, así que «en ningún caso» es falso (**art. 74.2**).",
+   "Es esta. La puntuación del concurso **no puede aplicarse para superar los ejercicios** de la oposición (**art. 74.2**).",
+   "No. El artículo no dice que la fase de concurso sea opcional: es una fase del sistema (**art. 74.2**)."
+  ]
+ },
+ "au-30-014": {
+  "en_clase": [
+   "En el concurso-oposición la convocatoria **puede** fijar una puntuación mínima en la fase de concurso para pasar a la oposición (quien no llegue, por ejemplo a 10 puntos, no hace el examen). Lo que **no puede** ocurrir es que esos puntos sirvan para **superar** los ejercicios: por muchos cursos y mucha antigüedad que se tengan, el examen hay que aprobarlo.",
+   "Si no se convoca por separado, todos los turnos (ordinario, discapacidad y promoción interna) hacen el **mismo examen** y cada uno tiene su reserva de plazas. La **convocatoria independiente** es un examen solo para promoción interna: la autoriza el **Gobierno** (o el órgano competente de las demás Administraciones) por conveniencia de la planificación de los recursos humanos. En la práctica es lo habitual y el Gobierno la autoriza todos los años."
+  ],
+  "truco": [
+   "**El concurso puede cerrar la puerta del examen, nunca ayudar a aprobarlo.**",
+   "**Independiente = lo autoriza el Gobierno.** No la Dirección General, ni el Secretario de Estado, ni la Comisión Permanente de Selección."
+  ],
+  "razona": [
+   "**Dato clave:** pide la única verdadera sobre los procedimientos de promoción interna.",
+   "Descarta las absolutas: las convocatorias independientes **pueden** hacerse, la puntuación mínima **puede** fijarse, y la del concurso **no** sirve para superar la oposición.",
+   "Queda la **publicidad**, uno de los cuatro principios del **art. 74.1** (igualdad, mérito, capacidad y publicidad)."
+  ],
+  "justificaciones": [
+   "No. Las convocatorias independientes se **pueden** hacer si el Gobierno lo autoriza, no son obligatorias (**art. 75**).",
+   "No. Las convocatorias **pueden** fijar una puntuación mínima, no tienen que hacerlo (**art. 74.2**).",
+   "No. La puntuación del concurso **no** sirve para superar los ejercicios de la oposición (**art. 74.2**).",
+   "Es esta. Las pruebas respetan los principios de **igualdad, mérito, capacidad y publicidad** (**art. 74.1**)."
+  ]
+ },
+ "au-30-005": {
+  "en_clase": [
+   "Si no se convoca por separado, todos los turnos (ordinario, discapacidad y promoción interna) hacen el **mismo examen** y cada uno tiene su reserva de plazas. La **convocatoria independiente** es un examen solo para promoción interna: la autoriza el **Gobierno** (o el órgano competente de las demás Administraciones) por conveniencia de la planificación de los recursos humanos. En la práctica es lo habitual y el Gobierno la autoriza todos los años."
+  ],
+  "truco": [
+   "**Independiente = lo autoriza el Gobierno.** No la Dirección General, ni el Secretario de Estado, ni la Comisión Permanente de Selección."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta quién autoriza las convocatorias independientes.",
+   "El **art. 75** dice que las autoriza el **Gobierno** (o el órgano competente de las demás Administraciones), por conveniencia de la planificación de los recursos humanos.",
+   "**Por qué se confunde:** las demás opciones son órganos de Función Pública que suenan competentes, pero no deciden esto."
+  ],
+  "justificaciones": [
+   "No. La Comisión Permanente de Selección no autoriza las convocatorias independientes (**art. 75**).",
+   "No. La Dirección General de la Función Pública no lo autoriza: lo hace el Gobierno (**art. 75**).",
+   "Es esta. Lo autoriza **el Gobierno o el órgano competente de las demás Administraciones** (**art. 75**).",
+   "No. El Secretario de Estado de Función Pública no lo autoriza: lo hace el Gobierno (**art. 75**)."
+  ]
+ },
+ "au-30-001": {
+  "en_clase": [
+   "Los **dos años** son en el cuerpo desde el que se promociona (en el ejemplo, Administrativo): no valen dos años en otro cuerpo ni en otra Administración. Se tienen que cumplir **el día en que termina el plazo de presentación de solicitudes**, no al salir la convocatoria. Ese mismo día hay que tener la titulación del cuerpo al que se aspira (para el A2, grado). El profesor lo avisa como pregunta típica de un práctico.",
+   "Cuidado con la norma que cita la pregunta: el RD 364/1995 pide dos años **en el cuerpo**; el art. 18.2 del TREBEP pide dos años de servicio activo **en el subgrupo inferior**. Se responde con los términos de la norma citada."
+  ],
+  "truco": [
+   "**2 años, mismo cuerpo, al terminar el plazo de solicitudes.** Trampas: 1 o 5 años, la fecha de publicación de la convocatoria o el cuerpo equivocado."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta por la antigüedad mínima en el cuerpo para participar en promoción interna.",
+   "El **art. 76** pide **dos años en el cuerpo** al que se pertenece, contados hasta el fin del plazo de solicitudes.",
+   "**Por qué se confunde:** el cinco y el diez vienen de la DA 9.ª (C2 a C1), que sustituye la titulación, no la antigüedad de dos años."
+  ],
+  "justificaciones": [
+   "No. Con un año no basta: se exigen **dos** años en el cuerpo (**art. 76**).",
+   "Es esta. **Dos años** en el cuerpo desde el que se promociona, cumplidos el día en que **termina el plazo de solicitudes** (**art. 76**).",
+   "No. En la regla general no se piden cinco años, son **dos** (**art. 76**). El cinco sale en la DA 9.ª, pero con un curso y solo del C2 al C1.",
+   "No. Diez años es la alternativa a la titulación del C2 al C1 (**DA 9.ª**), no la antigüedad general del art. 76."
+  ]
+ },
+ "au-30-010": {
+  "en_clase": [
+   "Los **dos años** son en el cuerpo desde el que se promociona (en el ejemplo, Administrativo): no valen dos años en otro cuerpo ni en otra Administración. Se tienen que cumplir **el día en que termina el plazo de presentación de solicitudes**, no al salir la convocatoria. Ese mismo día hay que tener la titulación del cuerpo al que se aspira (para el A2, grado). El profesor lo avisa como pregunta típica de un práctico.",
+   "Cuidado con la norma que cita la pregunta: el RD 364/1995 pide dos años **en el cuerpo**; el art. 18.2 del TREBEP pide dos años de servicio activo **en el subgrupo inferior**. Se responde con los términos de la norma citada."
+  ],
+  "truco": [
+   "**2 años, mismo cuerpo, al terminar el plazo de solicitudes.** Trampas: 1 o 5 años, la fecha de publicación de la convocatoria o el cuerpo equivocado."
+  ],
+  "razona": [
+   "**Dato clave:** hay dos variables, los años y la fecha en que se cuentan.",
+   "El **art. 76** fija **dos años** y **el día en que termina el plazo de solicitudes**.",
+   "**Por qué se confunde:** cada opción acierta una variable y falla la otra, así que hay que comprobar las dos."
+  ],
+  "justificaciones": [
+   "No. Con un año no basta: son **dos** (**art. 76**). La fecha de fin de plazo sí es la correcta, pero el número no.",
+   "No. Los dos años son correctos, pero se cuentan el día en que **termina el plazo de solicitudes**, no el de la publicación de la convocatoria (**art. 76**).",
+   "No. Fallan las dos cosas: son dos años, no cinco, y la fecha es el fin del plazo, no la publicación (**art. 76**).",
+   "Es esta. **Dos años** en el cuerpo el día que **termina el plazo de presentación de solicitudes** (**art. 76**)."
+  ]
+ },
+ "vo-14-003": {
+  "en_clase": [
+   "Los **dos años** son en el cuerpo desde el que se promociona (en el ejemplo, Administrativo): no valen dos años en otro cuerpo ni en otra Administración. Se tienen que cumplir **el día en que termina el plazo de presentación de solicitudes**, no al salir la convocatoria. Ese mismo día hay que tener la titulación del cuerpo al que se aspira (para el A2, grado). El profesor lo avisa como pregunta típica de un práctico.",
+   "Cuidado con la norma que cita la pregunta: el RD 364/1995 pide dos años **en el cuerpo**; el art. 18.2 del TREBEP pide dos años de servicio activo **en el subgrupo inferior**. Se responde con los términos de la norma citada."
+  ],
+  "truco": [
+   "**2 años, mismo cuerpo, al terminar el plazo de solicitudes.** Trampas: 1 o 5 años, la fecha de publicación de la convocatoria o el cuerpo equivocado."
+  ],
+  "razona": [
+   "**Dato clave:** hay dos variables, los años y la fecha en que se cuentan.",
+   "El **art. 76** fija **dos años** y **el día en que termina el plazo de solicitudes**.",
+   "**Por qué se confunde:** cada opción acierta una variable y falla la otra, así que hay que comprobar las dos."
+  ],
+  "justificaciones": [
+   "No. Fallan las dos cosas: son dos años, no cinco, y la fecha es el fin del plazo, no la publicación en el BOE (**art. 76**).",
+   "No. La fecha es la correcta, pero son **dos** años, no cinco (**art. 76**).",
+   "Es esta. **Dos años** en el cuerpo, contados el día en que **termina el plazo de solicitudes** (**art. 76**).",
+   "No. Los dos años son correctos, pero se cuentan al terminar el plazo de solicitudes, no el día de la publicación en el BOE (**art. 76**)."
+  ]
+ },
+ "of-25-003": {
+  "en_clase": [
+   "La exención de las pruebas ya acreditadas en el ingreso al cuerpo de origen es una **posibilidad** en la vertical (**podrá** establecerse): en la práctica de Administrativo a Gestión no se exime casi nada. En la horizontal (art. 80.3) es obligatoria (**deberá**).",
+   "La ley da **tres derechos** a quien asciende por promoción interna, y el profesor los llama bastante importantes: 1) **preferencia** para elegir vacantes antes que el turno libre (en la práctica no se usa, porque se convoca aparte), 2) **quedarse** en el mismo puesto u otro del mismo Ministerio y municipio (el que más se usa) y 3) **conservar el grado** consolidado en el cuerpo de origen."
+  ],
+  "truco": [
+   "**Vertical: podrá. Horizontal: deberá.**",
+   "**Tres derechos:** elegir antes, quedarte donde estás, conservar el grado. Los tres son de la vertical."
+  ],
+  "razona": [
+   "**Dato clave:** el enunciado remite al art. 78, pero las opciones mezclan varios artículos.",
+   "Comprueba cada una: sistema (**art. 74.1**), concepto (**art. 73**), exención de pruebas (**art. 77**) y preferencia (**art. 78.1**).",
+   "Solo la preferencia está bien: «en todo caso» tienen preferencia para cubrir las vacantes de su convocatoria. **Por qué se confunde:** el «podrá» de la exención se disfraza de «deberá»."
+  ],
+  "justificaciones": [
+   "No. Es oposición o **concurso-oposición**, no «oposición o concurso» (**art. 74.1**).",
+   "No. No es un ascenso de puestos dentro del mismo grupo (eso sería carrera): es un cambio de **cuerpo**, del mismo grupo o del inmediato superior (**art. 73**).",
+   "No. La exención de pruebas ya acreditadas es una **posibilidad** («podrá establecerse»), no una obligación (**art. 77**).",
+   "Es esta. «En todo caso» tienen **preferencia** para cubrir las vacantes de su convocatoria sobre los aspirantes que no vengan de este turno (**art. 78.1**). En la práctica no se usa, porque la promoción interna se convoca aparte."
+  ]
+ },
+ "au-30-008": {
+  "en_clase": [
+   "La ley da **tres derechos** a quien asciende por promoción interna, y el profesor los llama bastante importantes: 1) **preferencia** para elegir vacantes antes que el turno libre (en la práctica no se usa, porque se convoca aparte), 2) **quedarse** en el mismo puesto u otro del mismo Ministerio y municipio (el que más se usa) y 3) **conservar el grado** consolidado en el cuerpo de origen.",
+   "Cómo se pide: quien aprueba se lo dice a su Ministerio (el departamento de personal, la Subsecretaría), este lo **propone** al Ministerio de Función Pública y este **autoriza**. Si se concede, queda fuera de la adjudicación por orden de puntuación y ya no elige destino. Puede ser el mismo puesto u otro vacante del mismo Ministerio y **municipio** (el profesor insiste en el municipio), dotado presupuestariamente, de necesaria cobertura y con los requisitos de la RPT (por ejemplo, un curso exigido). No es absoluto: la convocatoria puede excluirlo."
+  ],
+  "truco": [
+   "**Propone el tuyo, autoriza Función Pública.** Mismo Ministerio y mismo municipio: ni otro municipio, ni la provincia."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta quién autoriza que se mantenga el puesto que se tenía.",
+   "El **art. 78.2** dice que autoriza el **Ministerio de Función Pública**, a propuesta del Ministerio de destino y a solicitud de la persona.",
+   "**Por qué se confunde:** el Ministerio de destino **propone** pero no autoriza, y el Gobierno decide otras cosas (arts. 75 y 80.2)."
+  ],
+  "justificaciones": [
+   "Es esta. Lo autoriza el **Ministerio de Función Pública**, a propuesta del Ministerio u organismo donde está destinada la persona (**art. 78.2**).",
+   "No. El Director General de la Función Pública no es quien autoriza: es el Ministerio (**art. 78.2**).",
+   "No. El Ministerio u organismo de destino **propone**, pero no autoriza (**art. 78.2**).",
+   "No. El Gobierno no interviene aquí: autoriza el Ministerio de Función Pública (**art. 78.2**). Al Gobierno le toca en el art. 75 (convocatorias independientes) y en el 80.2 (promoción horizontal)."
+  ]
+ },
+ "vo-14-005": {
+  "en_clase": [
+   "La ley da **tres derechos** a quien asciende por promoción interna, y el profesor los llama bastante importantes: 1) **preferencia** para elegir vacantes antes que el turno libre (en la práctica no se usa, porque se convoca aparte), 2) **quedarse** en el mismo puesto u otro del mismo Ministerio y municipio (el que más se usa) y 3) **conservar el grado** consolidado en el cuerpo de origen.",
+   "Cómo se pide: quien aprueba se lo dice a su Ministerio (el departamento de personal, la Subsecretaría), este lo **propone** al Ministerio de Función Pública y este **autoriza**. Si se concede, queda fuera de la adjudicación por orden de puntuación y ya no elige destino. Puede ser el mismo puesto u otro vacante del mismo Ministerio y **municipio** (el profesor insiste en el municipio), dotado presupuestariamente, de necesaria cobertura y con los requisitos de la RPT (por ejemplo, un curso exigido). No es absoluto: la convocatoria puede excluirlo."
+  ],
+  "truco": [
+   "**Propone el tuyo, autoriza Función Pública.** Mismo Ministerio y mismo municipio: ni otro municipio, ni la provincia."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta dónde se puede adjudicar el destino.",
+   "El **art. 78.2** dice: el puesto que se desempeñaba u otros **vacantes, dotados presupuestariamente, del mismo municipio**.",
+   "Cada opción cambia una palabra (otro municipio, provincia, dotados o no). **Por qué se confunde:** el ámbito es el municipio, no la provincia."
+  ],
+  "justificaciones": [
+   "Es esta. En su puesto o en otros vacantes y dotados presupuestariamente **del mismo municipio** (**art. 78.2**).",
+   "No. No puede ser en otro municipio: tiene que ser el **mismo municipio** (**art. 78.2**).",
+   "No. Los puestos tienen que estar **dotados presupuestariamente** (y de necesaria cobertura) (**art. 78.2**).",
+   "No. El ámbito es el **municipio**, no la provincia (**art. 78.2**)."
+  ]
+ },
+ "au-30-006": {
+  "en_clase": [
+   "La ley da **tres derechos** a quien asciende por promoción interna, y el profesor los llama bastante importantes: 1) **preferencia** para elegir vacantes antes que el turno libre (en la práctica no se usa, porque se convoca aparte), 2) **quedarse** en el mismo puesto u otro del mismo Ministerio y municipio (el que más se usa) y 3) **conservar el grado** consolidado en el cuerpo de origen.",
+   "Se consolida un grado **en cada cuerpo**. El Administrativo con grado 20 que pasa a Gestión (A2, intervalo de 20 a 26) lo conserva si lo pide, porque el 20 cabe. Con grado 18, fuera del intervalo, no se le reconoce directamente, pero si llevaba un año en un puesto de nivel 20, ese tiempo se aplica a su petición y le falta un año para consolidar el 20. Quien llega por **turno libre** no tiene este derecho: elige por orden de puntuación y consolida, a los dos años, el nivel del primer puesto adjudicado."
+  ],
+  "truco": [
+   "**A petición y si cabe.** Nunca «de oficio», «en todo caso» ni «aun cuando no esté en el intervalo»."
+  ],
+  "razona": [
+   "**Dato clave:** pide cómo se conserva el grado y con qué condición.",
+   "El **art. 78.3** pone dos condiciones: **a petición propia** y **dentro del intervalo** del nuevo cuerpo.",
+   "Las opciones combinan «de oficio» o «aun cuando no» con esas condiciones, y solo una cumple las dos."
+  ],
+  "justificaciones": [
+   "No. No es de oficio: hay que **pedirlo** (**art. 78.3**).",
+   "Es esta. **A petición propia**, y solo si el grado está dentro del intervalo del nuevo cuerpo (**art. 78.3**).",
+   "No. No es de oficio ni vale fuera del intervalo (**art. 78.3**).",
+   "No. Pedirlo no basta: además, el grado tiene que estar **dentro del intervalo** del nuevo cuerpo (**art. 78.3**)."
+  ]
+ },
+ "of-25-002": {
+  "en_clase": [
+   "Se consolida un grado **en cada cuerpo**. El Administrativo con grado 20 que pasa a Gestión (A2, intervalo de 20 a 26) lo conserva si lo pide, porque el 20 cabe. Con grado 18, fuera del intervalo, no se le reconoce directamente, pero si llevaba un año en un puesto de nivel 20, ese tiempo se aplica a su petición y le falta un año para consolidar el 20. Quien llega por **turno libre** no tiene este derecho: elige por orden de puntuación y consolida, a los dos años, el nivel del primer puesto adjudicado."
+  ],
+  "truco": [
+   "**A petición y si cabe.** Nunca «de oficio», «en todo caso» ni «aun cuando no esté en el intervalo»."
+  ],
+  "razona": [
+   "**Dato clave:** la frase sale del art. 78.3.",
+   "Se **conserva el grado a petición propia**, siempre que esté en el intervalo del nuevo cuerpo.",
+   "**Por qué se confunde:** el reconocimiento «automático» y el «en todo caso» no existen, y el grado inicial se consolida con las reglas del art. 70.2."
+  ],
+  "justificaciones": [
+   "No. No hay reconocimiento automático de un nivel inferior: se conserva el grado que se tenía, a petición propia y si cabe en el intervalo (**art. 78.3**).",
+   "Es esta. **A petición propia**, si el grado está en el intervalo del nuevo cuerpo (**art. 78.3**).",
+   "No. No se mantiene «en todo caso»: hay que pedirlo y que el grado esté en el intervalo (**art. 78.3**).",
+   "No. El grado inicial se consolida con **dos años continuados o tres con interrupción**, no con uno o dos (**art. 70.2**)."
+  ]
+ },
+ "of-25-004": {
+  "en_clase": [
+   "Se consolida un grado **en cada cuerpo**. El Administrativo con grado 20 que pasa a Gestión (A2, intervalo de 20 a 26) lo conserva si lo pide, porque el 20 cabe. Con grado 18, fuera del intervalo, no se le reconoce directamente, pero si llevaba un año en un puesto de nivel 20, ese tiempo se aplica a su petición y le falta un año para consolidar el 20. Quien llega por **turno libre** no tiene este derecho: elige por orden de puntuación y consolida, a los dos años, el nivel del primer puesto adjudicado."
+  ],
+  "truco": [
+   "**A petición y si cabe.** Nunca «de oficio», «en todo caso» ni «aun cuando no esté en el intervalo»."
+  ],
+  "razona": [
+   "**Dato clave:** pide la afirmación verdadera sobre la consolidación del grado, y mezcla artículos distintos.",
+   "Comprueba cada una: 30 niveles (**art. 70.1**), seis meses de adscripción provisional (**art. 70.8**), derecho al complemento de **destino** (**art. 70.12**).",
+   "La verdadera es la de la promoción interna: conservar el grado **a petición propia** si cabe en el intervalo (**art. 78.3**)."
+  ],
+  "justificaciones": [
+   "No. Son **treinta** niveles, no veinte (**art. 70.1**).",
+   "No. El límite es de menos de **seis** meses, no nueve (**art. 70.8**).",
+   "No. El grado da derecho al complemento de **destino** de su nivel, no al específico (**art. 70.12**).",
+   "Es esta. Pueden conservar el grado **a petición propia**, siempre que esté en el intervalo del cuerpo al que acceden (**art. 78.3**)."
+  ]
+ },
+ "vo-14-004": {
+  "en_clase": [
+   "Se consolida un grado **en cada cuerpo**. El Administrativo con grado 20 que pasa a Gestión (A2, intervalo de 20 a 26) lo conserva si lo pide, porque el 20 cabe. Con grado 18, fuera del intervalo, no se le reconoce directamente, pero si llevaba un año en un puesto de nivel 20, ese tiempo se aplica a su petición y le falta un año para consolidar el 20. Quien llega por **turno libre** no tiene este derecho: elige por orden de puntuación y consolida, a los dos años, el nivel del primer puesto adjudicado."
+  ],
+  "truco": [
+   "**A petición y si cabe.** Nunca «de oficio», «en todo caso» ni «aun cuando no esté en el intervalo»."
+  ],
+  "razona": [
+   "**Dato clave:** copia el art. 78.3 con tres señuelos.",
+   "Se conserva el grado **a petición propia** y solo si está en el intervalo del nuevo cuerpo.",
+   "**Por qué se confunde:** «en todo caso», «reconocimiento automático» y «un año» son las trampas habituales."
+  ],
+  "justificaciones": [
+   "Es esta. Pueden **conservar, a petición propia**, el grado consolidado si está dentro del intervalo del nuevo cuerpo (**art. 78.3**).",
+   "No. El grado inicial no se consolida en un año: la regla general del art. 70.2 pide dos años continuados o tres con interrupción.",
+   "No. No existe reconocimiento automático del nivel inferior del grupo (**art. 78.3**).",
+   "No. No lo mantienen «en todo caso»: hace falta pedirlo y que el grado esté en el intervalo del nuevo cuerpo (**art. 78.3**)."
+  ]
+ },
+ "au-30-003": {
+  "en_clase": [
+   "Las vacantes de promoción interna que **quedan desiertas** (porque los aspirantes no alcanzan la puntuación mínima) **se suman a las de acceso libre**. La excepción son las convocatorias **independientes**, que es lo que ocurre siempre en la práctica: ahí no se suben al turno libre."
+  ],
+  "truco": [
+   "**Desiertas = al libre, salvo independientes.** No pasan a la siguiente promoción interna ni se anulan."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta qué pasa con las vacantes de promoción interna que quedan desiertas.",
+   "El **art. 79** las suma a las de **acceso libre**, salvo en convocatorias independientes.",
+   "**Por qué se confunde:** «en todo caso» y «en ningún caso» suenan seguras, pero la regla tiene una excepción."
+  ],
+  "justificaciones": [
+   "No. No se acumulan «en todo caso»: hay una excepción, las **convocatorias independientes** de promoción interna (**art. 79**).",
+   "No. Las vacantes desiertas no pasan a la siguiente promoción interna, sino al **acceso libre** (**art. 79**).",
+   "No. Las vacantes no se anulan: se **suman a las de acceso libre** (**art. 79**).",
+   "Es esta. Se suman a las de acceso libre, **salvo** en convocatorias independientes (**art. 79**). Como en la práctica la promoción interna se convoca aparte, esas vacantes casi nunca pasan al turno libre."
+  ]
+ },
+ "vo-14-006": {
+  "en_clase": [
+   "Las vacantes de promoción interna que **quedan desiertas** (porque los aspirantes no alcanzan la puntuación mínima) **se suman a las de acceso libre**. La excepción son las convocatorias **independientes**, que es lo que ocurre siempre en la práctica: ahí no se suben al turno libre."
+  ],
+  "truco": [
+   "**Desiertas = al libre, salvo independientes.** No pasan a la siguiente promoción interna ni se anulan."
+  ],
+  "razona": [
+   "**Dato clave:** pregunta si se acumulan las vacantes desiertas al acceso libre.",
+   "Sí, **salvo** en convocatorias **independientes** (**art. 79**).",
+   "**Por qué se confunde:** «conjuntas» e «independientes» se parecen. Si se examinan juntos, las vacantes se suman; la excepción es cuando la promoción interna tiene su examen aparte."
+  ],
+  "justificaciones": [
+   "No. No es «en todo caso»: la excepción son las convocatorias independientes (**art. 79**).",
+   "No. La excepción son las convocatorias **independientes**, no las conjuntas (**art. 79**). Si se examinan juntos, las vacantes sí se suman.",
+   "Es esta. Se acumulan a las de acceso libre, salvo en las **convocatorias independientes** de promoción interna (**art. 79**).",
+   "No. Sí pueden acumularse, salvo en convocatorias independientes (**art. 79**)."
+  ]
+ },
+ "au-30-002": {
+  "en_clase": [
+   "La promoción **horizontal** existe en la norma pero casi no se convoca. Ejemplo hipotético del profesor: del cuerpo General Administrativo (C1) a otro del C1 con funciones parecidas, como el Técnico Auxiliar de Informática. La clave es que los cuerpos tengan **actividades sustancialmente coincidentes** en contenido profesional y nivel técnico. Los cuerpos a los que se puede acceder los determina el **Gobierno**, a propuesta del Ministerio de Función Pública, si hay ventajas para la gestión."
+  ],
+  "truco": [
+   "**Horizontal: decide el Gobierno, a propuesta de Función Pública.** Y casi no se convoca."
+  ],
+  "razona": [
+   "**Dato clave:** pide quién determina los cuerpos a los que se accede por promoción a cuerpos del mismo grupo.",
+   "Es la promoción **horizontal**: la determina el **Gobierno, a propuesta del Ministro de Función Pública** (**art. 80.2**).",
+   "**Por qué se confunde:** el Ministerio propone, y por eso aparece como respuesta tentadora, pero quien decide es el Gobierno."
+  ],
+  "justificaciones": [
+   "No. El Ministerio de Función Pública **propone**, pero no determina los cuerpos: lo hace el Gobierno (**art. 80.2**).",
+   "Es esta. Lo determina el **Gobierno, a propuesta del Ministro** de Función Pública, si hay ventajas para la gestión de los servicios (**art. 80.2**).",
+   "No. La Dirección General de la Función Pública no determina los cuerpos: lo hace el Gobierno (**art. 80.2**).",
+   "No. El Ministerio de Economía y Hacienda no interviene: propone el de Función Pública y decide el Gobierno (**art. 80.2**)."
+  ]
+ },
+ "vo-14-007": {
+  "en_clase": [
+   "La promoción **horizontal** existe en la norma pero casi no se convoca. Ejemplo hipotético del profesor: del cuerpo General Administrativo (C1) a otro del C1 con funciones parecidas, como el Técnico Auxiliar de Informática. La clave es que los cuerpos tengan **actividades sustancialmente coincidentes** en contenido profesional y nivel técnico. Los cuerpos a los que se puede acceder los determina el **Gobierno**, a propuesta del Ministerio de Función Pública, si hay ventajas para la gestión."
+  ],
+  "truco": [
+   "**Horizontal: decide el Gobierno, a propuesta de Función Pública.** Y casi no se convoca."
+  ],
+  "razona": [
+   "**Dato clave:** habla de la promoción a cuerpos del mismo grupo, es decir, la horizontal (**art. 80**).",
+   "Descarta lo que contradice el reglamento: se hace por pruebas (no por concurso ni libre designación), se aplica en la AGE y exige la antigüedad del **art. 76**.",
+   "Queda la que dice que lo determina el **Gobierno** (**art. 80.2**)."
+  ],
+  "justificaciones": [
+   "No. No es por concurso ni por libre designación, que son de provisión de puestos: es promoción interna, con pruebas (**arts. 74 y 80**).",
+   "No. Sí se aplica en la Administración General del Estado: el art. 80.2 dice quién fija los cuerpos de la AGE.",
+   "No. Las normas generales de la promoción interna, como los **dos años** de antigüedad, también se exigen (**art. 76**).",
+   "Es esta. Lo determina el **Gobierno, a propuesta del Ministro** de Función Pública (**art. 80.2**)."
+  ]
+ },
+ "au-30-007": {
+  "en_clase": [
+   "Es un permiso **retribuido** a partir de la toma de posesión: los compañeros se quedan trabajando y quien ha cambiado de cuerpo disfruta del permiso. Vale por **turno libre** y por **promoción interna**: no es un derecho de la promoción interna. El profesor avisa de que esta sí la han preguntado en examen. Lo tiene el funcionario de carrera en servicio activo o en situación asimilada (servicios especiales, excedencia por cuidado de familiares). **No** lo tiene quien va a reingresar al servicio activo, como el de excedencia voluntaria por interés particular que aprueba otro cuerpo."
+  ],
+  "truco": [
+   "**3 días hábiles sin mudanza, 1 mes con mudanza.** Hábiles, no naturales, y vale también por turno libre."
+  ],
+  "razona": [
+   "**Dato clave:** pide la duración del permiso por acceder a otro cuerpo.",
+   "La **DA 5.ª** da **tres días hábiles** si no hay cambio de residencia y **un mes** si lo hay, desde la toma de posesión.",
+   "**Por qué se confunde:** las opciones mezclan las dos cifras o cambian «hábiles» por «naturales»."
+  ],
+  "justificaciones": [
+   "No. Tres días hábiles son solo **sin** cambio de residencia; con cambio es un mes (**DA 5.ª**).",
+   "Es esta. **Un mes si hay cambio de residencia** y tres días hábiles si no lo hay (**DA 5.ª**).",
+   "No. No es un mes en todo caso: depende de que haya o no cambio de residencia (**DA 5.ª**).",
+   "No. Los tres días son **hábiles**, no naturales (**DA 5.ª**)."
+  ]
+ },
+ "of-25-005": {
+  "en_clase": [
+   "Es un permiso **retribuido** a partir de la toma de posesión: los compañeros se quedan trabajando y quien ha cambiado de cuerpo disfruta del permiso. Vale por **turno libre** y por **promoción interna**: no es un derecho de la promoción interna. El profesor avisa de que esta sí la han preguntado en examen. Lo tiene el funcionario de carrera en servicio activo o en situación asimilada (servicios especiales, excedencia por cuidado de familiares). **No** lo tiene quien va a reingresar al servicio activo, como el de excedencia voluntaria por interés particular que aprueba otro cuerpo."
+  ],
+  "truco": [
+   "**3 días hábiles sin mudanza, 1 mes con mudanza.** Hábiles, no naturales, y vale también por turno libre."
+  ],
+  "razona": [
+   "**Dato clave:** una funcionaria cambia de cuerpo tras superar un proceso selectivo.",
+   "Le corresponde el permiso de la **DA 5.ª**: un mes con cambio de residencia, tres días hábiles sin él.",
+   "**Por qué se confunde:** inventan un día hábil o una prórroga de veinte días, que no existen."
+  ],
+  "justificaciones": [
+   "No. No es un día: son tres días hábiles o un mes, según haya cambio de residencia (**DA 5.ª**).",
+   "Es esta. Permiso retribuido de **un mes** si hay cambio de residencia o de **tres días hábiles** si no lo hay (**DA 5.ª**).",
+   "No. No hay una prórroga de veinte días hábiles: el permiso es de **un mes** si hay cambio de residencia (**DA 5.ª**).",
+   "No. Sí le corresponde un permiso: accede a otro cuerpo, venga de donde venga (**DA 5.ª**)."
+  ]
+ },
+ "vo-14-008": {
+  "en_clase": [
+   "Es un permiso **retribuido** a partir de la toma de posesión: los compañeros se quedan trabajando y quien ha cambiado de cuerpo disfruta del permiso. Vale por **turno libre** y por **promoción interna**: no es un derecho de la promoción interna. El profesor avisa de que esta sí la han preguntado en examen. Lo tiene el funcionario de carrera en servicio activo o en situación asimilada (servicios especiales, excedencia por cuidado de familiares). **No** lo tiene quien va a reingresar al servicio activo, como el de excedencia voluntaria por interés particular que aprueba otro cuerpo."
+  ],
+  "truco": [
+   "**3 días hábiles sin mudanza, 1 mes con mudanza.** Hábiles, no naturales, y vale también por turno libre."
+  ],
+  "razona": [
+   "**Dato clave:** una funcionaria cambia de cuerpo tras superar un proceso selectivo.",
+   "Le corresponde el permiso de la **DA 5.ª**: un mes con cambio de residencia, tres días hábiles sin él.",
+   "**Por qué se confunde:** inventan un día hábil o una prórroga de veinte días, que no existen."
+  ],
+  "justificaciones": [
+   "No. No es un día: son tres días hábiles o un mes, según haya cambio de residencia (**DA 5.ª**).",
+   "Es esta. Permiso retribuido de **un mes** si hay cambio de residencia o de **tres días hábiles** si no lo hay (**DA 5.ª**).",
+   "No. No hay una prórroga de veinte días hábiles: el permiso es de **un mes** si hay cambio de residencia (**DA 5.ª**).",
+   "No. Sí le corresponde un permiso: accede a otro cuerpo, venga de donde venga (**DA 5.ª**)."
+  ]
+ },
+ "su-30-015": {
+  "en_clase": [
+   "Es un permiso **retribuido** a partir de la toma de posesión: los compañeros se quedan trabajando y quien ha cambiado de cuerpo disfruta del permiso. Vale por **turno libre** y por **promoción interna**: no es un derecho de la promoción interna. El profesor avisa de que esta sí la han preguntado en examen. Lo tiene el funcionario de carrera en servicio activo o en situación asimilada (servicios especiales, excedencia por cuidado de familiares). **No** lo tiene quien va a reingresar al servicio activo, como el de excedencia voluntaria por interés particular que aprueba otro cuerpo."
+  ],
+  "truco": [
+   "**3 días hábiles sin mudanza, 1 mes con mudanza.** Hábiles, no naturales, y vale también por turno libre."
+  ],
+  "razona": [
+   "**Dato clave:** accede por **turno libre** y el destino **no** le cambia la residencia.",
+   "La **DA 5.ª** no distingue de turno: da permiso retribuido al funcionario en servicio activo que accede a otro cuerpo.",
+   "Sin cambio de residencia son **tres días hábiles**. **Por qué se confunde:** parece un derecho de la promoción interna, y no lo es."
+  ],
+  "justificaciones": [
+   "No. Sí tiene permiso aunque no cambie de residencia: **tres días hábiles** (**DA 5.ª**).",
+   "Es esta. Es funcionario en servicio activo que accede a **otro cuerpo**, y sin cambio de residencia son **tres días hábiles retribuidos** (**DA 5.ª**).",
+   "No. No son quince días sin retribución: es un permiso **retribuido** de tres días hábiles (**DA 5.ª**).",
+   "No. El permiso no es solo de la promoción interna: vale también por **turno libre** (**DA 5.ª**)."
+  ]
+ },
+ "au-30-015": {
+  "en_clase": [
+   "Del **C2 al C1** (el ejemplo del profesor, de Auxiliar Administrativo a Administrativo) la titulación se puede sustituir por **diez años** en el C2, o por **cinco años y** un curso específico de formación al que se accede por criterios objetivos. Los **dos años** de antigüedad del art. 76 se siguen exigiendo: esto sustituye a la titulación, no a la antigüedad."
+  ],
+  "truco": [
+   "**10 solos o 5 con curso.** Nunca cinco años solos ni el curso solo."
+  ],
+  "razona": [
+   "**Dato clave:** pide la antigüedad que sustituye a la titulación del C2 al C1.",
+   "La **DA 9.ª** da dos vías: **diez años** en el C2, o **cinco años y** un curso específico.",
+   "Aquí solo aparece la de los diez años. **Por qué se confunde:** los dos y los tres años recuerdan al art. 76, que es otro requisito."
+  ],
+  "justificaciones": [
+   "No. Dos años no sustituyen la titulación: hacen falta **diez** (**DA 9.ª**). Los dos años del art. 76 se piden aparte.",
+   "No. Tres años no salen en la disposición (**DA 9.ª**).",
+   "No. Siete años tampoco: son **diez**, o cinco con curso (**DA 9.ª**).",
+   "Es esta. **Diez años** en el C2 sustituyen a la titulación (**DA 9.ª**)."
+  ]
+ },
+ "vo-14-009": {
+  "en_clase": [
+   "Del **C2 al C1** (el ejemplo del profesor, de Auxiliar Administrativo a Administrativo) la titulación se puede sustituir por **diez años** en el C2, o por **cinco años y** un curso específico de formación al que se accede por criterios objetivos. Los **dos años** de antigüedad del art. 76 se siguen exigiendo: esto sustituye a la titulación, no a la antigüedad."
+  ],
+  "truco": [
+   "**10 solos o 5 con curso.** Nunca cinco años solos ni el curso solo."
+  ],
+  "razona": [
+   "**Dato clave:** pide con qué se sustituye la titulación, del grupo D (hoy C2) al C (hoy C1).",
+   "La **DA 9.ª** dice **diez años** de antigüedad, o **cinco años y** un curso.",
+   "Por eso falla el «o» entre cinco años y curso, y no bastan ni los cinco años solos ni el curso solo."
+  ],
+  "justificaciones": [
+   "No. Son cinco años **y** un curso, no cinco años **o** un curso (**DA 9.ª**).",
+   "Es esta. La titulación se sustituye por **diez años** de antigüedad en el grupo D (hoy C2) (**DA 9.ª**).",
+   "No. Cinco años solos no bastan: hace falta además el curso (**DA 9.ª**).",
+   "No. El curso solo no basta: son cinco años **y** el curso (**DA 9.ª**)."
+  ]
+ },
+ "su-30-017": {
+  "en_clase": [
+   "El art. 18.2 del TREBEP pide dos años de servicio activo en el subgrupo inferior. Los **diez años** (o cinco con curso) son de la **DA 9.ª del RD 364/1995**, y sustituyen a la **titulación** del C2 al C1, no a la antigüedad de dos años."
+  ],
+  "truco": [
+   "**Dos años son la antigüedad. Diez años o cinco con curso sustituyen al título.** No los mezcles."
+  ]
+ },
+ "au-29-015": {
+  "en_clase": [
+   "El profesor usa el intervalo del **C1: de 16 a 22**. Ningún funcionario puede obtener puestos **fuera del intervalo de su grupo** (art. 71.2). Se aplican los intervalos de la **DT 6.ª del RDL 6/2023**: A1 de 24 a 30, A2 de 20 a 26, B de 18 a 24, C1 de 16 a 22 y C2 de 14 a 18.",
+   "Lo mismo vale para el **personal eventual** (DA 2.ª): el funcionario designado para un puesto eventual pasa a **servicios especiales**, salvo que opte por seguir en **servicio activo**, y solo puede optar si el nivel del puesto cabe en el intervalo de su grupo. Un Administrativo (C1, de 16 a 22) puede con un nivel 22; con un 26 o un 28 no puede y pasa obligatoriamente a servicios especiales. Un funcionario del A2 (de 20 a 26) sí puede con un 26."
+  ],
+  "truco": [
+   "**Cinco intervalos:** A1 24 a 30, A2 20 a 26, B 18 a 24, C1 16 a 22, C2 14 a 18. Cuidado: el texto original del art. 71 (A de 20 a 30, C de 11 a 22...) ya no es el vigente.",
+   "**Eventual: sigues en activo solo si el nivel cabe en tu intervalo.** Si no cabe, servicios especiales sin opción."
+  ],
+  "razona": [
+   "**Dato clave:** pide un intervalo de niveles de un grupo o subgrupo.",
+   "Usa la tabla vigente de la **DT 6.ª del RDL 6/2023**, no la del texto original del art. 71.",
+   "**Por qué se confunde:** las opciones mezclan los mínimos y máximos de subgrupos vecinos (A1 con A2, B con C1)."
+  ]
+ }
+}
