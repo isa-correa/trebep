@@ -161,9 +161,11 @@ HOJAS = {
     # Bloque 17. RD 33/1986 (el prefijo "RD33 " es el artículo del reglamento, no el del TREBEP).
     "99": ("t17-descarte", "El reparto por descarte", "95.1,RD33 7,RD33 8", "teoria"),
     "100": ("t17-leves-graves", "Las leves y las graves que se preguntan", "RD33 7,RD33 8", "teoria"),
+    "100b": ("t17-muy-graves", "Las muy graves del RD 33/1986", "RD33 6,RD33 7,RD33 8", "teoria"),
+    "100c": ("t17-graves-completas", "Las diecisiete graves del RD 33/1986", "RD33 7", "teoria"),
     "101": ("t17-suspension-traslado", "Suspensión y traslado: cuántos años", "96.1,RD33 14,RD33 15,RD33 16", "teoria"),
     "102": ("t17-extincion", "Cómo se extingue la responsabilidad", "RD33 19", "teoria"),
-    "103": ("t17-procedimiento", "Procedimiento y quién decide", "RD33 29", "teoria"),
+    "103": ("t17-procedimiento", "Procedimiento y quién decide", "RD33 23,RD33 29,RD33 30", "teoria"),
     # Bloque 18. Decreto 315/1964 ("DEC315 ").
     "104": ("t18-permuta", "La permuta", "DEC315 62", "teoria"),
     "105": ("t18-vigente", "Qué sigue vigente del Decreto", "DEC315 62,DEC315 66,DEC315 72,DEC315 73,DEC315 77", "teoria"),
@@ -254,7 +256,7 @@ BLOQUES = [
     ("14", "14", "Situaciones administrativas", "Arts. 85 a 92 y RD 365/1995. Las situaciones, servicios especiales, otras administraciones, excedencias, suspensión, reasignación y el embudo del funcionario que sobra.", ["71", "72", "73", "74", "75", "76", "77", "78", "79", "80", "81", "82", "83", "84"]),
     ("15", "15", "Régimen disciplinario", "Arts. 93 a 98. Quién responde, los principios, las faltas muy graves, las sanciones, la prescripción, el procedimiento y la suspensión provisional.", ["85", "86", "87", "88", "89", "90", "91", "92", "93", "94"]),
     ("16", "16", "Cooperación y disposiciones adicionales", "Arts. 99 y 100 y las DA 8.ª, 9.ª, 16.ª y 17.ª. Los órganos de cooperación, el suelo de la carrera, el permiso en gestación y el control de la temporalidad.", ["95", "96", "97", "98"]),
-    ("17", "17", "RD 33/1986 · Régimen disciplinario", "Cómo se reparten las faltas, las leves y las graves, cuántos años de suspensión y traslado, la extinción de la responsabilidad y el procedimiento.", ["99", "100", "101", "102", "103"]),
+    ("17", "17", "RD 33/1986 · Régimen disciplinario", "Cómo se reparten las faltas, las leves, las graves y las muy graves, cuántos años de suspensión y traslado, la extinción de la responsabilidad y el procedimiento.", ["99", "100", "100b", "100c", "101", "102", "103"]),
     ("18", "18", "Decreto 315/1964", "La permuta y lo que sigue vigente de la Ley articulada de Funcionarios Civiles del Estado: recompensas, licencias y deber de residencia.", ["104", "105"]),
     ("19", "19", "RD 364/1995 · Ingreso (arts. 1 a 35)", "Qué regula el reglamento, los sistemas selectivos, la oferta y quién convoca, el tribunal y la CPS, los plazos del procedimiento, quién nombra a funcionarios de carrera e interinos y el ingreso del personal laboral.", ["106", "107", "108b", "109", "110", "111", "112"]),
     ("20", "20", "RD 364/1995 · Provisión de puestos (arts. 36 a 58)", "Concurso y libre designación: quién es quién en el ministerio, quién convoca y quién puede concursar, los méritos, la comisión de valoración, los plazos del cese y la toma de posesión, la remoción y la libre designación.", ["113", "114b", "115", "116", "117", "118", "119", "120", "121", "122", "123", "123b", "124", "125"]),

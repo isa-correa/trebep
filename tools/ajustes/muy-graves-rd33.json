@@ -1,0 +1,299 @@
+{
+ "au-23-001": {
+  "razona": [
+   "**Lo que se pide:** la falta **muy grave**. Las demás son graves.",
+   "Las tres graves son cosas de trabajo: intervenir con causa de abstención (7.1.g), abusar de la autoridad (7.1.b) y la grave desconsideración (7.1.e).",
+   "La que roza **derechos y libertades** es la muy grave: obstaculizar las libertades públicas y los derechos sindicales (art. 6.i)."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Palabras que delatan una muy grave:** abandono, huelga, notoria, secretos oficiales, Constitución, discriminación, derechos sindicales, acuerdos manifiestamente ilegales."
+  ],
+  "justificaciones": [
+   "No. Intervenir en un procedimiento con causa de abstención es falta **grave** (art. 7.1.g).",
+   "Es esta. Obstaculizar las libertades públicas y los derechos sindicales es falta **muy grave** (art. 6.i del RD; art. 95.2.k del TREBEP).",
+   "No. El abuso de autoridad en el ejercicio del cargo es falta **grave** (art. 7.1.b).",
+   "No. La **grave** desconsideración con superiores, compañeros o subordinados es falta grave (art. 7.1.e). La simple incorrección es leve (art. 8.c)."
+  ]
+ },
+ "au-23-006": {
+  "razona": [
+   "**Lo que se pide:** de qué clase puede ser la falta de incumplir el régimen de incompatibilidades.",
+   "Si el incumplimiento **da lugar** a una situación de incompatibilidad, es **muy grave** (art. 6.h).",
+   "Si solo se incumplen **plazos o trámites** y no se mantiene la incompatibilidad, es **grave** (art. 7.1.k).",
+   "Las dos clases existen, y leve no: por eso es «muy grave o grave»."
+  ],
+  "truco": [
+   "**Incompatibilidades: muy grave o grave, nunca leve.** Depende de si hay situación de incompatibilidad.",
+   "**Clave:** ¿se habría concedido la compatibilidad? Sí, solo falló el trámite: grave. No: muy grave."
+  ],
+  "justificaciones": [
+   "Es esta. Muy grave si da lugar a una situación de incompatibilidad (art. 6.h) y grave si solo se incumplen plazos o trámites (art. 7.1.k).",
+   "No. Leve no hay: las incompatibilidades no tienen falta leve.",
+   "No. Grave es solo una parte: si hay situación de incompatibilidad, es muy grave (art. 6.h).",
+   "No. Muy grave es solo una parte: si solo se incumplen plazos o trámites, es grave (art. 7.1.k)."
+  ]
+ },
+ "au-23-014": {
+  "razona": [
+   "**Lo que se pide:** la falta **grave**.",
+   "Descarta la muy grave de incompatibilidad (6.h), el abandono del servicio (6.c) y la leve, el descuido (8.d).",
+   "Queda el **abuso de autoridad**: falta grave, art. 7.1.b."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Palabras que delatan una muy grave:** abandono, huelga, notoria, secretos oficiales, Constitución, discriminación, derechos sindicales, acuerdos manifiestamente ilegales."
+  ],
+  "justificaciones": [
+   "No. Incumplir las normas de incompatibilidades es **muy grave** cuando da lugar a una situación de incompatibilidad (art. 6.h del RD; art. 95.2.n del TREBEP). Incumplir solo plazos o trámites es grave (art. 7.1.k).",
+   "No. El descuido o negligencia en las funciones es falta **leve** (art. 8.d). Si fuera **notorio** incumplimiento, sería muy grave.",
+   "Es esta. El abuso de autoridad en el ejercicio del cargo es falta **grave** (art. 7.1.b).",
+   "No. El abandono del servicio es falta **muy grave** (art. 6.c del RD; art. 95.2.c del TREBEP). No es grave."
+  ]
+ },
+ "au-24-011": {
+  "razona": [
+   "**Lo que se pide:** la acción que es falta **grave**.",
+   "El **abandono del servicio** es muy grave (6.c) y la falta de **un día** es leve (8.b): fuera.",
+   "Quedan dos opciones casi iguales sobre la **tercera falta de asistencia**. Lo que las separa es si las dos anteriores fueron sancionadas como **leves**.",
+   "Eso es lo que exige el art. 7.1.m, así que gana la que lo dice."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Tercera falta de asistencia:** es grave solo si las dos anteriores se sancionaron como leves, en tres meses."
+  ],
+  "justificaciones": [
+   "No. El requisito es que las dos anteriores se sancionaran como leves.",
+   "No. El abandono del servicio es falta **muy grave** (art. 6.c del RD; art. 95.2.c del TREBEP). No es grave.",
+   "No. Una falta de asistencia injustificada de un día es falta **leve** (art. 8.b).",
+   "Es esta. La tercera falta injustificada de asistencia en tres meses, si las dos anteriores fueron leves, es falta **grave** (art. 7.1.m)."
+  ]
+ },
+ "of-19-004": {
+  "razona": [
+   "**Dato clave:** el enunciado habla de incumplir **normas** sobre incompatibilidades según el **art. 7** del RD, es decir, de las graves.",
+   "En el art. 7.1.k es grave el incumplimiento de los **plazos y otras disposiciones de procedimiento**, cuando no supone mantener una incompatibilidad.",
+   "Si hubiera situación de incompatibilidad sería muy grave (art. 6.h), pero eso no lo dice el enunciado."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Incompatibilidades: plazos o trámites = grave; situación de incompatibilidad = muy grave.**"
+  ],
+  "justificaciones": [
+   "Es esta. Falta grave (**art. 7.1.k**).",
+   "No. Solo es muy grave si da lugar a una situación de incompatibilidad (art. 6.h). Aquí se trata del art. 7, el de las graves.",
+   "No. El daño a la Administración no cambia la clase de la falta: lo que la hace muy grave es que haya situación de incompatibilidad (art. 6.h).",
+   "No. Es grave."
+  ]
+ },
+ "of-19-005": {
+  "razona": [
+   "**Lo que se pide:** la falta que **no** es grave. Tres sí lo son y una es muy grave.",
+   "Son graves, las tres: abuso de autoridad (7.1.b), grave desconsideración (7.1.e) y grave falta de consideración con los administrados (7.1.o).",
+   "La que falla es la **notoria** falta de rendimiento con inhibición: la palabra **notoria** la sube a muy grave (art. 6.f)."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Rendimiento: «notoria» con inhibición = muy grave; que «afecte al normal funcionamiento» = grave.**"
+  ],
+  "justificaciones": [
+   "Es esta, la que no es grave. La **notoria** falta de rendimiento con inhibición es **muy grave** (art. 6.f). La grave es otra: la falta de rendimiento que solo afecta al normal funcionamiento de los servicios (art. 7.1.i).",
+   "Sí es grave. El abuso de autoridad en el ejercicio del cargo es falta **grave** (art. 7.1.b).",
+   "Sí es grave. La **grave** desconsideración con superiores, compañeros o subordinados es falta grave (art. 7.1.e). La simple incorrección es leve (art. 8.c).",
+   "Sí es grave. La grave falta de consideración con los administrados es falta **grave** (art. 7.1.o)."
+  ]
+ },
+ "of-19-006": {
+  "razona": [
+   "**Lo que se pide:** la falta **grave**.",
+   "La fidelidad a la Constitución es muy grave (6.a). «Un **máximo** de diez horas» está mal: son **diez horas o más**. La incorrección con el público es leve (8.c).",
+   "Queda intervenir con causa de abstención: grave, art. 7.1.g."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**10 horas al mes: 10 o más = grave; menos de 10 = leve.** Si el test dice «máximo de diez», es trampa."
+  ],
+  "justificaciones": [
+   "No. El incumplimiento del deber de fidelidad a la Constitución es falta **muy grave** (art. 6.a del RD; art. 95.2.a del TREBEP). Todo lo que roza la Constitución es muy grave.",
+   "No. La falta grave es de **un mínimo** de diez horas al mes, no de un máximo (art. 7.1.l).",
+   "Es esta. Intervenir en un procedimiento con causa de abstención es falta **grave** (art. 7.1.g).",
+   "No. La incorrección con el público, superiores, compañeros o subordinados es falta **leve** (art. 8.c). No llega a «grave desconsideración»."
+  ]
+ },
+ "of-19-008": {
+  "razona": [
+   "**Lo que se pide:** la falta **grave**.",
+   "«Incompatibilidades **en todo caso**» es falso: puede ser muy grave o grave según haya o no situación de incompatibilidad. La incorrección es leve (8.c). La tolerancia es de faltas muy graves **o graves**, no graves o leves (7.1.d).",
+   "Queda la **grave** falta de consideración con los administrados: grave, art. 7.1.o."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Desconfía de «en todo caso»:** en incompatibilidades la clase depende de si hay situación de incompatibilidad."
+  ],
+  "justificaciones": [
+   "No. No es grave «en todo caso»: es muy grave si da lugar a incompatibilidad (art. 6.h) y grave si solo se incumplen plazos (art. 7.1.k).",
+   "Es esta. La grave falta de consideración con los administrados es falta **grave** (art. 7.1.o).",
+   "No. La incorrección con el público, superiores, compañeros o subordinados es falta **leve** (art. 8.c). No llega a «grave desconsideración».",
+   "No. La tolerancia es respecto de faltas **muy graves o graves**, no de graves o leves (art. 7.1.d)."
+  ]
+ },
+ "of-19-010": {
+  "razona": [
+   "**Lo que se pide:** la falta **grave**. Tres opciones son muy graves.",
+   "Muy graves: notoria falta de rendimiento (6.f), no atender servicios esenciales en huelga (6.l) y secretos oficiales (6.e).",
+   "La grave es el incumplimiento injustificado de la jornada que acumula **un mínimo de diez horas al mes** (art. 7.1.l)."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Palabras que delatan una muy grave:** abandono, huelga, notoria, secretos oficiales, Constitución, discriminación, derechos sindicales, acuerdos manifiestamente ilegales."
+  ],
+  "justificaciones": [
+   "No. La **notoria** falta de rendimiento con inhibición es **muy grave** (art. 6.f). La grave es otra: la falta de rendimiento que solo afecta al normal funcionamiento de los servicios (art. 7.1.i).",
+   "Es esta. El incumplimiento injustificado de la jornada que acumule **diez horas o más al mes** es falta **grave** (art. 7.1.l). Con menos de diez, leve (art. 8.a).",
+   "No. No atender los servicios esenciales en caso de huelga es falta **muy grave** (art. 6.l del RD; art. 95.2.m del TREBEP). Otra vez la palabra «huelga».",
+   "No. La publicación o utilización indebida de **secretos oficiales** es **muy grave** (art. 6.e del RD; art. 95.2.e y f del TREBEP). No guardar el sigilo con perjuicio o en provecho propio es otra cosa, y es grave (art. 7.1.j)."
+  ]
+ },
+ "of-19-012": {
+  "razona": [
+   "**Lo que se pide:** la afirmación **correcta** sobre cómo se clasifica cada falta.",
+   "Comprueba cada una: la falta de obediencia debida es **grave**, no muy grave; el abandono del servicio es **muy grave**, no grave; los secretos oficiales son **muy graves**, no graves.",
+   "Queda el **delito doloso** relacionado con el servicio: grave, art. 7.1.c."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Palabras que delatan una muy grave:** abandono, huelga, notoria, secretos oficiales, Constitución, discriminación, derechos sindicales, acuerdos manifiestamente ilegales."
+  ],
+  "justificaciones": [
+   "Es esta. Falta grave (**art. 7.1.c**).",
+   "No. La falta de obediencia debida es **grave** (art. 7.1.a), no muy grave. Solo la desobediencia abierta es muy grave, y eso es del TREBEP.",
+   "No. El abandono del servicio es falta **muy grave** (art. 6.c del RD; art. 95.2.c del TREBEP). Por eso no puede ser grave.",
+   "No. La publicación o utilización indebida de **secretos oficiales** es **muy grave** (art. 6.e del RD; art. 95.2.e y f del TREBEP). No guardar el sigilo con perjuicio o en provecho propio es otra cosa, y es grave (art. 7.1.j)."
+  ]
+ },
+ "of-20-002": {
+  "razona": [
+   "**Dato clave:** el **abandono del servicio**.",
+   "Es de las muy graves que se saben al pie de la letra: art. 6.c del RD y art. 95.2.c del TREBEP.",
+   "Siempre es muy grave: no existe una versión grave o leve."
+  ],
+  "truco": [
+   "**Palabras que delatan una muy grave:** abandono, huelga, notoria, secretos oficiales, Constitución, discriminación, derechos sindicales, acuerdos manifiestamente ilegales.",
+   "**Abandono del servicio = siempre muy grave.** Un día sin venir es leve, pero abandonar el servicio no es eso."
+  ],
+  "justificaciones": [
+   "Es esta. Falta muy grave (**art. 6.c**; art. 95.2.c del TREBEP).",
+   "No. Siempre es muy grave, no grave. El abandono del servicio es falta **muy grave** (art. 6.c del RD; art. 95.2.c del TREBEP). No es grave.",
+   "No. No hay versión grave del abandono del servicio: siempre es muy grave.",
+   "No. No hay versión grave ni leve: siempre es muy grave."
+  ]
+ },
+ "of-20-003": {
+  "razona": [
+   "**Lo que se pide:** la conducta que es falta **grave**.",
+   "Descarta las muy graves: obstaculizar libertades y derechos sindicales (6.i) e incompatibilidades con situación de incompatibilidad (6.h). Y la incorrección con los superiores, que es leve (8.c).",
+   "Queda **evadir los sistemas de control de horarios**: grave, art. 7.1.p."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Palabras que delatan una muy grave:** abandono, huelga, notoria, secretos oficiales, Constitución, discriminación, derechos sindicales, acuerdos manifiestamente ilegales."
+  ],
+  "justificaciones": [
+   "Es esta. Falta grave (**art. 7.1.p**).",
+   "No. Obstaculizar las libertades públicas y los derechos sindicales es falta **muy grave** (art. 6.i del RD; art. 95.2.k del TREBEP).",
+   "No. Incumplir las normas de incompatibilidades es **muy grave** cuando da lugar a una situación de incompatibilidad (art. 6.h del RD; art. 95.2.n del TREBEP). Incumplir solo plazos o trámites es grave (art. 7.1.k).",
+   "No. La incorrección con el público, superiores, compañeros o subordinados es falta **leve** (art. 8.c). No llega a «grave desconsideración»."
+  ]
+ },
+ "of-20-004": {
+  "razona": [
+   "**Lo que se pide:** la falta **grave**.",
+   "Descarta la muy grave (incompatibilidad con situación de incompatibilidad, 6.h) y las dos leves: incorrección (8.c) y negligencia en las funciones (8.d).",
+   "Queda la **tercera falta de asistencia** en tres meses con las dos anteriores sancionadas como leves: grave, art. 7.1.m."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Tercera falta de asistencia:** grave solo si las dos anteriores se sancionaron como leves."
+  ],
+  "justificaciones": [
+   "No. Incumplir las normas de incompatibilidades es **muy grave** cuando da lugar a una situación de incompatibilidad (art. 6.h del RD; art. 95.2.n del TREBEP). Incumplir solo plazos o trámites es grave (art. 7.1.k).",
+   "No. La incorrección con el público, superiores, compañeros o subordinados es falta **leve** (art. 8.c). No llega a «grave desconsideración».",
+   "Es esta. Falta grave (**art. 7.1.m**).",
+   "No. El descuido o negligencia en las funciones es falta **leve** (art. 8.d). Si fuera **notorio** incumplimiento, sería muy grave."
+  ]
+ },
+ "vo-07-019": {
+  "razona": [
+   "**Lo que se pide:** la falta **grave**.",
+   "Descarta la muy grave (incompatibilidad con situación de incompatibilidad, 6.h) y las dos leves: incorrección (8.c) y negligencia en las funciones (8.d).",
+   "Queda la **tercera falta de asistencia** en tres meses con las dos anteriores sancionadas como leves: grave, art. 7.1.m."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Tercera falta de asistencia:** grave solo si las dos anteriores se sancionaron como leves."
+  ],
+  "justificaciones": [
+   "No. Incumplir las normas de incompatibilidades es **muy grave** cuando da lugar a una situación de incompatibilidad (art. 6.h del RD; art. 95.2.n del TREBEP). Incumplir solo plazos o trámites es grave (art. 7.1.k).",
+   "No. La incorrección con el público, superiores, compañeros o subordinados es falta **leve** (art. 8.c). No llega a «grave desconsideración».",
+   "Es esta. Falta grave (**art. 7.1.m**).",
+   "No. El descuido o negligencia en las funciones es falta **leve** (art. 8.d). Si fuera **notorio** incumplimiento, sería muy grave."
+  ]
+ },
+ "of-20-005": {
+  "razona": [
+   "**Lo que se pide:** la falta **grave** según el RD 33/1986. Las otras tres son **muy graves** (art. 6 del RD).",
+   "**Opción a:** abandono del servicio. Es muy grave (6.c).",
+   "**Opción b:** coartar el derecho de huelga. Es muy grave (6.j). Si sale «huelga», piensa en muy grave.",
+   "**Opción d:** notoria falta de rendimiento con inhibición. Es muy grave (6.f): la palabra **notoria** la sube.",
+   "**Opción c:** intervenir en un procedimiento con causa de abstención. No está entre las muy graves ni entre las cinco leves, así que es **grave** (art. 7.1.g)."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Palabras que delatan una muy grave:** abandono, huelga, notoria, secretos oficiales, Constitución, discriminación, derechos sindicales, acuerdos manifiestamente ilegales.",
+   "**Las muy graves del art. 6 del RD están en la hoja «Las muy graves del RD 33/1986»** (con su letra del TREBEP)."
+  ],
+  "justificaciones": [
+   "No. El abandono del servicio es falta **muy grave** (art. 6.c del RD; art. 95.2.c del TREBEP). No es grave.",
+   "No. Coartar el libre ejercicio del derecho de huelga es falta **muy grave** (art. 6.j del RD; art. 95.2.l del TREBEP). Si sale «huelga», piensa en muy grave.",
+   "Es esta. Intervenir en un procedimiento con causa de abstención es falta **grave** (art. 7.1.g). Es la causa de abstención de la Ley 40/2015.",
+   "No. La **notoria** falta de rendimiento con inhibición es **muy grave** (art. 6.f). La grave es otra: la falta de rendimiento que solo afecta al normal funcionamiento de los servicios (art. 7.1.i)."
+  ]
+ },
+ "vo-07-020": {
+  "razona": [
+   "**Lo que se pide:** la falta **grave** según el RD 33/1986. Las otras tres son **muy graves** (art. 6 del RD).",
+   "**Opción a:** abandono del servicio. Es muy grave (6.c).",
+   "**Opción b:** coartar el derecho de huelga. Es muy grave (6.j). Si sale «huelga», piensa en muy grave.",
+   "**Opción d:** notoria falta de rendimiento con inhibición. Es muy grave (6.f): la palabra **notoria** la sube.",
+   "**Opción c:** intervenir en un procedimiento con causa de abstención. No está entre las muy graves ni entre las cinco leves, así que es **grave** (art. 7.1.g)."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Palabras que delatan una muy grave:** abandono, huelga, notoria, secretos oficiales, Constitución, discriminación, derechos sindicales, acuerdos manifiestamente ilegales.",
+   "**Las muy graves del art. 6 del RD están en la hoja «Las muy graves del RD 33/1986»** (con su letra del TREBEP)."
+  ],
+  "justificaciones": [
+   "No. El abandono del servicio es falta **muy grave** (art. 6.c del RD; art. 95.2.c del TREBEP). No es grave.",
+   "No. Coartar el libre ejercicio del derecho de huelga es falta **muy grave** (art. 6.j del RD; art. 95.2.l del TREBEP). Si sale «huelga», piensa en muy grave.",
+   "Es esta. Intervenir en un procedimiento con causa de abstención es falta **grave** (art. 7.1.g). Es la causa de abstención de la Ley 40/2015.",
+   "No. La **notoria** falta de rendimiento con inhibición es **muy grave** (art. 6.f). La grave es otra: la falta de rendimiento que solo afecta al normal funcionamiento de los servicios (art. 7.1.i)."
+  ]
+ },
+ "vo-11-012": {
+  "razona": [
+   "**Lo que se pide:** la falta **leve**.",
+   "Descarta las que son más fuertes: el abandono del servicio (muy grave, 6.c), causar daños graves (grave, 7.1.f) y las incompatibilidades (muy grave, 6.h).",
+   "Queda el **descuido o negligencia** en las funciones: leve, art. 8.d."
+  ],
+  "truco": [
+   "**Para clasificar una falta, ve en este orden:** 1) ¿está en las muy graves del art. 6 del RD (o del 95.2 del TREBEP)? Entonces muy grave. 2) ¿Es una de las cinco leves del art. 8? Entonces leve. 3) Si no es ninguna, es grave.",
+   "**Las cinco leves (art. 8):** horario, un día, incorrección, descuido, deberes. Lo demás sube de clase."
+  ],
+  "justificaciones": [
+   "No. El abandono del servicio es falta **muy grave** (art. 6.c del RD; art. 95.2.c del TREBEP). No es grave.",
+   "No. Causar daños graves en locales, material o documentos es falta **grave** (art. 7.1.f).",
+   "Es esta. El descuido o negligencia en las funciones es falta **leve** (art. 8.d). Si fuera **notorio** incumplimiento, sería muy grave.",
+   "No. Incumplir las normas de incompatibilidades es **muy grave** cuando da lugar a una situación de incompatibilidad (art. 6.h del RD; art. 95.2.n del TREBEP). Incumplir solo plazos o trámites es grave (art. 7.1.k)."
+  ]
+ }
+}
