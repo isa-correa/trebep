@@ -212,7 +212,7 @@ def _specs(texto):
     for parte in texto.split(","):
         parte = parte.strip()
         pre = ""
-        for corto, largo in (("RD364 DA ", "RD364:DA:"), ("RD365 ", "RD365:"), ("RD364 ", "RD364:"), ("RD33 ", "RD33:"), ("DEC315 ", "DEC315:"), ("DA ", "DA:")):
+        for corto, largo in (("RD364 DA ", "RD364:DA:"), ("RD365 ", "RD365:"), ("RD364 ", "RD364:"), ("RD33 ", "RD33:"), ("RD2271 ", "RD2271:"), ("L30 ", "L30:"), ("DEC315 ", "DEC315:"), ("DA ", "DA:")):
             if parte.startswith(corto):
                 pre, parte = largo, parte[len(corto):].strip()
                 break
@@ -246,7 +246,7 @@ def _disposiciones(trozo):
 
 def citas(precepto):
     """Artículos que cita un precepto: 'Art. 10.4 del TREBEP' -> {('10', '4')}; 'Art. 12.1 del RD 365/1995' -> {('RD365:12', '1')}.
-    El RD 33/1986 lleva 'RD33:', el Decreto 315/1964 'DEC315:' y las disposiciones adicionales ('DA 13.ª') 'DA:'."""
+    El RD 33/1986 lleva 'RD33:', el Decreto 315/1964 'DEC315:', el RD 2271/2004 'RD2271:', la Ley 30/1984 'L30:' y las disposiciones adicionales ('DA 13.ª') 'DA:'."""
     res = set()
     for trozo in re.split(r";|\s+y\s+(?=arts?\b)|,\s*(?=arts?\b)", precepto, flags=re.I):
         # Las disposiciones adicionales del RD 364/1995 no son las del TREBEP: llevan su propio prefijo.
@@ -264,6 +264,10 @@ def citas(precepto):
             pre = "RD33:"
         elif "315/1964" in trozo:
             pre = "DEC315:"
+        elif "2271/2004" in trozo:
+            pre = "RD2271:"
+        elif "30/1984" in trozo:
+            pre = "L30:"
         elif "TREBEP" not in trozo and re.search(r"\b(?:Ley|LO|RD|Real Decreto|Decreto|Orden|CE|Constituci)", trozo):
             continue
         else:
