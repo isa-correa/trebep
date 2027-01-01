@@ -96,7 +96,7 @@ HOJAS = {
     "41": ("t8-otros", "Otros permisos del art. 49", "49", "teoria"),
     "42": ("t8-fallecimiento", "Enfermedad grave y fallecimiento", "48", "teoria"),
     "43": ("t8-resto", "El resto de permisos del art. 48", "48", "teoria"),
-    "44": ("t8-vacaciones", "Vacaciones y días por antigüedad", "50,51", "teoria"),
+    "44": ("t8-vacaciones", "Vacaciones y días por antigüedad", "50,51,DA 13,DA 14", "teoria"),
     "45": ("t8-cambios", "Qué cambió el 26 de noviembre", "48,49", "teoria"),
     "46": ("t8-practica", "Práctica: test de los arts. 47 a 51", "47-51", "practica"),
     "47": ("t9-principios", "Principios éticos y PIP del art. 53", "53", "teoria"),
@@ -116,7 +116,7 @@ HOJAS = {
     "61": ("t12-planificacion", "Planificación de recursos humanos", "69", "teoria"),
     "62": ("t12-oferta", "Oferta de empleo y registros de personal", "70,71", "teoria"),
     "63": ("t12-puestos", "Puestos, cuerpos y escalas", "72-75", "teoria"),
-    "64": ("t12-grupos", "Los grupos de clasificación", "76", "teoria"),
+    "64": ("t12-grupos", "Los grupos de clasificación", "76,DA 6", "teoria"),
     "65": ("t13-provision", "Provisión de puestos", "78", "teoria"),
     "66": ("t13-concurso", "Concurso frente a libre designación", "79,80", "teoria"),
     "67": ("t13-movilidad", "Movilidad", "81,83", "teoria"),
@@ -125,8 +125,8 @@ HOJAS = {
     "70": ("ciclo-vida", "El ciclo de vida del funcionario", "", "cierre"),
     # Bloque 14. Un apartado ("87.1") afina: la hoja va antes en las preguntas de ese apartado.
     # "RD365 12" es el art. 12 del RD 365/1995, no el del TREBEP.
-    "71": ("t14-mapa", "El mapa de las situaciones", "85,86,91,92", "teoria"),
-    "72": ("t14-especiales", "Servicios especiales: los supuestos", "87.1,RD365 4,RD365 5,RD365 6", "teoria"),
+    "71": ("t14-mapa", "El mapa de las situaciones", "85,86,91,92,RD365 2,RD365 23", "teoria"),
+    "72": ("t14-especiales", "Servicios especiales: los supuestos", "87.1,RD365 4,RD365 5,RD365 6,L30 29", "teoria"),
     "73": ("t14-frontera", "¿Activo o especiales? Los casos frontera", "87.1,RD365 3,RD365 4", "teoria"),
     "74": ("t14-especiales-vuelta", "Servicios especiales: efectos y vuelta", "87.2,87.3,RD365 7,RD365 8,RD365 9", "teoria"),
     "75": ("t14-otras-aapp", "¿Sin examen o con examen? Otras AAPP o sector público", "88,RD365 10,RD365 11,RD365 15", "teoria"),
@@ -134,7 +134,7 @@ HOJAS = {
     "77": ("t14-evip", "EVIP y agrupación familiar", "89.2,89.3,RD365 16,RD365 17", "teoria"),
     "78": ("t14-cuidado", "Excedencia por cuidado de familiares", "89.4,RD365 14", "teoria"),
     "79": ("t14-violencia", "Excedencia por violencia de género, sexual o terrorista", "89.5,89.6", "teoria"),
-    "80": ("t14-suspension", "Suspensión de funciones", "90,RD365 21,RD365 22", "teoria"),
+    "80": ("t14-suspension", "Suspensión de funciones", "90,RD365 2.k,RD365 21,RD365 22", "teoria"),
     "81": ("t14-reasignacion", "La reasignación de efectivos", "RD365 3,RD365 12", "teoria"),
     "82": ("t14-expectativa", "Expectativa, forzosa e incentivada", "RD365 12,RD365 13,RD365 18", "teoria"),
     "83": ("t14-pasarelas", "Todos los caminos llevan a la EVIP", "89.2", "teoria"),
@@ -163,16 +163,21 @@ HOJAS = {
     "100": ("t17-leves-graves", "Las leves y las graves que se preguntan", "RD33 7,RD33 8", "teoria"),
     "100b": ("t17-muy-graves", "Las muy graves del RD 33/1986", "RD33 6,RD33 7,RD33 8", "teoria"),
     "100c": ("t17-graves-completas", "Las diecisiete graves del RD 33/1986", "RD33 7", "teoria"),
-    "101": ("t17-suspension-traslado", "Suspensión y traslado: cuántos años", "96.1,RD33 14,RD33 15,RD33 16", "teoria"),
-    "102": ("t17-extincion", "Cómo se extingue la responsabilidad", "RD33 19", "teoria"),
-    "103": ("t17-procedimiento", "Procedimiento y quién decide", "RD33 23,RD33 29,RD33 30", "teoria"),
+    "101": ("t17-suspension-traslado", "Suspensión y traslado: cuántos años", "96.1,RD33 14,RD33 15,RD33 16,RD33 17", "teoria"),
+    "102": ("t17-extincion", "Cómo se extingue la responsabilidad", "RD33 10,RD33 11,RD33 19,RD33 20", "teoria"),
+    "103": ("t17-procedimiento", "Procedimiento y quién decide", "RD33 23,RD33 29,RD33 30,RD33 47", "teoria"),
     # Bloque 18. Decreto 315/1964 ("DEC315 ").
     "104": ("t18-permuta", "La permuta", "DEC315 62", "teoria"),
+    "157": ("l30-organos", "El Gobierno y sus dos órganos", "L30 3,L30 6,L30 9", "teoria"),
+    "158": ("l30-rpt-oep", "Las RPT y la Oferta de Empleo Público", "L30 15,L30 18", "teoria"),
+    "159": ("l30-retribuciones", "Básicas y complementarias", "L30 23,L30 24", "teoria"),
+    "160": ("rd2271-reserva", "Reserva de plazas para personas con discapacidad", "RD2271 1,RD2271 2,RD2271 3,RD2271 4,RD2271 5,RD2271 6", "teoria"),
+    "161": ("rd2271-adaptaciones", "Adaptaciones, destinos y puestos", "RD2271 7,RD2271 8,RD2271 9,RD2271 10,RD2271 11,RD2271 12,RD2271 13", "teoria"),
     "105": ("t18-vigente", "Qué sigue vigente del Decreto", "DEC315 62,DEC315 66,DEC315 72,DEC315 73,DEC315 77", "teoria"),
     # Bloque 19. RD 364/1995, arts. 1 a 27 (el prefijo "RD364 " es el artículo del reglamento, no el del TREBEP).
     "106": ("t19-mapa", "Mapa del RD 364/1995 y planificación", "RD364 1,RD364 2", "teoria"),
     "107": ("t19-sistemas", "Sistemas selectivos y pruebas", "RD364 3,RD364 4,RD364 5,RD364 6", "teoria"),
-    "108b": ("t19-verbos", "Oferta, convocar y nombrar: quién hace cada cosa", "RD364 8,RD364 9,RD364 25,RD364 27", "teoria"),
+    "108b": ("t19-verbos", "Oferta, convocar y nombrar: quién hace cada cosa", "RD364 7,RD364 8,RD364 9,RD364 15,RD364 25,RD364 27", "teoria"),
     "109": ("t19-organos", "Órganos de selección, tribunal y CPS", "RD364 10,RD364 11,RD364 12,RD364 13,RD364 14", "teoria"),
     "110": ("t19-plazos", "Plazos del procedimiento selectivo", "RD364 16.j,RD364 17,RD364 18,RD364 19,RD364 20,RD364 21,RD364 22,RD364 23,RD364 24", "teoria"),
     "111": ("t19-nombra", "Quién nombra: carrera e interinos", "RD364 24,RD364 25,RD364 26,RD364 27", "teoria"),
@@ -263,7 +268,9 @@ BLOQUES = [
     ("21", "21", "RD 364/1995 · Otras formas de provisión (arts. 59 a 69)", "Redistribución, reasignación y cambio de adscripción, reingreso y adscripción provisional, comisión de servicios, cooperación internacional, atribución temporal, salud y violencia de género, y la provisión en Comunidades Autónomas, con quién decide en cada caso.", ["126", "127", "128", "129", "130", "131", "132", "133", "134", "135", "136", "137", "138"]),
     ("gr", "22", "RD 364/1995 · Grado personal (arts. 70 a 72)", "Los intervalos de niveles, cómo se consolida el grado, qué cuenta la comisión de servicios, quién reconoce el grado y las garantías del puesto de trabajo.", ["139", "140", "141", "142", "143", "144", "145", "146", "147"]),
     ("pi", "23", "RD 364/1995 · Promoción interna (arts. 73 a 80) y DA", "Sistemas y convocatorias, los dos años de antigüedad, vertical frente a horizontal, los tres derechos del art. 78, y las DA 2.ª (personal eventual), 5.ª (permiso al cambiar de cuerpo) y 9.ª (del C2 al C1).", ["148", "149", "150", "151", "152", "153", "154", "155", "156"]),
-    ("22", "24", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100 y del RD 364/1995 (arts. 1 a 80). Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "22g", "22h", "22i", "22j", "23", "23b", "23c", "23d", "23e", "23f", "23g", "23h", "23i", "70"]),
+    ("l30", "24", "Ley 30/1984 · Reforma de la función pública", "Lo que sigue preguntándose de la Ley 30/1984: quién decide la política de personal, las relaciones de puestos y la oferta de empleo, y las retribuciones básicas y complementarias.", ["157", "158", "159"]),
+    ("rd2271", "25", "RD 2271/2004 · Personas con discapacidad", "Acceso al empleo público de las personas con discapacidad: el cupo de reserva, los tipos de convocatoria, las adaptaciones, la elección de destino y la adaptación del puesto.", ["160", "161"]),
+    ("22", "26", "Cierre", "Cifras y plazos, quién decide y el ciclo de vida del funcionario, de los arts. 1 a 100 y del RD 364/1995 (arts. 1 a 80). Para repasar.", ["22", "22b", "22c", "22d", "22e", "22f", "22g", "22h", "22i", "22j", "23", "23b", "23c", "23d", "23e", "23f", "23g", "23h", "23i", "70"]),
 ]
 
 
@@ -335,10 +342,10 @@ def main():
         if len(pdfs) != 1:
             sys.exit("Falta la hoja %s (o hay más de una) en %s" % (n, carpeta))
         w, h = convertir(pdfs[0], os.path.join(salida, eid + "-1.webp"))
-        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=17" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
+        catalogo[eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp?v=18" % eid, "w": w, "h": h}], "a": compactar(articulos(arts))}
         if rd(arts):
             catalogo[eid]["rd"] = compactar(rd(arts))
-        for clave, pre in (("rd33", "RD33:"), ("rd364", "RD364:"), ("rd364da", "RD364:DA:"), ("d315", "DEC315:"), ("da", "DA:")):
+        for clave, pre in (("rd33", "RD33:"), ("rd364", "RD364:"), ("rd364da", "RD364:DA:"), ("d315", "DEC315:"), ("l30", "L30:"), ("rd2271", "RD2271:"), ("da", "DA:")):
             if con_prefijo(arts, pre):
                 catalogo[eid][clave] = compactar(con_prefijo(arts, pre))
 
@@ -373,7 +380,8 @@ def main():
     for p in preguntas:
         cs = citas(p.get("precepto", ""))
         trebep = [int(a) for a, _ in cs if ":" not in a]
-        if not cs or (trebep and max(trebep) - min(trebep) > RANGO_MAX):
+        # Un rango ancho ("arts. 1 a 100") no apunta a nada concreto; unos pocos artículos sueltos ("arts. 7, 10.5 y 49") sí.
+        if not cs or (trebep and max(trebep) - min(trebep) > RANGO_MAX and re.search(r"\d\s*(?:a|-)\s*\d", p.get("precepto", ""))):
             continue
         ok = []
         for tam, n, eid, a in candidatas:
